@@ -1,0 +1,72 @@
+{
+  "schema_version": "openslide-draft-manifest-v1",
+  "deck_id": "y1-w08-l16-l17",
+  "revision": "v06",
+  "status": "design-draft",
+  "title": "初级起步篇 I｜第16—17课｜点餐与待客（13页）",
+  "offering_id": "2026-fall",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-16",
+    "boya-elementary-i:lesson-17"
+  ],
+  "registered_source": "lessons/boya-elementary-i/lesson-04-05-06/10-design/open-slide-draft/w02-lessons-04-06/slides/y1-w08-l16-l17/index.tsx",
+  "registered_source_sha256": "189814c5048c2e5ed2b5b390061bc82f7b747dabfb32951b429965f5fe6683c8",
+  "page_count": 13,
+  "changed_pages": [
+    1,
+    6,
+    8,
+    10,
+    11,
+    13
+  ],
+  "unchanged_pages": [
+    7,
+    12
+  ],
+  "student_copy": "student-v06.md",
+  "teacher_copy": "teacher-v06.md",
+  "content_contract": "slide-contract-v06.json",
+  "revision_notes": "revision-notes-v06.md",
+  "qa": "qa/visual-review-v06.md",
+  "route_map_asset": {
+    "path": "assets/route-map-v06.png",
+    "sha256": "6f573b291500b4bc09e388ab8d6fa0def913fecb422f969d7bf0daec17d508af"
+  },
+  "before_snapshot": {
+    "index": "evidence/before/index.tsx",
+    "styles": "evidence/before/styles.css"
+  },
+  "after_snapshot": {
+    "index": "evidence/after/index.tsx",
+    "styles": "evidence/after/styles.css"
+  },
+  "content_approval": {
+    "status": "approved",
+    "lesson_16": "lessons/boya-elementary-i/lesson-16/10-design/approvals/y1-w08-l16-l17-v06-content.json",
+    "lesson_17": "lessons/boya-elementary-i/lesson-17/10-design/approvals/y1-w08-l16-l17-v06-content.json",
+    "decision": "已保存未保存编辑，并批准 v06 继续制作",
+    "gate_status": "ready for both lessons"
+  },
+  "classroom_rehearsal": "pending; not rehearsed or accepted in class",
+  "native_edit_drag_save_reopen": "passed on page 6: a text edit and object drag persisted after save and reload; temporary test content was removed and the original position restored",
+  "registered_native_source_validation": {
+    "status": "ready",
+    "registered_artifact_id": "y1-w08-l16-l17",
+    "page_count": 13,
+    "editable_text_boundary_count": 86,
+    "source_sha256": "189814c5048c2e5ed2b5b390061bc82f7b747dabfb32951b429965f5fe6683c8"
+  },
+  "v06_production_gate": {
+    "status": "ready",
+    "preflight": "ready",
+    "post_authoring_verify_native_output": "ready",
+    "blockers": [],
+    "artifact_state": "design_draft",
+    "approval_granted": false,
+    "release_supported": false
+  },
+  "release": "not released",
+  "native_build": "passed; OpenSlide v2.0.1; 2505 modules transformed; application-shell chunk-size warning only"
+}

@@ -1,0 +1,36 @@
+{
+  "status": "approved",
+  "gate": "artifact-content",
+  "lesson_key": "boya-elementary-i:lesson-16",
+  "offering_id": "2026-fall",
+  "artifact_scope": "classroom",
+  "artifact_id": "y1-w08-l16-l17",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "approved_by": "Adam",
+  "approved_at": "2026-11-08T20:33:12+07:00",
+  "approval_time_precision": "execution observation time; not exact user-message timestamp",
+  "source_path": "lessons/boya-elementary-i/lesson-16/10-design/source-snapshots/y1-w08-l16-l17/source-intake.json",
+  "review_path": "lessons/boya-elementary-i/lesson-16/10-design/reviewed/y1-w08-l16-l17-v08/review.md",
+  "source_check_path": "lessons/boya-elementary-i/lesson-16/10-design/reviewed/y1-w08-l16-l17-v08/source-check.md",
+  "artifacts": [
+    {
+      "path": "lessons/boya-elementary-i/lesson-16/10-design/source-snapshots/y1-w08-l16-l17/source-intake.json",
+      "sha256": "fea113f44091fb5047adf759dd1ea1e90f0692385991d7bb6c25a2b054a6d5ea"
+    },
+    {
+      "path": "lessons/boya-elementary-i/lesson-16/10-design/reviewed/y1-w08-l16-l17-v08/review.md",
+      "sha256": "f5ad91ab816edd792fbe9a67c045e948fa9f57afe50128270305d5a4798b0c49"
+    },
+    {
+      "path": "lessons/boya-elementary-i/lesson-16/10-design/reviewed/y1-w08-l16-l17-v08/student.md",
+      "sha256": "3f3238ddd933bc2f7b9bb767b7f60421a963f997cc2b6fa23ccd4e630a031b8b"
+    },
+    {
+      "path": "lessons/boya-elementary-i/lesson-16/10-design/reviewed/y1-w08-l16-l17-v08/source-check.md",
+      "sha256": "b507417381c120b2884beb07401167d4baad9c2296000b816a48822beae41f0c"
+    }
+  ],
+  "research_record_sha256": "16e900a8e06aa601a6ca2f664318ad1764ce50d4f5de4224627fcefecf42913c",
+  "evidence": "lessons/boya-elementary-i/lesson-16/10-design/approvals/y1-w08-l16-l17-v08-decision.md",
+  "evidence_sha256": "4e04b4df7fac734e426137fbd7e5867b0f8c4583f2b6ae8b0830e4b83156e252"
+}

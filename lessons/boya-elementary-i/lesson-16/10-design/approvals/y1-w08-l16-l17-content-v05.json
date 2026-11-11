@@ -1,0 +1,40 @@
+{
+  "status": "approved",
+  "gate": "artifact-content",
+  "lesson_key": "boya-elementary-i:lesson-16",
+  "offering_id": "2026-fall",
+  "artifact_scope": "classroom",
+  "artifact_id": "y1-w08-l16-l17",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "approved_by": "Adam",
+  "approved_at": "2026-10-29T12:31:11+07:00",
+  "approval_time_precision": "observation time; exact decision timestamp unavailable",
+  "approval_observed_at": "2026-10-29T12:31:11+07:00",
+  "source_path": "lessons/boya-elementary-i/lesson-16/10-design/source-snapshots/y1-w08-l16-l17/source-intake.json",
+  "review_path": "lessons/boya-elementary-i/lesson-16/10-design/reviewed/y1-w08-l16-l17-v05/student.md",
+  "source_check_path": "lessons/boya-elementary-i/lesson-16/10-design/reviewed/y1-w08-l16-l17-v05/source-check.md",
+  "artifacts": [
+    {
+      "path": "lessons/boya-elementary-i/lesson-16/10-design/source-snapshots/y1-w08-l16-l17/source-intake.json",
+      "sha256": "fea113f44091fb5047adf759dd1ea1e90f0692385991d7bb6c25a2b054a6d5ea"
+    },
+    {
+      "path": "lessons/boya-elementary-i/lesson-16/10-design/reviewed/y1-w08-l16-l17-v05/student.md",
+      "sha256": "ddcda3e628280a2e236fd2bb410d0a6ea2173da39f62b01d40b5889bc709c132"
+    },
+    {
+      "path": "lessons/boya-elementary-i/lesson-16/10-design/reviewed/y1-w08-l16-l17-v05/teacher.md",
+      "sha256": "7e56ecfcc6f68067490975ef0f00aa2bea7264d245780c13d5990121e2bd1e76"
+    },
+    {
+      "path": "lessons/boya-elementary-i/lesson-16/10-design/reviewed/y1-w08-l16-l17-v05/image-spec.md",
+      "sha256": "5b2597fa997f4103df8cb9b2f16d7fb591bb7efe3768d557d9cb34fedb56ca87"
+    },
+    {
+      "path": "lessons/boya-elementary-i/lesson-16/10-design/reviewed/y1-w08-l16-l17-v05/source-check.md",
+      "sha256": "b254595965d23b1816b4b7483571b9c5b3aecfcf887b9d6e5adc0124f0bf79f5"
+    }
+  ],
+  "evidence": "lessons/boya-elementary-i/lesson-16/10-design/approvals/y1-w08-l16-l17-decision-v05.md",
+  "evidence_sha256": "7635f82430112e4a8255b96b54451aae1729d6e3dafcc2d65978bb24af7f05e7"
+}

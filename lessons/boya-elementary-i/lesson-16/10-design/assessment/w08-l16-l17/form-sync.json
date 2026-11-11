@@ -1,0 +1,20 @@
+{
+  "exam_id": "W08-L16L17-20261023",
+  "version": 1,
+  "status": "CONTENT_SYNCED_VERIFIED_UNPUBLISHED_BACKEND_PENDING",
+  "form_id": "14BRT3qo2WTu2EZ5o-2hnQr_9vG8LA-0WRM5y0oYVWFE",
+  "form_revision": "0000000b",
+  "content_approved": false,
+  "items_sha256": "789f52e3d659e13477de34755bf1889d5bff6755ab6e59b8526ff7115e974734",
+  "checked_at": "2026-11-02T17:20:46+07:00",
+  "verification_evidence": ".agent/runs/w08-l16-l17-form-dashboard-20261102/cross-system-verification.json",
+  "sheet_evidence": ".agent/runs/w08-l16-l17-form-dashboard-20261102/sheet-live-after.json",
+  "pending": [
+    "raw_response_backend_connection",
+    "formal_content_approval",
+    "teacher_full_listening",
+    "classroom_speaker_acceptance",
+    "publication_authorization"
+  ],
+  "form_api_readback": ".agent/runs/w08-l16-l17-form-dashboard-20261102/form-api-readback.json"
+}

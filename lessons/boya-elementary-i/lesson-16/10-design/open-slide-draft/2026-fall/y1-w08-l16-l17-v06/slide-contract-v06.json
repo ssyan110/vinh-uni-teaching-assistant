@@ -1,0 +1,122 @@
+{
+  "schema_version": "classroom-slide-contract-v06-draft",
+  "deck_id": "y1-w08-l16-l17",
+  "page_count": 13,
+  "source_copy": "student-v06.md",
+  "teacher_copy": "teacher-v06.md",
+  "approval_state": "v06 content approved; native source technical verification passed; classroom rehearsal and release pending",
+  "pages": [
+    {
+      "page": 1,
+      "id": "y1-w08-l16-l17-01",
+      "expected_text_source": "student-v06.md page 1 plus user-saved cover edit",
+      "expected_text": [
+        "第16—17课 · 实体课",
+        "点餐与待客",
+        "说明路线，确认餐食和饮品。"
+      ],
+      "removed_from_user_saved_cover": [
+        "点餐 · 问路 · 做客",
+        "《博雅汉语听说·初级起步篇 I》P129—149"
+      ]
+    },
+    {
+      "page": 6,
+      "id": "y1-w08-l16-l17-06",
+      "expected_text_source": "student-v06.md page 6 plus explicit teacher oral conditions in teacher-v06.md; authored independently, not extracted from JSX",
+      "expected_text": [
+        "一人做客人，一人做服务员。",
+        "看下一页菜单，替小安和小美点餐；两人最多花30元。",
+        "可用词句：给我们来____。／还要____。／一共____元，对吗？"
+      ],
+      "student_order_details_projected": false
+    },
+    {
+      "page": 7,
+      "id": "y1-w08-l16-l17-07",
+      "expected_text_source": "unchanged v05 student menu page 7",
+      "unchanged": true,
+      "items": 10
+    },
+    {
+      "page": 8,
+      "id": "y1-w08-l16-l17-08",
+      "expected_text_source": "student-v06.md page 8; map route answer checked against teacher-v06.md",
+      "expected_text": [
+        "听老师读两遍，从学校南门出发；记下第几个路口转、往哪边走、最后到哪里。",
+        "照记录给同学指路；同学沿地图指出终点。",
+        "可用词句：从____出来／先往____走／到第____个路口／再往____走／在____旁边。"
+      ],
+      "expected_image": "assets/route-map-v06.png",
+      "answer_route": "S→R1→R2→C→H",
+      "direction_sequence": [
+        "东",
+        "东",
+        "北",
+        "东"
+      ],
+      "answer_path_drawn": false
+    },
+    {
+      "page": 10,
+      "id": "y1-w08-l16-l17-10",
+      "expected_text_source": "student-v06.md page 10",
+      "expected_text": [
+        "家里：茶／咖啡／水；包饺子／煮面。",
+        "会包饺子，面自己煮。",
+        "会摆杯子，不会包饺子；先选饮品，不提前告诉主人。",
+        "主人问；客人选饮品、提帮忙。",
+        "客人摆3个杯子（或画3个圈）；主人煮面。",
+        "双方确认饮品和分工；换角色。"
+      ],
+      "task_prerequisites_preserved": [
+        "drink choice",
+        "offer/request help",
+        "guest sets three cups",
+        "host cooks noodles",
+        "role switch"
+      ]
+    },
+    {
+      "page": 11,
+      "id": "y1-w08-l16-l17-11",
+      "expected_text_source": "student-v06.md page 11",
+      "expected_text": [
+        "看图说故事"
+      ],
+      "expected_image": "assets/comic.png",
+      "body_copy": false
+    },
+    {
+      "page": 12,
+      "id": "y1-w08-l16-l17-12",
+      "expected_text_source": "unchanged v05 student page 12",
+      "unchanged": true,
+      "time_minutes": {
+        "home": 60,
+        "restaurant": 50
+      },
+      "cost_vnd": {
+        "home": 60000,
+        "restaurant": 100000
+      },
+      "window": [
+        "12:00",
+        "13:00"
+      ],
+      "budget_vnd": 120000
+    },
+    {
+      "page": 13,
+      "id": "y1-w08-l16-l17-13",
+      "expected_text_source": "student-v06.md page 13",
+      "expected_text": [
+        "一人做朋友，一人做午餐顾问。朋友先选：省钱／早点回家／一起做饭。",
+        "顾问看第12页资料，推荐一种安排：说总花费、结束时间和理由。换角色再做一次。",
+        "朋友说：我更想____。／我选____，因为____。",
+        "顾问说：我建议____。两人共____越南盾，____点结束。因为你想____，所以我推荐____。",
+        "挑战：朋友只能待到12:50。哪种安排赶得上？说出时间依据。"
+      ]
+    }
+  ]
+}
