@@ -1,0 +1,57 @@
+{
+  "schema_version": "openslide-native-output-record-v07",
+  "lesson_key": "boya-elementary-i:lesson-17",
+  "offering_id": "2026-fall",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "artifact_id": "y1-w08-l16-l17",
+  "status": "draft; technical verification ready; classroom rehearsal and release pending",
+  "approval": {
+    "status": "approved",
+    "approved_by": "Adam",
+    "approved_at": "2026-11-04T18:25:43+07:00",
+    "record_path": "lessons/boya-elementary-i/lesson-17/10-design/approvals/y1-w08-l16-l17-v07-content.json",
+    "record_sha256": "07003525a5f1a659c4f34684e25982d6e22780d7077de1376eaf8a54e0cb73a4"
+  },
+  "production_gate": {
+    "status": "ready",
+    "purpose": "classroom-native",
+    "stage": "draft",
+    "verify_native_output": true,
+    "blockers": [],
+    "write_performed": false,
+    "approval_granted": false,
+    "release_supported": false,
+    "approval_record": "lessons/boya-elementary-i/lesson-17/10-design/approvals/y1-w08-l16-l17-v07-content.json",
+    "covered_approval": "boya-elementary-i:lesson-16"
+  },
+  "native_source": {
+    "index.tsx": {
+      "path": "lessons/boya-elementary-i/lesson-04-05-06/10-design/open-slide-draft/w02-lessons-04-06/slides/y1-w08-l16-l17/index.tsx",
+      "sha256": "ed0cf918d2a0bfede50002fc09b568bb4e249eb2b8a3b3deac93b453f71a8db0"
+    },
+    "styles.css": {
+      "path": "lessons/boya-elementary-i/lesson-04-05-06/10-design/open-slide-draft/w02-lessons-04-06/slides/y1-w08-l16-l17/styles.css",
+      "sha256": "95a95139977b7e321a18cc5ae72011c6a345e9997fe457326b89f524eda5b62d"
+    },
+    "mapping.json": {
+      "path": "lessons/boya-elementary-i/lesson-04-05-06/10-design/open-slide-draft/w02-lessons-04-06/slides/y1-w08-l16-l17/mapping.json",
+      "sha256": "e61de8ae5c4685e07f9da8399f075caad80eb9a03ba80d316cec04afc7f1c4ac"
+    }
+  },
+  "page_count": 13,
+  "editable_text_boundary_count": 91,
+  "ui_edit_drag_save_reopen": "passed; temporary edit and move were both restored and saved",
+  "visual_review": "qa/visual-review-v07.md",
+  "native_qa": "qa/native-openslide-v07.md",
+  "classroom_playback": "pending",
+  "teacher_rehearsal": "pending",
+  "student_comprehension": "not assessed",
+  "release": "not approved",
+  "source_check": {
+    "status": "ready",
+    "blockers": [],
+    "source": "/Users/ssyan110/Development/vinh-uni-teaching-assistant/lessons/boya-elementary-i/lesson-04-05-06/10-design/open-slide-draft/w02-lessons-04-06/slides/y1-w08-l16-l17/index.tsx",
+    "page_count": 13,
+    "editable_text_boundary_count": 91
+  }
+}
