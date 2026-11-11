@@ -1,0 +1,2437 @@
+{
+  "identity": {
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-04",
+    "lesson_key": "boya-elementary-ii:lesson-04",
+    "artifact_id": "content-review-v06",
+    "registry_status": "pending_registration",
+    "offering_textbook_binding_status": "pending"
+  },
+  "artifact_status": "design_draft_for_content_review",
+  "approval_status": "not_approved",
+  "release_status": "not_released",
+  "book": {
+    "title": "《博雅汉语听说·初级起步篇 II》",
+    "source_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+    "pdf_page_range": [
+      44,
+      53
+    ],
+    "printed_page_range": [
+      33,
+      42
+    ],
+    "ocr_range": [
+      ".tmp/ocr-elementary-ii/page-044.txt",
+      ".tmp/ocr-elementary-ii/page-045.txt",
+      ".tmp/ocr-elementary-ii/page-046.txt",
+      ".tmp/ocr-elementary-ii/page-047.txt",
+      ".tmp/ocr-elementary-ii/page-048.txt",
+      ".tmp/ocr-elementary-ii/page-049.txt",
+      ".tmp/ocr-elementary-ii/page-050.txt",
+      ".tmp/ocr-elementary-ii/page-051.txt",
+      ".tmp/ocr-elementary-ii/page-052.txt",
+      ".tmp/ocr-elementary-ii/page-053.txt"
+    ],
+    "source_check": "本轮逐页查看教材原PDF第44—53页（印刷第33—42页）与对应OCR；音轨编号按原页图标核对。",
+    "ocr_corrections_and_risks": [
+      "OCR 对繁体/简体字、数字、标点、拼音声调及词类表格有误识；本稿词语抄录以原PDF画面复核。",
+      "音频内容尚未逐段听核，文件存在不代表文件与教材轨目语义相符。",
+      "配套《听力文本及参考答案》扫描PDF本次未使用；不将答案或转写内容加入学生可见稿。"
+    ]
+  },
+  "source_inventory": {
+    "audio_directory": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-04",
+    "tracks": [
+      {
+        "label": "Audio 4-1",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-04/4-1.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 4-2",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-04/4-2.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 4-3",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-04/4-3.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 4-4",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-04/4-4.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 4-5",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-04/4-5.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 4-6",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-04/4-6.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 4-7",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-04/4-7.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 4-8",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-04/4-8.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 4-9",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-04/4-9.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 4-10",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-04/4-10.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 4-11",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-04/4-11.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 4-12",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-04/4-12.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 4-13",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-04/4-13.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 4-14",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-04/4-14.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 4-15",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-04/4-15.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      }
+    ]
+  },
+  "future_generation_gates": [
+    "当前 registry 未登记 boya-elementary-ii，当前提供的 2027-spring offering 与该教材绑定均待补登记。",
+    "新课线上 PPT 制作前须读取本教材适用的 boya-online-content-contract.json 与 boya-example-bank.json；当前分支没有这两份本教材配置。",
+    "词语越文释义与每词两条例句均为待审初稿，须完成审阅并登记至本教材适用的例句库。",
+    "需先核准本稿具体内容，再做 PPT / 图片 / 其他视觉稿。"
+  ],
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "title": "第4课｜我在中国生活",
+      "student_visible_text": [
+        "第4课｜我在中国生活",
+        "博雅汉语听说·初级起步篇 II",
+        "一年级下学期全班｜线上预习内容审阅稿 v06"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "第4课｜我在中国生活",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "博雅汉语听说·初级起步篇 II",
+          "x": 0.85,
+          "y": 1.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "一年级下学期全班｜线上预习内容审阅稿 v06",
+          "x": 0.85,
+          "y": 2.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            44
+          ],
+          "printed_pages": [
+            33
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-044.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [],
+      "teacher_notes": [
+        "封面标题逐字核对教材第33页。"
+      ],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 2,
+      "kind": "learning_flow",
+      "title": "学习流程图",
+      "student_visible_text": [
+        "学习流程图",
+        "先认读生活、饮食和交通相关词语，再练习短语与句子。",
+        "接着听四段对话，辨认人物经历、饮食偏好和城市交通信息。",
+        "最后复述短文，并准备介绍自己的生活、家乡饮食与交通。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "学习流程图",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "先认读生活、饮食和交通相关词语，再练习短语与句子。",
+          "x": 0.85,
+          "y": 1.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "接着听四段对话，辨认人物经历、饮食偏好和城市交通信息。",
+          "x": 0.85,
+          "y": 2.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "最后复述短文，并准备介绍自己的生活、家乡饮食与交通。",
+          "x": 0.85,
+          "y": 3.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            44,
+            47,
+            49,
+            51,
+            52,
+            53
+          ],
+          "printed_pages": [
+            33,
+            36,
+            38,
+            40,
+            41,
+            42
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-044.txt",
+            ".tmp/ocr-elementary-ii/page-047.txt",
+            ".tmp/ocr-elementary-ii/page-049.txt",
+            ".tmp/ocr-elementary-ii/page-051.txt",
+            ".tmp/ocr-elementary-ii/page-052.txt",
+            ".tmp/ocr-elementary-ii/page-053.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [],
+      "teacher_notes": [
+        "目标为依据本课练习所作的审阅稿概括，待教师确认；不是教材原文目标。"
+      ],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 3,
+      "kind": "vocabulary",
+      "title": "词语｜1—8",
+      "student_visible_text": [
+        "词语｜1—8",
+        "生活  shēnghuó  动词",
+        "像  xiàng  动词",
+        "粥  zhōu  名词",
+        "河流  héliú  名词",
+        "一样  yíyàng  形容词",
+        "师傅  shīfu  名词",
+        "地道  dìdao  形容词",
+        "早餐  zǎocān  名词"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "词语｜1—8",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "生活  shēnghuó  动词",
+          "x": 0.8,
+          "y": 1.55,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "像  xiàng  动词",
+          "x": 0.8,
+          "y": 2.7,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "粥  zhōu  名词",
+          "x": 0.8,
+          "y": 3.8499999999999996,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "河流  héliú  名词",
+          "x": 0.8,
+          "y": 5.0,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "一样  yíyàng  形容词",
+          "x": 6.8,
+          "y": 1.55,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "师傅  shīfu  名词",
+          "x": 6.8,
+          "y": 2.7,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "地道  dìdao  形容词",
+          "x": 6.8,
+          "y": 3.8499999999999996,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "早餐  zǎocān  名词",
+          "x": 6.8,
+          "y": 5.0,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            44,
+            45
+          ],
+          "printed_pages": [
+            33,
+            34
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-044.txt",
+            ".tmp/ocr-elementary-ii/page-045.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [],
+      "teacher_notes": [
+        "词类和拼音对照教材词语表；越文释义及自编例句已列入 vocabulary_inventory，均待审，不能据此认定已获批准。"
+      ],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 4,
+      "kind": "vocabulary",
+      "title": "词语｜9—16",
+      "student_visible_text": [
+        "词语｜9—16",
+        "包子  bāozi  名词",
+        "堵车  dǔchē  原书未标词类",
+        "发达  fādá  形容词",
+        "汽车  qìchē  名词",
+        "以前  yǐqián  名词",
+        "上班  shàngbān  原书未标词类",
+        "上学  shàngxué  原书未标词类",
+        "哪里  nǎli  代词"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "词语｜9—16",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "包子  bāozi  名词",
+          "x": 0.8,
+          "y": 1.55,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "堵车  dǔchē  原书未标词类",
+          "x": 0.8,
+          "y": 2.7,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "发达  fādá  形容词",
+          "x": 0.8,
+          "y": 3.8499999999999996,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "汽车  qìchē  名词",
+          "x": 0.8,
+          "y": 5.0,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "以前  yǐqián  名词",
+          "x": 6.8,
+          "y": 1.55,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "上班  shàngbān  原书未标词类",
+          "x": 6.8,
+          "y": 2.7,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "上学  shàngxué  原书未标词类",
+          "x": 6.8,
+          "y": 3.8499999999999996,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "哪里  nǎli  代词",
+          "x": 6.8,
+          "y": 5.0,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            44,
+            45
+          ],
+          "printed_pages": [
+            33,
+            34
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-044.txt",
+            ".tmp/ocr-elementary-ii/page-045.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [],
+      "teacher_notes": [
+        "词类和拼音对照教材词语表；越文释义及自编例句已列入 vocabulary_inventory，均待审，不能据此认定已获批准。"
+      ],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 5,
+      "kind": "vocabulary",
+      "title": "词语｜17—24",
+      "student_visible_text": [
+        "词语｜17—24",
+        "麻婆豆腐  mápó dòufu  原书未标词类",
+        "汉堡包  hànbǎobāo  名词",
+        "哎呀  āiyā  叹词",
+        "严重  yánzhòng  形容词",
+        "最近  zuìjìn  名词",
+        "比如说  bǐrúshuō  动词",
+        "到处  dàochù  副词",
+        "唐人街  Tángrén Jiē  专有名词"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "词语｜17—24",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "麻婆豆腐  mápó dòufu  原书未标词类",
+          "x": 0.8,
+          "y": 1.55,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "汉堡包  hànbǎobāo  名词",
+          "x": 0.8,
+          "y": 2.7,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "哎呀  āiyā  叹词",
+          "x": 0.8,
+          "y": 3.8499999999999996,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "严重  yánzhòng  形容词",
+          "x": 0.8,
+          "y": 5.0,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "最近  zuìjìn  名词",
+          "x": 6.8,
+          "y": 1.55,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "比如说  bǐrúshuō  动词",
+          "x": 6.8,
+          "y": 2.7,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "到处  dàochù  副词",
+          "x": 6.8,
+          "y": 3.8499999999999996,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "唐人街  Tángrén Jiē  专有名词",
+          "x": 6.8,
+          "y": 5.0,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            44,
+            45
+          ],
+          "printed_pages": [
+            33,
+            34
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-044.txt",
+            ".tmp/ocr-elementary-ii/page-045.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [],
+      "teacher_notes": [
+        "词类和拼音对照教材词语表；越文释义及自编例句已列入 vocabulary_inventory，均待审，不能据此认定已获批准。"
+      ],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 6,
+      "kind": "vocabulary",
+      "title": "词语｜25—26",
+      "student_visible_text": [
+        "词语｜25—26",
+        "四川  Sìchuān  专有名词",
+        "加拿大  Jiānádà  专有名词"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "词语｜25—26",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "四川  Sìchuān  专有名词",
+          "x": 0.8,
+          "y": 1.55,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "加拿大  Jiānádà  专有名词",
+          "x": 0.8,
+          "y": 2.7,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            44,
+            45
+          ],
+          "printed_pages": [
+            33,
+            34
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-044.txt",
+            ".tmp/ocr-elementary-ii/page-045.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [],
+      "teacher_notes": [
+        "词类和拼音对照教材词语表；越文释义及自编例句已列入 vocabulary_inventory，均待审，不能据此认定已获批准。"
+      ],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 7,
+      "kind": "listening",
+      "title": "听词语与看图说词语",
+      "student_visible_text": [
+        "听词语与看图说词语",
+        "打开课本第34—35页，听 Audio 4-2，补全26个词语的拼音和声调，再大声朗读。",
+        "打开课本第35页，听 Audio 4-3，把听到的词语写在对应图片下面，再大声朗读。",
+        "教材第34—35页｜听说词语一，Audio 4-2：听录音，把拼音补完整、标好声调，并大声朗读。1. xi__ng（像）；2. zh__u（粥）；3. h__li__（河流）；4. y__y__ng（一样）；5. sh__f__（师傅）；6. d__d__o（地道）；7. S__chu__n（四川）；8. z__oc__n（早餐）；9. b__oz__（包子）；10. d__ ch__（堵车）；11. f__d__（发达）；12. q__ch__（汽车）；13. y__qi__n（以前）；14. sh__nghu__（生活）；15. sh__ng b__n（上班）；16. sh__ng xu__（上学）；17. n__l__（哪里）；18. m__p__ d__uf__（麻婆豆腐）；19. Ji__n__d__（加拿大）；20. T__ngr__n Ji__（唐人街）；21. h__nb__ob__o（汉堡包）；22. __iy__（哎呀）；23. y__nzh__ng（严重）；24. zu__j__n（最近）；25. b__r__shu__（比如说）；26. d__och__（到处）。",
+        "教材第35页｜听说词语二，Audio 4-3：将听到的词语写在相应图片下并大声朗读。使用原书第35页本题图1—6，按原书编号从左到右、从上到下排列；不以文字代替图片。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "听词语与看图说词语",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "打开课本第34—35页，听 Audio 4-2，补全26个词语的拼音和声调，再大声朗读。",
+          "x": 0.85,
+          "y": 1.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "打开课本第35页，听 Audio 4-3，把听到的词语写在对应图片下面，再大声朗读。",
+          "x": 0.85,
+          "y": 2.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            45,
+            46
+          ],
+          "printed_pages": [
+            34,
+            35
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-045.txt",
+            ".tmp/ocr-elementary-ii/page-046.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 4-2",
+        "Audio 4-3"
+      ],
+      "teacher_notes": [
+        "课本词语表含23个普通词语及3个专有名词；练习4-2为26项，跨印刷页34—35。回应类型为补写拼音、配图写词。音频语义尚未逐段核验。"
+      ],
+      "layout_note": "v05为逐题内容审阅；新增材料须完整纳入未来设计，页面数量及布局待批准后确定；旧elements为v04布局记录，不代表v05完整可见内容。",
+      "content_review_supplement": [
+        "教材第34—35页｜听说词语一，Audio 4-2：听录音，把拼音补完整、标好声调，并大声朗读。1. xi__ng（像）；2. zh__u（粥）；3. h__li__（河流）；4. y__y__ng（一样）；5. sh__f__（师傅）；6. d__d__o（地道）；7. S__chu__n（四川）；8. z__oc__n（早餐）；9. b__oz__（包子）；10. d__ ch__（堵车）；11. f__d__（发达）；12. q__ch__（汽车）；13. y__qi__n（以前）；14. sh__nghu__（生活）；15. sh__ng b__n（上班）；16. sh__ng xu__（上学）；17. n__l__（哪里）；18. m__p__ d__uf__（麻婆豆腐）；19. Ji__n__d__（加拿大）；20. T__ngr__n Ji__（唐人街）；21. h__nb__ob__o（汉堡包）；22. __iy__（哎呀）；23. y__nzh__ng（严重）；24. zu__j__n（最近）；25. b__r__shu__（比如说）；26. d__och__（到处）。",
+        "教材第35页｜听说词语二，Audio 4-3：将听到的词语写在相应图片下并大声朗读。使用原书第35页本题图1—6，按原书编号从左到右、从上到下排列；不以文字代替图片。"
+      ]
+    },
+    {
+      "index": 8,
+      "kind": "listening",
+      "title": "听短语与句子",
+      "student_visible_text": [
+        "听短语与句子",
+        "打开课本第35—36页，听 Audio 4-4，补全6个短语；听 Audio 4-5，跟读短语。",
+        "继续听 Audio 4-6，补全句子并大声朗读。",
+        "教材第35—36页｜听说短语一，Audio 4-4：听录音，补全短语并大声朗读。1. ____河流一样；2. 一年____一年多；3. ____都是汽车；4. 来中国____；5. 大卫____玛丽汉语说得好；6. ____坐地铁，____骑自行车，还____开车。",
+        "教材第36页｜听说短语二，Audio 4-5：跟读。1. 说得不错；哪里，哪里；喝点儿粥；发达的地铁；比较严重。2. 像中国人一样；没有北京的地道；比汉堡包好吃多了；不太方便；一年比一年多。",
+        "教材第36页｜听说短语三，Audio 4-6：听录音，补全句子并大声朗读。1. 你的汉语____。2. ____，我说得不好。3. 我每天早上都____。4. 包子比汉堡包____。5. 我____去饭馆儿____点包子。6. 唐人街的菜____。7. 北京的地铁____。8. 北京的堵车问题____。9. 开车的人____。10. 来中国以后，我____。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "听短语与句子",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "打开课本第35—36页，听 Audio 4-4，补全6个短语；听 Audio 4-5，跟读短语。",
+          "x": 0.85,
+          "y": 1.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "继续听 Audio 4-6，补全句子并大声朗读。",
+          "x": 0.85,
+          "y": 2.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            46,
+            47
+          ],
+          "printed_pages": [
+            35,
+            36
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-046.txt",
+            ".tmp/ocr-elementary-ii/page-047.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 4-4",
+        "Audio 4-5",
+        "Audio 4-6"
+      ],
+      "teacher_notes": [
+        "回应类型：听辨后填词；跟读；按录音补写句子。具体填词答案不提供。"
+      ],
+      "layout_note": "v05为逐题内容审阅；新增材料须完整纳入未来设计，页面数量及布局待批准后确定；旧elements为v04布局记录，不代表v05完整可见内容。",
+      "content_review_supplement": [
+        "教材第35—36页｜听说短语一，Audio 4-4：听录音，补全短语并大声朗读。1. ____河流一样；2. 一年____一年多；3. ____都是汽车；4. 来中国____；5. 大卫____玛丽汉语说得好；6. ____坐地铁，____骑自行车，还____开车。",
+        "教材第36页｜听说短语二，Audio 4-5：跟读。1. 说得不错；哪里，哪里；喝点儿粥；发达的地铁；比较严重。2. 像中国人一样；没有北京的地道；比汉堡包好吃多了；不太方便；一年比一年多。",
+        "教材第36页｜听说短语三，Audio 4-6：听录音，补全句子并大声朗读。1. 你的汉语____。2. ____，我说得不好。3. 我每天早上都____。4. 包子比汉堡包____。5. 我____去饭馆儿____点包子。6. 唐人街的菜____。7. 北京的地铁____。8. 北京的堵车问题____。9. 开车的人____。10. 来中国以后，我____。"
+      ]
+    },
+    {
+      "index": 9,
+      "kind": "listening",
+      "title": "听句子并回答",
+      "student_visible_text": [
+        "听句子并回答",
+        "听 Audio 4-7，从每题两个回答中选出合适的一项，并把选项写在课本第37页括号里。",
+        "听 Audio 4-8，把句子序号写在对应图片下方。",
+        "听 Audio 4-9，跟读课本第37—38页句子；再听 Audio 4-10，口头回答录音中的问题。",
+        "教材第37页｜听说句子一，Audio 4-7：听句子，选择正确的回答。1.（ ）A. 哪里，哪里　B. 我学了一年汉语；2.（ ）A. 我是去年五月来的　B. 我已经来了一年多了；3.（ ）A. 那儿没有北京的地道　B. 吃中国菜就应该来中国；4.（ ）A. 包子比汉堡包好吃多了　B. 包子和汉堡包不一样；5.（ ）A. 坐地铁不方便　B. 有的坐地铁，有的开车。",
+        "教材第37页｜听说句子二，Audio 4-8：把听到的句子序号填在相应图片下面，并大声朗读。使用原书第37页本题图（1）—（4），按原书编号从左到右、从上到下排列。",
+        "教材第37—38页｜听说句子三，Audio 4-9：跟读。1. 我已经来了一年多了。2. 地道的中国早餐有粥和包子。3. 因为现在开车的人一年比一年多了。4. 有的坐地铁，有的开车，还有的骑自行车。5. 那儿的中国菜没有北京的地道。",
+        "教材第38页｜听说句子四，Audio 4-10：回答录音中的问题。原书未印出问题；须听录音作答。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "听句子并回答",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "听 Audio 4-7，从每题两个回答中选出合适的一项，并把选项写在课本第37页括号里。",
+          "x": 0.85,
+          "y": 1.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "听 Audio 4-8，把句子序号写在对应图片下方。",
+          "x": 0.85,
+          "y": 2.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "听 Audio 4-9，跟读课本第37—38页句子；再听 Audio 4-10，口头回答录音中的问题。",
+          "x": 0.85,
+          "y": 3.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            48,
+            49
+          ],
+          "printed_pages": [
+            37,
+            38
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-048.txt",
+            ".tmp/ocr-elementary-ii/page-049.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 4-7",
+        "Audio 4-8",
+        "Audio 4-9",
+        "Audio 4-10"
+      ],
+      "teacher_notes": [
+        "回应类型：选择、图片编号、跟读、口头回答。教材问题和选项可见；答案未提供。"
+      ],
+      "layout_note": "v05为逐题内容审阅；新增材料须完整纳入未来设计，页面数量及布局待批准后确定；旧elements为v04布局记录，不代表v05完整可见内容。",
+      "content_review_supplement": [
+        "教材第37页｜听说句子一，Audio 4-7：听句子，选择正确的回答。1.（ ）A. 哪里，哪里　B. 我学了一年汉语；2.（ ）A. 我是去年五月来的　B. 我已经来了一年多了；3.（ ）A. 那儿没有北京的地道　B. 吃中国菜就应该来中国；4.（ ）A. 包子比汉堡包好吃多了　B. 包子和汉堡包不一样；5.（ ）A. 坐地铁不方便　B. 有的坐地铁，有的开车。",
+        "教材第37页｜听说句子二，Audio 4-8：把听到的句子序号填在相应图片下面，并大声朗读。使用原书第37页本题图（1）—（4），按原书编号从左到右、从上到下排列。",
+        "教材第37—38页｜听说句子三，Audio 4-9：跟读。1. 我已经来了一年多了。2. 地道的中国早餐有粥和包子。3. 因为现在开车的人一年比一年多了。4. 有的坐地铁，有的开车，还有的骑自行车。5. 那儿的中国菜没有北京的地道。",
+        "教材第38页｜听说句子四，Audio 4-10：回答录音中的问题。原书未印出问题；须听录音作答。"
+      ]
+    },
+    {
+      "index": 10,
+      "kind": "listening",
+      "title": "听四段对话，抓住关键信息",
+      "student_visible_text": [
+        "听四段对话，抓住关键信息",
+        "依次听 Audio 4-11 至 Audio 4-14：每段先按课本选择题作答，再听一遍，依据提示问题和词语复述。",
+        "复述时说清人物、时间、偏好或原因；涉及比较时说明比较双方和结果。",
+        "教材第38页｜听说一段话，第一段《在出租车上》，Audio 4-11。1. 听录音选正确答案：（1）玛丽要去哪儿？A. 北京 B. 北大 C. 加拿大 D. 中国。（2）玛丽是什么时候来北京的？A. 一年多 B. 今年五月 C. 明年五月 D. 去年五月。2. 再听一遍，根据问题与提示词语复述：（1）玛丽是谁？哪国人？（2）玛丽为什么来北京？她来中国多长时间了？（3）玛丽汉语说得怎么样？提示：北大；学习；去年；是……的；像……一样。",
+        "教材第39页｜听说一段话，第二段《中国的四川菜》，Audio 4-12。1. 听录音选正确答案：（1）玛丽特别喜欢什么？A. 中国画 B. 汉语 C. 唐人街 D. 中国菜。（2）玛丽觉得唐人街的中国菜怎么样？A. 种类多 B. 不好吃 C. 很地道 D. 没有北京的中国菜地道。（3）玛丽去饭馆儿常常点什么菜？A. 山东菜 B. 美国菜 C. 四川菜 D. 北京菜。2. 再听一遍，复述：（1）玛丽喜欢中国的什么？（2）玛丽觉得唐人街的中国菜怎么样？（3）玛丽喜欢中国的什么菜？提示：A没有B……；地道；一……就……；点。",
+        "教材第39—40页｜听说一段话，第三段《中国的早餐》，Audio 4-13。1. 听录音选正确答案：（1）玛丽还爱吃什么？A. 粥 B. 包子 C. 汉堡包 D. 每天都不一样。（2）玛丽觉得包子和汉堡包哪个好吃？A. 汉堡包比包子好吃 B. 包子比汉堡包好吃 C. 包子没有汉堡包好吃 D. 包子和汉堡包一样好吃。（3）玛丽的早餐是什么样的中国早餐？A. 便宜的 B. 贵的 C. 地道的 D. 奇怪的。2. 再听一遍，复述：（1）玛丽来中国以后，早餐吃什么？（2）玛丽为什么吃这样的早餐？提示：A比B……多了；A和B一样；像……一样生活。",
+        "教材第40页｜听说一段话，第四段《北京的堵车问题》，Audio 4-14。1. 听录音选正确答案：（1）马路上常常什么时候堵车？A. 下午四五点 B. 下午五点多 C. 下午六点左右 D. 下午八九点。（2）北京的什么很发达？A. 地铁 B. 汽车 C. 出租车 D. 火车。（3）以前很多人怎么上班、上学？A. 骑自行车 B. 开车 C. 坐公共汽车 D. 坐地铁。2. 再听一遍，复述：（1）为什么北京有堵车的问题？（2）北京的堵车问题现在怎么样？为什么？提示：地铁；方便；最近；一年比一年……。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "听四段对话，抓住关键信息",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "依次听 Audio 4-11 至 Audio 4-14：每段先按课本选择题作答，再听一遍，依据提示问题和词语复述。",
+          "x": 0.85,
+          "y": 1.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "复述时说清人物、时间、偏好或原因；涉及比较时说明比较双方和结果。",
+          "x": 0.85,
+          "y": 2.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            49,
+            50,
+            51
+          ],
+          "printed_pages": [
+            38,
+            39,
+            40
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-049.txt",
+            ".tmp/ocr-elementary-ii/page-050.txt",
+            ".tmp/ocr-elementary-ii/page-051.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 4-11",
+        "Audio 4-12",
+        "Audio 4-13",
+        "Audio 4-14"
+      ],
+      "teacher_notes": [
+        "覆盖四段：在出租车上；中国的四川菜；中国早餐；北京堵车问题。回应包括选择和口头复述；未依据答案册填入答案。"
+      ],
+      "layout_note": "v05为逐题内容审阅；新增材料须完整纳入未来设计，页面数量及布局待批准后确定；旧elements为v04布局记录，不代表v05完整可见内容。",
+      "content_review_supplement": [
+        "教材第38页｜听说一段话，第一段《在出租车上》，Audio 4-11。1. 听录音选正确答案：（1）玛丽要去哪儿？A. 北京 B. 北大 C. 加拿大 D. 中国。（2）玛丽是什么时候来北京的？A. 一年多 B. 今年五月 C. 明年五月 D. 去年五月。2. 再听一遍，根据问题与提示词语复述：（1）玛丽是谁？哪国人？（2）玛丽为什么来北京？她来中国多长时间了？（3）玛丽汉语说得怎么样？提示：北大；学习；去年；是……的；像……一样。",
+        "教材第39页｜听说一段话，第二段《中国的四川菜》，Audio 4-12。1. 听录音选正确答案：（1）玛丽特别喜欢什么？A. 中国画 B. 汉语 C. 唐人街 D. 中国菜。（2）玛丽觉得唐人街的中国菜怎么样？A. 种类多 B. 不好吃 C. 很地道 D. 没有北京的中国菜地道。（3）玛丽去饭馆儿常常点什么菜？A. 山东菜 B. 美国菜 C. 四川菜 D. 北京菜。2. 再听一遍，复述：（1）玛丽喜欢中国的什么？（2）玛丽觉得唐人街的中国菜怎么样？（3）玛丽喜欢中国的什么菜？提示：A没有B……；地道；一……就……；点。",
+        "教材第39—40页｜听说一段话，第三段《中国的早餐》，Audio 4-13。1. 听录音选正确答案：（1）玛丽还爱吃什么？A. 粥 B. 包子 C. 汉堡包 D. 每天都不一样。（2）玛丽觉得包子和汉堡包哪个好吃？A. 汉堡包比包子好吃 B. 包子比汉堡包好吃 C. 包子没有汉堡包好吃 D. 包子和汉堡包一样好吃。（3）玛丽的早餐是什么样的中国早餐？A. 便宜的 B. 贵的 C. 地道的 D. 奇怪的。2. 再听一遍，复述：（1）玛丽来中国以后，早餐吃什么？（2）玛丽为什么吃这样的早餐？提示：A比B……多了；A和B一样；像……一样生活。",
+        "教材第40页｜听说一段话，第四段《北京的堵车问题》，Audio 4-14。1. 听录音选正确答案：（1）马路上常常什么时候堵车？A. 下午四五点 B. 下午五点多 C. 下午六点左右 D. 下午八九点。（2）北京的什么很发达？A. 地铁 B. 汽车 C. 出租车 D. 火车。（3）以前很多人怎么上班、上学？A. 骑自行车 B. 开车 C. 坐公共汽车 D. 坐地铁。2. 再听一遍，复述：（1）为什么北京有堵车的问题？（2）北京的堵车问题现在怎么样？为什么？提示：地铁；方便；最近；一年比一年……。"
+      ]
+    },
+    {
+      "index": 11,
+      "kind": "speaking",
+      "title": "综合练习：介绍生活与家乡",
+      "student_visible_text": [
+        "综合练习：介绍生活与家乡",
+        "听 Audio 4-15，依据课本第40页提示词语复述短文。",
+        "打开课本第41—42页，先准备一段关于自己在中国生活的介绍，再准备《我的家乡》小演讲。",
+        "介绍时说明城市、日常生活、喜欢或不喜欢的方面；家乡演讲说明有名的菜、常吃的食物、交通和天气。",
+        "教材第40页｜综合练习一，Audio 4-15：根据提示词语复述听到的短文。来中国……了；四川菜；一……就……；点；麻婆豆腐；地道；比如说；粥；包子；堵车；一年比一年……；严重。",
+        "教材第41页｜综合练习二：预习时分别朗读 A、B 的问题和答句；有同伴时，两人扮演不同角色完成对话。（1）了解朋友最爱吃的中国菜：A：你在你们国家吃过中国菜吗？B：……。A：你们国家的中国菜的味道怎么样？B：……，没有……地道。A：你喜欢吃中国菜吗？B：……。A：你最喜欢的中国菜是什么？B：……。（2）了解中国城市的问题：A：你住在中国的哪个城市？B：……。A：那儿的天气怎么样？B：……。A：你觉得这个城市的问题是什么？B：……。A：你觉得为什么有这个问题？B：……。",
+        "教材第41—42页｜综合练习三：根据参考词语和句式介绍你在中国的生活。1. 你在哪个城市生活？2. 你每天的生活是什么样的？3. 你觉得你的生活像中国人一样吗？什么地方像？什么地方不像？4. 你最喜欢这个城市的哪个方面？5. 你最不喜欢这个城市的哪个方面？参考词语：地方、比如说、地道、发达、生活、堵车、地铁、方便。参考句式：一……就……；A和B一样；有的……有的……；A没有B那么……；像……一样；一年比一年……。",
+        "教材第42页｜综合练习四：以《我的家乡》为题，在班里做一个小演讲，包含：1. 你的家乡有名的菜；2. 你常常吃什么；3. 你的家乡的交通情况；4. 你的家乡的天气情况。",
+        "教材第42页｜常用句子：1. 我们国家的中国菜没有这儿的地道。2. 我和你一样，也爱吃汉堡包。3. 我一去饭馆儿就点麻婆豆腐。4. 开车的人一年比一年多了。5. 马路上的汽车像河流一样。6. 现在堵车问题比较严重。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "综合练习：介绍生活与家乡",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "听 Audio 4-15，依据课本第40页提示词语复述短文。",
+          "x": 0.85,
+          "y": 1.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "打开课本第41—42页，先准备一段关于自己在中国生活的介绍，再准备《我的家乡》小演讲。",
+          "x": 0.85,
+          "y": 2.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "介绍时说明城市、日常生活、喜欢或不喜欢的方面；家乡演讲说明有名的菜、常吃的食物、交通和天气。",
+          "x": 0.85,
+          "y": 3.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            51,
+            52,
+            53
+          ],
+          "printed_pages": [
+            40,
+            41,
+            42
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-051.txt",
+            ".tmp/ocr-elementary-ii/page-052.txt",
+            ".tmp/ocr-elementary-ii/page-053.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 4-15"
+      ],
+      "teacher_notes": [
+        "教材另有两组同伴角色对话；此页先作个人准备，不要求在线找同伴。课堂互动与正式口语表现另行确认。"
+      ],
+      "layout_note": "v05为逐题内容审阅；新增材料须完整纳入未来设计，页面数量及布局待批准后确定；旧elements为v04布局记录，不代表v05完整可见内容。",
+      "content_review_supplement": [
+        "教材第40页｜综合练习一，Audio 4-15：根据提示词语复述听到的短文。来中国……了；四川菜；一……就……；点；麻婆豆腐；地道；比如说；粥；包子；堵车；一年比一年……；严重。",
+        "教材第41页｜综合练习二：预习时分别朗读 A、B 的问题和答句；有同伴时，两人扮演不同角色完成对话。（1）了解朋友最爱吃的中国菜：A：你在你们国家吃过中国菜吗？B：……。A：你们国家的中国菜的味道怎么样？B：……，没有……地道。A：你喜欢吃中国菜吗？B：……。A：你最喜欢的中国菜是什么？B：……。（2）了解中国城市的问题：A：你住在中国的哪个城市？B：……。A：那儿的天气怎么样？B：……。A：你觉得这个城市的问题是什么？B：……。A：你觉得为什么有这个问题？B：……。",
+        "教材第41—42页｜综合练习三：根据参考词语和句式介绍你在中国的生活。1. 你在哪个城市生活？2. 你每天的生活是什么样的？3. 你觉得你的生活像中国人一样吗？什么地方像？什么地方不像？4. 你最喜欢这个城市的哪个方面？5. 你最不喜欢这个城市的哪个方面？参考词语：地方、比如说、地道、发达、生活、堵车、地铁、方便。参考句式：一……就……；A和B一样；有的……有的……；A没有B那么……；像……一样；一年比一年……。",
+        "教材第42页｜综合练习四：以《我的家乡》为题，在班里做一个小演讲，包含：1. 你的家乡有名的菜；2. 你常常吃什么；3. 你的家乡的交通情况；4. 你的家乡的天气情况。",
+        "教材第42页｜常用句子：1. 我们国家的中国菜没有这儿的地道。2. 我和你一样，也爱吃汉堡包。3. 我一去饭馆儿就点麻婆豆腐。4. 开车的人一年比一年多了。5. 马路上的汽车像河流一样。6. 现在堵车问题比较严重。"
+      ]
+    }
+  ],
+  "source_coverage": [
+    {
+      "tracks": [
+        "4-1"
+      ],
+      "printed_pages": [
+        33,
+        34
+      ],
+      "input": "教材词语表；跟读词语录音",
+      "response": "听读普通词语及专有名词。"
+    },
+    {
+      "tracks": [
+        "4-2"
+      ],
+      "printed_pages": [
+        34
+      ],
+      "input": "课本印刷页34—35的26项缺拼音/声调词语",
+      "response": "补拼音、标声调并朗读。"
+    },
+    {
+      "tracks": [
+        "4-3"
+      ],
+      "printed_pages": [
+        34
+      ],
+      "input": "六幅图片与录音词语",
+      "response": "词语写在对应图片下。"
+    },
+    {
+      "tracks": [
+        "4-4",
+        "4-5",
+        "4-6"
+      ],
+      "printed_pages": [
+        35
+      ],
+      "input": "短语空格、句子空格与录音",
+      "response": "填空、跟读。"
+    },
+    {
+      "tracks": [
+        "4-7",
+        "4-8",
+        "4-9",
+        "4-10"
+      ],
+      "printed_pages": [
+        36,
+        37
+      ],
+      "input": "两项选择、图片、课本句子及录音问题",
+      "response": "选择、图片编号、朗读、口头回答。"
+    },
+    {
+      "tracks": [
+        "4-11",
+        "4-12",
+        "4-13",
+        "4-14"
+      ],
+      "printed_pages": [
+        37,
+        38,
+        39
+      ],
+      "input": "四段对话；每段选择题和提示问题/词语",
+      "response": "选择；再次听后口头复述。"
+    },
+    {
+      "tracks": [
+        "4-15"
+      ],
+      "printed_pages": [
+        40
+      ],
+      "input": "一段短文与复述提示词",
+      "response": "按提示词口头复述。"
+    },
+    {
+      "tracks": [],
+      "printed_pages": [
+        41,
+        42
+      ],
+      "input": "同伴角色对话、个人生活介绍、《我的家乡》提示",
+      "response": "角色对话和个人口头介绍/小演讲；个人部分可先独立准备，互动部分留在课堂。"
+    }
+  ],
+  "notes": [
+    "本文件仅为逐页内容审阅稿，不是批准记录、PPT、图片、音频或发布包。",
+    "学生文案统一为简体中文；答案未编写。"
+  ],
+  "vocabulary_inventory": [
+    {
+      "word": "生活",
+      "pinyin": "shēnghuó",
+      "part_of_speech": "动词",
+      "meaning_vi": "sống, sinh sống",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我喜欢在这里生活。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "他在中国生活了三年。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "像",
+      "pinyin": "xiàng",
+      "part_of_speech": "动词",
+      "meaning_vi": "giống như",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "他长得像爸爸。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这个地方像我的家乡。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "粥",
+      "pinyin": "zhōu",
+      "part_of_speech": "名词",
+      "meaning_vi": "cháo",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我早上喜欢喝粥。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这碗粥很热。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "河流",
+      "pinyin": "héliú",
+      "part_of_speech": "名词",
+      "meaning_vi": "sông ngòi",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "这里有很多河流。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这条河流很长。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "一样",
+      "pinyin": "yíyàng",
+      "part_of_speech": "形容词",
+      "meaning_vi": "giống nhau",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我们的书包一样。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这里的天气和家乡一样。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "师傅",
+      "pinyin": "shīfu",
+      "part_of_speech": "名词",
+      "meaning_vi": "bác, anh, chú (cách gọi người có tay nghề)",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "师傅，请问怎么去学校？",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这位师傅会做包子。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "地道",
+      "pinyin": "dìdao",
+      "part_of_speech": "形容词",
+      "meaning_vi": "đúng vị, chính gốc",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "这家饭馆儿的菜很地道。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这里有地道的四川菜。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "早餐",
+      "pinyin": "zǎocān",
+      "part_of_speech": "名词",
+      "meaning_vi": "bữa sáng",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "你吃早餐了吗？",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "我的早餐是包子和粥。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "包子",
+      "pinyin": "bāozi",
+      "part_of_speech": "名词",
+      "meaning_vi": "bánh bao",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我早上吃了两个包子。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这家店的包子很好吃。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "堵车",
+      "pinyin": "dǔchē",
+      "part_of_speech": "原书未标词类",
+      "meaning_vi": "tắc đường, kẹt xe",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "今天上班的路上堵车了。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "下雨的时候容易堵车。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "发达",
+      "pinyin": "fādá",
+      "part_of_speech": "形容词",
+      "meaning_vi": "phát triển",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "这个城市的交通很发达。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这里的公共交通很发达。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "汽车",
+      "pinyin": "qìchē",
+      "part_of_speech": "名词",
+      "meaning_vi": "ô tô",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "门口停着一辆汽车。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "他坐汽车去学校。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "以前",
+      "pinyin": "yǐqián",
+      "part_of_speech": "名词",
+      "meaning_vi": "trước đây",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我以前住在北京。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "他以前每天骑车上学。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "上班",
+      "pinyin": "shàngbān",
+      "part_of_speech": "原书未标词类",
+      "meaning_vi": "đi làm",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "妈妈每天八点上班。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "他坐公交车去上班。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "上学",
+      "pinyin": "shàngxué",
+      "part_of_speech": "原书未标词类",
+      "meaning_vi": "đi học",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我每天骑车上学。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "孩子们已经上学了。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "哪里",
+      "pinyin": "nǎli",
+      "part_of_speech": "代词",
+      "meaning_vi": "đâu có, có gì đâu (cách đáp khiêm tốn trước lời khen)",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "你的汉语说得真好！——哪里，哪里，我还要多练习。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "你做的菜真好吃！——哪里，哪里，谢谢你。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "麻婆豆腐",
+      "pinyin": "mápó dòufu",
+      "part_of_speech": "原书未标词类",
+      "meaning_vi": "đậu phụ Mapo",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我想吃麻婆豆腐。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这家饭馆儿的麻婆豆腐很辣。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "汉堡包",
+      "pinyin": "hànbǎobāo",
+      "part_of_speech": "名词",
+      "meaning_vi": "bánh hamburger",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "弟弟喜欢吃汉堡包。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "你想买几个汉堡包？",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "哎呀",
+      "pinyin": "āiyā",
+      "part_of_speech": "叹词",
+      "meaning_vi": "ôi, ái chà",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "哎呀，我忘带书了！",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "哎呀，外面下雨了！",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "严重",
+      "pinyin": "yánzhòng",
+      "part_of_speech": "形容词",
+      "meaning_vi": "nghiêm trọng",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "今天堵车很严重。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这个问题很严重。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "最近",
+      "pinyin": "zuìjìn",
+      "part_of_speech": "名词",
+      "meaning_vi": "gần đây",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "最近你忙吗？",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "最近天气很热。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "比如说",
+      "pinyin": "bǐrúshuō",
+      "part_of_speech": "动词",
+      "meaning_vi": "ví dụ như",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我喜欢运动，比如说跑步。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这里有很多小吃，比如说包子。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "到处",
+      "pinyin": "dàochù",
+      "part_of_speech": "副词",
+      "meaning_vi": "khắp nơi",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "公园里到处是花儿。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这里到处都是饭馆儿。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "唐人街",
+      "pinyin": "Tángrén Jiē",
+      "part_of_speech": "专有名词",
+      "meaning_vi": "phố người Hoa",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我们去唐人街吃饭。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "唐人街有很多中国饭馆儿。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "四川",
+      "pinyin": "Sìchuān",
+      "part_of_speech": "专有名词",
+      "meaning_vi": "Tứ Xuyên",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "她来自四川。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "四川菜很有名。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "加拿大",
+      "pinyin": "Jiānádà",
+      "part_of_speech": "专有名词",
+      "meaning_vi": "Canada",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我的朋友来自加拿大。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "他在加拿大学习汉语。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          44,
+          45
+        ],
+        "printed_pages": [
+          33,
+          34
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-044.txt",
+          ".tmp/ocr-elementary-ii/page-045.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    }
+  ],
+  "content_gaps": [
+    "Audio 4-10的问题只在录音中，原书未印出；录音尚未听核，问题内容待审。",
+    "Audio 4-1至4-15的音频内容、解码及播放未核验；编号已按扫描页核对。",
+    "图片题须使用教材第35页图1—6及第37页图（1）—（4）；本稿仅指示图片，未复制图片。",
+    "词语越文释义、拼音和自编例句仍待教师逐项审阅；课程注册、教材绑定及例句库仍待完成。",
+    "本稿未获人工内容批准。"
+  ],
+  "version": "v06",
+  "supplementary_status": "Vietnamese meanings and authored examples supplied as drafts; not teacher approved or linked to a reviewed example bank.",
+  "v03_review": {
+    "status": "draft_pending_review",
+    "basis": "以 content-review-v02.json 为基础；对照教材 PDF 词语表原页及本课主题，逐项检查词形、拼音、词类、越文词义和两条例句。例句为自编，不是教材原句。",
+    "source_pages": "PDF 44–45，教材 33–34 页",
+    "checked_word_count": 26,
+    "checked_examples": 52,
+    "changes": [
+      {
+        "word": "生活",
+        "field": "meaning_vi",
+        "before": "cuộc sống; sinh hoạt",
+        "after": "sống, sinh sống",
+        "reason": "原书列动词 to live。"
+      },
+      {
+        "word": "生活",
+        "field": "examples",
+        "before": [
+          {
+            "text": "我喜欢这里的生活。",
+            "status": "draft_pending_review"
+          },
+          {
+            "text": "他在中国生活了三年。",
+            "status": "draft_pending_review"
+          }
+        ],
+        "after": [
+          {
+            "text": "我喜欢在这里生活。",
+            "status": "draft_pending_review"
+          },
+          {
+            "text": "他在中国生活了三年。",
+            "status": "draft_pending_review"
+          }
+        ],
+        "reason": "首句改为动词用法，与教材词类一致。"
+      },
+      {
+        "word": "哪里",
+        "field": "meaning_vi",
+        "before": "đâu, nơi nào",
+        "after": "đâu có, có gì đâu (cách đáp khiêm tốn trước lời khen)",
+        "reason": "教材释义为表示谦虚，并非疑问地点。"
+      },
+      {
+        "word": "哪里",
+        "field": "examples",
+        "before": [
+          {
+            "text": "你住在哪里？",
+            "status": "draft_pending_review"
+          },
+          {
+            "text": "你想去哪里吃饭？",
+            "status": "draft_pending_review"
+          }
+        ],
+        "after": [
+          {
+            "text": "你的汉语说得真好！——哪里，哪里，我还要多练习。",
+            "status": "draft_pending_review"
+          },
+          {
+            "text": "你做的菜真好吃！——哪里，哪里，谢谢你。",
+            "status": "draft_pending_review"
+          }
+        ],
+        "reason": "提供称赞和谦虚回应的完整语境。"
+      },
+      {
+        "word": "最近",
+        "field": "meaning_vi",
+        "before": "gần đây; gần nhất",
+        "after": "gần đây",
+        "reason": "本课为时间名词 recently；去掉距离义。"
+      },
+      {
+        "word": "上班",
+        "field": "part_of_speech",
+        "before": "动词",
+        "after": "原书未标词类",
+        "reason": "教材词语表该项词类栏空白。"
+      },
+      {
+        "word": "上学",
+        "field": "part_of_speech",
+        "before": "动词",
+        "after": "原书未标词类",
+        "reason": "教材词语表该项词类栏空白。"
+      },
+      {
+        "word": "麻婆豆腐",
+        "field": "part_of_speech",
+        "before": "名词",
+        "after": "原书未标词类",
+        "reason": "教材词语表该项词类栏空白。"
+      }
+    ],
+    "outstanding": [
+      "待教师逐项审阅越文词义与例句并决定是否批准；本记录不代表人类批准。",
+      "教材音频及听力文本未逐段听核，不能据此确认具体听力语境。",
+      "原稿 slides 的词类或旧版说明可能与本次词汇清单修正不一致；依照本次范围保留，后续生成前需同步核对。",
+      "例句库登记及课程注册、教材绑定仍待完成。"
+    ],
+    "input_sha256": "9c3ee181ab85f6616bf708cd067eaee75048fb4e58ec9dc9bbc35ea930335f4a"
+  },
+  "v04_review": {
+    "status": "partial_independent_review_not_complete",
+    "scope_completed": "已读取两课全部OCR；仅对原PDF第34、35、44—47页进行本轮视觉核对，并检查上述具体页码与词类差异。",
+    "changes": [
+      "第4页：上班  shàngbān  动词 → 上班  shàngbān  原书未标词类",
+      "第4页：上学  shàngxué  动词 → 上学  shàngxué  原书未标词类",
+      "第5页：麻婆豆腐  mápó dòufu  名词 → 麻婆豆腐  mápó dòufu  原书未标词类",
+      "第7页：打开课本第34页，听 Audio 4-3，把听到的词语写在对应图片下面。 → 打开课本第35页，听 Audio 4-3，把听到的词语写在对应图片下面，再大声朗读。",
+      "第8页：打开课本第35页，听 Audio 4-4，补全6个短语；听 Audio 4-5，跟读短语。 → 打开课本第35—36页，听 Audio 4-4，补全6个短语；听 Audio 4-5，跟读短语。",
+      "第9页：听 Audio 4-7，从每题两个回答中选出合适的一项，并把答案写在课本第36页括号里。 → 听 Audio 4-7，从每题两个回答中选出合适的一项，并把选项写在课本第37页括号里。",
+      "第9页：听 Audio 4-9，跟读课本第36—37页句子；再听 Audio 4-10，口头回答录音中的问题。 → 听 Audio 4-9，跟读课本第37—38页句子；再听 Audio 4-10，口头回答录音中的问题。"
+    ],
+    "outstanding": [
+      "其余教材扫描页尚未完成本轮逐页视觉核对；题目、选项、图片、信息及音轨映射仍需逐项复核。",
+      "全部词语的越文释义、拼音和两条例句尚未完成本轮独立逐项审查，保留待审状态。",
+      "录音内容、解码和实际播放尚未核验；不将存在的文件视作内容验证。",
+      "人工未批准；不得将本稿视为可生成或发布的批准版本。"
+    ]
+  },
+  "v05_review": {
+    "status": "draft_pending_review",
+    "basis": "content-review-v04.json；逐页查看原PDF第44—53页及对应OCR，补全学生任务材料并按书页校对音轨编号。",
+    "input_sha256": "26de59daa3a15b27eba588634e9259984a7f56a37f79ace42e7258729887c0d7",
+    "audio_page_map": {
+      "4-1": "33",
+      "4-2": "34—35",
+      "4-3": "35",
+      "4-4": "35—36",
+      "4-5": "36",
+      "4-6": "36",
+      "4-7": "37",
+      "4-8": "37",
+      "4-9": "37—38",
+      "4-10": "38",
+      "4-11": "38",
+      "4-12": "39",
+      "4-13": "39—40",
+      "4-14": "40",
+      "4-15": "40"
+    },
+    "limitations": [
+      "Audio 4-10的问题只在录音中，原书未印出；录音尚未听核，问题内容待审。",
+      "Audio 4-1至4-15的音频内容、解码及播放未核验；编号已按扫描页核对。",
+      "图片题须使用教材第35页图1—6及第37页图（1）—（4）；本稿仅指示图片，未复制图片。",
+      "词语越文释义、拼音和自编例句仍待教师逐项审阅；课程注册、教材绑定及例句库仍待完成。",
+      "本稿未获人工内容批准。"
+    ],
+    "note": "第7—11项为内容分组而非最终页面；student_visible_text与content_review_supplement为v05内容，旧elements不得作为完整生成依据。"
+  },
+  "v06_review": {
+    "status": "draft_pending_review",
+    "input_sha256": "1d7c8b00bb506638428d373a4a83cc8c5ec7e5d365f31d01771847e336266b30",
+    "scope": "只核查 boya-elementary-ii:lesson-04；PDF 第44—53页及对应 OCR，逐页对照学生文本和词汇补充。",
+    "changes": [
+      "封面版本号更新为 v06。",
+      "第3—6项教师备注纠正：越文释义和自编例句已收录词汇清单，但仍待审。",
+      "第11项角色对话增加个人预习时分别朗读 A、B 的做法，保留有同伴时的角色对话。"
+    ],
+    "limitations": [
+      "本次未听录音或核验音频解码和播放；4-10 问题只有录音提供。",
+      "26 条越文释义和 52 条自编例句经文本检查，仍全部待人工审阅。",
+      "第7—11项是内容分组，旧 elements 不完整；生成前须以 student_visible_text 和 content_review_supplement 为依据重新排版，核对一致性。",
+      "学生在中国的实际经历、同伴可用性、课本及音频访问条件未核实。",
+      "未经人类批准，未发布。"
+    ]
+  }
+}

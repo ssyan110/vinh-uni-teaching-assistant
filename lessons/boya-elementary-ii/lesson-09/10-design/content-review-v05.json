@@ -1,0 +1,2232 @@
+{
+  "identity": {
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-09",
+    "lesson_key": "boya-elementary-ii:lesson-09",
+    "artifact_id": "content-review-v05",
+    "registry_status": "pending_registration",
+    "offering_textbook_binding_status": "pending"
+  },
+  "artifact_status": "design_draft_for_content_review",
+  "approval_status": "not_approved",
+  "release_status": "not_released",
+  "book": {
+    "title": "《博雅汉语听说·初级起步篇 II》",
+    "lesson_title": "糟糕的一天",
+    "source_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+    "pdf_page_range": [
+      93,
+      101
+    ],
+    "printed_page_range": [
+      82,
+      90
+    ],
+    "ocr_range": [
+      ".tmp/ocr-elementary-ii/page-093.txt",
+      ".tmp/ocr-elementary-ii/page-094.txt",
+      ".tmp/ocr-elementary-ii/page-095.txt",
+      ".tmp/ocr-elementary-ii/page-096.txt",
+      ".tmp/ocr-elementary-ii/page-097.txt",
+      ".tmp/ocr-elementary-ii/page-098.txt",
+      ".tmp/ocr-elementary-ii/page-099.txt",
+      ".tmp/ocr-elementary-ii/page-100.txt",
+      ".tmp/ocr-elementary-ii/page-101.txt"
+    ],
+    "source_check": "本次逐页查看原PDF扫描第93—101页（书页82—90），并逐页对照项目OCR；核对学生题目、图序、印刷音轨号和词表。录音未试听。",
+    "ocr_corrections_and_risks": [
+      "OCR 对拼音、声调、字词和表格有误识；词语以原PDF扫描页校对。",
+      "音频只核对教材轨号和本地文件存在，未逐段语义核对或试听。",
+      "配套听力文本及参考答案为扫描件，本稿未录入答案；学生稿不含参考答案。"
+    ]
+  },
+  "source_inventory": {
+    "audio_directory": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-09",
+    "tracks": [
+      {
+        "label": "Audio 9-1",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-09/9-1.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 9-2",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-09/9-2.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 9-3",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-09/9-3.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 9-4",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-09/9-4.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 9-5",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-09/9-5.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 9-6",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-09/9-6.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 9-7",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-09/9-7.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 9-8",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-09/9-8.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 9-9",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-09/9-9.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 9-10",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-09/9-10.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 9-11",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-09/9-11.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 9-12",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-09/9-12.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 9-13",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-09/9-13.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 9-14",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-09/9-14.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 9-15",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-09/9-15.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      }
+    ]
+  },
+  "future_generation_gates": [
+    "当前 registry 未登记 boya-elementary-ii；2027-spring offering 与本教材绑定仍待登记。",
+    "本教材专属 online content contract 和 example bank 当前未建立。",
+    "词语越文释义与每词两条例句已在审阅稿中补齐，均待教师审阅。",
+    "需先核准本稿具体内容，才能进入 PPT / 图片等生成阶段。",
+    "正式生成前需逐轨试听确认音频内容与本课练习对应，并完成在线PPT版式、排版与阅读检查。"
+  ],
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "title": "第9课｜糟糕的一天",
+      "student_visible_text": [
+        "第9课｜糟糕的一天",
+        "博雅汉语听说·初级起步篇 II",
+        "一年级下学期全班｜线上预习内容审阅稿 v05"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "第9课｜糟糕的一天",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "博雅汉语听说·初级起步篇 II",
+          "x": 0.85,
+          "y": 1.45,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "一年级下学期全班｜线上预习内容审阅稿 v05",
+          "x": 0.85,
+          "y": 2.35,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            93
+          ],
+          "printed_pages": [
+            82
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-093.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [],
+      "teacher_notes": [
+        "封面课题与课号已对照原PDF扫描页核对；QR码指向来源不在本稿中重复录入。"
+      ],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 2,
+      "kind": "learning_flow",
+      "title": "本课学习流程",
+      "student_visible_text": [
+        "本课学习流程",
+        "学完本课，你可以听懂并讲述一天里发生的几件意外小事。",
+        "预习顺序：认识词语 → 听辨词句 → 听四段生活对话 → 复述并准备个人经历。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "本课学习流程",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "学完本课，你可以听懂并讲述一天里发生的几件意外小事。",
+          "x": 0.85,
+          "y": 1.35,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "预习顺序：认识词语 → 听辨词句 → 听四段生活对话 → 复述并准备个人经历。",
+          "x": 0.85,
+          "y": 3.1500000000000004,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            93,
+            101
+          ],
+          "printed_pages": [
+            82,
+            90
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-093.txt",
+            ".tmp/ocr-elementary-ii/page-101.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [],
+      "teacher_notes": [],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 3,
+      "kind": "vocabulary",
+      "title": "词语｜1—13",
+      "student_visible_text": [
+        "词语｜1—13",
+        "糟糕｜理｜戴｜清楚｜摔｜坏｜倒｜本子｜听写｜夜里｜饭卡｜刷卡｜零钱",
+        "先跟读词语，再在课本词语表中圈出你觉得最容易听混的两个词。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "词语｜1—13",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "糟糕｜理｜戴｜清楚｜摔｜坏｜倒｜本子｜听写｜夜里｜饭卡｜刷卡｜零钱",
+          "x": 0.85,
+          "y": 1.35,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "先跟读词语，再在课本词语表中圈出你觉得最容易听混的两个词。",
+          "x": 0.85,
+          "y": 3.1500000000000004,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            93,
+            94
+          ],
+          "printed_pages": [
+            82,
+            83
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-093.txt",
+            ".tmp/ocr-elementary-ii/page-094.txt"
+          ],
+          "audio_labels": [
+            "Audio 9-1"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 9-1"
+      ],
+      "teacher_notes": [],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 4,
+      "kind": "vocabulary",
+      "title": "词语｜14—26",
+      "student_visible_text": [
+        "词语｜14—26",
+        "牛肉｜笔｜眼镜｜打招呼｜公交卡｜近视｜着｜一下子｜乘客｜快｜下来｜黑板｜忘",
+        "注意“看不清楚、写不下来”表示不能达到结果；“摔坏了”表示摔的结果。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "词语｜14—26",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "牛肉｜笔｜眼镜｜打招呼｜公交卡｜近视｜着｜一下子｜乘客｜快｜下来｜黑板｜忘",
+          "x": 0.85,
+          "y": 1.35,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "注意“看不清楚、写不下来”表示不能达到结果；“摔坏了”表示摔的结果。",
+          "x": 0.85,
+          "y": 3.1500000000000004,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            93,
+            94
+          ],
+          "printed_pages": [
+            82,
+            83
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-093.txt",
+            ".tmp/ocr-elementary-ii/page-094.txt"
+          ],
+          "audio_labels": [
+            "Audio 9-1"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 9-1"
+      ],
+      "teacher_notes": [],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 5,
+      "kind": "listening_practice",
+      "title": "听词语和短语",
+      "student_visible_text": [
+        "听词语和短语",
+        "打开课本第83—85页。听 Audio 9-2，补全词语拼音并标声调；听 Audio 9-3，把词语写在第84页对应图片下。",
+        "听 Audio 9-4 补全第84页短语；听 Audio 9-5 跟读第85页短语。做完后用“忘了带、看不清楚、没有零钱”各说一句。",
+        "课本第83—84页「听说词语」一，Audio 9-2：听录音，补全拼音、标声调并大声朗读。1. l__（理） 2. d__i（戴） 3. q__ngch__（清楚） 4. shu__i（摔） 5. hu__i（坏） 6. d__o（倒） 7. b__nz__（本子） 8. t__ngxi__（听写） 9. y__l__（夜里） 10. f__nk__（饭卡） 11. shu__ k__（刷卡） 12. l__ngqi__n（零钱） 13. ni__r__u（牛肉） 14. b__（笔） 15. y__nj__ng（眼镜） 16. d__ zh__oh__（打招呼） 17. g__ngji__ok__（公交卡） 18. j__nsh__（近视） 19. z__og__o（糟糕） 20. zh__o（着） 21. y__xi__z__（一下子） 22. ch__ngk__（乘客） 23. ku__i（快） 24. xi__ l__i（下来） 25. h__ib__n（黑板） 26. w__ng（忘）。",
+        "课本第84页「听说词语」二，Audio 9-3：把听到的词语写在原书图片下面，并大声朗读。第1图左上，第2图右上，第3图左下，第4图右下。",
+        "课本第84页「听说短语」一，Audio 9-4：听录音补全短语并大声朗读。1. 睡不____觉 2. 跑____跑____ 3. 看____ 4. 摔____了 5. ____招呼 6. 写____了 7. 拿____一个本子____ 8. 说____太快。",
+        "课本第85页「听说短语」二，Audio 9-5：跟读。1. 跟你打招呼／看不清楚／忘了带／准备好了／没有零钱；2. 跑来跑去／前门上车／上车请刷卡／在门口站着／再来个牛肉／糟糕的一天。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "听词语和短语",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "打开课本第83—85页。听 Audio 9-2，补全词语拼音并标声调；听 Audio 9-3，把词语写在第84页对应图片下。",
+          "x": 0.85,
+          "y": 1.35,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "听 Audio 9-4 补全第84页短语；听 Audio 9-5 跟读第85页短语。做完后用“忘了带、看不清楚、没有零钱”各说一句。",
+          "x": 0.85,
+          "y": 3.1500000000000004,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "课本第83—84页「听说词语」一，Audio 9-2：听录音，补全拼音、标声调并大声朗读。1. l__（理） 2. d__i（戴） 3. q__ngch__（清楚） 4. shu__i（摔） 5. hu__i（坏） 6. d__o（倒） 7. b__nz__（本子） 8. t__ngxi__（听写） 9. y__l__（夜里） 10. f__nk__（饭卡） 11. shu__ k__（刷卡） 12. l__ngqi__n（零钱） 13. ni__r__u（牛肉） 14. b__（笔） 15. y__nj__ng（眼镜） 16. d__ zh__oh__（打招呼） 17. g__ngji__ok__（公交卡） 18. j__nsh__（近视） 19. z__og__o（糟糕） 20. zh__o（着） 21. y__xi__z__（一下子） 22. ch__ngk__（乘客） 23. ku__i（快） 24. xi__ l__i（下来） 25. h__ib__n（黑板） 26. w__ng（忘）。",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        },
+        {
+          "type": "text",
+          "text": "课本第84页「听说词语」二，Audio 9-3：把听到的词语写在原书图片下面，并大声朗读。第1图左上，第2图右上，第3图左下，第4图右下。",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        },
+        {
+          "type": "text",
+          "text": "课本第84页「听说短语」一，Audio 9-4：听录音补全短语并大声朗读。1. 睡不____觉 2. 跑____跑____ 3. 看____ 4. 摔____了 5. ____招呼 6. 写____了 7. 拿____一个本子____ 8. 说____太快。",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        },
+        {
+          "type": "text",
+          "text": "课本第85页「听说短语」二，Audio 9-5：跟读。1. 跟你打招呼／看不清楚／忘了带／准备好了／没有零钱；2. 跑来跑去／前门上车／上车请刷卡／在门口站着／再来个牛肉／糟糕的一天。",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            94,
+            95,
+            96
+          ],
+          "printed_pages": [
+            83,
+            84,
+            85
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-094.txt",
+            ".tmp/ocr-elementary-ii/page-095.txt",
+            ".tmp/ocr-elementary-ii/page-096.txt"
+          ],
+          "audio_labels": [
+            "Audio 9-2",
+            "Audio 9-3",
+            "Audio 9-4",
+            "Audio 9-5"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 9-2",
+        "Audio 9-3",
+        "Audio 9-4",
+        "Audio 9-5"
+      ],
+      "teacher_notes": [],
+      "layout_note": "v04为内容审阅稿；新增内容尚未排版，生成前须按核准内容重新分页面并核对。"
+    },
+    {
+      "index": 6,
+      "kind": "listening_practice",
+      "title": "听句子，补全并跟读",
+      "student_visible_text": [
+        "听句子，补全并跟读",
+        "打开课本第85—86页。听 Audio 9-6，补全第85页九个句子；听 Audio 9-7，选择第85—86页的回应。",
+        "听 Audio 9-8，把句子序号填到第86页对应图片下；听 Audio 9-9 跟读第86页六个句子。",
+        "课本第85页「听说短语」三，Audio 9-6：听录音补全句子并大声朗读。1. 我________公交卡。 2. 我还想________。 3. 有人________。 4. 楼上的孩子________。 5. 我没戴眼镜，________。 6. 请________一个本子________。 7. ________？现在开始听写。 8. 售票员告诉我们“________”。 9. 你________干吗？",
+        "课本第85—86页「听说句子」一，Audio 9-7：听句子，选择正确的回答，将选项填入括号。1.（ ）A. 你好 B. 我的眼镜摔坏了 C. 我没戴眼镜，看不清楚。 2.（ ）A. 今天早上摔坏的 B. 眼镜没有找到 C. 我不小心摔倒了，眼镜也一下子摔坏了。 3.（ ）A. 不好 B. 完了 C. 对不起，请等一下儿。 4.（ ）A. 我这儿有零钱 B. 买票吧 C. 公交卡里没钱了。",
+        "课本第86页「听说句子」二，Audio 9-8：把听到的句子序号填在原书对应图片下面，并大声朗读。第（1）图左上，第（2）图右上，第（3）图左下，第（4）图右下。",
+        "课本第86页「听说句子」三，Audio 9-9：跟读。1. 好，我买票吧。 2. 再来一个牛肉吧。 3. 我没戴眼镜，看不清楚是你。 4. 我好像忘带饭卡了，我在想怎么办。 5. 老师，您说得太快了，可以再说一遍吗？ 6. 昨天早上我的眼镜摔坏了。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "听句子，补全并跟读",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "打开课本第85—86页。听 Audio 9-6，补全第85页九个句子；听 Audio 9-7，选择第85—86页的回应。",
+          "x": 0.85,
+          "y": 1.35,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "听 Audio 9-8，把句子序号填到第86页对应图片下；听 Audio 9-9 跟读第86页六个句子。",
+          "x": 0.85,
+          "y": 3.1500000000000004,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "课本第85页「听说短语」三，Audio 9-6：听录音补全句子并大声朗读。1. 我________公交卡。 2. 我还想________。 3. 有人________。 4. 楼上的孩子________。 5. 我没戴眼镜，________。 6. 请________一个本子________。 7. ________？现在开始听写。 8. 售票员告诉我们“________”。 9. 你________干吗？",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        },
+        {
+          "type": "text",
+          "text": "课本第85—86页「听说句子」一，Audio 9-7：听句子，选择正确的回答，将选项填入括号。1.（ ）A. 你好 B. 我的眼镜摔坏了 C. 我没戴眼镜，看不清楚。 2.（ ）A. 今天早上摔坏的 B. 眼镜没有找到 C. 我不小心摔倒了，眼镜也一下子摔坏了。 3.（ ）A. 不好 B. 完了 C. 对不起，请等一下儿。 4.（ ）A. 我这儿有零钱 B. 买票吧 C. 公交卡里没钱了。",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        },
+        {
+          "type": "text",
+          "text": "课本第86页「听说句子」二，Audio 9-8：把听到的句子序号填在原书对应图片下面，并大声朗读。第（1）图左上，第（2）图右上，第（3）图左下，第（4）图右下。",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        },
+        {
+          "type": "text",
+          "text": "课本第86页「听说句子」三，Audio 9-9：跟读。1. 好，我买票吧。 2. 再来一个牛肉吧。 3. 我没戴眼镜，看不清楚是你。 4. 我好像忘带饭卡了，我在想怎么办。 5. 老师，您说得太快了，可以再说一遍吗？ 6. 昨天早上我的眼镜摔坏了。",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            96,
+            97
+          ],
+          "printed_pages": [
+            85,
+            86
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-096.txt",
+            ".tmp/ocr-elementary-ii/page-097.txt"
+          ],
+          "audio_labels": [
+            "Audio 9-6",
+            "Audio 9-7",
+            "Audio 9-8",
+            "Audio 9-9"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 9-6",
+        "Audio 9-7",
+        "Audio 9-8",
+        "Audio 9-9"
+      ],
+      "teacher_notes": [],
+      "layout_note": "v04为内容审阅稿；新增内容尚未排版，生成前须按核准内容重新分页面并核对。"
+    },
+    {
+      "index": 7,
+      "kind": "speaking",
+      "title": "用完整句子说明问题",
+      "student_visible_text": [
+        "用完整句子说明问题",
+        "读课本第86页的句子，再听 Audio 9-10 回答录音中的问题。",
+        "练习用“我没戴眼镜，看不清楚”“我忘了带……”“老师说得太快，我写不下来”说明原因和结果。",
+        "课本第86页「听说句子」四，Audio 9-10：回答录音中的问题。原书此处未印出问题文字；以录音为题目来源。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "用完整句子说明问题",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "读课本第86页的句子，再听 Audio 9-10 回答录音中的问题。",
+          "x": 0.85,
+          "y": 1.35,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "练习用“我没戴眼镜，看不清楚”“我忘了带……”“老师说得太快，我写不下来”说明原因和结果。",
+          "x": 0.85,
+          "y": 3.1500000000000004,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "课本第86页「听说句子」四，Audio 9-10：回答录音中的问题。原书此处未印出问题文字；以录音为题目来源。",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            97
+          ],
+          "printed_pages": [
+            86
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-097.txt"
+          ],
+          "audio_labels": [
+            "Audio 9-10"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 9-10"
+      ],
+      "teacher_notes": [],
+      "layout_note": "v04为内容审阅稿；新增内容尚未排版，生成前须按核准内容重新分页面并核对。"
+    },
+    {
+      "index": 8,
+      "kind": "listening_comprehension",
+      "title": "听对话一、二",
+      "student_visible_text": [
+        "听对话一、二",
+        "打开课本第87页。听 Audio 9-11，完成第一段选择题，再用“看不清楚、不小心、摔倒、一下子”复述眼镜怎么坏的。",
+        "听 Audio 9-12，完成第二段选择题；再看第88页提示，用“睡不着觉、写不下来、看不清楚”复述上课发生的事。",
+        "课本第87页「听说一段话」第一段《眼镜摔坏了》，Audio 9-11，第1题：听录音选择。（1）大卫为什么不跟张红打招呼？A. 大卫看不清楚 B. 大卫没听见 C. 大卫没看见张红 D. 大卫不想理张红。（2）大卫为什么不戴眼镜？A. 眼镜丢了 B. 忘了带眼镜 C. 眼镜找不到了 D. 眼镜摔坏了。",
+        "第87页第一段第2题：再听一遍，根据问题和词语复述。（1）大卫为什么不理张红？（2）大卫的眼镜怎么了？是怎么摔坏的？提示：看不清楚；不小心；摔倒；一下子。",
+        "课本第87页第二段《上课的时候》，Audio 9-12，第1题：听录音选择。（1）上课的时候，老师让大家先做什么？A. 听一个句子 B. 听写一个句子 C. 读本子上的一个句子 D. 看黑板上的一个句子。（2）大卫忘了带什么？A. 本子 B. 笔 C. 作业 D. 眼镜。（3）大卫为什么记不住听写的句子？A. 汉字太难了 B. 句子太长了 C. 老师说得太快了 D. 准备得不好。",
+        "课本第88页第二段第2题：再听一遍，根据问题和词语复述。（1）老师听写的句子是什么？大卫写得下来吗？（2）大卫看得清楚黑板上的字吗？提示：V来V去；睡不着觉；写不下来；看不清楚。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "听对话一、二",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "打开课本第87页。听 Audio 9-11，完成第一段选择题，再用“看不清楚、不小心、摔倒、一下子”复述眼镜怎么坏的。",
+          "x": 0.85,
+          "y": 1.35,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "听 Audio 9-12，完成第二段选择题；再看第88页提示，用“睡不着觉、写不下来、看不清楚”复述上课发生的事。",
+          "x": 0.85,
+          "y": 3.1500000000000004,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "课本第87页「听说一段话」第一段《眼镜摔坏了》，Audio 9-11，第1题：听录音选择。（1）大卫为什么不跟张红打招呼？A. 大卫看不清楚 B. 大卫没听见 C. 大卫没看见张红 D. 大卫不想理张红。（2）大卫为什么不戴眼镜？A. 眼镜丢了 B. 忘了带眼镜 C. 眼镜找不到了 D. 眼镜摔坏了。",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        },
+        {
+          "type": "text",
+          "text": "第87页第一段第2题：再听一遍，根据问题和词语复述。（1）大卫为什么不理张红？（2）大卫的眼镜怎么了？是怎么摔坏的？提示：看不清楚；不小心；摔倒；一下子。",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        },
+        {
+          "type": "text",
+          "text": "课本第87页第二段《上课的时候》，Audio 9-12，第1题：听录音选择。（1）上课的时候，老师让大家先做什么？A. 听一个句子 B. 听写一个句子 C. 读本子上的一个句子 D. 看黑板上的一个句子。（2）大卫忘了带什么？A. 本子 B. 笔 C. 作业 D. 眼镜。（3）大卫为什么记不住听写的句子？A. 汉字太难了 B. 句子太长了 C. 老师说得太快了 D. 准备得不好。",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        },
+        {
+          "type": "text",
+          "text": "课本第88页第二段第2题：再听一遍，根据问题和词语复述。（1）老师听写的句子是什么？大卫写得下来吗？（2）大卫看得清楚黑板上的字吗？提示：V来V去；睡不着觉；写不下来；看不清楚。",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            98,
+            99
+          ],
+          "printed_pages": [
+            87,
+            88
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-098.txt",
+            ".tmp/ocr-elementary-ii/page-099.txt"
+          ],
+          "audio_labels": [
+            "Audio 9-11",
+            "Audio 9-12"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 9-11",
+        "Audio 9-12"
+      ],
+      "teacher_notes": [],
+      "layout_note": "v04为内容审阅稿；新增内容尚未排版，生成前须按核准内容重新分页面并核对。"
+    },
+    {
+      "index": 9,
+      "kind": "listening_comprehension",
+      "title": "听对话三、四",
+      "student_visible_text": [
+        "听对话三、四",
+        "打开课本第88页。听 Audio 9-13，完成第三段选择题，再用“食堂、忘、饭卡、西红柿炒鸡蛋、牛肉”复述。",
+        "听 Audio 9-14，完成第四段选择题，再用第89页的“公交卡、买票、零钱”复述坐车发生的事。",
+        "课本第88页第三段《在食堂》，Audio 9-13，第1题：听录音选择。（1）大卫为什么不进食堂吃饭？A. 他忘了带钱 B. 他找不到钱包了 C. 他忘了带饭卡 D. 他不知道吃什么。（2）大卫点了什么菜？A. 只点了牛肉 B. 只点了西红柿炒鸡蛋 C. 点了西红柿炒鸡蛋和牛肉 D. 他不饿，什么也没点。",
+        "第88页第三段第2题：再听一遍，根据问题和词语复述。（1）大卫和张红在哪儿？（2）张红为什么请大卫吃饭？（3）大卫吃的什么菜？提示：食堂；忘；饭卡；西红柿炒鸡蛋；牛肉。",
+        "课本第88页第四段《坐车回家》，Audio 9-14，第1题：听录音选择。（1）坐公交车时应该在哪个门上车？A. 前门 B. 中门 C. 后门 D. 都可以。（2）大卫为什么买票？A. 没带公交卡 B. 没有零钱 C. 公交卡丢了 D. 公交卡里没钱了。（3）大卫买票花了多少钱？A. 两块 B. 五块 C. 一百块 D. 一块。",
+        "课本第89页第四段第2题：再听一遍，根据问题和词语复述。大卫在公交车上发生了什么事情？提示：公交卡；买票；零钱。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "听对话三、四",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "打开课本第88页。听 Audio 9-13，完成第三段选择题，再用“食堂、忘、饭卡、西红柿炒鸡蛋、牛肉”复述。",
+          "x": 0.85,
+          "y": 1.35,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "听 Audio 9-14，完成第四段选择题，再用第89页的“公交卡、买票、零钱”复述坐车发生的事。",
+          "x": 0.85,
+          "y": 3.1500000000000004,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "课本第88页第三段《在食堂》，Audio 9-13，第1题：听录音选择。（1）大卫为什么不进食堂吃饭？A. 他忘了带钱 B. 他找不到钱包了 C. 他忘了带饭卡 D. 他不知道吃什么。（2）大卫点了什么菜？A. 只点了牛肉 B. 只点了西红柿炒鸡蛋 C. 点了西红柿炒鸡蛋和牛肉 D. 他不饿，什么也没点。",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        },
+        {
+          "type": "text",
+          "text": "第88页第三段第2题：再听一遍，根据问题和词语复述。（1）大卫和张红在哪儿？（2）张红为什么请大卫吃饭？（3）大卫吃的什么菜？提示：食堂；忘；饭卡；西红柿炒鸡蛋；牛肉。",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        },
+        {
+          "type": "text",
+          "text": "课本第88页第四段《坐车回家》，Audio 9-14，第1题：听录音选择。（1）坐公交车时应该在哪个门上车？A. 前门 B. 中门 C. 后门 D. 都可以。（2）大卫为什么买票？A. 没带公交卡 B. 没有零钱 C. 公交卡丢了 D. 公交卡里没钱了。（3）大卫买票花了多少钱？A. 两块 B. 五块 C. 一百块 D. 一块。",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        },
+        {
+          "type": "text",
+          "text": "课本第89页第四段第2题：再听一遍，根据问题和词语复述。大卫在公交车上发生了什么事情？提示：公交卡；买票；零钱。",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            99,
+            100
+          ],
+          "printed_pages": [
+            88,
+            89
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-099.txt",
+            ".tmp/ocr-elementary-ii/page-100.txt"
+          ],
+          "audio_labels": [
+            "Audio 9-13",
+            "Audio 9-14"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 9-13",
+        "Audio 9-14"
+      ],
+      "teacher_notes": [],
+      "layout_note": "v04为内容审阅稿；新增内容尚未排版，生成前须按核准内容重新分页面并核对。"
+    },
+    {
+      "index": 10,
+      "kind": "speaking",
+      "title": "复述一段“糟糕的一天”",
+      "student_visible_text": [
+        "复述一段“糟糕的一天”",
+        "听 Audio 9-15，根据下方全部提示词口头复述短文。",
+        "再按事情发生的顺序，用自己的话连起来讲。",
+        "课本第89页「综合练习」一，Audio 9-15：根据全部提示词语复述听到的短文：对……来说、糟糕、摔倒、摔坏、看不清楚、理、跟……打招呼、忘了带、没写下来、又、饭卡、公交卡、零钱、女乘客。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "复述一段“糟糕的一天”",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "听 Audio 9-15，根据下方全部提示词口头复述短文。",
+          "x": 0.85,
+          "y": 1.35,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "再按事情发生的顺序，用自己的话连起来讲。",
+          "x": 0.85,
+          "y": 3.1500000000000004,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "课本第89页「综合练习」一，Audio 9-15：根据全部提示词语复述听到的短文：对……来说、糟糕、摔倒、摔坏、看不清楚、理、跟……打招呼、忘了带、没写下来、又、饭卡、公交卡、零钱、女乘客。",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            100
+          ],
+          "printed_pages": [
+            89
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-100.txt"
+          ],
+          "audio_labels": [
+            "Audio 9-15"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 9-15"
+      ],
+      "teacher_notes": [],
+      "layout_note": "v04为内容审阅稿；新增内容尚未排版，生成前须按核准内容重新分页面并核对。"
+    },
+    {
+      "index": 11,
+      "kind": "speaking",
+      "title": "讲讲你的一天",
+      "student_visible_text": [
+        "讲讲你的一天",
+        "先独立准备“最糟糕的一天”或“最开心的一天”，再选课本第89页的一组对话，独自读出A、B两人的话，并补全省略的内容。",
+        "没有类似经历时可以设想一个日子。准备3—4句，至少用本课三个词语；线上预习先独立录音或口头练习，不要求寻找同伴。",
+        "课本第89页「综合练习」二：和同学扮演不同角色，完成对话。（1）最糟糕的一天：A：像大卫一样，我也有过这样糟糕的一天。B：你能给我讲讲吗？A：好啊。事情是这样的……。B：这真是……。希望……。（2）最开心的一天：A：你还记得你最开心的一天是哪天吗？B：让我想想，我觉得应该是……。A：为什么那天你最开心？B：因为……。",
+        "课本第89页「综合练习」三：四至五个同学一组，每组编一个糟糕的故事，然后把这个故事讲给大家听，看看哪组的故事最糟糕。线上预习时先独立构思，课堂再分组完成。",
+        "课本第90页「常用句子」：1. 我不小心摔倒了，眼镜也一下子摔坏了。2. 我眼睛近视，没戴眼镜，看不清楚。3. 张红跟我打招呼，我没理她。4. 上课时我发现自己忘了带笔。5. 老师说得太快，我写不下来。6. 我看不清楚黑板上的字。7. 我好像忘了带饭卡。8. 坐公交车没有零钱，怎么办？9. 今天真是糟糕的一天！"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "讲讲你的一天",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "先独立准备“最糟糕的一天”或“最开心的一天”，再选课本第89页的一组对话，独自读出A、B两人的话，并补全省略的内容。",
+          "x": 0.85,
+          "y": 1.35,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "没有类似经历时可以设想一个日子。准备3—4句，至少用本课三个词语；线上预习先独立录音或口头练习，不要求寻找同伴。",
+          "x": 0.85,
+          "y": 3.1500000000000004,
+          "w": 11.2,
+          "h": 1.5,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "课本第89页「综合练习」二：和同学扮演不同角色，完成对话。（1）最糟糕的一天：A：像大卫一样，我也有过这样糟糕的一天。B：你能给我讲讲吗？A：好啊。事情是这样的……。B：这真是……。希望……。（2）最开心的一天：A：你还记得你最开心的一天是哪天吗？B：让我想想，我觉得应该是……。A：为什么那天你最开心？B：因为……。",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        },
+        {
+          "type": "text",
+          "text": "课本第89页「综合练习」三：四至五个同学一组，每组编一个糟糕的故事，然后把这个故事讲给大家听，看看哪组的故事最糟糕。线上预习时先独立构思，课堂再分组完成。",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        },
+        {
+          "type": "text",
+          "text": "课本第90页「常用句子」：1. 我不小心摔倒了，眼镜也一下子摔坏了。2. 我眼睛近视，没戴眼镜，看不清楚。3. 张红跟我打招呼，我没理她。4. 上课时我发现自己忘了带笔。5. 老师说得太快，我写不下来。6. 我看不清楚黑板上的字。7. 我好像忘了带饭卡。8. 坐公交车没有零钱，怎么办？9. 今天真是糟糕的一天！",
+          "text_role": "primary",
+          "layout_status": "content_only_requires_reflow"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            100,
+            101
+          ],
+          "printed_pages": [
+            89,
+            90
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-100.txt",
+            ".tmp/ocr-elementary-ii/page-101.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [],
+      "teacher_notes": [
+        "将教材同伴任务改为个人预习准备；实际同伴交流留待课堂，不要求在线配对。"
+      ],
+      "layout_note": "v04为内容审阅稿；新增内容尚未排版，生成前须按核准内容重新分页面并核对。"
+    }
+  ],
+  "source_coverage": [
+    {
+      "tracks": [
+        "9-1",
+        "9-2"
+      ],
+      "printed_pages": [
+        82,
+        83
+      ],
+      "input": "26项词语表及补拼音/标声调任务",
+      "response": "跟读词语并补写拼音声调。"
+    },
+    {
+      "tracks": [
+        "9-3",
+        "9-4",
+        "9-5"
+      ],
+      "printed_pages": [
+        84,
+        85
+      ],
+      "input": "图片词语、短语填空与朗读短语",
+      "response": "写图词、补全并跟读短语。"
+    },
+    {
+      "tracks": [
+        "9-6",
+        "9-7",
+        "9-8",
+        "9-9",
+        "9-10"
+      ],
+      "printed_pages": [
+        85,
+        86
+      ],
+      "input": "句子补全、选择回应、图片序号与问题",
+      "response": "补句、选择、排序并口头回答。"
+    },
+    {
+      "tracks": [
+        "9-11",
+        "9-12",
+        "9-13",
+        "9-14"
+      ],
+      "printed_pages": [
+        87,
+        88,
+        89
+      ],
+      "input": "四段生活对话、选择题与复述提示",
+      "response": "听后记录信息并按提示词复述，不提供选项答案。"
+    },
+    {
+      "tracks": [
+        "9-15"
+      ],
+      "printed_pages": [
+        89
+      ],
+      "input": "综合短文及关键词",
+      "response": "按事情顺序口头复述。"
+    },
+    {
+      "tracks": [],
+      "printed_pages": [
+        89,
+        90
+      ],
+      "input": "最糟糕的一天/最开心一天对话框架与常用句",
+      "response": "个人准备简短经历；同伴交流留待课堂。"
+    }
+  ],
+  "notes": [
+    "本文件仅为逐页内容审阅稿，不是批准记录、PPT、图片、音频或发布包。",
+    "学生文案为简体中文；不含答案。",
+    "线上预习任务仅要求个人完成准备；教材中的同伴交流与课堂互动在课上进行。"
+  ],
+  "vocabulary_inventory": [
+    {
+      "word": "糟糕",
+      "pinyin": "zāogāo",
+      "part_of_speech": "形容词",
+      "meaning_vi": "tệ, tồi tệ",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "今天真糟糕！",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "我的一天过得很糟糕。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          93
+        ],
+        "printed_pages": [
+          82
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-093.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "理",
+      "pinyin": "lǐ",
+      "part_of_speech": "动词",
+      "meaning_vi": "đáp lại; để ý đến",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我跟他打招呼，他没理我。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "她正在忙，没有理我。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          93
+        ],
+        "printed_pages": [
+          82
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-093.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "戴",
+      "pinyin": "dài",
+      "part_of_speech": "动词",
+      "meaning_vi": "đeo (kính, mũ...)",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我今天没戴眼镜。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "出门前记得戴帽子。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          93
+        ],
+        "printed_pages": [
+          82
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-093.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "清楚",
+      "pinyin": "qīngchu",
+      "part_of_speech": "形容词",
+      "meaning_vi": "rõ, rõ ràng",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我看不清楚黑板上的字。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "老师说得很清楚。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          93
+        ],
+        "printed_pages": [
+          82
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-093.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "摔",
+      "pinyin": "shuāi",
+      "part_of_speech": "动词",
+      "meaning_vi": "ngã; làm rơi, làm vỡ",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "他不小心摔倒了。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "我的眼镜摔坏了。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          93
+        ],
+        "printed_pages": [
+          82
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-093.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "坏",
+      "pinyin": "huài",
+      "part_of_speech": "形容词",
+      "meaning_vi": "hỏng; xấu, tệ",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我的手机坏了。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "眼镜摔坏了，不能戴了。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          93
+        ],
+        "printed_pages": [
+          82
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-093.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "倒",
+      "pinyin": "dǎo",
+      "part_of_speech": "动词",
+      "meaning_vi": "ngã, đổ",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "他跑得太快，摔倒了。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "风太大，树倒了。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          93
+        ],
+        "printed_pages": [
+          82
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-093.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "本子",
+      "pinyin": "běnzi",
+      "part_of_speech": "名词",
+      "meaning_vi": "quyển vở, quyển sổ",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "请拿出你的本子。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "我忘了带本子。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          93
+        ],
+        "printed_pages": [
+          82
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-093.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "听写",
+      "pinyin": "tīngxiě",
+      "part_of_speech": "动词",
+      "meaning_vi": "nghe viết, chép chính tả",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我们今天听写生词。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "老师让大家听写句子。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          93
+        ],
+        "printed_pages": [
+          82
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-093.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "夜里",
+      "pinyin": "yèlǐ",
+      "part_of_speech": "名词",
+      "meaning_vi": "ban đêm, vào đêm",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "夜里我睡不着。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "夜里下雨了。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          93
+        ],
+        "printed_pages": [
+          82
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-093.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "饭卡",
+      "pinyin": "fànkǎ",
+      "part_of_speech": "名词",
+      "meaning_vi": "thẻ ăn (ở căng tin)",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我的饭卡里没钱了。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "我忘了带饭卡。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          93
+        ],
+        "printed_pages": [
+          82
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-093.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "刷卡",
+      "pinyin": "shuākǎ",
+      "part_of_speech": "动词",
+      "meaning_vi": "quẹt thẻ",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "上车请刷卡。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "吃饭的时候可以刷卡。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          93
+        ],
+        "printed_pages": [
+          82
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-093.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "零钱",
+      "pinyin": "língqián",
+      "part_of_speech": "名词",
+      "meaning_vi": "tiền lẻ",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我没有零钱。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "你有零钱买票吗？",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          93
+        ],
+        "printed_pages": [
+          82
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-093.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "牛肉",
+      "pinyin": "niúròu",
+      "part_of_speech": "名词",
+      "meaning_vi": "thịt bò",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我想吃牛肉。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这碗面里有牛肉。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          93
+        ],
+        "printed_pages": [
+          82
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-093.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "笔",
+      "pinyin": "bǐ",
+      "part_of_speech": "名词",
+      "meaning_vi": "bút",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我忘了带笔。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这支笔是我的。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          93
+        ],
+        "printed_pages": [
+          82
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-093.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "眼镜",
+      "pinyin": "yǎnjìng",
+      "part_of_speech": "名词",
+      "meaning_vi": "kính đeo mắt",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我的眼镜摔坏了。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "你看见我的眼镜了吗？",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          93
+        ],
+        "printed_pages": [
+          82
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-093.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "打招呼",
+      "pinyin": "dǎ zhāohu",
+      "part_of_speech": "动词短语",
+      "meaning_vi": "chào hỏi",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我跟老师打招呼。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "他看见我，笑着打招呼。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          93
+        ],
+        "printed_pages": [
+          82
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-093.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "公交卡",
+      "pinyin": "gōngjiāokǎ",
+      "part_of_speech": "名词",
+      "meaning_vi": "thẻ xe buýt",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我忘带公交卡了。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "公交卡里还有钱吗？",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          93
+        ],
+        "printed_pages": [
+          82
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-093.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "近视",
+      "pinyin": "jìnshì",
+      "part_of_speech": "形容词",
+      "meaning_vi": "cận thị",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我近视，看不清楚。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "他近视，常常戴眼镜。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          94
+        ],
+        "printed_pages": [
+          83
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-094.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "着",
+      "pinyin": "zháo",
+      "part_of_speech": "动词/结果补语",
+      "meaning_vi": "(sau động từ) đạt được kết quả",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我昨天夜里没睡着。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "你找到那本书了吗？我找着了。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          94
+        ],
+        "printed_pages": [
+          83
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-094.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "一下子",
+      "pinyin": "yíxiàzi",
+      "part_of_speech": "副词",
+      "meaning_vi": "đột nhiên; trong chốc lát",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "杯子一下子掉到地上了。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "他一下子站了起来。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          94
+        ],
+        "printed_pages": [
+          83
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-094.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "乘客",
+      "pinyin": "chéngkè",
+      "part_of_speech": "名词",
+      "meaning_vi": "hành khách",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "车上有很多乘客。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "一位乘客给老人让座。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          94
+        ],
+        "printed_pages": [
+          83
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-094.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "快",
+      "pinyin": "kuài",
+      "part_of_speech": "形容词",
+      "meaning_vi": "nhanh",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "老师说得太快了。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "他跑得很快。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          94
+        ],
+        "printed_pages": [
+          83
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-094.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "下来",
+      "pinyin": "xiàlái",
+      "part_of_speech": "动词/趋向补语",
+      "meaning_vi": "xuống; (sau động từ) ghi lại",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "请从楼上下来。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "老师说得太快，我写不下来。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          94
+        ],
+        "printed_pages": [
+          83
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-094.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "黑板",
+      "pinyin": "hēibǎn",
+      "part_of_speech": "名词",
+      "meaning_vi": "bảng đen",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "老师在黑板上写字。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "我看不清楚黑板上的字。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          94
+        ],
+        "printed_pages": [
+          83
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-094.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "忘",
+      "pinyin": "wàng",
+      "part_of_speech": "动词",
+      "meaning_vi": "quên",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我忘了带笔。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "你别忘了带饭卡。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          94
+        ],
+        "printed_pages": [
+          83
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-094.txt"
+        ],
+        "audio_labels": [
+          "Audio 9-1"
+        ],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    }
+  ],
+  "content_gaps": [
+    "词语越文释义和例句为草稿，待教师逐项审阅。",
+    "音轨尚未逐轨试听、语义核对及播放验收。",
+    "第86页 Audio 9-10 的问题只在录音中，原书未印出；需试听后核对。",
+    "新增内容仅为审阅文案，未来生成前需重新分页与排版。"
+  ],
+  "vocabulary_review_v02": {
+    "status": "draft_pending_review",
+    "scope": "仅补充词语越南语释义及每词两句中文例句；保留 v01 其他内容。",
+    "source_check": "原教材 PDF 第 93–94 页（印刷页 82–83）逐项核对词表；参考本课练习中的短语、句子和听力问题语境。",
+    "limitations": [
+      "未逐轨试听或核对听力文本，语境依据教材可见练习与提示；尚待教师逐项审阅释义、例句及适用程度。",
+      "班级目标 HSK 标准版本和实际已学词语未在本次核实；例句用于审阅，不能视为已确认适合学生。",
+      "保留的 v01 幻灯片文案和版面未随词条补充同步修改；未来生成前须建立内容约定、同步并核对。"
+    ],
+    "human_approval": "未获批准",
+    "source_notes": [
+      "刷卡、打招呼、下来在教材词表中未标词性；v01 分类是补充解释，不是教材标注。着标动词，v01 补充结果补语；下来在“写不下来”中作结果用法。",
+      "教材拼音“刷卡”“下来”为分写，v01 为连写；声调一致，保留原字段。"
+    ]
+  },
+  "content_gaps_v02": [
+    "历史 v02 缺项状态已由 v04 content_gaps 取代。"
+  ],
+  "independent_review_v03": {
+    "status": "incomplete_draft_pending_review",
+    "completed": "依据教材 OCR 对学生页 5、6、8、9（第10课另含第7页）补充课本页码、题目位置及复述提示；保留原有来源映射，未录入答案。",
+    "limitations": [
+      "尚未完成逐页扫描、配套听力文本及全部词条、越文释义和两句例句的独立核对；不能把本稿视为第二轮复核完成。",
+      "教材图片和选项仍依赖学生持有课本；音轨语义、解码和播放尚未核验。",
+      "第16课原书154—155缺页不属于本课范围，本次未处理。"
+    ],
+    "approval": "not_approved",
+    "superseded_by": "content-review-v04；v03记录保留作历史。"
+  },
+  "review_v04": {
+    "status": "draft_pending_human_review",
+    "scope": "仅 boya-elementary-ii:lesson-09；逐页对照PDF扫描及OCR，补齐印刷练习、图序、题号、提示、角色对话与常用句；无答案。",
+    "vocabulary": "26词与第3、4页逐项比对顺序一致；释义和例句仍为待审草稿。教材词表第1—18项在书页82，第19—26项在83；拼音练习顺序与词表不同，按原练习保留。",
+    "audio": "9-1词语；9-2拼音；9-3图词；9-4短语填空；9-5短语跟读；9-6句子填空；9-7选择回应；9-8图句；9-9句子跟读；9-10回答录音问题；9-11至9-14四段；9-15综合复述。仅核印刷轨号，未试听。",
+    "image_reference": "书页84图1左上、2右上、3左下、4右下；书页86图（1）左上、（2）右上、（3）左下、（4）右下。",
+    "approval": "not_approved"
+  },
+  "review_v05": {
+    "status": "draft_pending_human_review",
+    "scope": "仅 boya-elementary-ii:lesson-09；以 v04 为基线，复核 PDF 第93—101页及对应 OCR，详见 double-check-v01.md。",
+    "corrections": [
+      "封面版本标识更新为 v05。",
+      "第3页明确在课本词语表圈词。",
+      "第11页明确线上独自选择一组对话，分别读出 A、B 并补全内容。"
+    ],
+    "vocabulary": "26词及自行补写的越文释义、各两例句已做文本审读；释义与例句保持 draft_pending_review，不表示教师批准。",
+    "audio": "印刷音轨 9-1 至 9-15 与页面对应已核对，本地文件存在；未试听、解码或语义核验。",
+    "approval": "not_approved"
+  }
+}

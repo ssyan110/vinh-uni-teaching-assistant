@@ -1,0 +1,1252 @@
+{
+  "schema_version": "content-review-draft-v01",
+  "status": "draft_pending_human_review",
+  "registry_status": "pending",
+  "identity": {
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-06",
+    "lesson_key": "boya-elementary-ii:lesson-06",
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "artifact_scope": "online",
+    "artifact_type": "prestudy_content_review"
+  },
+  "lesson": {
+    "title": "参加学校社团",
+    "book_print_pages": "53-62",
+    "pdf_pages_1_indexed": "64-73",
+    "learner_language": "简体中文",
+    "production_state": "content review only; no PPT, image, or audio production authorized by this draft"
+  },
+  "sources": [
+    {
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+      "use": "primary textbook source",
+      "pages": "printed 53-62; PDF pages 64-73",
+      "verification": "逐页查看原PDF页面及对应OCR；详见 second_round_review。图片题需使用原书页面，OCR不能替代图片。"
+    },
+    {
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/4. 博雅汉语听说-初级起步篇II-听力文本及参考答案.pdf",
+      "use": "source cross-check only",
+      "verification": "Scanned companion used only to check task/source alignment. No answer key or listening script is reproduced in learner-facing copy."
+    },
+    {
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-06/",
+      "use": "existing textbook audio inventory",
+      "verification": "核对本课1–16号文件存在及文件大小；编号与教材页面音轨标记对照。未试听、未做语义匹配或播放可用性确认。重复文件未用作独立音轨。"
+    }
+  ],
+  "vocabulary_review": {
+    "status": "draft_pending_review",
+    "gap": "词条均已有越文义及两句例句；这些译文和例句为待审草稿，并非教材原文或人类批准。",
+    "review_scope": "逐项核对教材词义、语境及例句自然度；教材英文释义为参考，译文和例句不冒充教材原文。"
+  },
+  "audio_policy": "Audio labels are plain references for later authoring; no links, buttons, embedding, or playback claims are included in this review copy.",
+  "pages": [
+    {
+      "page": 1,
+      "page_type": "cover",
+      "title": "第6课　参加学校社团",
+      "student_copy": [
+        "博雅汉语听说·初级起步篇 II",
+        "一年级下学期｜2027春季",
+        "参加学校社团"
+      ],
+      "audio_label": null,
+      "sources": [
+        {
+          "printed_pages": "53",
+          "pdf_pages": "64"
+        }
+      ],
+      "teacher_notes": "固定封面页。标题、课次和教材信息以原书为准。"
+    },
+    {
+      "page": 2,
+      "page_type": "learning_flow",
+      "title": "这节课怎么学",
+      "student_copy": [
+        "先认识社团、报名和通知里的常用词语。",
+        "再听通知和对话，找出活动、时间、地点和报名材料。",
+        "最后练习介绍社团、约时间和填写报名信息。",
+        "学完后，试着告诉新同学怎样选择并报名参加一个社团。"
+      ],
+      "audio_label": null,
+      "sources": [
+        {
+          "printed_pages": "53-62",
+          "pdf_pages": "64-73"
+        }
+      ],
+      "teacher_notes": "固定第二页路线。路线按教材从词语到听说练习、综合表达排列；本页不承诺报名信息的现实有效性。"
+    },
+    {
+      "page": 3,
+      "page_type": "vocabulary",
+      "title": "参加活动和报名｜词语 1",
+      "student_copy": [
+        {
+          "word": "参加",
+          "pinyin": "cānjiā",
+          "part_of_speech": "动",
+          "vietnamese_meaning": "tham gia",
+          "example_sentences": [
+            "我想参加这个活动。",
+            "你参加什么社团？"
+          ],
+          "review_status": "draft_pending_review"
+        },
+        {
+          "word": "社团",
+          "pinyin": "shètuán",
+          "part_of_speech": "名",
+          "vietnamese_meaning": "câu lạc bộ, hội nhóm",
+          "example_sentences": [
+            "学校有很多社团。",
+            "你想参加哪个社团？"
+          ],
+          "review_status": "draft_pending_review"
+        },
+        {
+          "word": "报名",
+          "pinyin": "bàomíng",
+          "part_of_speech": null,
+          "vietnamese_meaning": "đăng ký",
+          "example_sentences": [
+            "我想报名参加话剧社团。",
+            "你报名了吗？"
+          ],
+          "review_status": "draft_pending_review"
+        },
+        {
+          "word": "通知",
+          "pinyin": "tōngzhī",
+          "part_of_speech": "名",
+          "vietnamese_meaning": "thông báo",
+          "example_sentences": [
+            "我看到了学校的通知。",
+            "门口贴着一张通知。"
+          ],
+          "review_status": "draft_pending_review"
+        },
+        {
+          "word": "学期",
+          "pinyin": "xuéqī",
+          "part_of_speech": "名",
+          "vietnamese_meaning": "học kỳ",
+          "example_sentences": [
+            "新学期开始了。",
+            "这学期我学汉语。"
+          ],
+          "review_status": "draft_pending_review"
+        },
+        {
+          "word": "地点",
+          "pinyin": "dìdiǎn",
+          "part_of_speech": "名",
+          "vietnamese_meaning": "địa điểm",
+          "example_sentences": [
+            "报名地点在哪儿？",
+            "我们知道见面的地点了。"
+          ],
+          "review_status": "draft_pending_review"
+        },
+        {
+          "word": "贴",
+          "pinyin": "tiē",
+          "part_of_speech": "动",
+          "vietnamese_meaning": "dán",
+          "example_sentences": [
+            "墙上贴着一张照片。",
+            "请把通知贴在门口。"
+          ],
+          "review_status": "draft_pending_review"
+        }
+      ],
+      "audio_label": "Audio 6-1",
+      "sources": [
+        {
+          "printed_pages": "53-54",
+          "pdf_pages": "64-65",
+          "source_section": "词语 6-1"
+        }
+      ],
+      "teacher_notes": "报名一词原书未标词性；不补造词性。"
+    },
+    {
+      "page": 4,
+      "page_type": "vocabulary",
+      "title": "学校和社团生活｜词语 2",
+      "student_copy": [
+        {
+          "word": "话剧",
+          "pinyin": "huàjù",
+          "part_of_speech": "名",
+          "vietnamese_meaning": "kịch nói",
+          "example_sentences": [
+            "我喜欢看话剧。",
+            "我们明天去看话剧。"
+          ],
+          "review_status": "draft_pending_review"
+        },
+        {
+          "word": "欢迎",
+          "pinyin": "huānyíng",
+          "part_of_speech": "动",
+          "vietnamese_meaning": "chào đón, hoan nghênh",
+          "example_sentences": [
+            "欢迎你来我家。",
+            "我们欢迎新同学。"
+          ],
+          "review_status": "draft_pending_review"
+        },
+        {
+          "word": "学生会",
+          "pinyin": "xuéshēnghuì",
+          "part_of_speech": "名",
+          "vietnamese_meaning": "hội sinh viên",
+          "example_sentences": [
+            "她在学生会工作。",
+            "学生会的办公室在哪儿？"
+          ],
+          "review_status": "draft_pending_review"
+        },
+        {
+          "word": "办公室",
+          "pinyin": "bàngōngshì",
+          "part_of_speech": "名",
+          "vietnamese_meaning": "văn phòng",
+          "example_sentences": [
+            "老师在办公室。",
+            "请到办公室来。"
+          ],
+          "review_status": "draft_pending_review"
+        },
+        {
+          "word": "茶",
+          "pinyin": "chá",
+          "part_of_speech": "名",
+          "vietnamese_meaning": "trà",
+          "example_sentences": [
+            "我喜欢喝茶。",
+            "这杯茶很热。"
+          ],
+          "review_status": "draft_pending_review"
+        },
+        {
+          "word": "学生证",
+          "pinyin": "xuéshēngzhèng",
+          "part_of_speech": "名",
+          "vietnamese_meaning": "thẻ sinh viên",
+          "example_sentences": [
+            "报名要带学生证。",
+            "我的学生证在包里。"
+          ],
+          "review_status": "draft_pending_review"
+        },
+        {
+          "word": "报名表",
+          "pinyin": "bàomíngbiǎo",
+          "part_of_speech": "名",
+          "vietnamese_meaning": "phiếu đăng ký",
+          "example_sentences": [
+            "请填一下儿报名表。",
+            "我拿到报名表了。"
+          ],
+          "review_status": "draft_pending_review"
+        },
+        {
+          "word": "专业",
+          "pinyin": "zhuānyè",
+          "part_of_speech": "名",
+          "vietnamese_meaning": "chuyên ngành",
+          "example_sentences": [
+            "你的专业是什么？",
+            "我的专业是汉语。"
+          ],
+          "review_status": "draft_pending_review"
+        }
+      ],
+      "audio_label": "Audio 6-1",
+      "sources": [
+        {
+          "printed_pages": "53-54",
+          "pdf_pages": "64-65",
+          "source_section": "词语 6-1"
+        }
+      ],
+      "teacher_notes": "词性按原书标注；专业采用教材拼音 zhuānyè。"
+    },
+    {
+      "page": 5,
+      "page_type": "vocabulary",
+      "title": "说原因和约定｜词语 3",
+      "student_copy": [
+        {
+          "word": "不但",
+          "pinyin": "bùdàn",
+          "part_of_speech": "连",
+          "vietnamese_meaning": "không những, không chỉ",
+          "example_sentences": [
+            "她不但会说汉语，还会说英语。",
+            "这家饭馆儿不但干净，而且便宜。"
+          ],
+          "review_status": "draft_pending_review"
+        },
+        {
+          "word": "而且",
+          "pinyin": "érqiě",
+          "part_of_speech": "连",
+          "vietnamese_meaning": "mà còn, hơn nữa",
+          "example_sentences": [
+            "他会唱歌，而且唱得很好。",
+            "这儿的菜很好吃，而且不贵。"
+          ],
+          "review_status": "draft_pending_review"
+        },
+        {
+          "word": "门口",
+          "pinyin": "ménkǒu",
+          "part_of_speech": "名",
+          "vietnamese_meaning": "cửa, trước cửa",
+          "example_sentences": [
+            "我在学校门口等你。",
+            "门口有一个人。"
+          ],
+          "review_status": "draft_pending_review"
+        },
+        {
+          "word": "听说",
+          "pinyin": "tīngshuō",
+          "part_of_speech": "动",
+          "vietnamese_meaning": "nghe nói",
+          "example_sentences": [
+            "听说你要去北京。",
+            "我听说这家饭馆儿很好。"
+          ],
+          "review_status": "draft_pending_review"
+        },
+        {
+          "word": "不见不散",
+          "pinyin": "bú jiàn bú sàn",
+          "part_of_speech": null,
+          "vietnamese_meaning": "không gặp không về (lời hẹn gặp)",
+          "example_sentences": [
+            "明天下午两点见，不见不散。",
+            "我们在学校门口见，不见不散。"
+          ],
+          "review_status": "draft_pending_review"
+        },
+        {
+          "word": "为了",
+          "pinyin": "wèile",
+          "part_of_speech": "介",
+          "vietnamese_meaning": "để, vì mục đích",
+          "example_sentences": [
+            "为了练习口语，我参加了社团。",
+            "为了学汉语，她每天听录音。"
+          ],
+          "review_status": "draft_pending_review"
+        }
+      ],
+      "audio_label": "Audio 6-1",
+      "sources": [
+        {
+          "printed_pages": "54-55",
+          "pdf_pages": "65-66",
+          "source_section": "词语 6-1"
+        }
+      ],
+      "teacher_notes": "词语总计21项。原书给“不但”“而且”“为了”的词性；“不见不散”原书未标词性。"
+    },
+    {
+      "page": 6,
+      "page_type": "textbook_exercise",
+      "title": "听说词语｜一",
+      "student_copy": [
+        "听说词语 一｜课本第54页",
+        "听录音，完成拼音和声调，再大声读。"
+      ],
+      "audio_label": "Audio 6-2",
+      "sources": [
+        {
+          "printed_pages": "54",
+          "pdf_pages": "65",
+          "source_section": "听说词语 一"
+        }
+      ],
+      "teacher_reference_only": {
+        "previous_review": "content-review-v07.json",
+        "previous_pages": [
+          17
+        ],
+        "prior_student_copy": [
+          {
+            "page": 17,
+            "copy": [
+              "原书第54页「听说词语」一：听录音，把下面词语的拼音写完整，标好声调，并大声朗读。",
+              "1. sh__tu__n（社团）　2. b__om__ng（报名）　3. c__nji__（参加）　4. t__ngzh__（通知）",
+              "5. xu__q__（学期）　6. d__di__n（地点）　7. hu__j__（话剧）　8. hu__ny__ng（欢迎）",
+              "9. xu__sh__nghu__（学生会）　10. b__ng__ngsh__（办公室）　11. ch__（茶）　12. xu__sh__ngzh__ng（学生证）",
+              "13. b__om__ngbi__o（报名表）　14. ti__（贴）　15. zhu__ny__（专业）　16. b__d__n（不但）",
+              "17. __rqi__（而且）　18. m__nk__u（门口）　19. t__ngshu__（听说）　20. b__ ji__n b__ s__n（不见不散）　21. w__il__（为了）"
+            ]
+          }
+        ]
+      },
+      "teacher_notes": "教材完整题目与图片以原书为准；旧稿详细内容仅供教师核对，不用于学生投影。"
+    },
+    {
+      "page": 7,
+      "page_type": "textbook_exercise",
+      "title": "听说词语｜二",
+      "student_copy": [
+        "听说词语 二｜课本第54—55页",
+        "听录音，在课本相应图片下写词语，再大声读。"
+      ],
+      "audio_label": "Audio 6-3",
+      "sources": [
+        {
+          "printed_pages": "54-55",
+          "pdf_pages": "65-66",
+          "source_section": "听说词语 二"
+        }
+      ],
+      "teacher_reference_only": {
+        "previous_review": "content-review-v07.json",
+        "previous_pages": [
+          6
+        ],
+        "prior_student_copy": [
+          {
+            "page": 6,
+            "copy": [
+              "听 Audio 6-3，把听到的词语写在原书图片下方，并大声朗读：第54页图1、图2；第55页图3、图4。",
+              "再看原书第54页图1的通知，找出活动、时间、地点和发通知的社团。看不清的内容先留空。"
+            ]
+          }
+        ]
+      },
+      "teacher_notes": "教材完整题目与图片以原书为准；旧稿详细内容仅供教师核对，不用于学生投影。"
+    },
+    {
+      "page": 8,
+      "page_type": "textbook_exercise",
+      "title": "听说词语｜三",
+      "student_copy": [
+        "听说词语 三｜课本第55页",
+        "听录音，完成课本图表，再大声读。"
+      ],
+      "audio_label": "Audio 6-4",
+      "sources": [
+        {
+          "printed_pages": "55",
+          "pdf_pages": "66",
+          "source_section": "听说词语 三"
+        }
+      ],
+      "teacher_reference_only": {
+        "previous_review": "content-review-v07.json",
+        "previous_pages": [
+          18
+        ],
+        "prior_student_copy": [
+          {
+            "page": 18,
+            "copy": [
+              "原书第55页「听说词语」三：把听到的词语填到表中相应的位置，并大声朗读。",
+              "看到____ → 想____ → 报名成功 → 参加社团",
+              "在“想____”与“报名成功”之间的连接线上，上方是“写____”，下方是“带____”。"
+            ]
+          }
+        ]
+      },
+      "teacher_notes": "教材完整题目与图片以原书为准；旧稿详细内容仅供教师核对，不用于学生投影。"
+    },
+    {
+      "page": 9,
+      "page_type": "textbook_exercise",
+      "title": "听说短语｜一",
+      "student_copy": [
+        "听说短语 一｜课本第55页",
+        "听录音，完成课本短语，再大声读。"
+      ],
+      "audio_label": "Audio 6-5",
+      "sources": [
+        {
+          "printed_pages": "55",
+          "pdf_pages": "66",
+          "source_section": "听说短语 一"
+        }
+      ],
+      "teacher_reference_only": {
+        "previous_review": "content-review-v07.json",
+        "previous_pages": [
+          7
+        ],
+        "prior_student_copy": [
+          {
+            "page": 7,
+            "copy": [
+              "原书第55页「听说短语」一（Audio 6-5）：听录音，把短语补充完整，并大声朗读。",
+              "1. 门口____着通知　2. 通知上____着　3. ____个星期一　4. 在报名表____写",
+              "5. 喝____茶写字　6. 带学生证____行了　7. 写____了　8. 一____报名表",
+              "9. ____见____散　10. 看____你的学生证"
+            ]
+          }
+        ]
+      },
+      "teacher_notes": "教材完整题目与图片以原书为准；旧稿详细内容仅供教师核对，不用于学生投影。"
+    },
+    {
+      "page": 10,
+      "page_type": "textbook_exercise",
+      "title": "听说短语｜二",
+      "student_copy": [
+        "听说短语 二｜课本第55—56页",
+        "看课本短语，跟录音大声读。"
+      ],
+      "audio_label": "Audio 6-6",
+      "sources": [
+        {
+          "printed_pages": "55-56",
+          "pdf_pages": "66-67",
+          "source_section": "听说短语 二"
+        }
+      ],
+      "teacher_reference_only": {
+        "previous_review": "content-review-v07.json",
+        "previous_pages": [
+          19
+        ],
+        "prior_student_copy": [
+          {
+            "page": 19,
+            "copy": [
+              "原书第55—56页「听说短语」二：跟着录音大声朗读下面的短语。",
+              "1. 报名参加社团；报名地点；不但……而且……；为了练习口语；带学生证；茶文化。",
+              "2. 喝着茶写汉字；不见不散；没想好；写上名字就行了；贴通知；写好了。"
+            ]
+          }
+        ]
+      },
+      "teacher_notes": "教材完整题目与图片以原书为准；旧稿详细内容仅供教师核对，不用于学生投影。"
+    },
+    {
+      "page": 11,
+      "page_type": "textbook_exercise",
+      "title": "听说短语｜三",
+      "student_copy": [
+        "听说短语 三｜课本第56页",
+        "听录音，完成课本句子，再大声读。"
+      ],
+      "audio_label": "Audio 6-7",
+      "sources": [
+        {
+          "printed_pages": "56",
+          "pdf_pages": "67",
+          "source_section": "听说短语 三"
+        }
+      ],
+      "teacher_reference_only": {
+        "previous_review": "content-review-v07.json",
+        "previous_pages": [
+          8
+        ],
+        "prior_student_copy": [
+          {
+            "page": 8,
+            "copy": [
+              "听录音，把句子补完整，并大声朗读。",
+              "1. 我____报名表了。　2. 我应该____报名？　3. ____学生会办公室。",
+              "4. 我还____哪个社团。　5. 新学期，我想____。",
+              "6. 在报名表上____。　7. ____，我可以参加话剧社团。",
+              "8. 希望有一天，我也可以____。　9. 明天下午两点，宿舍楼门口，____。",
+              "10. 参加社团____可以交朋友，____还可以练习汉语。"
+            ]
+          }
+        ]
+      },
+      "teacher_notes": "教材完整题目与图片以原书为准；旧稿详细内容仅供教师核对，不用于学生投影。"
+    },
+    {
+      "page": 12,
+      "page_type": "textbook_exercise",
+      "title": "听说句子｜一",
+      "student_copy": [
+        "听说句子 一｜课本第56页",
+        "听句子，在课本选择回答。"
+      ],
+      "audio_label": "Audio 6-8",
+      "sources": [
+        {
+          "printed_pages": "56",
+          "pdf_pages": "67",
+          "source_section": "听说句子 一"
+        }
+      ],
+      "teacher_reference_only": {
+        "previous_review": "content-review-v07.json",
+        "previous_pages": [
+          15
+        ],
+        "prior_student_copy": [
+          {
+            "page": 15,
+            "copy": [
+              "原书第56页「听说句子」一（Audio 6-8）：听句子，选择正确的回答，把答案填在括号里。",
+              "1. A. 大家都这么说　B. 在宿舍楼门口看到",
+              "2. A. 我还没想好　B. 要先报名",
+              "3. A. 通知　B. 学生证",
+              "4. A. 早点儿去吧　B. 不见不散",
+              "5. A. 给，我写好了，谢谢　B. 欢迎你参加社团"
+            ]
+          }
+        ]
+      },
+      "teacher_notes": "教材完整题目与图片以原书为准；旧稿详细内容仅供教师核对，不用于学生投影。"
+    },
+    {
+      "page": 13,
+      "page_type": "textbook_exercise",
+      "title": "听说句子｜二",
+      "student_copy": [
+        "听说句子 二｜课本第57页",
+        "听录音，在课本相应图片下写句子序号，再大声读。"
+      ],
+      "audio_label": "Audio 6-9",
+      "sources": [
+        {
+          "printed_pages": "57",
+          "pdf_pages": "68",
+          "source_section": "听说句子 二"
+        }
+      ],
+      "teacher_reference_only": {
+        "previous_review": "content-review-v07.json",
+        "previous_pages": [
+          20
+        ],
+        "prior_student_copy": [
+          {
+            "page": 20,
+            "copy": [
+              "原书第57页「听说句子」二：把听到的句子的序号填到相应的图片下面，并大声朗读。",
+              "使用原书第57页图（1）、图（2）、图（3）、图（4），依原图编号作答。"
+            ]
+          }
+        ]
+      },
+      "teacher_notes": "教材完整题目与图片以原书为准；旧稿详细内容仅供教师核对，不用于学生投影。"
+    },
+    {
+      "page": 14,
+      "page_type": "textbook_exercise",
+      "title": "听说句子｜三",
+      "student_copy": [
+        "听说句子 三｜课本第57页",
+        "看课本句子，跟录音大声读。"
+      ],
+      "audio_label": "Audio 6-10",
+      "sources": [
+        {
+          "printed_pages": "57",
+          "pdf_pages": "68",
+          "source_section": "听说句子 三"
+        }
+      ],
+      "teacher_reference_only": {
+        "previous_review": "content-review-v07.json",
+        "previous_pages": [
+          21
+        ],
+        "prior_student_copy": [
+          {
+            "page": 21,
+            "copy": [
+              "原书第57页「听说句子」三：跟着录音大声朗读下面的句子。",
+              "1. 我没听说啊。　2. 带学生证就行了。　3. 宿舍楼门口贴着通知。",
+              "4. 为了练习口语，你应该参加话剧社团。　5. 在报名表上写上你的名字和专业。",
+              "6. 我们一起去报名吧！　7. 我想喝着茶写汉字。　8. 报名地点是学生会办公室。",
+              "9. 我看到通知了。　10. 参加社团不但可以让你交更多朋友，而且还可以练习汉语。"
+            ]
+          }
+        ]
+      },
+      "teacher_notes": "教材完整题目与图片以原书为准；旧稿详细内容仅供教师核对，不用于学生投影。"
+    },
+    {
+      "page": 15,
+      "page_type": "textbook_exercise",
+      "title": "听说句子｜四",
+      "student_copy": [
+        "听说句子 四｜课本第57页",
+        "听录音，回答问题。"
+      ],
+      "audio_label": "Audio 6-11",
+      "sources": [
+        {
+          "printed_pages": "57",
+          "pdf_pages": "68",
+          "source_section": "听说句子 四"
+        }
+      ],
+      "teacher_reference_only": {
+        "previous_review": "content-review-v07.json",
+        "previous_pages": [
+          22
+        ],
+        "prior_student_copy": [
+          {
+            "page": 22,
+            "copy": [
+              "原书第57页「听说句子」四：回答录音中的问题。"
+            ]
+          }
+        ]
+      },
+      "teacher_notes": "教材完整题目与图片以原书为准；旧稿详细内容仅供教师核对，不用于学生投影。"
+    },
+    {
+      "page": 16,
+      "page_type": "textbook_exercise",
+      "title": "听说一段话｜第一段录音「通知」",
+      "student_copy": [
+        "听说一段话 第一段录音「通知」｜课本第58页",
+        "每段先听录音，在课本做选择题；再听一遍，按课本提示问题和词语复述。"
+      ],
+      "audio_label": "Audio 6-12",
+      "sources": [
+        {
+          "printed_pages": "58",
+          "pdf_pages": "69",
+          "source_section": "听说一段话 第一段录音「通知」"
+        }
+      ],
+      "teacher_reference_only": {
+        "previous_review": "content-review-v07.json",
+        "previous_pages": [
+          9
+        ],
+        "prior_student_copy": [
+          {
+            "page": 9,
+            "copy": [
+              "听第一段录音，选择答案。",
+              "1. 安娜找玛丽什么事？　A. 让玛丽去看通知　B. 让玛丽去报名　C. 告诉玛丽一个通知　D. 让玛丽去宿舍楼",
+              "2. 通知贴在哪儿？　A. 社团门口　B. 公寓门口　C. 教室门口　D. 宿舍楼门口",
+              "3. 学校社团什么时候开始报名？　A. 上个星期　B. 现在　C. 下个星期　D. 下个月",
+              "再听一次，说说哪儿有通知、通知写了什么。用：贴着、写着、报名。",
+              "听第二段录音，选择答案。",
+              "4. 报名地点在哪儿？　A. 社团办公室　B. 宿舍楼门口　C. 学生会办公室　D. 学生会教室",
+              "5. 玛丽想参加什么社团？　A. 学生会　B. 茶社团　C. 话剧社团　D. 汉字社团",
+              "6. 大卫想参加什么社团？　A. 学生会　B. 茶社团　C. 话剧社团　D. 汉字社团",
+              "原书第59页第二段第2题：再听一遍，根据提示问题和词语复述：（1）大卫觉得应该参加社团吗？为什么？（2）大卫想参加什么社团？提示词语：不但……而且……；交朋友；练习；V₁着……V₂。"
+            ]
+          }
+        ]
+      },
+      "teacher_notes": "教材完整题目与图片以原书为准；旧稿详细内容仅供教师核对，不用于学生投影。"
+    },
+    {
+      "page": 17,
+      "page_type": "textbook_exercise",
+      "title": "听说一段话｜第二段录音「学校社团」",
+      "student_copy": [
+        "听说一段话 第二段录音「学校社团」｜课本第58—59页",
+        "每段先听录音，在课本做选择题；再听一遍，按课本提示问题和词语复述。"
+      ],
+      "audio_label": "Audio 6-13",
+      "sources": [
+        {
+          "printed_pages": "58-59",
+          "pdf_pages": "69-70",
+          "source_section": "听说一段话 第二段录音「学校社团」"
+        }
+      ],
+      "teacher_reference_only": {
+        "previous_review": "content-review-v07.json",
+        "previous_pages": [
+          9
+        ],
+        "prior_student_copy": [
+          {
+            "page": 9,
+            "copy": [
+              "听第一段录音，选择答案。",
+              "1. 安娜找玛丽什么事？　A. 让玛丽去看通知　B. 让玛丽去报名　C. 告诉玛丽一个通知　D. 让玛丽去宿舍楼",
+              "2. 通知贴在哪儿？　A. 社团门口　B. 公寓门口　C. 教室门口　D. 宿舍楼门口",
+              "3. 学校社团什么时候开始报名？　A. 上个星期　B. 现在　C. 下个星期　D. 下个月",
+              "再听一次，说说哪儿有通知、通知写了什么。用：贴着、写着、报名。",
+              "听第二段录音，选择答案。",
+              "4. 报名地点在哪儿？　A. 社团办公室　B. 宿舍楼门口　C. 学生会办公室　D. 学生会教室",
+              "5. 玛丽想参加什么社团？　A. 学生会　B. 茶社团　C. 话剧社团　D. 汉字社团",
+              "6. 大卫想参加什么社团？　A. 学生会　B. 茶社团　C. 话剧社团　D. 汉字社团",
+              "原书第59页第二段第2题：再听一遍，根据提示问题和词语复述：（1）大卫觉得应该参加社团吗？为什么？（2）大卫想参加什么社团？提示词语：不但……而且……；交朋友；练习；V₁着……V₂。"
+            ]
+          }
+        ]
+      },
+      "teacher_notes": "教材完整题目与图片以原书为准；旧稿详细内容仅供教师核对，不用于学生投影。"
+    },
+    {
+      "page": 18,
+      "page_type": "textbook_exercise",
+      "title": "听说一段话｜第三段录音「一起去报名」",
+      "student_copy": [
+        "听说一段话 第三段录音「一起去报名」｜课本第59页",
+        "每段先听录音，在课本做选择题；再听一遍，按课本提示问题和词语复述。"
+      ],
+      "audio_label": "Audio 6-14",
+      "sources": [
+        {
+          "printed_pages": "59",
+          "pdf_pages": "70",
+          "source_section": "听说一段话 第三段录音「一起去报名」"
+        }
+      ],
+      "teacher_reference_only": {
+        "previous_review": "content-review-v07.json",
+        "previous_pages": [
+          10
+        ],
+        "prior_student_copy": [
+          {
+            "page": 10,
+            "copy": [
+              "听第三段录音，选择答案。",
+              "1. 大卫想和玛丽一起做什么？　A. 去留学生宿舍楼　B. 取学生证　C. 在宿舍楼门口等　D. 报名参加社团",
+              "2. 两人什么时候见面？　A. 星期一下午两点　B. 星期二下午一点　C. 下星期一下午两点　D. 下星期二下午一点",
+              "3. 报名时带什么？　A. 护照　B. 钱　C. 学生证　D. 通知",
+              "原书第59页第三段第2题：再听一遍，根据提示问题和词语复述：（1）玛丽和大卫要去做什么？（2）他们什么时候、在哪儿见面？（3）报名的时候带什么去？提示词语：[时间]+[地点]+V；带；……就行了。",
+              "听第四段录音，选择答案。",
+              "4. 玛丽为什么想参加话剧社团？　A. 练习口语　B. 学习汉字　C. 喜欢茶文化",
+              "5. 报名表上不用写什么？　A. 名字　B. 学生证号　C. 专业",
+              "再听一次，说说怎么报名、大卫为什么想参加茶社团、玛丽为什么想参加话剧社团。"
+            ]
+          }
+        ]
+      },
+      "teacher_notes": "教材完整题目与图片以原书为准；旧稿详细内容仅供教师核对，不用于学生投影。"
+    },
+    {
+      "page": 19,
+      "page_type": "textbook_exercise",
+      "title": "听说一段话｜第四段录音「报名」",
+      "student_copy": [
+        "听说一段话 第四段录音「报名」｜课本第59—60页",
+        "每段先听录音，在课本做选择题；再听一遍，按课本提示问题和词语复述。"
+      ],
+      "audio_label": "Audio 6-15",
+      "sources": [
+        {
+          "printed_pages": "59-60",
+          "pdf_pages": "70-71",
+          "source_section": "听说一段话 第四段录音「报名」"
+        }
+      ],
+      "teacher_reference_only": {
+        "previous_review": "content-review-v07.json",
+        "previous_pages": [
+          10
+        ],
+        "prior_student_copy": [
+          {
+            "page": 10,
+            "copy": [
+              "听第三段录音，选择答案。",
+              "1. 大卫想和玛丽一起做什么？　A. 去留学生宿舍楼　B. 取学生证　C. 在宿舍楼门口等　D. 报名参加社团",
+              "2. 两人什么时候见面？　A. 星期一下午两点　B. 星期二下午一点　C. 下星期一下午两点　D. 下星期二下午一点",
+              "3. 报名时带什么？　A. 护照　B. 钱　C. 学生证　D. 通知",
+              "原书第59页第三段第2题：再听一遍，根据提示问题和词语复述：（1）玛丽和大卫要去做什么？（2）他们什么时候、在哪儿见面？（3）报名的时候带什么去？提示词语：[时间]+[地点]+V；带；……就行了。",
+              "听第四段录音，选择答案。",
+              "4. 玛丽为什么想参加话剧社团？　A. 练习口语　B. 学习汉字　C. 喜欢茶文化",
+              "5. 报名表上不用写什么？　A. 名字　B. 学生证号　C. 专业",
+              "再听一次，说说怎么报名、大卫为什么想参加茶社团、玛丽为什么想参加话剧社团。"
+            ]
+          }
+        ]
+      },
+      "teacher_notes": "教材完整题目与图片以原书为准；旧稿详细内容仅供教师核对，不用于学生投影。"
+    },
+    {
+      "page": 20,
+      "page_type": "textbook_exercise",
+      "title": "综合练习｜一",
+      "student_copy": [
+        "综合练习 一｜课本第60页",
+        "听录音，根据课本提示词语复述短文。"
+      ],
+      "audio_label": "Audio 6-16",
+      "sources": [
+        {
+          "printed_pages": "60",
+          "pdf_pages": "71",
+          "source_section": "综合练习 一"
+        }
+      ],
+      "teacher_reference_only": {
+        "previous_review": "content-review-v07.json",
+        "previous_pages": [
+          13
+        ],
+        "prior_student_copy": [
+          {
+            "page": 13,
+            "copy": [
+              "原书第60页「综合练习」一：听 Audio 6-16，根据提示词语复述听到的短文。",
+              "复述时尽量说到：贴；通知；社团；报名；学生会；没想好；不但……而且……；为了……；因为……所以……；在……见面；看一下儿；……就行了。",
+              "用完整句子复述，不必照提示词的顺序。"
+            ]
+          }
+        ]
+      },
+      "teacher_notes": "教材完整题目与图片以原书为准；旧稿详细内容仅供教师核对，不用于学生投影。"
+    },
+    {
+      "page": 21,
+      "page_type": "textbook_exercise",
+      "title": "综合练习｜二",
+      "student_copy": [
+        "综合练习 二｜课本第60—61页",
+        "先独自准备空缺内容，练读三组对话的双方角色；以后和同学分角色完成对话。"
+      ],
+      "audio_label": null,
+      "sources": [
+        {
+          "printed_pages": "60-61",
+          "pdf_pages": "71-72",
+          "source_section": "综合练习 二"
+        }
+      ],
+      "teacher_reference_only": {
+        "previous_review": "content-review-v07.json",
+        "previous_pages": [
+          11
+        ],
+        "prior_student_copy": [
+          {
+            "page": 11,
+            "copy": [
+              "独自预习：先读下面三组对话，一个人练读每组的两个角色，想一想空格里可以说什么。以后和同学一起时，再扮演不同角色完成对话。",
+              "原书第60—61页「综合练习」二：和同学扮演不同角色，完成下面的对话。",
+              "（1）报名的通知",
+              "A：……，你听说了吗？现在可以报名……了。\nB：我没听说啊。你是怎么知道的？\nA：我在……看到通知了。\nB：通知上写着什么？\nA：通知上说……。",
+              "（2）问社团的情况",
+              "A：……，你参加社团吗？\nB：我还没想好参不参加社团呢。\nA：为什么不参加？参加社团不但……，而且……。\nB：可是参加社团会不会花很多时间？\nA：不会的，……。\nB：如果是这样，我想试试看。我想练习我的口语，……比较好？\nA：……。",
+              "（3）报名参加",
+              "报名者：您好！我想报名参加社团。\n负责人：好的。带……了吗？\n报名者：带了。\n负责人：给我看一下儿。好，在报名表上写上……就行了。\n报名者：我写好了，您看一下儿。\n负责人：欢迎你参加社团。"
+            ]
+          }
+        ]
+      },
+      "teacher_notes": "教材完整题目与图片以原书为准；旧稿详细内容仅供教师核对，不用于学生投影。"
+    },
+    {
+      "page": 22,
+      "page_type": "textbook_exercise",
+      "title": "综合练习｜三",
+      "student_copy": [
+        "综合练习 三｜课本第61页",
+        "根据课本提示问题和参考句式，向刚来学校的朋友介绍学校社团。不知道的信息可以先留空，不要猜。"
+      ],
+      "audio_label": null,
+      "sources": [
+        {
+          "printed_pages": "61",
+          "pdf_pages": "72",
+          "source_section": "综合练习 三"
+        }
+      ],
+      "teacher_reference_only": {
+        "previous_review": "content-review-v07.json",
+        "previous_pages": [
+          12
+        ],
+        "prior_student_copy": [
+          {
+            "page": 12,
+            "copy": [
+              "原书第61页「综合练习」三：你的朋友刚来你们大学，他／她想参加学校的社团。根据下面的提示问题与参考句式，给他／她介绍一下儿。",
+              "1. 你们大学有哪些社团？　2. 这些社团做什么？",
+              "3. 参加社团对学习和生活有什么帮助？　4. 怎么报名？",
+              "参考句式：不但……而且……；为了……；在……上写上……；……就行了。",
+              "说完后，检查：我介绍了社团、活动和报名方法，也说了一项参加社团的好处。",
+              "如果你不知道某个信息，可以说“我还不知道”，不要猜。"
+            ]
+          }
+        ]
+      },
+      "teacher_notes": "教材完整题目与图片以原书为准；旧稿详细内容仅供教师核对，不用于学生投影。"
+    },
+    {
+      "page": 23,
+      "page_type": "textbook_exercise",
+      "title": "综合练习｜四",
+      "student_copy": [
+        "综合练习 四｜课本第61页",
+        "先读课本问题，练习提问并准备记录；以后采访五位以上同学，记录结果，再在班上汇报。"
+      ],
+      "audio_label": null,
+      "sources": [
+        {
+          "printed_pages": "61",
+          "pdf_pages": "72",
+          "source_section": "综合练习 四"
+        }
+      ],
+      "teacher_reference_only": {
+        "previous_review": "content-review-v07.json",
+        "previous_pages": [
+          16
+        ],
+        "prior_student_copy": [
+          {
+            "page": 16,
+            "copy": [
+              "独自预习：先读下面四个问题，练习怎样向同学提问，并准备记录回答。以后有同学一起时，采访五位以上同学并记录真实回答；再在班上汇报。现在只是准备，采访和汇报还没有完成。",
+              "原书第61页「综合练习」四：采访五位以上同学，记录采访结果，再在班上汇报。采访至少包括以下问题：",
+              "1. 你参加过哪些社团？　2. 你是怎么报名的？",
+              "3. 社团的基本情况是什么？　4. 你认为参加社团对自己有什么帮助？"
+            ]
+          }
+        ]
+      },
+      "teacher_notes": "教材完整题目与图片以原书为准；旧稿详细内容仅供教师核对，不用于学生投影。"
+    },
+    {
+      "page": 24,
+      "page_type": "self_check",
+      "title": "预习后，我能……",
+      "student_copy": [
+        "□ 说出社团、通知、报名地点和学生证。",
+        "□ 听出活动、时间、地点和报名要带的材料。",
+        "□ 用“不但……而且……”介绍参加社团的好处。",
+        "□ 说明自己想参加什么社团，以及原因。"
+      ],
+      "audio_label": null,
+      "sources": [
+        {
+          "printed_pages": "53-62",
+          "pdf_pages": "64-73",
+          "source_section": "本课词语、听力与综合练习"
+        }
+      ],
+      "teacher_notes": "此自检页为在线预习稿新增，不是教材原页；待审核确认是否纳入。不得被视为学习完成证据或正式评分。"
+    },
+    {
+      "page": 25,
+      "page_type": "sentence_reference",
+      "title": "常用句子",
+      "student_copy": [
+        "原书第62页「常用句子」：读下面的句子。",
+        "1. 宿舍楼门口贴着一个通知。",
+        "2. 下个星期可以报名参加社团了。",
+        "3. 参加社团不但可以交朋友，而且还可以练习汉语。",
+        "4. 我想参加茶社团，我希望喝着茶写汉字。",
+        "5. 带上学生证去报名就行了。",
+        "6. 你在报名表上写上名字和专业就行了。",
+        "7. 欢迎你参加话剧社团！"
+      ],
+      "audio_label": null,
+      "sources": [
+        {
+          "printed_pages": "62",
+          "pdf_pages": "73",
+          "source_section": "常用句子"
+        }
+      ],
+      "teacher_notes": "教材句子可能提示前面的练习；先完成对应练习再展示。"
+    }
+  ],
+  "review_gates": [
+    "本版 content-review-v08 与词语释义、例句及自编预习提示均待人类审阅；须获该具体版本明确批准后才可制作 PPT 或视觉。",
+    "原书和音频语义、实际播放仍须按核对记录处理；课次注册状态仍待核实。"
+  ],
+  "audio_file_inventory": [
+    {
+      "track": "6-1",
+      "file": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-06/6-1.mp3",
+      "exists": true,
+      "bytes": 857295
+    },
+    {
+      "track": "6-2",
+      "file": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-06/6-2.mp3",
+      "exists": true,
+      "bytes": 1614219
+    },
+    {
+      "track": "6-3",
+      "file": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-06/6-3.mp3",
+      "exists": true,
+      "bytes": 427616
+    },
+    {
+      "track": "6-4",
+      "file": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-06/6-4.mp3",
+      "exists": true,
+      "bytes": 421764
+    },
+    {
+      "track": "6-5",
+      "file": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-06/6-5.mp3",
+      "exists": true,
+      "bytes": 1161134
+    },
+    {
+      "track": "6-6",
+      "file": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-06/6-6.mp3",
+      "exists": true,
+      "bytes": 1072527
+    },
+    {
+      "track": "6-7",
+      "file": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-06/6-7.mp3",
+      "exists": true,
+      "bytes": 1443257
+    },
+    {
+      "track": "6-8",
+      "file": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-06/6-8.mp3",
+      "exists": true,
+      "bytes": 741503
+    },
+    {
+      "track": "6-9",
+      "file": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-06/6-9.mp3",
+      "exists": true,
+      "bytes": 670450
+    },
+    {
+      "track": "6-10",
+      "file": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-06/6-10.mp3",
+      "exists": true,
+      "bytes": 1289030
+    },
+    {
+      "track": "6-11",
+      "file": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-06/6-11.mp3",
+      "exists": true,
+      "bytes": 1259355
+    },
+    {
+      "track": "6-12",
+      "file": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-06/6-12.mp3",
+      "exists": true,
+      "bytes": 1131041
+    },
+    {
+      "track": "6-13",
+      "file": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-06/6-13.mp3",
+      "exists": true,
+      "bytes": 1250159
+    },
+    {
+      "track": "6-14",
+      "file": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-06/6-14.mp3",
+      "exists": true,
+      "bytes": 1037418
+    },
+    {
+      "track": "6-15",
+      "file": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-06/6-15.mp3",
+      "exists": true,
+      "bytes": 1008161
+    },
+    {
+      "track": "6-16",
+      "file": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-06/6-16.mp3",
+      "exists": true,
+      "bytes": 1218813
+    }
+  ],
+  "second_round_review": {
+    "base": "lessons/boya-elementary-ii/lesson-06/10-design/content-review-v02.json",
+    "scope": "教材印刷页逐页对应原PDF及OCR；词语释义与例句逐项审读；音轨编号与文件存在性核对。",
+    "audio_status": "未试听；音频实际内容、解码及播放尚未证实。",
+    "unverified": [
+      "原书图片题依赖原PDF，尚未在本稿复制图片；教材音频语义及播放尚未经试听确认。",
+      "新编译文、例句和教学改写均待人类审核；不构成人类批准。",
+      "课次注册和后续制作权限仍按现行登记与审批流程核实。",
+      "v03时未完整誊录；v04按原书补缺，具体待审项见 fourth_round_review。"
+    ],
+    "page_scope": [
+      "53–54 / PDF 64–65：课题、21词与拼音练习；拼音题尚未完整誊录。",
+      "54–55 / PDF 65–66：图片、通知、表格及短语；原图片和表格须打开课本。",
+      "56–57 / PDF 67–68：句子补空、选择、图片与跟读；补入选择题，图片依赖原书。",
+      "58–60 / PDF 69–71：四段听力题、复述及综合练习；选项与提示逐项对照。",
+      "60–61 / PDF 71–72：综合对话、社团介绍和采访；补入采访与参考句式，原对话未完整誊录。",
+      "62 / PDF 73：常用句子核对范围，未完整收录。"
+    ]
+  },
+  "fourth_round_review": {
+    "base": "lessons/boya-elementary-ii/lesson-06/10-design/content-review-v03.json",
+    "scope": "仅第6课；逐页查看印刷53—62页（PDF 64—73）及对应OCR；补入练习材料并核对原页音轨标号。",
+    "audio_track_page_map": {
+      "6-1": "53（续54）",
+      "6-2": "54",
+      "6-3": "54—55",
+      "6-4": "55",
+      "6-5": "55",
+      "6-6": "55—56",
+      "6-7": "56",
+      "6-8": "56",
+      "6-9": "57",
+      "6-10": "57",
+      "6-11": "57",
+      "6-12": "58",
+      "6-13": "58—59",
+      "6-14": "59",
+      "6-15": "59—60",
+      "6-16": "60"
+    },
+    "pending_source_review": [
+      "第54页图1茶会通知小字及日期在扫描中较模糊；现存誊录保留待审，须核对更清晰原件。",
+      "第57页听说句子四（6-11）问题只在录音中；音频未试听，题目内容与播放待核验。",
+      "图片依原书第54页图1—2、第55页图3—4及第57页图（1）—（4）；本稿未复制图片。",
+      "所有音轨标号已按原书页面核对；音频实际内容、解码及播放未验证。"
+    ],
+    "status": "draft_pending_human_review",
+    "ordering_note": "页码是内容审阅单元编号，新增单元暂置末尾；后续需按练习顺序编排，避免提前显示对填空或听力题的提示。"
+  },
+  "double_check_v01": {
+    "base": "lessons/boya-elementary-ii/lesson-06/10-design/content-review-v04.json",
+    "status": "incomplete_pending_human_review",
+    "scope": "教材扫描 PDF 第64–73页",
+    "changes": [
+      "第9页补回原书第58页第二段选择题“玛丽想参加什么社团”，恢复连续编号；原第59页复述题仍保留。",
+      "第6页图片来源补上原书第55页；第7页来源收窄为原书第55页 6-5，6-6 在第19页。"
+    ],
+    "limitations": "本轮查看了教材扫描及对应OCR、答案册概览；未完成答案册逐项精读或音轨实际试听和完整逐项复核，不能宣称完整独立 double check。释义与例句均待人工审阅。"
+  },
+  "double_check_v02": {
+    "base": "content-review-v05.json",
+    "report": "double-check-v02.md",
+    "status": "draft_pending_human_review",
+    "limitations": "未试听音频；原图1小字模糊；详见报告。"
+  },
+  "prestudy_executability_v07": {
+    "base": "lessons/boya-elementary-ii/lesson-06/10-design/content-review-v06.json",
+    "report": "lessons/boya-elementary-ii/lesson-06/10-design/double-check-v02.md",
+    "status": "自编待审",
+    "changes": [
+      "第11页：增加独自练读三组对话的双方角色及准备空格内容；正式角色对话留待同伴一起完成。",
+      "第16页：增加独自练习四个采访问题、准备记录回答；保留以后采访五位以上同学和班上汇报，不把准备当成完成。"
+    ],
+    "limitations": "新增个人预习提示为自编，待人类审阅；同伴活动须待有同学时完成。未重新验证音频、图片及其他报告限制；本稿不授权制作PPT。"
+  },
+  "exercise_copy_integration_v08": {
+    "status": "draft_pending_human_review",
+    "base": "content-review-v07.json",
+    "source": "exercise-slide-copy-v01.md",
+    "method": "按教材顺序逐项替换旧练习投影文字；对应旧页完整文字保留在 teacher_reference_only；保留封面、路线、词汇与非练习参考页。",
+    "audio_check": "本次对 1–16 号 MP3 执行 ffmpeg 全文件解码，均无错误；仅技术解码，未试听、未核对语义或实际播放。",
+    "textbook_check": "沿用 v07 及其逐页核对报告的教材印刷页、PDF 页和音轨映射；本次未重新逐页视觉核对原教材，不能视为新的独立来源核对。",
+    "limitations": [
+      "本次未重新审核词语释义、例句或原书全部题目。",
+      "课本须可供学生取得；第6课综合练习四的采访在以后与同学完成。",
+      "未经人类内容批准，不授权制作或发布 PPT。"
+    ]
+  }
+}

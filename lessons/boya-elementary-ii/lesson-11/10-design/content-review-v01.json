@@ -1,0 +1,759 @@
+{
+  "artifact_type": "online_prestudy_content_review",
+  "version": "v01",
+  "status": "draft_pending_review",
+  "approval_status": "not_approved",
+  "production_scope": "content_review_only_no_slides_images_or_audio_generated",
+  "identity": {
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-11",
+    "lesson_key": "boya-elementary-ii:lesson-11",
+    "registry_status": "pending_offering_and_lesson_registry_registration"
+  },
+  "textbook": {
+    "title": "博雅汉语听说·初级起步篇II",
+    "lesson_title": "做一个家常菜",
+    "printed_page_range": [
+      101,
+      111
+    ],
+    "source_pdf_page_range": [
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122
+    ],
+    "primary_source_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+    "listening_transcript_and_answer_key_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/4. 博雅汉语听说-初级起步篇II-听力文本及参考答案.pdf",
+    "answer_key_handling": "仅供教师核验；学生内容不得出现参考答案"
+  },
+  "audio": {
+    "directory": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-11",
+    "existing_tracks": [
+      "11-1",
+      "11-2",
+      "11-3",
+      "11-4",
+      "11-5",
+      "11-6",
+      "11-7",
+      "11-8",
+      "11-9",
+      "11-10",
+      "11-11",
+      "11-12",
+      "11-13",
+      "11-14",
+      "11-15",
+      "11-16"
+    ],
+    "verification": "仅核对文件存在，未试听或核验内容",
+    "mapping_note": "音轨与练习编号按教材页标注；制作前须试听核对"
+  },
+  "source_page_review": [
+    {
+      "printed_page": 101,
+      "source_pdf_page": 112,
+      "content": "家常菜与原料词语1–16；音轨11-1"
+    },
+    {
+      "printed_page": 102,
+      "source_pdf_page": 113,
+      "content": "词语17–29；拼音补全与朗读11-2"
+    },
+    {
+      "printed_page": 103,
+      "source_pdf_page": 114,
+      "content": "拼音续及听词配图11-3"
+    },
+    {
+      "printed_page": 104,
+      "source_pdf_page": 115,
+      "content": "听词分类11-4；听说短语补全11-5、跟读11-6、句子补全11-7"
+    },
+    {
+      "printed_page": 105,
+      "source_pdf_page": 116,
+      "content": "句子补全续；听句选择回应11-8；听句配图11-9"
+    },
+    {
+      "printed_page": 106,
+      "source_pdf_page": 117,
+      "content": "配图续；句子跟读11-10；回答录音问题11-11；第一段要做家常菜11-12"
+    },
+    {
+      "printed_page": 107,
+      "source_pdf_page": 118,
+      "content": "第一段续；第二段准备原料11-13；第三段做菜11-14"
+    },
+    {
+      "printed_page": 108,
+      "source_pdf_page": 119,
+      "content": "第三段续；第四段尝尝菜11-15；短文复述11-16"
+    },
+    {
+      "printed_page": 109,
+      "source_pdf_page": 120,
+      "content": "做菜步骤排序；角色对话：最喜欢及会做的家常菜"
+    },
+    {
+      "printed_page": 110,
+      "source_pdf_page": 121,
+      "content": "角色对话：菜怎么做；介绍一道家常菜；介绍本国名菜"
+    },
+    {
+      "printed_page": 111,
+      "source_pdf_page": 122,
+      "content": "常用句子十句"
+    }
+  ],
+  "vocabulary": [
+    {
+      "number": 1,
+      "word": "家常菜",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "jiāchángcài",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 2,
+      "word": "教",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "jiāo",
+      "part_of_speech": "动"
+    },
+    {
+      "number": 3,
+      "word": "切",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "qiē",
+      "part_of_speech": "动"
+    },
+    {
+      "number": 4,
+      "word": "丝",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "sī",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 5,
+      "word": "盐",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "yán",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 6,
+      "word": "蒜",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "suàn",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 7,
+      "word": "洗",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "xǐ",
+      "part_of_speech": "动"
+    },
+    {
+      "number": 8,
+      "word": "片",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "piàn",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 9,
+      "word": "锅",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "guō",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 10,
+      "word": "火",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "huǒ",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 11,
+      "word": "油",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "yóu",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 12,
+      "word": "倒",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "dào",
+      "part_of_speech": "动"
+    },
+    {
+      "number": 13,
+      "word": "熟",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "shú",
+      "part_of_speech": "形"
+    },
+    {
+      "number": 14,
+      "word": "醋",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "cù",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 15,
+      "word": "酸",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "suān",
+      "part_of_speech": "形"
+    },
+    {
+      "number": 16,
+      "word": "最后",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "zuìhòu",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 17,
+      "word": "加",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "jiā",
+      "part_of_speech": "动"
+    },
+    {
+      "number": 18,
+      "word": "热",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "rè",
+      "part_of_speech": "形"
+    },
+    {
+      "number": 19,
+      "word": "土豆",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "tǔdòu",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 20,
+      "word": "辣椒",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "làjiāo",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 21,
+      "word": "超市",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "chāoshì",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 22,
+      "word": "新鲜",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "xīnxiān",
+      "part_of_speech": "形"
+    },
+    {
+      "number": 23,
+      "word": "皮",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "pí",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 24,
+      "word": "去掉",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "qùdiào",
+      "part_of_speech": "动"
+    },
+    {
+      "number": 25,
+      "word": "原料",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "yuánliào",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 26,
+      "word": "把",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "bǎ",
+      "part_of_speech": "介"
+    },
+    {
+      "number": 27,
+      "word": "尝",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "cháng",
+      "part_of_speech": "动"
+    },
+    {
+      "number": 28,
+      "word": "点着",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "diǎnzháo",
+      "part_of_speech": "动"
+    },
+    {
+      "number": 29,
+      "word": "可口",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "kěkǒu",
+      "part_of_speech": "形"
+    }
+  ],
+  "expressions": [
+    "把土豆洗干净、去皮、切成丝",
+    "先……再……最后……",
+    "往锅里倒油",
+    "又新鲜又便宜",
+    "说起来容易，做起来难",
+    "吃起来可口"
+  ],
+  "exercise_chain": "词语及拼音 → 听词辨图与分类 → 短语和句子听说 → 四段对话听辨与复述 → 综合复述和交际表达",
+  "limitations": [
+    "基于教材扫描页缩略渲染及逐页OCR整理；细节与拼音尚待逐页人工核对。",
+    "未找到本课专属已审批词库；越文词义与两句例句均留空待审核。",
+    "课堂活动须另行判断如何适配线上自主预习；此稿不构成学生页或内容批准。",
+    "音频只核文件存在，未试听；答案不纳入学生内容。"
+  ],
+  "slides": [
+    {
+      "slide_id": "01",
+      "page_type": "cover",
+      "title": "第11课｜做一个家常菜",
+      "student_visible_copy": "预习主题：做一个家常菜",
+      "input": "课题",
+      "expected_response": "了解本课主题",
+      "source": {
+        "printed_pages": [
+          101
+        ],
+        "source_pdf_pages": [
+          112
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "02",
+      "page_type": "learning_flow",
+      "title": "本课预习路线",
+      "student_visible_copy": "认识词语 → 听辨短语和句子 → 听四段对话 → 复述并练习表达。",
+      "input": "课本及配套录音",
+      "expected_response": "跟随步骤听、说并完成练习",
+      "source": {
+        "printed_pages": [
+          101,
+          111
+        ],
+        "source_pdf_pages": [
+          112,
+          122
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "03",
+      "page_type": "vocabulary",
+      "title": "词语 1–8",
+      "student_visible_copy": "听词语录音，跟读并认识下面的词语：\n家常菜（jiāchángcài，名）；教（jiāo，动）；切（qiē，动）；丝（sī，名）；盐（yán，名）；蒜（suàn，名）；洗（xǐ，动）；片（piàn，名）",
+      "input": "Audio 11-1 和本页词语",
+      "expected_response": "听后跟读每个词语；词义和例句待审定",
+      "source": {
+        "printed_pages": [
+          101
+        ],
+        "source_pdf_pages": [
+          112
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "04",
+      "page_type": "vocabulary",
+      "title": "词语 9–16",
+      "student_visible_copy": "听词语录音，跟读并认识下面的词语：\n锅（guō，名）；火（huǒ，名）；油（yóu，名）；倒（dào，动）；熟（shú，形）；醋（cù，名）；酸（suān，形）；最后（zuìhòu，名）",
+      "input": "Audio 11-1 和本页词语",
+      "expected_response": "听后跟读每个词语；词义和例句待审定",
+      "source": {
+        "printed_pages": [
+          101
+        ],
+        "source_pdf_pages": [
+          112
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "05",
+      "page_type": "vocabulary",
+      "title": "词语 17–24",
+      "student_visible_copy": "听词语录音，跟读并认识下面的词语：\n加（jiā，动）；热（rè，形）；土豆（tǔdòu，名）；辣椒（làjiāo，名）；超市（chāoshì，名）；新鲜（xīnxiān，形）；皮（pí，名）；去掉（qùdiào，动）",
+      "input": "Audio 11-1 和本页词语",
+      "expected_response": "听后跟读每个词语；词义和例句待审定",
+      "source": {
+        "printed_pages": [
+          102
+        ],
+        "source_pdf_pages": [
+          113
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "06",
+      "page_type": "vocabulary",
+      "title": "词语 25–29",
+      "student_visible_copy": "听词语录音，跟读并认识下面的词语：\n原料（yuánliào，名）；把（bǎ，介）；尝（cháng，动）；点着（diǎnzháo，动）；可口（kěkǒu，形）",
+      "input": "Audio 11-1 和本页词语",
+      "expected_response": "听后跟读每个词语；词义和例句待审定",
+      "source": {
+        "printed_pages": [
+          102
+        ],
+        "source_pdf_pages": [
+          113
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "07",
+      "page_type": "activity",
+      "title": "听说词语",
+      "student_visible_copy": "听录音，补全词语的拼音并标声调；再根据录音给图片写词语，将听到的词语分为原料、调料和做法。",
+      "input": "11-2、11-3、11-4及课本图片和表格",
+      "expected_response": "填写拼音、词语和分类并朗读",
+      "source": {
+        "printed_pages": [
+          102,
+          103,
+          104
+        ],
+        "source_pdf_pages": [
+          113,
+          114,
+          115
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "08",
+      "page_type": "activity",
+      "title": "听说短语",
+      "student_visible_copy": "听录音补全短语；跟读短语，再听录音补全句子并大声朗读。",
+      "input": "11-5、11-6、11-7及课本空格",
+      "expected_response": "填写并朗读短语和句子",
+      "source": {
+        "printed_pages": [
+          104,
+          105
+        ],
+        "source_pdf_pages": [
+          115,
+          116
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "09",
+      "page_type": "activity",
+      "title": "听说句子",
+      "student_visible_copy": "听句子，选择合适回答；听句子给图片编号，跟读句子，再回答录音中的问题。",
+      "input": "11-8至11-11及课本选项和图片",
+      "expected_response": "选出回应、填写编号并口头回答",
+      "source": {
+        "printed_pages": [
+          105,
+          106
+        ],
+        "source_pdf_pages": [
+          116,
+          117
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "10",
+      "page_type": "activity",
+      "title": "第一段：要做家常菜",
+      "student_visible_copy": "听对话，完成课本选择题；再听一遍，说说他们想做什么菜、觉得难不难，以及为什么去超市。",
+      "input": "11-12及课本问题",
+      "expected_response": "选择并用提示词复述",
+      "source": {
+        "printed_pages": [
+          106,
+          107
+        ],
+        "source_pdf_pages": [
+          117,
+          118
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "11",
+      "page_type": "activity",
+      "title": "第二段：准备原料",
+      "student_visible_copy": "听对话，完成课本选择题；再听一遍，说说他们怎样准备原料。",
+      "input": "11-13及课本提示词",
+      "expected_response": "选择并用洗、把、丝、片儿复述",
+      "source": {
+        "printed_pages": [
+          107
+        ],
+        "source_pdf_pages": [
+          118
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "12",
+      "page_type": "activity",
+      "title": "第三段：做菜",
+      "student_visible_copy": "听对话，完成课本选择题；再听一遍，说说玛丽怎样做菜。",
+      "input": "11-14及课本提示词",
+      "expected_response": "选择并用先、再、往、倒、放、炒、加复述",
+      "source": {
+        "printed_pages": [
+          107,
+          108
+        ],
+        "source_pdf_pages": [
+          118,
+          119
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "13",
+      "page_type": "activity",
+      "title": "第四段：尝尝菜",
+      "student_visible_copy": "听对话，完成课本选择题；再听一遍，说说何时放什么调料，以及这道菜的味道。",
+      "input": "11-15及课本提示词",
+      "expected_response": "选择并用提示词复述",
+      "source": {
+        "printed_pages": [
+          108
+        ],
+        "source_pdf_pages": [
+          119
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "14",
+      "page_type": "activity",
+      "title": "综合表达",
+      "student_visible_copy": "听短文，用课本提示词复述；再将课本中的做菜步骤排序并朗读。",
+      "input": "11-16及课本提示词和乱序句子",
+      "expected_response": "口头复述并填写步骤顺序",
+      "source": {
+        "printed_pages": [
+          108,
+          109
+        ],
+        "source_pdf_pages": [
+          119,
+          120
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "15",
+      "page_type": "activity",
+      "title": "介绍一道菜",
+      "student_visible_copy": "根据课本问题，介绍一道你会做的家常菜：菜名、原料、做法和味道；再说说你们国家的一道名菜。",
+      "input": "课本问题、参考词语及常用句",
+      "expected_response": "口头介绍菜名、原料、步骤和味道",
+      "source": {
+        "printed_pages": [
+          110,
+          111
+        ],
+        "source_pdf_pages": [
+          121,
+          122
+        ]
+      },
+      "status": "draft_pending_review"
+    }
+  ]
+}

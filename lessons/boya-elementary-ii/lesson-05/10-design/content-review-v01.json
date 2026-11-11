@@ -1,0 +1,200 @@
+{
+  "schema_version": "content-review-draft-v01",
+  "status": "draft_pending_human_review",
+  "registry_status": "pending",
+  "identity": {
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-05",
+    "lesson_key": "boya-elementary-ii:lesson-05",
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "artifact_scope": "online",
+    "artifact_type": "prestudy_content_review"
+  },
+  "lesson": {
+    "title": "在饭馆儿点菜",
+    "book_print_pages": "43-52",
+    "pdf_pages_1_indexed": "54-63",
+    "learner_language": "简体中文",
+    "production_state": "content review only; no PPT, image, or audio production authorized by this draft"
+  },
+  "sources": [
+    {
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+      "use": "primary textbook source",
+      "pages": "printed 43-52; PDF pages 54-63",
+      "verification": "Rendered original pages 54-63 as contact sheet and visually checked against .tmp/ocr-elementary-ii/page-054.txt through page-063.txt. Lesson opener, vocabulary, exercises, dialogue sections, comprehensive practice and common sentences correspond. Individual dense exercise wording should be rechecked at content approval."
+    },
+    {
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/4. 博雅汉语听说-初级起步篇II-听力文本及参考答案.pdf",
+      "use": "source cross-check only",
+      "verification": "Scanned companion used only to check task/source alignment. No answer key or listening script is reproduced in learner-facing copy."
+    },
+    {
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-05/",
+      "use": "existing textbook audio inventory",
+      "verification": "Files 5-1.mp3 through 5-16.mp3 exist. A separate 5-1-duplicate.mp3 also exists; draft references canonical numbered track labels only. No audio was copied or modified."
+    }
+  ],
+  "vocabulary_review": {
+    "status": "pending_review",
+    "gap": "Every vocabulary row below has the original Chinese headword and pinyin, but Vietnamese meaning and two short example sentences are intentionally blank pending a reviewed contract/example bank. This is a content gap and blocks vocabulary-slide production until reviewed values are supplied.",
+    "do_not_infer": "Do not fill Vietnamese meanings or examples by unreviewed machine translation or knowledge outside the source."
+  },
+  "audio_policy": "Audio labels are plain references for later authoring; no links, buttons, embedding, or playback claims are included in this review copy.",
+  "pages": [
+    {
+      "page": 1,
+      "page_type": "cover",
+      "title": "第5课　在饭馆儿点菜",
+      "student_copy": ["博雅汉语听说·初级起步篇 II", "一年级下学期｜2027春季", "在饭馆儿点菜"],
+      "audio_label": null,
+      "sources": [{"printed_pages": "43", "pdf_pages": "54"}],
+      "teacher_notes": "固定封面页。标题、课次和教材信息以原书为准。"
+    },
+    {
+      "page": 2,
+      "page_type": "learning_flow",
+      "title": "这节课怎么学",
+      "student_copy": ["先认识饭馆儿里的常用词语。", "再听短语和句子，练习听清菜名、数量和价钱。", "最后听对话，练习点菜、买单和打包。", "学完后，试着向同学介绍一家你喜欢的饭馆儿。"],
+      "audio_label": null,
+      "sources": [{"printed_pages": "43-52", "pdf_pages": "54-63"}],
+      "teacher_notes": "固定第二页路线。路线按教材从词语、听说练习到综合表达排列，不表示已完成学习或测验。"
+    },
+    {
+      "page": 3,
+      "page_type": "vocabulary",
+      "title": "饭馆儿里有什么｜词语 1",
+      "student_copy": [
+        {"word": "点", "pinyin": "diǎn", "part_of_speech": "动", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "饿", "pinyin": "è", "part_of_speech": "形", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "碗", "pinyin": "wǎn", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "瓶", "pinyin": "píng", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "饱", "pinyin": "bǎo", "part_of_speech": "形", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "盒", "pinyin": "hé", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "份", "pinyin": "fèn", "part_of_speech": "量", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "家", "pinyin": "jiā", "part_of_speech": "量", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"}
+      ],
+      "audio_label": "Audio 5-1",
+      "sources": [{"printed_pages": "43-44", "pdf_pages": "54-55", "source_section": "词语 5-1"}],
+      "teacher_notes": "“份”“家”的量词用法依原书标注。越南语释义与例句为待审字段，不直接生成学生版。"
+    },
+    {
+      "page": 4,
+      "page_type": "vocabulary",
+      "title": "饭馆儿里的地方和服务｜词语 2",
+      "student_copy": [
+        {"word": "宾馆", "pinyin": "bīnguǎn", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "附近", "pinyin": "fùjìn", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "干净", "pinyin": "gānjìng", "part_of_speech": "形", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "价钱", "pinyin": "jiàqián", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "环境", "pinyin": "huánjìng", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "热情", "pinyin": "rèqíng", "part_of_speech": "形", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "服务员", "pinyin": "fúwùyuán", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "食堂", "pinyin": "shítáng", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"}
+      ],
+      "audio_label": "Audio 5-1",
+      "sources": [{"printed_pages": "43-44", "pdf_pages": "54-55", "source_section": "词语 5-1"}],
+      "teacher_notes": "标题只是归类提示；词语及词性遵循原书。注意“宾馆”是原书词表项目，不能误改成饭馆儿。"
+    },
+    {
+      "page": 5,
+      "page_type": "vocabulary",
+      "title": "点菜和吃饭｜词语 3",
+      "student_copy": [
+        {"word": "打包", "pinyin": "dǎbāo", "part_of_speech": "动", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "主意", "pinyin": "zhǔyi", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "麻烦", "pinyin": "máfan", "part_of_speech": "动", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "矿泉水", "pinyin": "kuàngquánshuǐ", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "菜单", "pinyin": "càidān", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "西红柿", "pinyin": "xīhóngshì", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "买单", "pinyin": "mǎidān", "part_of_speech": "动", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "米饭", "pinyin": "mǐfàn", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "炒", "pinyin": "chǎo", "part_of_speech": "动", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "主要", "pinyin": "zhǔyào", "part_of_speech": "形", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"}
+      ],
+      "audio_label": "Audio 5-1",
+      "sources": [{"printed_pages": "43-44", "pdf_pages": "54-55", "source_section": "词语 5-1"}],
+      "teacher_notes": "“炒”的原书词性是动词；“主要”的原书词性为形容词。"
+    },
+    {
+      "page": 6,
+      "page_type": "listening_practice",
+      "title": "听词语，补全拼音",
+      "student_copy": ["听录音，把括号里的词语拼音补完整，标上声调，再大声读一读。", "1. __（饿）　2. w__n（碗）　3. p__ng（瓶）　4. b__o（饱）", "5. di__n（点）　6. h__（盒）　7. bīngu__n（宾馆）　8. f__j__n（附近）", "9. gānj__ng（干净）　10. ji__qi__n（价钱）　11. hu__nj__ng（环境）　12. r__q__ng（热情）"],
+      "audio_label": "Audio 5-2",
+      "sources": [{"printed_pages": "44", "pdf_pages": "55", "source_section": "听说词语练习 5-2"}],
+      "teacher_notes": "摘选原题前12项作为预习；保留原任务要求，不显示填空答案。"
+    },
+    {
+      "page": 7,
+      "page_type": "language_chunks",
+      "title": "听短语，找出关键词",
+      "student_copy": ["先听，再把听到的词语补完整。", "1. 宾馆____　2. ____干净　3. ____饿了　4. ____菜　5. ____碗米饭", "6. ____宾馆　7. 吃____太饱了　8. 我一个____盒　9. 主要是____　10. 我____你", "听完后，选两个短语读给自己听。"],
+      "audio_label": "Audio 5-5",
+      "sources": [{"printed_pages": "46", "pdf_pages": "57", "source_section": "听说短语 5-5"}],
+      "teacher_notes": "题目按原书保留缺词形式；不依据扫描版答案补空。音频文件5-5.mp3存在。"
+    },
+    {
+      "page": 8,
+      "page_type": "sentence_practice",
+      "title": "点菜时会说什么？",
+      "student_copy": ["听录音，把每句话补完整。再选两句大声读。", "1. 服务员，可以____吗？　2. 服务员，____。　3. 我吃得太饱了，____。", "4. 我对____很满意。　5. 这家饭馆儿____。　6. 我____看到你了。", "7. 别在饭馆儿____。　8. 这个饭馆儿离学校不远，____。", "9. 你还要点儿____吗？　10. 一共是____。"],
+      "audio_label": "Audio 5-7",
+      "sources": [{"printed_pages": "46", "pdf_pages": "57", "source_section": "听说句子 5-7"}],
+      "teacher_notes": "第一遍完成听写，第二遍只核对自己不确定的空；不显示参考答案。"
+    },
+    {
+      "page": 9,
+      "page_type": "listening_comprehension",
+      "title": "听点菜对话｜先听信息",
+      "student_copy": ["听第一段录音，选择答案。", "1. 玛丽和大卫在哪儿见面？　A. 宿舍　B. 饭馆儿　C. 宾馆　D. 教室", "2. 大卫最近忙什么？　A. 接父母　B. 租房子　C. 找宾馆　D. 到北京玩儿", "再听一次，用“附近、房间、又……又……”复述他们说到的宾馆。", "听第二段录音，选择答案。", "3. 点菜前，玛丽请服务员给他们什么？　A. 一个碗　B. 一杯水　C. 一份菜单　D. 一瓶水", "4. 大卫点了什么？　A. 矿泉水　B. 米饭　C. 麻婆豆腐　D. 西红柿炒鸡蛋", "5. 玛丽点了什么？　A. 麻婆豆腐　B. 菜单　C. 西红柿炒鸡蛋　D. 矿泉水", "再听一次，说出两个人点了什么。可用：要、麻婆豆腐、西红柿炒鸡蛋、米饭、矿泉水。"],
+      "audio_label": "Audio 5-12；Audio 5-13",
+      "sources": [{"printed_pages": "48-49", "pdf_pages": "59-60", "source_section": "第一段录音、第二段录音"}],
+      "teacher_notes": "选择题原选项完整保留，不给答案。复述提示词按原书。"
+    },
+    {
+      "page": 10,
+      "page_type": "listening_comprehension",
+      "title": "听饭馆儿评价与买单",
+      "student_copy": ["听第三段录音，选择答案。", "1. 大卫为什么经常来这家饭馆儿？　A. 离学校远，菜很贵　B. 离学校远，菜不贵　C. 离学校近，菜很贵　D. 离学校近，菜不贵", "2. 大卫为什么不在学校食堂吃饭？　A. 太贵　B. 太远了　C. 不好吃　D. 环境不好", "3. 玛丽对哪方面很满意？　A. 离学校不远　B. 菜好吃　C. 环境和价钱　D. 服务员热情", "听第四段录音，选择答案。", "4. 玛丽为什么没吃完？　A. 菜味道不好　B. 她想打包　C. 她吃得太饱了　D. 菜太辣了", "5. 打包盒多少钱？　A. 一块钱　B. 免费　C. 十一块钱　D. 两块钱", "6. 两个人一共花了多少钱？　A. 十八块　B. 八十一块　C. 八十块　D. 五十八块", "再听一次，说清打包原因、谁买单、总价，以及大卫请客的原因。"],
+      "audio_label": "Audio 5-14；Audio 5-15",
+      "sources": [{"printed_pages": "49-50", "pdf_pages": "60-61", "source_section": "第三段录音、第四段录音"}],
+      "teacher_notes": "选择题保留教材选项，不提供答案或听力原文。OCR中一处干扰项“太员”经原页视觉核对为“太贵”。"
+    },
+    {
+      "page": 11,
+      "page_type": "speaking_task",
+      "title": "介绍一家你喜欢的饭馆儿",
+      "student_copy": ["想一想，再用完整句子介绍一家你喜欢的饭馆儿。", "1. 饭馆儿叫什么？　2. 在哪儿？　3. 有什么好吃的菜？", "4. 环境、价钱和服务怎么样？　5. 你多长时间去一次？", "至少说五句话。可以用：离……近／远；环境；价钱；味道；服务；满意；最主要是……；A没有B+形容词。", "说完后，检查：我介绍了地点、菜、环境或价钱，也说了我多久去一次。"],
+      "audio_label": null,
+      "sources": [{"printed_pages": "51", "pdf_pages": "62", "source_section": "综合练习三"}],
+      "teacher_notes": "教材要求介绍最喜欢的饭馆儿。增加“至少五句话”作为本预习草稿的完成标准，待内容审核确认；不要求杜撰不存在的饭馆儿信息。"
+    },
+    {
+      "page": 12,
+      "page_type": "roleplay_task",
+      "title": "和同学练习点菜",
+      "student_copy": ["两人一组，一人做服务员，一人做顾客。先完成点菜，再练习买单或打包。", "顾客：告诉服务员几位；点一道菜、一碗米饭和一瓶饮料；问清一共多少钱。", "服务员：递上菜单；听清菜名和数量后重复确认；回答总价。", "顾客吃好后，选择买单或打包，并说出需要几个打包盒。", "换角色再练一次。可用：您想吃点儿什么？／我来一份……／再来一瓶……／我想买单。／麻烦给我一个打包盒。"],
+      "audio_label": null,
+      "sources": [{"printed_pages": "50-51", "pdf_pages": "61-62", "source_section": "综合练习二"}],
+      "teacher_notes": "原书对话为开放式填空；此稿把顾客和服务员的任务对象、数量信息、预期回应写明，供学生独立开始。菜单和价格须由内容审批阶段决定是否加入；本稿不编造价格。"
+    },
+    {
+      "page": 13,
+      "page_type": "listening_review",
+      "title": "听完整段话，再复述",
+      "student_copy": ["听录音，记下你听到的餐馆、点菜和买单信息。", "复述时尽量说到：一起聊天儿；菜单；西红柿炒鸡蛋；米饭；麻婆豆腐；一瓶矿泉水；对饭馆儿满意；环境和价钱；没吃完；一共。", "用完整句子复述，不必照提示词的顺序。"],
+      "audio_label": "Audio 5-16",
+      "sources": [{"printed_pages": "50", "pdf_pages": "61", "source_section": "综合练习一"}],
+      "teacher_notes": "教材给提示词与复述任务；不显示复述答案或配套听力文本。"
+    }
+  ],
+  "review_gates": [
+    "registry record and lesson-specific source status remain pending; resolve through the course registry before any downstream production",
+    "review or provide Vietnamese meanings and two short example sentences for all 26 textbook vocabulary items; the empty fields currently block vocabulary-slide production",
+    "review whether the 5-sentence completion criterion on page 11 is appropriate",
+    "review the exact listening-task wording on dense pages against the source during content approval",
+    "obtain explicit approval of this exact content version before producing visuals or PPT"
+  ]
+}

@@ -1,0 +1,1032 @@
+{
+  "artifact_type": "online_prestudy_content_review",
+  "version": "v04",
+  "status": "draft_pending_review",
+  "approval_status": "not_approved",
+  "production_scope": "content_review_only_no_slides_images_or_audio_generated",
+  "identity": {
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-17",
+    "lesson_key": "boya-elementary-ii:lesson-17",
+    "registry_status": "pending_offering_and_lesson_registry_registration"
+  },
+  "textbook": {
+    "title": "博雅汉语听说·初级起步篇II",
+    "lesson_title": "我的假期",
+    "printed_page_range": [
+      159,
+      168
+    ],
+    "source_pdf_page_range": [
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177
+    ],
+    "primary_source_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+    "answer_key_handling": "No answer-key content in student_visible_copy"
+  },
+  "audio": {
+    "directory": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-17",
+    "expected_tracks": [
+      "17-1",
+      "17-2",
+      "17-3",
+      "17-4",
+      "17-5",
+      "17-6",
+      "17-7",
+      "17-8",
+      "17-9",
+      "17-10",
+      "17-11",
+      "17-12",
+      "17-13",
+      "17-14",
+      "17-15"
+    ],
+    "file_exists": {
+      "17-1": true,
+      "17-2": true,
+      "17-3": true,
+      "17-4": true,
+      "17-5": true,
+      "17-6": true,
+      "17-7": true,
+      "17-8": true,
+      "17-9": true,
+      "17-10": true,
+      "17-11": true,
+      "17-12": true,
+      "17-13": true,
+      "17-14": true,
+      "17-15": true
+    },
+    "verification": "File presence only; playback and recording content not checked. Labels follow printed textbook.",
+    "student_display_rule": "Plain non-clickable Audio n-n; no embedded audio or links."
+  },
+  "content_review_notes": {
+    "student_language": "简体中文",
+    "source_check": "逐页对照教材扫描印刷页159–168（PDF第168–177页）与对应OCR；扫描为准。",
+    "vocabulary_support_status": "draft_pending_review",
+    "uncertainties": [
+      "具体内容版本尚待人工批准。",
+      "音轨编号依据原书；录音内容与播放未核验。",
+      "第163页图片题须查看原书四幅图。",
+      "越文释义与自撰例句待中越双语复核。"
+    ],
+    "v02_check": {
+      "method": "逐项目视核对教材词表，结合课内印刷练习和听力提示的 OCR 辅助阅读；逐句检查词义、用法及简短自然度。",
+      "notes": [
+        "教材未列词性的条目保留 null；专有名词保留 v01 的类别标记。",
+        "第18课“同时”按教材标记为名；例句展示课内“同时做好两件事”的用法。",
+        "第18课“口”例句分别展示家人数与课内一口一口吃饭。",
+        "新增越南语释义与中文例句均为自撰草稿，尚未经过人工审阅或批准。"
+      ],
+      "unfinished": [
+        "请具备中越双语能力的审阅者逐项审阅释义和例句，并由 Adam 明确批准具体版本。",
+        "听力录音内容及播放未核验；课文语境以教材印刷内容及听力提示为限，未将 OCR 当作录音实录。",
+        "课程注册状态及其他 v01 已记未完成事项仍待处理。"
+      ]
+    },
+    "v03_check": {
+      "method": "第二轮逐页对照教材扫描 PDF 第 168–187 页及对应 OCR；逐项复核词表和两条例句，核对任务、轨号及来源。扫描为准，OCR 仅辅助。",
+      "approval": "人工未批准；越文释义和自行撰写的例句仍待中越双语人工复核。",
+      "limitations": [
+        "录音内容和播放未核验；音轨编号依据教材印刷标注。",
+        "图片及填空原题仍须打开所标教材页；不能从 OCR 推定图片答案或录音答案。",
+        "课程注册状态未核验；口语示例和释义未获人工批准。"
+      ],
+      "changes": [
+        "补入四段听力题目、选项及复述提示；拆清各轨对应任务，补入准备旅行的参考表达。",
+        "第17课两词表页和专名页保留全部23词及9个名称；专名标记为分类而非教材词性。"
+      ]
+    },
+    "v04_check": {
+      "method": "逐页核对扫描与OCR；补入原书题号、题干、选项、表格、对话、提示及图片序号。",
+      "approval": "内容草稿，待人工审阅；未生成幻灯片。",
+      "limitations": [
+        "音轨编号核对原书印刷标注；未试听录音或验证播放。",
+        "图片题须查看原书印刷页163的四幅原图；不推断答案。",
+        "越文释义与自撰例句仍待中越双语复核。"
+      ]
+    }
+  },
+  "slides": [
+    {
+      "slide_id": "01",
+      "page_type": "cover",
+      "title": "第十七课｜我的假期",
+      "student_visible_copy": "你想怎样度过假期？听一听，说一说你的旅行计划。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          159
+        ],
+        "source_pdf_pages": [
+          168
+        ],
+        "ocr_pages": [
+          ".tmp/ocr-elementary-ii/page-168.txt"
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null,
+      "review_status": "draft_pending_human_approval"
+    },
+    {
+      "slide_id": "02",
+      "page_type": "learning_flow",
+      "title": "本课学习路线",
+      "student_visible_copy": "认识假期与旅行词语 → 听词句 → 听安娜和大卫的计划 → 介绍目的地并制订旅行计划。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          159,
+          164,
+          167
+        ],
+        "source_pdf_pages": [
+          168,
+          173,
+          176
+        ],
+        "ocr_pages": [
+          ".tmp/ocr-elementary-ii/page-168.txt",
+          ".tmp/ocr-elementary-ii/page-173.txt",
+          ".tmp/ocr-elementary-ii/page-176.txt"
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null,
+      "review_status": "draft_pending_human_approval"
+    },
+    {
+      "slide_id": "03",
+      "page_type": "vocabulary",
+      "title": "假期与旅行",
+      "student_visible_copy": "教材第159—160页词语（Audio 17-1）：假期｜待｜省｜连着｜难得｜痛快｜旅行｜恐怕｜肯定｜羡慕｜制订｜靠近。听录音跟读。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          159,
+          160,
+          161
+        ],
+        "source_pdf_pages": [
+          168,
+          169,
+          170
+        ],
+        "ocr_pages": [
+          ".tmp/ocr-elementary-ii/page-168.txt",
+          ".tmp/ocr-elementary-ii/page-169.txt",
+          ".tmp/ocr-elementary-ii/page-170.txt"
+        ]
+      },
+      "audio_label": "Audio 17-1",
+      "teacher_note": null,
+      "review_status": "draft_pending_human_approval"
+    },
+    {
+      "slide_id": "04",
+      "page_type": "vocabulary",
+      "title": "旅行地点与感受",
+      "student_visible_copy": "教材第159—160页词语（Audio 17-1）：家乡｜日出｜完美｜黄金周｜开玩笑｜南方｜了解｜换｜海边｜多么｜好玩儿。听录音跟读。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          159,
+          160,
+          161
+        ],
+        "source_pdf_pages": [
+          168,
+          169,
+          170
+        ],
+        "ocr_pages": [
+          ".tmp/ocr-elementary-ii/page-168.txt",
+          ".tmp/ocr-elementary-ii/page-169.txt",
+          ".tmp/ocr-elementary-ii/page-170.txt"
+        ]
+      },
+      "audio_label": "Audio 17-1",
+      "teacher_note": null,
+      "review_status": "draft_pending_human_approval"
+    },
+    {
+      "slide_id": "05",
+      "page_type": "vocabulary",
+      "title": "认识专有名词",
+      "student_visible_copy": "教材第160页专有名词：十一｜山东｜上海｜海南｜西安｜孔子｜青岛｜广州｜泰山。读一读这些名称。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          160
+        ],
+        "source_pdf_pages": [
+          169
+        ],
+        "ocr_pages": [
+          ".tmp/ocr-elementary-ii/page-169.txt"
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null,
+      "review_status": "draft_pending_human_approval"
+    },
+    {
+      "slide_id": "06",
+      "page_type": "listening",
+      "title": "听词语与短语",
+      "student_visible_copy": "教材第160—161页「听说词语」一（Audio 17-2）：听录音，把拼音写完整，标好声调，并大声朗读。1 d__i（待）；2 sh__ng（省）；3 li__nzh__（连着）；4 n__nd__（难得）；5 t__ngku__i（痛快）；6 l__x__ng（旅行）；7 k__ngp__（恐怕）；8 k__nd__ng（肯定）；9 xi__nm__（羡慕）；10 zh__d__ng（制订）；11 k__oj__n（靠近）；12 ji__xi__ng（家乡）；13 r__ch__（日出）；14 w__nm__i（完美）；15 hu__ngj__nzh__u（黄金周）；16 k__i w__nxi__o（开玩笑）；17 Sh__-Y__（十一）；18 ji__q__（假期）；19 n__nf__ng（南方）；20 li__oji__（了解）；21 hu__n（换）；22 h__ibi__n（海边）；23 du__m__（多么）；24 h__ow__nr（好玩儿）。\n教材第161页「听说词语」二（Audio 17-3）：把听到的词语填到表中相应的位置，并大声朗读。旅行的：时间［____、连着七天］；地点［____、西安、____、____］；感受［痛快、____、____］。\n教材第162页「听说短语」一（Audio 17-4）：听录音，补全短语并大声朗读。1 ____三天假；2 ____待七天；3 ____中国；4 玩儿个____；5 ____准备；6 山东____北京不远；7 山东____海边；8 时间不____；9 去____北京；10 可____放松一下儿。\n教材第162页「听说短语」二（Audio 17-5）：跟读：难得的假期、痛快地玩儿、放松一下儿、连着放七天假、走遍中国、玩儿个遍；制订旅行计划、一方面、另一方面、靠近海边、看日出、完美的计划。\n教材第162—163页「听说短语」三（Audio 17-6）：听录音，补全句子并大声朗读。1 我想去旅行，____。2 我会____旅行计划。3 我想去____的地方旅行。4 周末了，我要____。5 从十月一号到十月七号，____。6 对上班的人来说，黄金周是____。7 我们的计划____！8 我打算走遍中国，____。9 我们应该去山东旅行，____，那儿不太远，____，那儿有很多好玩儿的地方。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          160,
+          161,
+          162,
+          163
+        ],
+        "source_pdf_pages": [
+          169,
+          170,
+          171,
+          172
+        ],
+        "ocr_pages": [
+          ".tmp/ocr-elementary-ii/page-169.txt",
+          ".tmp/ocr-elementary-ii/page-170.txt",
+          ".tmp/ocr-elementary-ii/page-171.txt",
+          ".tmp/ocr-elementary-ii/page-172.txt"
+        ]
+      },
+      "audio_label": "Audio 17-2 / 17-3 / 17-4 / 17-5 / 17-6",
+      "teacher_note": null,
+      "review_status": "draft_pending_human_approval"
+    },
+    {
+      "slide_id": "07",
+      "page_type": "listening",
+      "title": "听句子",
+      "student_visible_copy": "教材第163页「听说句子」一（Audio 17-7）：听句子，选择正确的回答，把答案填在括号里。\n1 A 我最近太累了；B 我想痛快地玩儿一下儿；C 假期连着放七天。\n2 A 制订一个旅行计划；B 假期时间不够；C 把中国所有的地方玩儿个遍。\n3 A 假期很长；B 连着放七天；C 从一号到七号。\n4 A 我要去南方；B 我还没找到一起旅行的人；C 去西安怎么样。\n5 A 我真羡慕你；B 这个主意不错；C 多么完美的计划。\n教材第163页「听说句子」二（Audio 17-8）：看原书第163页四图，把听到的句子序号填到相应图片下面，并大声朗读。原图序：第（1）图左上、第（2）图右上、第（3）图左下、第（4）图右下；以原书图序为准。\n教材第164页「听说句子」三（Audio 17-9）：跟录音大声朗读：1 我想去中国的南方看看。2 我们可以十月一号出发，七号回来。3 我们应该先制订一个旅行计划。4 从十月一号到十月七号，连着放七天假。5 去那儿可以了解中国的历史。6 好主意！一个人旅行，太没意思了。7 一方面，那儿离北京不太远；另一方面，那儿靠近海边。8 在青岛待三天，最后一天早点儿回来。9 恐怕时间不够你一个省一个省地看，一个地方一个地方地走。\n教材第164页「听说句子」四（Audio 17-10）：回答录音中的问题；问题以录音为准。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          163,
+          164
+        ],
+        "source_pdf_pages": [
+          172,
+          173
+        ],
+        "ocr_pages": [
+          ".tmp/ocr-elementary-ii/page-172.txt",
+          ".tmp/ocr-elementary-ii/page-173.txt"
+        ]
+      },
+      "audio_label": "Audio 17-7 / 17-8 / 17-9 / 17-10",
+      "teacher_note": null,
+      "review_status": "draft_pending_human_approval"
+    },
+    {
+      "slide_id": "08",
+      "page_type": "listening",
+      "title": "听假期和旅行计划",
+      "student_visible_copy": "教材第164—165页「听说一段话」第一、二段：听录音选答案，再根据问题和提示词复述；也可看教材第164—165页。\n17-11：①十一黄金周学校放几天假？A 五天 B 十天 C 七天 D 一天。②安娜为什么要出去玩儿？A 和朋友已约好 B 好好儿放松 C 请假出去玩儿 D 大卫请她一起去。复述：黄金周放几天假？大卫和安娜打算做什么？提示：从……到……、连着、难得、痛快、放松、准备。\n17-12：①安娜认为七天假期能去几个地方？A 一两个 B 两三个 C 七个 D 所有地方。②安娜没计划去哪儿玩儿？A 上海 B 广州 C 海南 D 西安。复述：大卫和安娜怎么打算？提示：计划、走遍、一个……一个……地、南方。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          164,
+          165
+        ],
+        "source_pdf_pages": [
+          173,
+          174
+        ],
+        "ocr_pages": [
+          ".tmp/ocr-elementary-ii/page-173.txt",
+          ".tmp/ocr-elementary-ii/page-174.txt"
+        ]
+      },
+      "audio_label": "Audio 17-11 / 17-12",
+      "teacher_note": null,
+      "review_status": "draft_pending_human_approval"
+    },
+    {
+      "slide_id": "09",
+      "page_type": "listening",
+      "title": "听两人的旅行安排",
+      "student_visible_copy": "教材第165—166页「听说一段话」第三、四段：听录音选答案，再根据问题和提示词复述；也可看教材第165—166页。\n17-13：①安娜为什么不想一个人旅行？A 没意思 B 不方便 C 太贵 D 不安全。②两人想去哪儿？A 西安 B 四川 C 山东 D 上海。③山东省在哪儿？A 离海边很远 B 在南方 C 离北京非常近 D 离北京不太远。复述：他们为什么想一起旅行？不会去哪儿、要去哪儿？为什么？提示：羡慕、制订、了解、一方面……另一方面……、靠近、好玩儿。\n17-14：①他们打算哪天出发？A 九月十三号 B 十月七号 C 九月三十号 D 十月六号。②他们计划在青岛待几天？A 一天 B 两天 C 三天 D 四天。复述旅行计划，提示：出发、回来、连着、孔子家乡、泰山、青岛、然后、待、完美。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          165,
+          166
+        ],
+        "source_pdf_pages": [
+          174,
+          175
+        ],
+        "ocr_pages": [
+          ".tmp/ocr-elementary-ii/page-174.txt",
+          ".tmp/ocr-elementary-ii/page-175.txt"
+        ]
+      },
+      "audio_label": "Audio 17-13 / 17-14",
+      "teacher_note": null,
+      "review_status": "draft_pending_human_approval"
+    },
+    {
+      "slide_id": "10",
+      "page_type": "practice",
+      "title": "复述与旅行对话",
+      "student_visible_copy": "教材第166页「综合练习」一（Audio 17-15）：根据提示词语复述听到的短文：黄金周、打算、痛快、从……到……、连着、因为……所以……、一方面……另一方面……、靠近、计划、孔子的家乡、泰山、青岛、完美。\n教材第166—167页「综合练习」二：和同学扮演不同角色，完成对话。\n（1）假期：A 十一黄金周马上就要到了！B 是啊，从……到……，连着……。A 这么长的假期太难得了，我可得……。B 是啊！我也要好好儿……一下儿。\n（2）制订旅行计划：A 十一黄金周连着放七天，你想去哪儿玩儿？B …… A 你为什么想去那儿？B 一方面……，另一方面……。A 你打算什么时候出发，什么时候回来？B …… A 你找到和你一起旅行的人了吗？B …… A 那我们一起制订旅行计划吧！B …… A 哪天出发？待几天？哪天回来？B ……，在……待……，……回来。A 多么完美的计划啊！",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          166,
+          167
+        ],
+        "source_pdf_pages": [
+          175,
+          176
+        ],
+        "ocr_pages": [
+          ".tmp/ocr-elementary-ii/page-175.txt",
+          ".tmp/ocr-elementary-ii/page-176.txt"
+        ]
+      },
+      "audio_label": "Audio 17-15",
+      "teacher_note": null,
+      "review_status": "draft_pending_human_approval"
+    },
+    {
+      "slide_id": "11",
+      "page_type": "practice",
+      "title": "介绍想去的地方",
+      "student_visible_copy": "教材第167页「综合练习」三：根据问题介绍一个你最想去的地方：1 那个地方叫什么？在哪儿？2 那儿的天气怎么样？3 你想什么时间去那个地方玩儿？为什么？4 你为什么会去那个地方？5 那个地方有什么好玩儿的、好吃的？\n教材第167页「综合练习」四：根据参考词语和句式，说说如果去一个地方旅行，应该做什么准备。参考词语：打算、难得、放松、制订计划、出发、靠近、爬山、相机、雨伞、旅行包、食物、安全。参考句式：从……到……；连着＋V；V＋一下儿；把……玩儿个遍；一……一……地＋V；一方面……另一方面……。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          167
+        ],
+        "source_pdf_pages": [
+          176
+        ],
+        "ocr_pages": [
+          ".tmp/ocr-elementary-ii/page-176.txt"
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null,
+      "review_status": "draft_pending_human_approval"
+    },
+    {
+      "slide_id": "12",
+      "page_type": "practice",
+      "title": "我的一次旅行",
+      "student_visible_copy": "教材第168页「综合练习」五：小演讲《我的一次旅行》。演讲可以包括：1 你什么时候去旅行的？2 你去了什么地方？3 你是和谁一起去的？4 那个地方的特点是什么？5 那儿有什么好吃的、好玩儿的？6 你在旅行中有没有什么难忘的事儿？",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          168
+        ],
+        "source_pdf_pages": [
+          177
+        ],
+        "ocr_pages": [
+          ".tmp/ocr-elementary-ii/page-177.txt"
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null,
+      "review_status": "draft_pending_human_approval"
+    }
+  ],
+  "vocabulary_support": {
+    "status": "draft_pending_review",
+    "visibility": "teacher_review_support_not_automatically_student_visible",
+    "items": [
+      {
+        "word": "假期",
+        "pinyin": "jiàqī",
+        "part_of_speech": "名",
+        "gloss_vi": "kỳ nghỉ",
+        "example_sentences": [
+          "假期你想去哪儿？",
+          "我的假期有七天。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "待",
+        "pinyin": "dāi",
+        "part_of_speech": "动",
+        "gloss_vi": "ở lại; lưu lại",
+        "example_sentences": [
+          "我想在青岛待三天。",
+          "今天我在家待着。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "省",
+        "pinyin": "shěng",
+        "part_of_speech": "名",
+        "gloss_vi": "tỉnh",
+        "example_sentences": [
+          "山东是中国的一个省。",
+          "你去过几个省？"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "连着",
+        "pinyin": "liánzhe",
+        "part_of_speech": "副",
+        "gloss_vi": "liên tiếp",
+        "example_sentences": [
+          "我们连着放三天假。",
+          "他连着工作了五天。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "难得",
+        "pinyin": "nándé",
+        "part_of_speech": "形",
+        "gloss_vi": "hiếm có; khó có được",
+        "example_sentences": [
+          "这么长的假期很难得。",
+          "难得有时间，我们出去走走吧。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "痛快",
+        "pinyin": "tòngkuai",
+        "part_of_speech": "形",
+        "gloss_vi": "thỏa thích; thoải mái",
+        "example_sentences": [
+          "假期我要痛快地玩儿。",
+          "今天我们玩儿得很痛快。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "旅行",
+        "pinyin": "lǚxíng",
+        "part_of_speech": "动",
+        "gloss_vi": "đi du lịch",
+        "example_sentences": [
+          "我想和朋友一起旅行。",
+          "她喜欢一个人旅行。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "恐怕",
+        "pinyin": "kǒngpà",
+        "part_of_speech": "副",
+        "gloss_vi": "e rằng; có lẽ",
+        "example_sentences": [
+          "时间恐怕不够了。",
+          "今天恐怕要下雨。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "肯定",
+        "pinyin": "kěndìng",
+        "part_of_speech": "副",
+        "gloss_vi": "chắc chắn",
+        "example_sentences": [
+          "她肯定会喜欢这里。",
+          "明天他肯定来。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "羡慕",
+        "pinyin": "xiànmù",
+        "part_of_speech": "动",
+        "gloss_vi": "ngưỡng mộ; ghen tị",
+        "example_sentences": [
+          "你能去海边，我真羡慕你。",
+          "我很羡慕她的生活。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "制订",
+        "pinyin": "zhìdìng",
+        "part_of_speech": "动",
+        "gloss_vi": "lập; xây dựng (kế hoạch)",
+        "example_sentences": [
+          "我们一起制订旅行计划吧。",
+          "他正在制订学习计划。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "靠近",
+        "pinyin": "kàojìn",
+        "part_of_speech": "动",
+        "gloss_vi": "ở gần; gần",
+        "example_sentences": [
+          "这家旅馆靠近海边。",
+          "学校靠近火车站。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "家乡",
+        "pinyin": "jiāxiāng",
+        "part_of_speech": "名",
+        "gloss_vi": "quê hương",
+        "example_sentences": [
+          "我的家乡在越南南方。",
+          "她很想念家乡。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "日出",
+        "pinyin": "rìchū",
+        "part_of_speech": "名",
+        "gloss_vi": "mặt trời mọc; cảnh bình minh",
+        "example_sentences": [
+          "我们早起去看日出。",
+          "山上的日出很美。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "完美",
+        "pinyin": "wánměi",
+        "part_of_speech": "形",
+        "gloss_vi": "hoàn hảo",
+        "example_sentences": [
+          "这是一个完美的计划。",
+          "这次旅行很完美。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "黄金周",
+        "pinyin": "huángjīnzhōu",
+        "part_of_speech": "名",
+        "gloss_vi": "tuần lễ vàng (kỳ nghỉ dài)",
+        "example_sentences": [
+          "黄金周你打算去哪儿？",
+          "黄金周的车票不好买。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "开玩笑",
+        "pinyin": "kāi wánxiào",
+        "part_of_speech": null,
+        "gloss_vi": "nói đùa; đùa",
+        "example_sentences": [
+          "我只是开玩笑。",
+          "别开玩笑了，说真的吧。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "南方",
+        "pinyin": "nánfāng",
+        "part_of_speech": "名",
+        "gloss_vi": "miền Nam; phía Nam",
+        "example_sentences": [
+          "我想去南方旅行。",
+          "他的家乡在南方。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "了解",
+        "pinyin": "liǎojiě",
+        "part_of_speech": "动",
+        "gloss_vi": "tìm hiểu; hiểu",
+        "example_sentences": [
+          "我想了解中国文化。",
+          "你了解这个地方吗？"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "换",
+        "pinyin": "huàn",
+        "part_of_speech": "动",
+        "gloss_vi": "đổi; thay",
+        "example_sentences": [
+          "我们换个地方玩儿吧。",
+          "我想换一件衣服。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "海边",
+        "pinyin": "hǎibiān",
+        "part_of_speech": "名",
+        "gloss_vi": "bờ biển",
+        "example_sentences": [
+          "我们去海边散步吧。",
+          "她喜欢在海边看日出。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "多么",
+        "pinyin": "duōme",
+        "part_of_speech": "副",
+        "gloss_vi": "biết bao; thật là",
+        "example_sentences": [
+          "这里的风景多么美啊！",
+          "多么难得的假期啊！"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "好玩儿",
+        "pinyin": "hǎowánr",
+        "part_of_speech": "形",
+        "gloss_vi": "thú vị; vui",
+        "example_sentences": [
+          "这个地方很好玩儿。",
+          "海边有什么好玩儿的？"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      }
+    ],
+    "proper_nouns": [
+      {
+        "word": "十一",
+        "pinyin": "Shí-Yī",
+        "part_of_speech": "专有名词",
+        "gloss_vi": "Quốc khánh Trung Quốc (ngày 1 tháng 10)",
+        "example_sentences": [
+          "十一你放假吗？",
+          "十一我们想去旅行。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "山东",
+        "pinyin": "Shāndōng",
+        "part_of_speech": "专有名词",
+        "gloss_vi": "Sơn Đông",
+        "example_sentences": [
+          "山东离北京不太远。",
+          "她想去山东旅行。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "上海",
+        "pinyin": "Shànghǎi",
+        "part_of_speech": "专有名词",
+        "gloss_vi": "Thượng Hải",
+        "example_sentences": [
+          "我想去上海看看。",
+          "他在上海工作。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "海南",
+        "pinyin": "Hǎinán",
+        "part_of_speech": "专有名词",
+        "gloss_vi": "Hải Nam",
+        "example_sentences": [
+          "冬天她想去海南。",
+          "我朋友住在海南。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "西安",
+        "pinyin": "Xī’ān",
+        "part_of_speech": "专有名词",
+        "gloss_vi": "Tây An",
+        "example_sentences": [
+          "西安有很多好吃的。",
+          "我们计划去西安旅行。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "孔子",
+        "pinyin": "Kǒngzǐ",
+        "part_of_speech": "专有名词",
+        "gloss_vi": "Khổng Tử",
+        "example_sentences": [
+          "孔子的家乡在山东。",
+          "他在书里读到孔子。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "青岛",
+        "pinyin": "Qīngdǎo",
+        "part_of_speech": "专有名词",
+        "gloss_vi": "Thanh Đảo",
+        "example_sentences": [
+          "我们想在青岛待三天。",
+          "她喜欢青岛的海边。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "广州",
+        "pinyin": "Guǎngzhōu",
+        "part_of_speech": "专有名词",
+        "gloss_vi": "Quảng Châu",
+        "example_sentences": [
+          "他想去广州玩儿。",
+          "我的朋友住在广州。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      },
+      {
+        "word": "泰山",
+        "pinyin": "Tài Shān",
+        "part_of_speech": "专有名词",
+        "gloss_vi": "núi Thái Sơn",
+        "example_sentences": [
+          "我们明天去爬泰山。",
+          "她想在泰山看日出。"
+        ],
+        "status": "draft_pending_review",
+        "gloss_vi_status": "draft_pending_review",
+        "example_sentences_status": "draft_pending_review",
+        "verification": {
+          "textbook_vocabulary_list": "印刷页 159–160，PDF 第 168–169 页；逐项目视核对词形、拼音、教材词性。",
+          "context": "参考印刷页 161–168 的词语练习、句子和听力提示；例句为自行撰写。",
+          "status": "draft_pending_review"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "textbook_scan",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+      "pdf_pages": [
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177
+      ],
+      "printed_pages": [
+        159,
+        168
+      ]
+    },
+    {
+      "type": "ocr_aid",
+      "path": ".tmp/ocr-elementary-ii/page-168.txt through page-177.txt",
+      "use": "navigation and draft transcription aid; scan is authority"
+    },
+    {
+      "type": "audio_inventory",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-17",
+      "use": "file existence only"
+    }
+  ]
+}

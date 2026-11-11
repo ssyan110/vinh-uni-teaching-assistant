@@ -1,0 +1,1091 @@
+{
+  "artifact_type": "online_prestudy_content_review",
+  "version": "v06",
+  "status": "draft_pending_review",
+  "approval_status": "not_approved",
+  "production_scope": "content_review_only_no_slides_images_or_audio_generated",
+  "identity": {
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-13",
+    "lesson_key": "boya-elementary-ii:lesson-13",
+    "registry_status": "pending_offering_and_lesson_registry_registration"
+  },
+  "textbook": {
+    "title": "博雅汉语听说·初级起步篇II",
+    "lesson_title": "我叫“不紧张”",
+    "printed_page_range": [
+      122,
+      131
+    ],
+    "source_pdf_page_range": [
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "primary_source_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+    "answer_key_handling": "student_visible_copy 不提供参考答案；原书常用句子安排在完成听力练习后阅读。"
+  },
+  "audio": {
+    "directory": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-13",
+    "expected_tracks": [
+      "13-1",
+      "13-2",
+      "13-3",
+      "13-4",
+      "13-5",
+      "13-6",
+      "13-7",
+      "13-8",
+      "13-9",
+      "13-10",
+      "13-11",
+      "13-12",
+      "13-13",
+      "13-14",
+      "13-15",
+      "13-16"
+    ],
+    "file_exists": {
+      "13-1": true,
+      "13-2": true,
+      "13-3": true,
+      "13-4": true,
+      "13-5": true,
+      "13-6": true,
+      "13-7": true,
+      "13-8": true,
+      "13-9": true,
+      "13-10": true,
+      "13-11": true,
+      "13-12": true,
+      "13-13": true,
+      "13-14": true,
+      "13-15": true,
+      "13-16": true
+    },
+    "verification": "File presence only; playback and recording content not checked. Mapping follows printed textbook.",
+    "student_display_rule": "Plain non-clickable Audio n-n; no embedded audio or links."
+  },
+  "content_review_notes": {
+    "student_language": "简体中文",
+    "source_check": "逐页查看教材扫描印刷页122—131（PDF第133—142页）并对照对应OCR；扫描为文字、图示和印刷音轨的依据。",
+    "vocabulary_support_status": "draft_pending_review",
+    "uncertainties": [
+      "13-11题目只在录音中，教材未印出；未听核录音，题目无法从扫描还原。",
+      "第124页听说词语二第1—4题依教材原图作答；图像未复制。",
+      "音轨映射按教材印刷标记；录音内容和实际播放未核验。",
+      "越南语释义与自编例句仍待审；班级已学范围和HSK版本尚未逐项核查。",
+      "常用句子在教材中仍可能提示听力内容；学生使用原书时应先完成相关练习。"
+    ],
+    "revision_v03": "保留教材作为题目、选项、图片和复述提示的直接载体；修正页码，细化音轨与任务对应，并局部修改例句。未将答案写入学生内容。",
+    "revision_v04": "逐题补入学生所需文字、选项、空格和提示；图片题指定原图；保留v03自编例句和译文待审，不写参考答案。内容审阅稿，页面排版尚未设计。",
+    "revision_v05": "再次对照扫描和OCR；常用句子改为完成听力后阅读教材，减少提前泄题；两项同伴任务补充独自预习时的做法。所有释义例句仍待审。"
+  },
+  "slides": [
+    {
+      "slide_id": "01",
+      "page_type": "封面",
+      "title": "第十三课｜我叫“不紧张”",
+      "student_visible_copy": "什么时候你会紧张？听一听，说一说自己应对紧张的方法。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          122
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null
+    },
+    {
+      "slide_id": "02",
+      "page_type": "学习路线",
+      "title": "本课学习路线",
+      "student_visible_copy": "认识有关考试和紧张的词语 → 听词语和句子 → 听安娜的经历 → 说说紧张的原因和应对方法。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          122,
+          127,
+          129
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null
+    },
+    {
+      "slide_id": "03",
+      "page_type": "词语",
+      "title": "考试与感受",
+      "student_visible_copy": "听 Audio 13-1，跟读词语：紧张｜遍｜成绩｜得｜难过｜其实｜记住｜害怕｜也许｜认真｜答案｜终于｜不管。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          122,
+          123
+        ]
+      },
+      "audio_label": "Audio 13-1",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "04",
+      "page_type": "词语",
+      "title": "反应与应对",
+      "student_visible_copy": "听 Audio 13-1，跟读词语：闭｜呼吸｜道｜……分之……｜越……越……｜努力｜连……都……｜记得｜考试｜遇到｜希望｜深。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          122,
+          123,
+          124
+        ]
+      },
+      "audio_label": "Audio 13-1",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "EX-01",
+      "page_type": "教材练习",
+      "title": "听说词语｜一",
+      "student_visible_copy": "听说词语｜一　教材第123—124页　Audio 13-2",
+      "audio_labels": [
+        "Audio 13-2"
+      ],
+      "source": {
+        "printed_pages": [
+          123,
+          124
+        ],
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "note": "须取得完整原题；完整原内容保存在 teacher_reference_original_slides。"
+      },
+      "teacher_notes": "本项为待审文案；个人预习与之后合作的补充安排亦待审。"
+    },
+    {
+      "slide_id": "EX-02",
+      "page_type": "教材练习",
+      "title": "听说词语｜二",
+      "student_visible_copy": "听说词语｜二　教材第124页　Audio 13-3",
+      "audio_labels": [
+        "Audio 13-3"
+      ],
+      "source": {
+        "printed_pages": [
+          124
+        ],
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "note": "须取得完整原题；完整原内容保存在 teacher_reference_original_slides。"
+      },
+      "teacher_notes": "本项为待审文案；个人预习与之后合作的补充安排亦待审。"
+    },
+    {
+      "slide_id": "EX-03",
+      "page_type": "教材练习",
+      "title": "听说词语｜三",
+      "student_visible_copy": "听说词语｜三　教材第124页　Audio 13-4",
+      "audio_labels": [
+        "Audio 13-4"
+      ],
+      "source": {
+        "printed_pages": [
+          124
+        ],
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "note": "须取得完整原题；完整原内容保存在 teacher_reference_original_slides。"
+      },
+      "teacher_notes": "本项为待审文案；个人预习与之后合作的补充安排亦待审。"
+    },
+    {
+      "slide_id": "EX-04",
+      "page_type": "教材练习",
+      "title": "听说短语｜一",
+      "student_visible_copy": "听说短语｜一　教材第125页　Audio 13-5",
+      "audio_labels": [
+        "Audio 13-5"
+      ],
+      "source": {
+        "printed_pages": [
+          125
+        ],
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "note": "须取得完整原题；完整原内容保存在 teacher_reference_original_slides。"
+      },
+      "teacher_notes": "本项为待审文案；个人预习与之后合作的补充安排亦待审。"
+    },
+    {
+      "slide_id": "EX-05",
+      "page_type": "教材练习",
+      "title": "听说短语｜二",
+      "student_visible_copy": "听说短语｜二　教材第125页　Audio 13-6",
+      "audio_labels": [
+        "Audio 13-6"
+      ],
+      "source": {
+        "printed_pages": [
+          125
+        ],
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "note": "须取得完整原题；完整原内容保存在 teacher_reference_original_slides。"
+      },
+      "teacher_notes": "本项为待审文案；个人预习与之后合作的补充安排亦待审。"
+    },
+    {
+      "slide_id": "EX-06",
+      "page_type": "教材练习",
+      "title": "听说短语｜三",
+      "student_visible_copy": "听说短语｜三　教材第125页　Audio 13-7",
+      "audio_labels": [
+        "Audio 13-7"
+      ],
+      "source": {
+        "printed_pages": [
+          125
+        ],
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "note": "须取得完整原题；完整原内容保存在 teacher_reference_original_slides。"
+      },
+      "teacher_notes": "本项为待审文案；个人预习与之后合作的补充安排亦待审。"
+    },
+    {
+      "slide_id": "EX-07",
+      "page_type": "教材练习",
+      "title": "听说句子｜一",
+      "student_visible_copy": "听说句子｜一　教材第126页　Audio 13-8",
+      "audio_labels": [
+        "Audio 13-8"
+      ],
+      "source": {
+        "printed_pages": [
+          126
+        ],
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "note": "须取得完整原题；完整原内容保存在 teacher_reference_original_slides。"
+      },
+      "teacher_notes": "本项为待审文案；个人预习与之后合作的补充安排亦待审。"
+    },
+    {
+      "slide_id": "EX-08",
+      "page_type": "教材练习",
+      "title": "听说句子｜二",
+      "student_visible_copy": "听说句子｜二　教材第126页　Audio 13-9",
+      "audio_labels": [
+        "Audio 13-9"
+      ],
+      "source": {
+        "printed_pages": [
+          126
+        ],
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "note": "须取得完整原题；完整原内容保存在 teacher_reference_original_slides。"
+      },
+      "teacher_notes": "本项为待审文案；个人预习与之后合作的补充安排亦待审。"
+    },
+    {
+      "slide_id": "EX-09",
+      "page_type": "教材练习",
+      "title": "听说句子｜三",
+      "student_visible_copy": "听说句子｜三　教材第126页　Audio 13-10",
+      "audio_labels": [
+        "Audio 13-10"
+      ],
+      "source": {
+        "printed_pages": [
+          126
+        ],
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "note": "须取得完整原题；完整原内容保存在 teacher_reference_original_slides。"
+      },
+      "teacher_notes": "本项为待审文案；个人预习与之后合作的补充安排亦待审。"
+    },
+    {
+      "slide_id": "EX-10",
+      "page_type": "教材练习",
+      "title": "听说句子｜四",
+      "student_visible_copy": "听说句子｜四　教材第126页　Audio 13-11",
+      "audio_labels": [
+        "Audio 13-11"
+      ],
+      "source": {
+        "printed_pages": [
+          126
+        ],
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "note": "须取得完整原题；完整原内容保存在 teacher_reference_original_slides。"
+      },
+      "teacher_notes": "本项为待审文案；个人预习与之后合作的补充安排亦待审。"
+    },
+    {
+      "slide_id": "EX-11",
+      "page_type": "教材练习",
+      "title": "听说一段话｜第一段录音：安娜的考试成绩",
+      "student_visible_copy": "听说一段话｜第一段录音：安娜的考试成绩　第1、2题　教材第127页　Audio 13-12",
+      "audio_labels": [
+        "Audio 13-12"
+      ],
+      "source": {
+        "printed_pages": [
+          127
+        ],
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "note": "须取得完整原题；完整原内容保存在 teacher_reference_original_slides。"
+      },
+      "teacher_notes": "本项为待审文案；个人预习与之后合作的补充安排亦待审。"
+    },
+    {
+      "slide_id": "EX-12",
+      "page_type": "教材练习",
+      "title": "听说一段话｜第二段录音：容易紧张",
+      "student_visible_copy": "听说一段话｜第二段录音：容易紧张　第1、2题　教材第127—128页　Audio 13-13",
+      "audio_labels": [
+        "Audio 13-13"
+      ],
+      "source": {
+        "printed_pages": [
+          127,
+          128
+        ],
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "note": "须取得完整原题；完整原内容保存在 teacher_reference_original_slides。"
+      },
+      "teacher_notes": "本项为待审文案；个人预习与之后合作的补充安排亦待审。"
+    },
+    {
+      "slide_id": "EX-13",
+      "page_type": "教材练习",
+      "title": "听说一段话｜第三段录音：紧张的原因",
+      "student_visible_copy": "听说一段话｜第三段录音：紧张的原因　第1、2题　教材第128页　Audio 13-14",
+      "audio_labels": [
+        "Audio 13-14"
+      ],
+      "source": {
+        "printed_pages": [
+          128
+        ],
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "note": "须取得完整原题；完整原内容保存在 teacher_reference_original_slides。"
+      },
+      "teacher_notes": "本项为待审文案；个人预习与之后合作的补充安排亦待审。"
+    },
+    {
+      "slide_id": "EX-14",
+      "page_type": "教材练习",
+      "title": "听说一段话｜第四段录音：我叫“不紧张”",
+      "student_visible_copy": "听说一段话｜第四段录音：我叫“不紧张”　第1、2题　教材第128页　Audio 13-15",
+      "audio_labels": [
+        "Audio 13-15"
+      ],
+      "source": {
+        "printed_pages": [
+          128
+        ],
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "note": "须取得完整原题；完整原内容保存在 teacher_reference_original_slides。"
+      },
+      "teacher_notes": "本项为待审文案；个人预习与之后合作的补充安排亦待审。"
+    },
+    {
+      "slide_id": "EX-15",
+      "page_type": "教材练习",
+      "title": "综合练习｜一",
+      "student_visible_copy": "综合练习｜一　教材第129页　Audio 13-16",
+      "audio_labels": [
+        "Audio 13-16"
+      ],
+      "source": {
+        "printed_pages": [
+          129
+        ],
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "note": "须取得完整原题；完整原内容保存在 teacher_reference_original_slides。"
+      },
+      "teacher_notes": "本项为待审文案；个人预习与之后合作的补充安排亦待审。"
+    },
+    {
+      "slide_id": "EX-16",
+      "page_type": "教材练习",
+      "title": "综合练习｜二",
+      "student_visible_copy": "综合练习｜二　教材第129页。个人预习时先补全对话，分别读出两个角色的话；以后和同学扮演不同角色，完成对话。",
+      "audio_labels": [],
+      "source": {
+        "printed_pages": [
+          129
+        ],
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "note": "须取得完整原题；完整原内容保存在 teacher_reference_original_slides。"
+      },
+      "teacher_notes": "本项为待审文案；个人预习与之后合作的补充安排亦待审。"
+    },
+    {
+      "slide_id": "EX-17",
+      "page_type": "教材练习",
+      "title": "综合练习｜三",
+      "student_visible_copy": "综合练习｜三　教材第130页",
+      "audio_labels": [],
+      "source": {
+        "printed_pages": [
+          130
+        ],
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "note": "须取得完整原题；完整原内容保存在 teacher_reference_original_slides。"
+      },
+      "teacher_notes": "本项为待审文案；个人预习与之后合作的补充安排亦待审。"
+    },
+    {
+      "slide_id": "EX-18",
+      "page_type": "教材练习",
+      "title": "综合练习｜四",
+      "student_visible_copy": "综合练习｜四　教材第130页",
+      "audio_labels": [],
+      "source": {
+        "printed_pages": [
+          130
+        ],
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "note": "须取得完整原题；完整原内容保存在 teacher_reference_original_slides。"
+      },
+      "teacher_notes": "本项为待审文案；个人预习与之后合作的补充安排亦待审。"
+    },
+    {
+      "slide_id": "EX-19",
+      "page_type": "教材练习",
+      "title": "综合练习｜五",
+      "student_visible_copy": "综合练习｜五　教材第130页。个人预习时先想一想让自己不紧张的办法；以后和同学讨论，比一比谁想出的办法多、谁的办法最有用。",
+      "audio_labels": [],
+      "source": {
+        "printed_pages": [
+          130
+        ],
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "note": "须取得完整原题；完整原内容保存在 teacher_reference_original_slides。"
+      },
+      "teacher_notes": "本项为待审文案；个人预习与之后合作的补充安排亦待审。"
+    },
+    {
+      "slide_id": "11",
+      "page_type": "常用句子",
+      "title": "表达练习",
+      "student_visible_copy": "先完成前面的听力练习，再读教材第130—131页的常用句子。选择“越……越……”“连……都……”和“不管……都……”中的两种句式，各说一句与紧张有关的话。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          130,
+          131
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null
+    }
+  ],
+  "vocabulary_support": {
+    "status": "draft_pending_review",
+    "visibility": "teacher_review_support_not_automatically_student_visible",
+    "items": [
+      {
+        "word": "紧张",
+        "gloss_vi": "căng thẳng",
+        "example_sentences": [
+          "考试前我有点儿紧张。",
+          "第一次上台，他很紧张。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "jǐnzhāng",
+        "textbook_part_of_speech": "形",
+        "source_check": {
+          "vocabulary_list_printed_page": 122,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "遍",
+        "gloss_vi": "lượt, lần (từ đầu đến cuối)",
+        "example_sentences": [
+          "请再说一遍。",
+          "我听了两遍录音。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "biàn",
+        "textbook_part_of_speech": "量",
+        "source_check": {
+          "vocabulary_list_printed_page": 122,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "成绩",
+        "gloss_vi": "kết quả học tập; điểm số",
+        "example_sentences": [
+          "她的考试成绩很好。",
+          "这次成绩不太好。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "chéngjì",
+        "textbook_part_of_speech": "名",
+        "source_check": {
+          "vocabulary_list_printed_page": 122,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "得",
+        "gloss_vi": "đạt được, được (điểm)",
+        "example_sentences": [
+          "这次考试我得了九十分。",
+          "他得了一百分。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "dé",
+        "textbook_part_of_speech": "动",
+        "source_check": {
+          "vocabulary_list_printed_page": 122,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "难过",
+        "gloss_vi": "buồn, đau lòng",
+        "example_sentences": [
+          "成绩不好，他很难过。",
+          "别难过，下次再试。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "nánguò",
+        "textbook_part_of_speech": "形",
+        "source_check": {
+          "vocabulary_list_printed_page": 122,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "其实",
+        "gloss_vi": "thật ra, thực ra",
+        "example_sentences": [
+          "其实我也很紧张。",
+          "这道题其实不难。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "qíshí",
+        "textbook_part_of_speech": "副",
+        "source_check": {
+          "vocabulary_list_printed_page": 122,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "记住",
+        "gloss_vi": "ghi nhớ, nhớ kỹ",
+        "example_sentences": [
+          "请记住这个名字。",
+          "我记住了你的电话号码。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "jì zhù",
+        "textbook_part_of_speech": null,
+        "source_check": {
+          "vocabulary_list_printed_page": 122,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "害怕",
+        "gloss_vi": "sợ, lo sợ",
+        "example_sentences": [
+          "她害怕考试。",
+          "别害怕，慢慢说。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "hàipà",
+        "textbook_part_of_speech": "动",
+        "source_check": {
+          "vocabulary_list_printed_page": 122,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "也许",
+        "gloss_vi": "có lẽ",
+        "example_sentences": [
+          "他也许还在学校。",
+          "也许明天会下雨。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "yěxǔ",
+        "textbook_part_of_speech": "副",
+        "source_check": {
+          "vocabulary_list_printed_page": 122,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "认真",
+        "gloss_vi": "nghiêm túc, chăm chú",
+        "example_sentences": [
+          "她学习很认真。",
+          "请认真听老师说。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "rènzhēn",
+        "textbook_part_of_speech": "形",
+        "source_check": {
+          "vocabulary_list_printed_page": 122,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "答案",
+        "gloss_vi": "đáp án, câu trả lời",
+        "example_sentences": [
+          "我想不出答案。",
+          "你的答案是什么？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "dá’àn",
+        "textbook_part_of_speech": "名",
+        "source_check": {
+          "vocabulary_list_printed_page": 122,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "终于",
+        "gloss_vi": "cuối cùng thì",
+        "example_sentences": [
+          "我终于想起来了。",
+          "他终于找到了答案。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "zhōngyú",
+        "textbook_part_of_speech": "副",
+        "source_check": {
+          "vocabulary_list_printed_page": 122,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "不管",
+        "gloss_vi": "bất kể, dù",
+        "example_sentences": [
+          "不管天气怎么样，我都去。",
+          "不管遇到什么问题，他都很认真。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "bùguǎn",
+        "textbook_part_of_speech": "连",
+        "source_check": {
+          "vocabulary_list_printed_page": 122,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "闭",
+        "gloss_vi": "nhắm, khép",
+        "example_sentences": [
+          "请闭上眼睛。",
+          "他闭上眼睛休息。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "bì",
+        "textbook_part_of_speech": "动",
+        "source_check": {
+          "vocabulary_list_printed_page": 122,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "呼吸",
+        "gloss_vi": "hít thở",
+        "example_sentences": [
+          "紧张的时候，慢慢呼吸。",
+          "我们一起深呼吸。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "hūxī",
+        "textbook_part_of_speech": "动",
+        "source_check": {
+          "vocabulary_list_printed_page": 122,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "道",
+        "gloss_vi": "lượng từ dùng cho câu hỏi, bài tập",
+        "example_sentences": [
+          "这道题不难。",
+          "我做对了三道题。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "dào",
+        "textbook_part_of_speech": "量",
+        "source_check": {
+          "vocabulary_list_printed_page": 122,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "……分之……",
+        "gloss_vi": "phần ... (biểu thị phân số)",
+        "example_sentences": [
+          "我听懂了三分之一。",
+          "二分之一的同学来了。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "……fēnzhī……",
+        "textbook_part_of_speech": null,
+        "source_check": {
+          "vocabulary_list_printed_page": 122,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "越……越……",
+        "gloss_vi": "càng ... càng ...",
+        "example_sentences": [
+          "我越想越紧张。",
+          "天气越冷，我越想喝热茶。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "yuè……yuè……",
+        "textbook_part_of_speech": null,
+        "source_check": {
+          "vocabulary_list_printed_page": 123,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "努力",
+        "gloss_vi": "nỗ lực, cố gắng",
+        "example_sentences": [
+          "她学习很努力。",
+          "我会努力准备考试。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "nǔlì",
+        "textbook_part_of_speech": "形",
+        "source_check": {
+          "vocabulary_list_printed_page": 123,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "连……都……",
+        "gloss_vi": "ngay cả ... cũng ...",
+        "example_sentences": [
+          "他紧张得连名字都忘了。",
+          "他太忙了，连饭都没吃。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "lián……dōu……",
+        "textbook_part_of_speech": null,
+        "source_check": {
+          "vocabulary_list_printed_page": 123,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "记得",
+        "gloss_vi": "nhớ",
+        "example_sentences": [
+          "我记得你的名字。",
+          "你还记得那次考试吗？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "jìde",
+        "textbook_part_of_speech": "动",
+        "source_check": {
+          "vocabulary_list_printed_page": 123,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "考试",
+        "gloss_vi": "thi, làm bài thi",
+        "example_sentences": [
+          "明天我们要考试。",
+          "考试前我有点儿紧张。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "kǎo shì",
+        "textbook_part_of_speech": null,
+        "source_check": {
+          "vocabulary_list_printed_page": 123,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "遇到",
+        "gloss_vi": "gặp phải",
+        "example_sentences": [
+          "我遇到了一道难题。",
+          "遇到问题可以问老师。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "yù dào",
+        "textbook_part_of_speech": null,
+        "source_check": {
+          "vocabulary_list_printed_page": 123,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "希望",
+        "gloss_vi": "hy vọng, mong",
+        "example_sentences": [
+          "我希望下次考好。",
+          "希望你今天开心。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "xīwàng",
+        "textbook_part_of_speech": "动",
+        "source_check": {
+          "vocabulary_list_printed_page": 123,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "深",
+        "gloss_vi": "sâu",
+        "example_sentences": [
+          "这条河很深。",
+          "紧张时可以深呼吸。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "shēn",
+        "textbook_part_of_speech": "形",
+        "source_check": {
+          "vocabulary_list_printed_page": 123,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第13课考试、紧张和应对",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      }
+    ],
+    "verification": {
+      "source": "教材扫描词表：第13课印刷页122—123；课文语境参考本课可见文字，录音内容未听核。",
+      "method": "逐项对照原词表的词序、拼音与词性；逐句检查释义、例句的词义、搭配及自然度。教材词性栏空白记为null；拼音照教材记法。",
+      "authorship": "越南语释义与中文例句均为自行撰写的草稿，并非教材原句或人类批准内容。",
+      "pending": [
+        "教师逐项审阅越南语释义及中文例句，确认后才可批准具体版本。",
+        "例句中的词汇及句式尚未逐项对照班级实际已学范围和HSK版本；用于学生材料前须核对。",
+        "听力录音内容和播放未核验；听力文本情节不作确定事实。",
+        "offering及lesson registry仍待登记。"
+      ]
+    },
+    "source_v01_sha256": "77316fbe693c8c0eff28d2a188e32e6c8feefb66102bf0004b6c62e2c35d496e"
+  },
+  "sources": [
+    {
+      "type": "textbook_scan",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+      "pdf_pages": [
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "printed_pages": [
+        122,
+        131
+      ]
+    },
+    {
+      "type": "ocr_aid",
+      "path": ".tmp/ocr-elementary-ii/page-133 through page-142.txt",
+      "use": "navigation and draft transcription aid; scan is authority"
+    },
+    {
+      "type": "audio_inventory",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-13",
+      "use": "file existence only"
+    }
+  ],
+  "exercise_copy_integration": {
+    "source": "exercise-slide-copy-v01.md",
+    "source_sha256": "7c845f903e188719eed8c9485e20f874cce0c64a6ed221bc2d7792882c66053c",
+    "base": "content-review-v05.json",
+    "base_sha256": "c76b685e07b751bcb770096d3187704c8ffd1b649ca69267055919fbd6717c84",
+    "teacher_reference_original_slides": [
+      {
+        "slide_id": "03",
+        "page_type": "词语",
+        "title": "考试与感受",
+        "student_visible_copy": "听 Audio 13-1，跟读词语：紧张｜遍｜成绩｜得｜难过｜其实｜记住｜害怕｜也许｜认真｜答案｜终于｜不管。\n听 Audio 13-2，补全拼音、标好声调并大声朗读（教材第123页，听说词语一第1—13题）：\n1. bi__n（遍）  2. ch__ngj__（成绩）  3. d__（得）  4. n__ngu__（难过）  5. j__nzh__ng（紧张）  6. q__sh__（其实）  7. j__ zh__（记住）  8. h__ip__（害怕）  9. y__x__（也许）  10. r__nzh__n（认真）  11. d__’__n（答案）  12. zh__ngy__（终于）  13. b__gu__n（不管）",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            122,
+            123
+          ]
+        },
+        "audio_label": "Audio 13-1 / 13-2",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "04",
+        "page_type": "词语",
+        "title": "反应与应对",
+        "student_visible_copy": "听 Audio 13-1，跟读词语：闭｜呼吸｜道｜……分之……｜越……越……｜努力｜连……都……｜记得｜考试｜遇到｜希望｜深。\n听 Audio 13-2，补全拼音、标好声调并大声朗读（教材第123—124页，听说词语一第14—25题）：\n14. b__ sh__ng（闭上）  15. h__x__（呼吸）  16. d__o（道）  17. s__n f__nzh__ y__（三分之一）  18. yu__（越）  19. n__l__（努力）  20. li__n（连）  21. j__d__（记得）  22. k__o sh__（考试）  23. y__ d__o（遇到）  24. x__w__ng（希望）  25. sh__n（深）",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            122,
+            123,
+            124
+          ]
+        },
+        "audio_label": "Audio 13-1 / 13-2",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "05",
+        "page_type": "听说词语",
+        "title": "听词语，看图填写",
+        "student_visible_copy": "教材第124页，听说词语二：听 Audio 13-3，看第1、2、3、4题教材原图，把听到的词语写在对应图片下面，并大声朗读。\n教材第124页，听说词语三：听 Audio 13-4，补全下图。按箭头方向：紧张 → 听____ → 想____ → ____紧张 → ____越不好 → 越____ → 紧张。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            124
+          ]
+        },
+        "audio_label": "Audio 13-3 / 13-4",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "06",
+        "page_type": "听说短语和句子",
+        "title": "听、补全、朗读",
+        "student_visible_copy": "教材第125页，听说短语一：听 Audio 13-5，补全短语并朗读。\n1. ____起来  2. 想____出来  3. 只____了80分  4. 说不____  5. 记____了你  6. ____“你好”____说不出来  7. ____不知道怎么说____紧张  8. ____有什么问题都不紧张  9. 一____一____告诉自己\n教材第125页，听说短语二：跟读 Audio 13-6。成绩不好｜三分之一｜连“你好”都忘了｜努力学习｜别难过｜一遍一遍｜丢不了很多分｜容易紧张。\n教材第125页，听说短语三：听 Audio 13-7，补全句子并朗读。\n1. 听力我听懂了____。  2. 我紧张得____。  3. ____，下次好好儿准备考试。  4. 写错____，____很多分。  5. 这次考试我的____，我要____。  6. 你____难过，____记不住学习过的东西。  7. ____，这只是一次小考试，成绩不太重要。  8. 紧张的时候，____告诉自己：“我叫不紧张。”\n教材第126页，听说句子一：听 Audio 13-8，选择正确的回答。\n1. A. 我的成绩很好  B. 因为这次考试我的成绩不好\n2. A. 我准备得不好  B. 考试不难\n3. A. 因为我害怕成绩不好  B. 因为我准备得很好\n4. A. 什么都不想，深呼吸  B. 越紧张，越什么都想不出来\n教材第126页，听说句子二：听 Audio 13-9，连线。左栏：1. 听力我只听懂了三分之一；2. 我第一次上中文课的时候；3. 别害怕，认真想一想；4. 我希望和你一样；5. 越想不起来，越紧张。右栏（原书顺序）：紧张得连“你好”都忘了怎么说；不管遇到什么问题，都不紧张；可能你就能想出答案来；越紧张，越想不起来；很多汉字也忘了怎么写。\n教材第126页，听说句子三：跟读 Audio 13-10。1. 我越想考好，越紧张。2. 我的考试成绩不好，我很难过。3. 为了准备考试，我每天都努力学习。4. 我只听懂了三分之一，还有很多汉字忘了怎么写。5. 我是一个爱紧张的人。6. 我一遍一遍告诉自己，我叫“不紧张”。\n教材第126页，听说句子四：听 Audio 13-11，回答录音中的问题。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            125,
+            126
+          ]
+        },
+        "audio_label": "Audio 13-5 / 13-6 / 13-7 / 13-8 / 13-9 / 13-10 / 13-11",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "07",
+        "page_type": "听说一段话",
+        "title": "听安娜的经历",
+        "student_visible_copy": "教材第127页，第一段 Audio 13-12：听录音，选择正确答案。\n1. 安娜为什么看起来不开心？ A. 因为安娜不努力 B. 因为安娜的考试成绩不好 C. 因为安娜听不懂 D. 因为安娜要准备考试，很紧张\n2. 安娜考试得了多少分？ A. 80分 B. 80.5分 C. 85分 D. 85.5分\n3. 安娜听力听懂了多少？ A. 三分之一 B. 三分之二 C. 四分之一 D. 四分之三\n再听一遍，复述：安娜看起来怎么样？安娜考得怎么样？为什么？提示：看起来；得；紧张；……分之……；想不起来。\n教材第127—128页，第二段 Audio 13-13：听录音，选择正确答案。\n1. 什么事情让张红记住了安娜？ A. 安娜考不好 B. 安娜不紧张 C. 安娜不喜欢上中文课 D. 安娜上课的时候很紧张\n2. 安娜紧张的时候会怎么样？ A. 不知道该怎么说 B. 说很多话 C. 紧张得只会说“你好” D. 紧张得记不住张红\n再听一遍，复述：安娜第一次上中文课的时候发生了什么事情？提示：紧张；连……都……；越……越……。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            127,
+            128
+          ]
+        },
+        "audio_label": "Audio 13-12 / 13-13",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "08",
+        "page_type": "听说一段话",
+        "title": "紧张的原因与方法",
+        "student_visible_copy": "教材第128页，第三段 Audio 13-14：听录音，选择正确答案。\n1. 考试前安娜准备了吗？ A. 没做准备 B. 准备得不错 C. 准备得不好 D. 准备了一个晚上\n2. 考试的时候，安娜为什么会紧张？ A. 安娜准备得不好 B. 安娜看不懂问题 C. 安娜写错了 D. 安娜害怕遇到不会的问题\n再听一遍，复述：考试的时候，安娜会怎么样？张红认为安娜为什么会这样？提示：害怕；V不出来；写错；做对。\n教材第128页，第四段 Audio 13-15：听录音，选择正确答案。\n1. 安娜为什么希望自己像张红一样？ A. 张红会想准备好的东西 B. 张红知道让自己不紧张的方法 C. 张红紧张的时候，别人看得出来 D. 张红不管遇到什么事情，都不紧张\n2. 哪个方法不是张红让自己不紧张的方法？ A. 深呼吸 B. 什么都不想 C. 想想准备好的东西 D. 告诉自己“我叫‘不紧张’”\n再听一遍，复述：张红紧张的时候是怎么做的？提示：深呼吸；闭上；一遍一遍。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            128
+          ]
+        },
+        "audio_label": "Audio 13-14 / 13-15",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "09",
+        "page_type": "综合练习",
+        "title": "复述与对话",
+        "student_visible_copy": "教材第129页，综合练习一：听 Audio 13-16，根据提示词语复述短文：看起来｜成绩｜得了……分｜听懂｜……分之……｜想不起来｜准备｜可是｜紧张｜深呼吸｜闭上｜最重要的是｜一遍一遍。\n综合练习二：和同学扮演不同角色，完成对话；如果暂时没有同伴，就自己分别读出A、B的内容并补全。\n（1）什么时候感到紧张\nA：……，你什么时候会感到紧张？ B：……的时候，还有……的时候。 A：那……的时候呢？ B：我也会。你呢？ A：……的时候，我会感到紧张。 B：你能想起来那时候发生了什么事情吗？ A：我想一想，是这样的……。\n（2）紧张的原因\nA：你知道自己为什么会紧张吗？ B：我想可能是因为……，还可能因为……。 A：对，我觉得……。\n（3）紧张的时候怎么做\nA：紧张的时候，你会怎么做？ B：我会……。 A：这个方法有用吗？ B：对我来说，这个方法……。 A：那我也试试。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            129
+          ]
+        },
+        "audio_label": "Audio 13-16",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "10",
+        "page_type": "综合练习",
+        "title": "讲一个紧张的故事",
+        "student_visible_copy": "教材第130页，综合练习三：根据问题讲一次真实或想象的紧张经历。1. 这个故事发生在什么时候？2. 这个故事发生在哪儿？3. 故事发生的时候都有谁？4. 当时你做了什么？5. 当时发生了什么事情？6. 你为什么会紧张？7. 为了让自己不紧张，你做了什么？8. 这件事情的结果怎么样？\n综合练习四：根据参考词语和句式，说一说很多人什么时候紧张、为什么紧张。参考词语：考试｜害怕｜面试｜约会｜演讲｜担心｜比赛。参考句式：V＋不出来｜越……越……｜连……都……｜adj.＋得……｜一……就……｜不管……都……。\n综合练习五：和同学讨论让自己不紧张的办法，看谁想出来的办法多、谁的办法最有用；如果暂时没有同伴，就先说出自己的办法和原因。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            130
+          ]
+        },
+        "audio_label": null,
+        "teacher_note": null
+      }
+    ],
+    "source_verification": "本轮查看对应教材PDF练习页扫描总览，核栏目、印刷页和音轨标记；细题及词表核查沿用 double-check-v01.md，未重新逐题审读。",
+    "audio_verification": "本轮对 13-1 至 13-16 的MP3完整解码；未人工试听、逐项核对语义或在学生设备实播。",
+    "limitations": "学生须取得教材与音频；本稿按练习项目组织，不代表最终分页。词义例句、补充任务仍待审；原课程登记状态待核。"
+  }
+}

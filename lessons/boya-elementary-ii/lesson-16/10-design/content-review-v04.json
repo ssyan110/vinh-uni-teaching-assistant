@@ -1,0 +1,828 @@
+{
+  "artifact_type": "online_prestudy_content_review",
+  "version": "v04",
+  "status": "draft_pending_review",
+  "approval_status": "not_approved",
+  "production_scope": "content_review_only_no_slides_images_or_audio_generated",
+  "identity": {
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-16",
+    "lesson_key": "boya-elementary-ii:lesson-16",
+    "registry_status": "pending_offering_and_lesson_registry_registration"
+  },
+  "textbook": {
+    "title": "博雅汉语听说·初级起步篇II",
+    "lesson_title": "母校聚会",
+    "primary_source_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+    "printed_page_range": [
+      150,
+      158
+    ],
+    "source_pdf_pages": [
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "missing_printed_pages": [
+      154,
+      155
+    ]
+  },
+  "audio": {
+    "directory": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-16",
+    "file_presence": {
+      "16-1": true,
+      "16-2": true,
+      "16-3": true,
+      "16-4": true,
+      "16-5": true,
+      "16-6": true,
+      "16-7": true,
+      "16-8": true,
+      "16-9": true,
+      "16-10": true,
+      "16-11": true,
+      "16-12": true,
+      "16-13": true,
+      "16-14": true,
+      "16-15": true
+    },
+    "verification": "filename presence only; audio mapping, content and playback not verified"
+  },
+  "review_limitations": [
+    "逐页文案仍有明确待补材料，不是可批准生产的最终审阅稿。",
+    "词语越文释义、两条例句未审核；拼音与词性需要逐词复核。",
+    "音频只核对文件名，语义、播放和部分对应关系未核。",
+    "扫描连续页缺印刷154—155；不可推定该部分的内容或音轨对应关系。",
+    "v02依据配套答案册PDF第97–99页补充16-8至16-13的内容与轨号；这是改写任务，原教材154–155页及其图片、选项仍缺失，未核实音频播放。"
+  ],
+  "slides": [
+    {
+      "slide_id": "01",
+      "page_type": "封面",
+      "student_visible_copy": "第16课｜母校聚会",
+      "source_refs": [
+        150
+      ],
+      "audio": [],
+      "teacher_notes": ""
+    },
+    {
+      "slide_id": "02",
+      "page_type": "学习流程",
+      "student_visible_copy": "听词语和短语 → 听句子 → 听对话并复述 → 综合表达",
+      "source_refs": [],
+      "audio": [],
+      "teacher_notes": ""
+    },
+    {
+      "page_type": "词语",
+      "title": "词语 1—7",
+      "student_visible_copy": "听录音并跟读词语，留意读音与词义。\n母校 mǔxiào（名）；聚会 jùhuì（动）；变化 biànhuà（名）；感觉 gǎnjué（动）；毕业 bìyè（动）；离开 líkāi（动）；原来 yuánlái（形）",
+      "vocabulary": [
+        {
+          "word": "母校",
+          "pinyin": "mǔxiào",
+          "part_of_speech": "名",
+          "meaning_vi": "trường cũ",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "毕业后我常回母校看看。",
+            "母校的变化很大。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 150
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "聚会",
+          "pinyin": "jùhuì",
+          "part_of_speech": "动",
+          "meaning_vi": "gặp gỡ; tụ họp",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "老同学周末一起聚会。",
+            "我们毕业后还经常聚会。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 150
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "变化",
+          "pinyin": "biànhuà",
+          "part_of_speech": "名",
+          "meaning_vi": "sự thay đổi",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "校园的变化很大。",
+            "这几年家乡有很多变化。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 150
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "感觉",
+          "pinyin": "gǎnjué",
+          "part_of_speech": "动",
+          "meaning_vi": "cảm thấy",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "我感觉这里很熟悉。",
+            "今天我感觉好多了。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 150
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "毕业",
+          "pinyin": "bìyè",
+          "part_of_speech": "动",
+          "meaning_vi": "tốt nghiệp",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "她去年大学毕业。",
+            "毕业以后你想做什么？"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 150
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "离开",
+          "pinyin": "líkāi",
+          "part_of_speech": "动",
+          "meaning_vi": "rời khỏi",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "我毕业后离开了北京。",
+            "他八点离开学校。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 150
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "原来",
+          "pinyin": "yuánlái",
+          "part_of_speech": "形",
+          "meaning_vi": "trước đây; vốn có",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "原来的教室变成了图书馆。",
+            "我还记得原来的老师。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 150
+          },
+          "source_check_status": "draft_pending_review"
+        }
+      ],
+      "source_refs": [
+        150
+      ],
+      "audio": [
+        "16-1"
+      ],
+      "teacher_notes": "越文释义与例句待核定，本稿尚不足以批准生产。",
+      "slide_id": "03"
+    },
+    {
+      "page_type": "词语",
+      "title": "词语 8—14",
+      "student_visible_copy": "听录音并跟读词语，留意读音与词义。\n快乐 kuàilè（形）；陌生 mòshēng（形）；熟悉 shúxi（形）；回忆 huíyì（动）；日子 rìzi（名）；有空儿 yǒu kòngr（动）；完全 wánquán（副）",
+      "vocabulary": [
+        {
+          "word": "快乐",
+          "pinyin": "kuàilè",
+          "part_of_speech": "形",
+          "meaning_vi": "vui vẻ; vui sướng",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "祝你生日快乐！",
+            "和老朋友见面很快乐。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 150
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "陌生",
+          "pinyin": "mòshēng",
+          "part_of_speech": "形",
+          "meaning_vi": "xa lạ",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "这个地方让我觉得陌生。",
+            "刚到学校时，一切都很陌生。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 150
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "熟悉",
+          "pinyin": "shúxi",
+          "part_of_speech": "形",
+          "meaning_vi": "quen thuộc",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "这条路我很熟悉。",
+            "回到学校，我觉得一切都很熟悉。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 150
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "回忆",
+          "pinyin": "huíyì",
+          "part_of_speech": "动",
+          "meaning_vi": "hồi tưởng; nhớ lại",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "我们一起回忆大学生活。",
+            "他常常回忆以前的日子。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 150
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "日子",
+          "pinyin": "rìzi",
+          "part_of_speech": "名",
+          "meaning_vi": "ngày tháng; quãng thời gian",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "我们在学校的日子很快乐。",
+            "离开家的日子，他很想家。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 150
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "有空儿",
+          "pinyin": "yǒu kòngr",
+          "part_of_speech": "动",
+          "meaning_vi": "có thời gian rảnh",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "你明天有空儿吗？",
+            "有空儿的时候，我常去看书。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 150
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "完全",
+          "pinyin": "wánquán",
+          "part_of_speech": "副",
+          "meaning_vi": "hoàn toàn",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "这里和以前完全不一样。",
+            "我完全明白你的意思。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 150
+          },
+          "source_check_status": "draft_pending_review"
+        }
+      ],
+      "source_refs": [
+        150
+      ],
+      "audio": [
+        "16-1"
+      ],
+      "teacher_notes": "越文释义与例句待核定，本稿尚不足以批准生产。",
+      "slide_id": "04"
+    },
+    {
+      "page_type": "词语",
+      "title": "词语 15—21",
+      "student_visible_copy": "听录音并跟读词语，留意读音与词义。\n讨论 tǎolùn（动）；共同 gòngtóng（形）；话题 huàtí（名）；健身房 jiànshēnfáng（名）；逛 guàng（动）；校园 xiàoyuán（名）；锻炼 duànliàn（动）",
+      "vocabulary": [
+        {
+          "word": "讨论",
+          "pinyin": "tǎolùn",
+          "part_of_speech": "动",
+          "meaning_vi": "thảo luận",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "我们正在讨论聚会的时间。",
+            "这个问题下课后再讨论吧。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 150
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "共同",
+          "pinyin": "gòngtóng",
+          "part_of_speech": "形",
+          "meaning_vi": "chung",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "我们有很多共同的朋友。",
+            "这是大家共同的计划。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 150
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "话题",
+          "pinyin": "huàtí",
+          "part_of_speech": "名",
+          "meaning_vi": "chủ đề nói chuyện",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "我们有很多话题可以聊。",
+            "这个话题很有意思。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 150
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "健身房",
+          "pinyin": "jiànshēnfáng",
+          "part_of_speech": "名",
+          "meaning_vi": "phòng tập thể hình",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "学校附近有一家健身房。",
+            "我每周去两次健身房。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 150
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "逛",
+          "pinyin": "guàng",
+          "part_of_speech": "动",
+          "meaning_vi": "đi dạo; đi chơi quanh",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "我们在校园里逛逛吧。",
+            "周末我喜欢逛商店。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 151
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "校园",
+          "pinyin": "xiàoyuán",
+          "part_of_speech": "名",
+          "meaning_vi": "khuôn viên trường",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "校园里有很多树。",
+            "我们在校园里拍了照片。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 151
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "锻炼",
+          "pinyin": "duànliàn",
+          "part_of_speech": "动",
+          "meaning_vi": "tập luyện; rèn luyện",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "我每天早上锻炼身体。",
+            "他常去健身房锻炼。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 151
+          },
+          "source_check_status": "draft_pending_review"
+        }
+      ],
+      "source_refs": [
+        150,
+        151
+      ],
+      "audio": [
+        "16-1"
+      ],
+      "teacher_notes": "越文释义与例句待核定，本稿尚不足以批准生产。",
+      "slide_id": "05"
+    },
+    {
+      "page_type": "词语",
+      "title": "词语 22—28",
+      "student_visible_copy": "听录音并跟读词语，留意读音与词义。\n生日 shēngrì（名）；层 céng（量）；负责 fùzé（动）；安排 ānpái（动）；计划 jìhuà（名）；聊天儿 liáotiānr（动）；除了 chúle（介）",
+      "vocabulary": [
+        {
+          "word": "生日",
+          "pinyin": "shēngrì",
+          "part_of_speech": "名",
+          "meaning_vi": "sinh nhật",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "今天是妈妈的生日。",
+            "你打算怎么过生日？"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 151
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "层",
+          "pinyin": "céng",
+          "part_of_speech": "量",
+          "meaning_vi": "tầng (lượng từ)",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "图书馆一共有五层。",
+            "我喜欢在第三层看书。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 151
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "负责",
+          "pinyin": "fùzé",
+          "part_of_speech": "动",
+          "meaning_vi": "phụ trách",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "我负责联系同学。",
+            "她负责安排聚会。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 151
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "安排",
+          "pinyin": "ānpái",
+          "part_of_speech": "动",
+          "meaning_vi": "sắp xếp",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "我们来安排聚会时间吧。",
+            "老师安排大家先休息。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 151
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "计划",
+          "pinyin": "jìhuà",
+          "part_of_speech": "名",
+          "meaning_vi": "kế hoạch",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "这个计划很好。",
+            "我们的聚会计划是什么？"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 151
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "聊天儿",
+          "pinyin": "liáotiānr",
+          "part_of_speech": "动",
+          "meaning_vi": "trò chuyện",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "我们一边喝茶一边聊天儿。",
+            "晚上我和朋友聊天儿。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 151
+          },
+          "source_check_status": "draft_pending_review"
+        },
+        {
+          "word": "除了",
+          "pinyin": "chúle",
+          "part_of_speech": "介",
+          "meaning_vi": "ngoài; trừ",
+          "meaning_vi_status": "draft_pending_review",
+          "examples": [
+            "除了咖啡，这里还有茶。",
+            "除了小王，大家都来了。"
+          ],
+          "examples_status": "draft_pending_review",
+          "source_ref": {
+            "printed_page": 151
+          },
+          "source_check_status": "draft_pending_review"
+        }
+      ],
+      "source_refs": [
+        151
+      ],
+      "audio": [
+        "16-1"
+      ],
+      "teacher_notes": "越文释义与例句待核定，本稿尚不足以批准生产。",
+      "slide_id": "06"
+    },
+    {
+      "page_type": "练习",
+      "title": "词语练习",
+      "student_visible_copy": "听录音，补全词语拼音和声调，再大声朗读；听词语，把听到的词语写在相应图片下面。",
+      "source_refs": [
+        151,
+        152
+      ],
+      "audio": [
+        "16-2",
+        "16-3"
+      ],
+      "teacher_notes": "图片与完整拼音填空材料需逐项配置。",
+      "slide_id": "07"
+    },
+    {
+      "page_type": "练习",
+      "title": "短语与句子",
+      "student_visible_copy": "听录音，补全短语，再跟读：参加聚会、好久不见、在校园里逛逛、完全不一样、感觉有些陌生。听录音，补全句子：明年是母校100岁生日，我很想……；我们一边聊天儿，一边……；我现在的生活和以前……。",
+      "source_refs": [
+        152,
+        153
+      ],
+      "audio": [
+        "16-4",
+        "16-5",
+        "16-6"
+      ],
+      "teacher_notes": "其余短语和句子填空材料待补。",
+      "slide_id": "08"
+    },
+    {
+      "page_type": "练习",
+      "title": "听句应答",
+      "student_visible_copy": "听 16-7，选择合适回答：1. A 对啊，好久不见 B 这次聚会很好 C 我有时间参加；2. A 我来过一次北京 B 校园没有变化 C 是，我觉得有些陌生了；3. A 喜欢大学生活 B 去图书馆看书 C 大学生活真快乐；4. A 工作太忙了 B 和以前完全不一样 C 现在很少跑步了；5. A 共同时间太少了 B 在网上讨论一下儿 C 共同讨论一下儿吧。",
+      "source_refs": [
+        153
+      ],
+      "audio": [
+        "16-7"
+      ],
+      "teacher_notes": "五题选项按原书第153页OCR补入，仍须对照扫描；答案不显示给学生。",
+      "slide_id": "09"
+    },
+    {
+      "page_type": "练习",
+      "title": "听句子，理解信息",
+      "student_visible_copy": "听 Audio 16-8，记下五句话中有关母校、图书馆、锻炼、生日和大学生活的信息。再听一遍，选两句跟读。",
+      "source_refs": [],
+      "supplementary_source": {
+        "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/4. 博雅汉语听说-初级起步篇II-听力文本及参考答案.pdf",
+        "pdf_pages": [
+          97
+        ],
+        "description": "听力文本及参考答案；据文本改写的练习，非缺失原页复原"
+      },
+      "audio": [
+        "16-8"
+      ],
+      "teacher_notes": "基于配套听力文本重新设计的问题；不得将参考答案显示给学生，音频语义与任务仍需试听复核。",
+      "source_status": "companion_verified_original_page_missing",
+      "slide_id": "10"
+    },
+    {
+      "page_type": "练习",
+      "title": "跟读与回答",
+      "student_visible_copy": "听 Audio 16-9，跟读八个句子。听 Audio 16-10，口头回答录音中的问题。",
+      "source_refs": [],
+      "supplementary_source": {
+        "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/4. 博雅汉语听说-初级起步篇II-听力文本及参考答案.pdf",
+        "pdf_pages": [
+          97
+        ],
+        "description": "听力文本及参考答案；据文本改写的练习，非缺失原页复原"
+      },
+      "audio": [
+        "16-9",
+        "16-10"
+      ],
+      "teacher_notes": "基于配套听力文本重新设计的问题；不得将参考答案显示给学生，音频语义与任务仍需试听复核。",
+      "source_status": "companion_verified_original_page_missing",
+      "slide_id": "11"
+    },
+    {
+      "page_type": "练习",
+      "title": "回到母校",
+      "student_visible_copy": "听 Audio 16-11：李军和杨丽来母校做什么？北京给李军什么感觉？再听一遍，介绍两人对北京和母校的感受。",
+      "source_refs": [],
+      "supplementary_source": {
+        "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/4. 博雅汉语听说-初级起步篇II-听力文本及参考答案.pdf",
+        "pdf_pages": [
+          98
+        ],
+        "description": "听力文本及参考答案；据文本改写的练习，非缺失原页复原"
+      },
+      "audio": [
+        "16-11"
+      ],
+      "teacher_notes": "基于配套听力文本重新设计的问题；不得将参考答案显示给学生，音频语义与任务仍需试听复核。",
+      "source_status": "companion_verified_original_page_missing",
+      "slide_id": "12"
+    },
+    {
+      "page_type": "练习",
+      "title": "去图书馆",
+      "student_visible_copy": "听 Audio 16-12：李军喜欢在图书馆几层看书？杨丽经常一边做什么，一边看书？再听一遍，说说他们对图书馆的回忆。",
+      "source_refs": [],
+      "supplementary_source": {
+        "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/4. 博雅汉语听说-初级起步篇II-听力文本及参考答案.pdf",
+        "pdf_pages": [
+          98
+        ],
+        "description": "听力文本及参考答案；据文本改写的练习，非缺失原页复原"
+      },
+      "audio": [
+        "16-12"
+      ],
+      "teacher_notes": "基于配套听力文本重新设计的问题；不得将参考答案显示给学生，音频语义与任务仍需试听复核。",
+      "source_status": "companion_verified_original_page_missing",
+      "slide_id": "13"
+    },
+    {
+      "page_type": "练习",
+      "title": "生活变化",
+      "student_visible_copy": "听对话，回答：李军家附近的健身房环境和价格怎么样？再听一遍，说说李军和杨丽现在的生活与以前有什么不一样；可用“完全、除了……以外、如果、但是、所以”。",
+      "source_refs": [
+        156
+      ],
+      "audio": [
+        "16-13"
+      ],
+      "teacher_notes": "16-13编号对照配套听力文本PDF第99页；音频尚待试听。",
+      "slide_id": "14",
+      "supplementary_source": {
+        "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/4. 博雅汉语听说-初级起步篇II-听力文本及参考答案.pdf",
+        "pdf_pages": [
+          99
+        ]
+      }
+    },
+    {
+      "page_type": "练习",
+      "title": "相约下次的聚会",
+      "student_visible_copy": "听 16-14，选择答案：1. 李军和杨丽想下次什么时候再回母校？A 母校100岁生日时 B 同学们有时间时候 C 再安排聚会时候 D 老师们有时间时候。2. 他们为什么想把聚会的时间安排在星期六？A 这一天是个好日子 B 这一天能来人比较多 C 正好是母校100岁生日 D 这一天大家一定都能来。再听一遍，说说他们计划什么、李军担心什么；可用“100岁生日、安排、计划、担心、陌生、共同”。",
+      "source_refs": [
+        156
+      ],
+      "audio": [
+        "16-14"
+      ],
+      "teacher_notes": "选项按原书第156页OCR补入，仍须对照扫描和录音；答案不显示给学生。",
+      "slide_id": "15"
+    },
+    {
+      "page_type": "练习",
+      "title": "综合复述",
+      "student_visible_copy": "听短文，用“毕业、参加、聚会、陌生、回忆、图书馆、共同话题、安排”等词复述。",
+      "source_refs": [
+        156
+      ],
+      "audio": [
+        "16-15"
+      ],
+      "teacher_notes": "",
+      "slide_id": "16"
+    },
+    {
+      "page_type": "练习",
+      "title": "讨论聚会",
+      "student_visible_copy": "按照教材对话框架，讨论母校聚会的时间及理由，再讨论聚会活动；如果同学的喜好不同，想一想怎样事先征求意见。",
+      "source_refs": [
+        157
+      ],
+      "audio": [],
+      "teacher_notes": "完整对话框架待补。",
+      "slide_id": "17"
+    },
+    {
+      "page_type": "练习",
+      "title": "组织母校聚会",
+      "student_visible_copy": "讨论一次母校聚会：什么时候、在哪里？怎样联系同学？安排什么活动？费用多少、钱从哪里来？没有共同话题怎么办？还可能出现什么问题、怎样解决？ 参考词语：陌生、熟悉、聊天儿、安排、负责、回忆、担心、共同、计划、讨论。参考句式：除了……以外；一……就……；一边……一边……；别＋V；真是太……了。",
+      "source_refs": [
+        157
+      ],
+      "audio": [],
+      "teacher_notes": "参考词语和句式按原书第157页OCR补入，仍须对照扫描。",
+      "slide_id": "18"
+    },
+    {
+      "page_type": "练习",
+      "title": "小演讲与常用句",
+      "student_visible_copy": "介绍一次难忘的聚会，说明时间、地点、原因、活动、难忘原因和感想。朗读：我一回到母校，就会有一种熟悉的感觉。我们可以早点儿在网上讨论聚会计划。别担心，大家会找到共同话题。",
+      "source_refs": [
+        158
+      ],
+      "audio": [],
+      "teacher_notes": "其余常用句待补。",
+      "slide_id": "19"
+    }
+  ],
+  "v03_check": {
+    "status": "draft_pending_review",
+    "basis": "v02 与原书扫描词表逐项对照；新增越文释义和例句为自拟草稿，非教材原句。",
+    "source_pages": [
+      150,
+      151
+    ],
+    "checked_items": 28,
+    "checks": "逐项检查词形、拼音、词性、教材释义及本课语境，并检查新增释义和两句例句。",
+    "corrections": [
+      "熟悉拼音由 shúxī 改为原书 shúxi；同步修正词表可见文案。"
+    ],
+    "source_label_notes": [
+      "原书“毕业”“离开”“有空儿”“聊天儿”未标词性；保留 v02 的动标签供复核。"
+    ],
+    "outstanding": [
+      "新增释义和例句待人工内容审核；其余 v02 待补及音频核查事项仍未完成。",
+      "原书印刷154–155页仍缺失；v02 配套听力文本补充不等于原页复原。"
+    ],
+    "human_approval": "not_approved",
+    "input_sha256": "11c679ed62d3aac095654add36ab97c1e438bb4c372ee3787c2b2c0d8eb3972e"
+  },
+  "v04_check": {
+    "status": "incomplete_draft_pending_review",
+    "basis": "以v03为基础，局部核对教材OCR并补充；这不是完成的逐页独立复核。",
+    "input_sha256": "05d015f36dc935567d4c0547c1c5536bb26c09d836a5d201157c82453a319fef",
+    "changes": "第15课补入15-9八句和第149页十句；第16课补入16-7及16-14选项、组织聚会参考表达。",
+    "outstanding": [
+      "尚未完成逐页扫描、配套听力文本与录音的独立核对；所有词表拼音词性、越文释义及两句例句仍需独立复核。",
+      "拼音填空、图片、短语和句子填空及其余遗漏材料尚需逐项补齐；OCR可能存在识别错误。",
+      "学生任务可执行性、音轨、答案隐私及slides与词表一致性尚未完成全量检查。",
+      "原书印刷154–155页缺失；现有相关练习是配套文本改写，原题选项和图片仍缺，不能称为原页复原。"
+    ],
+    "human_approval": "not_approved"
+  }
+}

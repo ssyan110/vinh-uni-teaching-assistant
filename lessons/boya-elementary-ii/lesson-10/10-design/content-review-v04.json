@@ -1,0 +1,2022 @@
+{
+  "identity": {
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-10",
+    "lesson_key": "boya-elementary-ii:lesson-10",
+    "artifact_id": "content-review-v04",
+    "registry_status": "pending_registration",
+    "offering_textbook_binding_status": "pending"
+  },
+  "artifact_status": "design_draft_for_content_review",
+  "approval_status": "not_approved",
+  "release_status": "not_released",
+  "book": {
+    "title": "《博雅汉语听说·初级起步篇 II》",
+    "lesson_title": "你的旅行怎么样",
+    "source_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+    "pdf_page_range": [
+      102,
+      111
+    ],
+    "printed_page_range": [
+      91,
+      100
+    ],
+    "ocr_range": [
+      ".tmp/ocr-elementary-ii/page-102.txt",
+      ".tmp/ocr-elementary-ii/page-103.txt",
+      ".tmp/ocr-elementary-ii/page-104.txt",
+      ".tmp/ocr-elementary-ii/page-105.txt",
+      ".tmp/ocr-elementary-ii/page-106.txt",
+      ".tmp/ocr-elementary-ii/page-107.txt",
+      ".tmp/ocr-elementary-ii/page-108.txt",
+      ".tmp/ocr-elementary-ii/page-109.txt",
+      ".tmp/ocr-elementary-ii/page-110.txt",
+      ".tmp/ocr-elementary-ii/page-111.txt"
+    ],
+    "source_check": "已逐页查看原 PDF 第102–111页扫描，并参照对应OCR核对本课练习、词表与原页音轨标记；录音内容未试听。",
+    "ocr_corrections_and_risks": [
+      "OCR 对拼音、声调、字词和表格有误识；词语以原PDF扫描页校对。",
+      "音频只核对教材轨号和本地文件存在，未逐段语义核对或试听。",
+      "配套听力文本及参考答案为扫描件，本稿未录入答案；学生稿不含参考答案。"
+    ]
+  },
+  "source_inventory": {
+    "audio_directory": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-10",
+    "tracks": [
+      {
+        "label": "Audio 10-1",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-10/10-1.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 10-2",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-10/10-2.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 10-3",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-10/10-3.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 10-4",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-10/10-4.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 10-5",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-10/10-5.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 10-6",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-10/10-6.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 10-7",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-10/10-7.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 10-8",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-10/10-8.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 10-9",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-10/10-9.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 10-10",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-10/10-10.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 10-11",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-10/10-11.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 10-12",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-10/10-12.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 10-13",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-10/10-13.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 10-14",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-10/10-14.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 10-15",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-10/10-15.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      },
+      {
+        "label": "Audio 10-16",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-10/10-16.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "仅核对教材标注的轨号与本地文件名；未逐段比对录音内容、解码或试听。"
+      }
+    ]
+  },
+  "future_generation_gates": [
+    "当前 registry 未登记 boya-elementary-ii；2027-spring offering 与本教材绑定仍待登记。",
+    "本教材专属 online content contract 和 example bank 当前未建立。",
+    "需先核准本稿具体内容，才能进入 PPT / 图片等生成阶段。",
+    "正式生成前需逐轨试听确认音频内容与本课练习对应，并完成在线PPT版式、排版与阅读检查。",
+    "越文释义和每词两条例句已填，仍须教师审阅；班级语言范围未核实。"
+  ],
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "title": "第10课｜你的旅行怎么样",
+      "student_visible_text": [
+        "第10课｜你的旅行怎么样",
+        "博雅汉语听说·初级起步篇 II",
+        "一年级下学期全班｜线上预习内容审阅稿 v04"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "第10课｜你的旅行怎么样",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "博雅汉语听说·初级起步篇 II",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "一年级下学期全班｜线上预习内容审阅稿 v04",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            102
+          ],
+          "printed_pages": [
+            91
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-102.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [],
+      "teacher_notes": [
+        "封面课题与课号已对照原PDF扫描页核对；QR码指向来源不在本稿中重复录入。"
+      ],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 2,
+      "kind": "learning_flow",
+      "title": "本课学习流程",
+      "student_visible_text": [
+        "本课学习流程",
+        "学完本课，你可以谈旅行体验、讲清方向，并复述旅行中的趣事。",
+        "预习顺序：认识词语 → 描述照片和旅行 → 听四段对话 → 讲述一次旅行。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "本课学习流程",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "学完本课，你可以谈旅行体验、讲清方向，并复述旅行中的趣事。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "预习顺序：认识词语 → 描述照片和旅行 → 听四段对话 → 讲述一次旅行。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            102,
+            111
+          ],
+          "printed_pages": [
+            91,
+            100
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-102.txt",
+            ".tmp/ocr-elementary-ii/page-111.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [],
+      "teacher_notes": [],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 3,
+      "kind": "vocabulary",
+      "title": "词语｜1—11",
+      "student_visible_text": [
+        "词语｜1—11",
+        "照｜拐｜交｜摆｜墙｜相片｜阳光｜灿烂｜水饺｜回｜感到",
+        "跟读词语。注意“照相片、交朋友、摆动作、感到奇怪”等搭配。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "词语｜1—11",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "照｜拐｜交｜摆｜墙｜相片｜阳光｜灿烂｜水饺｜回｜感到",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "跟读词语。注意“照相片、交朋友、摆动作、感到奇怪”等搭配。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            102
+          ],
+          "printed_pages": [
+            91
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-102.txt"
+          ],
+          "audio_labels": [
+            "Audio 10-1"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 10-1"
+      ],
+      "teacher_notes": [],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 4,
+      "kind": "vocabulary",
+      "title": "词语｜12—22",
+      "student_visible_text": [
+        "词语｜12—22",
+        "奇怪｜右｜食指｜一边｜中指｜动作｜幸运｜外卖｜帮助｜开心｜笑",
+        "用“左/右”“食指/中指”指一指；说一句描述照片或旅行的句子。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "词语｜12—22",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "奇怪｜右｜食指｜一边｜中指｜动作｜幸运｜外卖｜帮助｜开心｜笑",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "用“左/右”“食指/中指”指一指；说一句描述照片或旅行的句子。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            102,
+            103
+          ],
+          "printed_pages": [
+            91,
+            92
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-102.txt",
+            ".tmp/ocr-elementary-ii/page-103.txt"
+          ],
+          "audio_labels": [
+            "Audio 10-1"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 10-1"
+      ],
+      "teacher_notes": [],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 5,
+      "kind": "listening_practice",
+      "title": "听词语和看图表达",
+      "student_visible_text": [
+        "听词语和看图表达",
+        "课本第92页「听说词语」一：听 Audio 10-2，补全拼音、标声调，再大声朗读。",
+        "1. zh__o（照）  2. gu__i（拐）  3. ji__o（交）  4. b__i（摆）  5. qi__ng（墙）  6. xi__ngpi__n（相片）  7. y__nggu__ng（阳光）  8. c__nl__n（灿烂）  9. shu__ji__o（水饺）  10. hu__（回）  11. g__nd__o（感到）  12. q__gu__i（奇怪）  13. y__u（右）  14. sh__zh__（食指）  15. y__bi__n（一边）  16. zh__ngzh__（中指）  17. d__ngzu__（动作）  18. x__ngy__n（幸运）  19. w__im__i（外卖）  20. b__ngzh__（帮助）  21. k__ix__n（开心）  22. xi__o（笑）",
+        "课本第93页「听说词语」二：听 Audio 10-3，把听到的词语写在原书第93页图1、图2、图3、图4下，并大声朗读。图序：左上1、右上2、左下3、右下4。",
+        "课本第93页「听说词语」三：听 Audio 10-4，把词语填入对应位置并大声朗读。去一个地方旅行：天气——蓝天____、阳光____；当地人的态度——____；食物的味道——酸、____、苦、____、咸。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "听词语和看图表达",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "课本第92页「听说词语」一：听 Audio 10-2，补全拼音、标声调，再大声朗读。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "1. zh__o（照）  2. gu__i（拐）  3. ji__o（交）  4. b__i（摆）  5. qi__ng（墙）  6. xi__ngpi__n（相片）  7. y__nggu__ng（阳光）  8. c__nl__n（灿烂）  9. shu__ji__o（水饺）  10. hu__（回）  11. g__nd__o（感到）  12. q__gu__i（奇怪）  13. y__u（右）  14. sh__zh__（食指）  15. y__bi__n（一边）  16. zh__ngzh__（中指）  17. d__ngzu__（动作）  18. x__ngy__n（幸运）  19. w__im__i（外卖）  20. b__ngzh__（帮助）  21. k__ix__n（开心）  22. xi__o（笑）",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "课本第93页「听说词语」二：听 Audio 10-3，把听到的词语写在原书第93页图1、图2、图3、图4下，并大声朗读。图序：左上1、右上2、左下3、右下4。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "课本第93页「听说词语」三：听 Audio 10-4，把词语填入对应位置并大声朗读。去一个地方旅行：天气——蓝天____、阳光____；当地人的态度——____；食物的味道——酸、____、苦、____、咸。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            103,
+            104
+          ],
+          "printed_pages": [
+            92,
+            93
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-103.txt",
+            ".tmp/ocr-elementary-ii/page-104.txt"
+          ],
+          "audio_labels": [
+            "Audio 10-2",
+            "Audio 10-3",
+            "Audio 10-4"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 10-2",
+        "Audio 10-3",
+        "Audio 10-4"
+      ],
+      "teacher_notes": [],
+      "layout_note": "内容审阅稿；内容量和分页待批准后另行设计，未进行版式验证。"
+    },
+    {
+      "index": 6,
+      "kind": "listening_practice",
+      "title": "听短语与句子",
+      "student_visible_text": [
+        "听短语与句子",
+        "课本第94页「听说短语」一：听 Audio 10-5，补全短语并大声朗读。1. ____外卖；2. 阳光____；3. 来____一家饭馆儿；4. 墙上____着相片；5. 记不____；6. 听____我的话；7. 走____；8. ____右拐。",
+        "课本第94页「听说短语」二：跟 Audio 10-6 大声朗读：有点儿堵车、在网上订外卖、送到家、蓝天白云、阳光灿烂；笑得多开心、做吃饭的动作、交新朋友、找不到宾馆、走来走去。",
+        "课本第94页「听说短语」三：听 Audio 10-7，补全句子并大声朗读。",
+        "1. 我在网上________________。 2. 我不累，就是________________。 3. ________________很多相片。 4. 旅行的时候，我喜欢________________。 5. 我一个人________________，走了半个多小时。 6. 一个女孩儿________________，问我是不是需要帮助。 7. 我________说，________做吃饭的动作，她一看就明白了。 8. 大卫右手的食指和中指________________V字。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "听短语与句子",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "课本第94页「听说短语」一：听 Audio 10-5，补全短语并大声朗读。1. ____外卖；2. 阳光____；3. 来____一家饭馆儿；4. 墙上____着相片；5. 记不____；6. 听____我的话；7. 走____；8. ____右拐。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "课本第94页「听说短语」二：跟 Audio 10-6 大声朗读：有点儿堵车、在网上订外卖、送到家、蓝天白云、阳光灿烂；笑得多开心、做吃饭的动作、交新朋友、找不到宾馆、走来走去。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "课本第94页「听说短语」三：听 Audio 10-7，补全句子并大声朗读。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "1. 我在网上________________。 2. 我不累，就是________________。 3. ________________很多相片。 4. 旅行的时候，我喜欢________________。 5. 我一个人________________，走了半个多小时。 6. 一个女孩儿________________，问我是不是需要帮助。 7. 我________说，________做吃饭的动作，她一看就明白了。 8. 大卫右手的食指和中指________________V字。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            105
+          ],
+          "printed_pages": [
+            94
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-105.txt"
+          ],
+          "audio_labels": [
+            "Audio 10-5",
+            "Audio 10-6",
+            "Audio 10-7"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 10-5",
+        "Audio 10-6",
+        "Audio 10-7"
+      ],
+      "teacher_notes": [],
+      "layout_note": "内容审阅稿；内容量和分页待批准后另行设计，未进行版式验证。"
+    },
+    {
+      "index": 7,
+      "kind": "listening_practice",
+      "title": "听句子并回应",
+      "student_visible_text": [
+        "听句子并回应",
+        "课本第95页「听说句子」一：听 Audio 10-8，选择正确的回答，把选项填在括号里。",
+        "1.（ ）A. 我不累，就是有点儿饿　B. 真不好意思　C. 路上堵车了",
+        "2.（ ）A. 我都饿了　B. 好，就订你说的这家　C. 让他送到家吧",
+        "3.（ ）A. 我笑得多开心　B. 那儿蓝天白云，阳光灿烂　C. 我可能是2013年去的",
+        "4.（ ）A. 特别开心　B. 特别有趣　C. 我非常喜欢吃那儿的菜",
+        "5.（ ）A. 一遍一遍做动作　B. 慢慢做动作　C. 一边说一边做动作",
+        "课本第95页「听说句子」二：听 Audio 10-9，把听到的句子序号填在原书第95页相应图片下，并大声朗读。图序：左上（1）、右上（2）、左下（3）、右下（4）。",
+        "课本第96页「听说句子」三：跟 Audio 10-10 大声朗读：1. 不好意思，今天路上有点儿堵车。2. 那是我新交的朋友。3. 一直走一百米，然后往右拐。4. 我找不到宾馆了，是她帮的我。5. 墙上的相片是我旅行的时候照的。6. 我玩儿得特别开心，有很多有意思的事儿。7. 我们在网上订外卖吧。8. 那儿蓝天白云，阳光灿烂，还有很多好吃的东西。",
+        "课本第96页「听说句子」四：听 Audio 10-11，回答录音中的问题。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "听句子并回应",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "课本第95页「听说句子」一：听 Audio 10-8，选择正确的回答，把选项填在括号里。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "1.（ ）A. 我不累，就是有点儿饿　B. 真不好意思　C. 路上堵车了",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "2.（ ）A. 我都饿了　B. 好，就订你说的这家　C. 让他送到家吧",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "3.（ ）A. 我笑得多开心　B. 那儿蓝天白云，阳光灿烂　C. 我可能是2013年去的",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "4.（ ）A. 特别开心　B. 特别有趣　C. 我非常喜欢吃那儿的菜",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "5.（ ）A. 一遍一遍做动作　B. 慢慢做动作　C. 一边说一边做动作",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "课本第95页「听说句子」二：听 Audio 10-9，把听到的句子序号填在原书第95页相应图片下，并大声朗读。图序：左上（1）、右上（2）、左下（3）、右下（4）。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "课本第96页「听说句子」三：跟 Audio 10-10 大声朗读：1. 不好意思，今天路上有点儿堵车。2. 那是我新交的朋友。3. 一直走一百米，然后往右拐。4. 我找不到宾馆了，是她帮的我。5. 墙上的相片是我旅行的时候照的。6. 我玩儿得特别开心，有很多有意思的事儿。7. 我们在网上订外卖吧。8. 那儿蓝天白云，阳光灿烂，还有很多好吃的东西。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "课本第96页「听说句子」四：听 Audio 10-11，回答录音中的问题。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            106,
+            107
+          ],
+          "printed_pages": [
+            95,
+            96
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-106.txt",
+            ".tmp/ocr-elementary-ii/page-107.txt"
+          ],
+          "audio_labels": [
+            "Audio 10-8",
+            "Audio 10-9",
+            "Audio 10-10",
+            "Audio 10-11"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 10-8",
+        "Audio 10-9",
+        "Audio 10-10",
+        "Audio 10-11"
+      ],
+      "teacher_notes": [],
+      "layout_note": "内容审阅稿；内容量和分页待批准后另行设计，未进行版式验证。"
+    },
+    {
+      "index": 8,
+      "kind": "listening_comprehension",
+      "title": "听对话一、二",
+      "student_visible_text": [
+        "听对话一、二",
+        "课本第96—97页「听说一段话」第一段《去大卫家玩儿》：听 Audio 10-12，选择正确答案。",
+        "第96页第1题（1）安娜为什么来晚了？（ ）A. 路上堵车了　B. 安娜饿了　C. 安娜家离大卫家太远了　D. 安娜订了四川菜",
+        "（2）大卫让安娜做什么？（ ）A. 等一会儿　B. 订外卖　C. 坐下休息会儿　D. 先吃饭",
+        "（3）大卫和安娜在哪儿吃饭？（ ）A. 在家　B. 在饭馆儿　C. 楼下　D. 不知道",
+        "第97页第2题：再听一遍，根据问题和提示词语复述：（1）安娜为什么来晚了？（2）到大卫家以后，他们做了什么？提示词语：堵车；有点儿；网上；订；外卖。",
+        "课本第97页第二段《旅行的相片》：听 Audio 10-13，选择正确答案。",
+        "第1题（1）大卫家的墙上贴着什么？（ ）A. 相片　B. 画　C. 纸　D. 什么也没贴",
+        "（2）大卫最喜欢的相片是哪张？（ ）A. 有四川人的相片　B. 在四川照的相片　C. 和别人的合影　D. 吃东西的相片",
+        "（3）大卫为什么喜欢四川？（ ）A. 四川的阳光好　B. 四川人热情，好吃的多　C. 可以拍很多相片　D. 四川人说话清楚",
+        "第2题：再听一遍，根据问题和提示词语复述：（1）大卫是什么时候去的四川？（2）大卫在四川拍的相片怎么样？提示词语：可能；蓝天；阳光；笑；摆。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "听对话一、二",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "课本第96—97页「听说一段话」第一段《去大卫家玩儿》：听 Audio 10-12，选择正确答案。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "第96页第1题（1）安娜为什么来晚了？（ ）A. 路上堵车了　B. 安娜饿了　C. 安娜家离大卫家太远了　D. 安娜订了四川菜",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "（2）大卫让安娜做什么？（ ）A. 等一会儿　B. 订外卖　C. 坐下休息会儿　D. 先吃饭",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "（3）大卫和安娜在哪儿吃饭？（ ）A. 在家　B. 在饭馆儿　C. 楼下　D. 不知道",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "第97页第2题：再听一遍，根据问题和提示词语复述：（1）安娜为什么来晚了？（2）到大卫家以后，他们做了什么？提示词语：堵车；有点儿；网上；订；外卖。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "课本第97页第二段《旅行的相片》：听 Audio 10-13，选择正确答案。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "第1题（1）大卫家的墙上贴着什么？（ ）A. 相片　B. 画　C. 纸　D. 什么也没贴",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "（2）大卫最喜欢的相片是哪张？（ ）A. 有四川人的相片　B. 在四川照的相片　C. 和别人的合影　D. 吃东西的相片",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "（3）大卫为什么喜欢四川？（ ）A. 四川的阳光好　B. 四川人热情，好吃的多　C. 可以拍很多相片　D. 四川人说话清楚",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "第2题：再听一遍，根据问题和提示词语复述：（1）大卫是什么时候去的四川？（2）大卫在四川拍的相片怎么样？提示词语：可能；蓝天；阳光；笑；摆。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            107,
+            108
+          ],
+          "printed_pages": [
+            96,
+            97
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-107.txt",
+            ".tmp/ocr-elementary-ii/page-108.txt"
+          ],
+          "audio_labels": [
+            "Audio 10-12",
+            "Audio 10-13"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 10-12",
+        "Audio 10-13"
+      ],
+      "teacher_notes": [],
+      "layout_note": "内容审阅稿；内容量和分页待批准后另行设计，未进行版式验证。"
+    },
+    {
+      "index": 9,
+      "kind": "listening_comprehension",
+      "title": "听对话三、四",
+      "student_visible_text": [
+        "听对话三、四",
+        "课本第97—98页「听说一段话」第三段《旅行中一件有意思的事儿》：听 Audio 10-14，选择正确答案。",
+        "第97页第1题（1）大卫想吃什么？（ ）A. 包子　B. 米饭　C. 好吃的　D. 水饺",
+        "（2）服务员认为大卫想做什么？（ ）A. 吃饭　B. 睡觉　C. 开玩笑　D. 不知道大卫想做什么",
+        "（3）服务员为什么听懂了？（ ）A. 大卫说了很多次　B. 大卫练习了很多次　C. 大卫一边说一边做动作　D. 大卫让服务员看手机",
+        "第98页第2题：再听一遍，根据问题和提示词语复述：大卫旅行的时候，发生了什么有意思的事儿？提示词语：睡觉；水饺；听懂；一边……一边……；一……就……。",
+        "课本第98页第四段《旅行中一件幸运的事儿》：听 Audio 10-15，选择正确答案。",
+        "第1题（1）大卫和那个女孩儿是怎么认识的？（ ）A. 女孩儿帮助了大卫　B. 大卫帮助了她　C. 他们在宾馆认识的　D. 女孩儿是宾馆的服务员",
+        "（2）大卫为什么在路上走来走去？（ ）A. 找不到钥匙了　B. 想在路上走走　C. 找不到宾馆了　D. 看见了一个漂亮的姑娘",
+        "（3）大卫应该怎么走才能到宾馆？（ ）A. 往右拐，然后往前走一百米　B. 往前走，然后往右，拐走一百米　C. 往前走一百米，然后往右拐　D. 往前走一百米，然后往左拐",
+        "第2题：再听一遍，根据问题和提示词语复述：（1）安娜为什么觉得大卫很幸运？（2）女孩儿是怎么帮助大卫的？提示词语：有一天；找不到；V来V去；往……走；然后。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "听对话三、四",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "课本第97—98页「听说一段话」第三段《旅行中一件有意思的事儿》：听 Audio 10-14，选择正确答案。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "第97页第1题（1）大卫想吃什么？（ ）A. 包子　B. 米饭　C. 好吃的　D. 水饺",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "（2）服务员认为大卫想做什么？（ ）A. 吃饭　B. 睡觉　C. 开玩笑　D. 不知道大卫想做什么",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "（3）服务员为什么听懂了？（ ）A. 大卫说了很多次　B. 大卫练习了很多次　C. 大卫一边说一边做动作　D. 大卫让服务员看手机",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "第98页第2题：再听一遍，根据问题和提示词语复述：大卫旅行的时候，发生了什么有意思的事儿？提示词语：睡觉；水饺；听懂；一边……一边……；一……就……。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "课本第98页第四段《旅行中一件幸运的事儿》：听 Audio 10-15，选择正确答案。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "第1题（1）大卫和那个女孩儿是怎么认识的？（ ）A. 女孩儿帮助了大卫　B. 大卫帮助了她　C. 他们在宾馆认识的　D. 女孩儿是宾馆的服务员",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "（2）大卫为什么在路上走来走去？（ ）A. 找不到钥匙了　B. 想在路上走走　C. 找不到宾馆了　D. 看见了一个漂亮的姑娘",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "（3）大卫应该怎么走才能到宾馆？（ ）A. 往右拐，然后往前走一百米　B. 往前走，然后往右，拐走一百米　C. 往前走一百米，然后往右拐　D. 往前走一百米，然后往左拐",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "第2题：再听一遍，根据问题和提示词语复述：（1）安娜为什么觉得大卫很幸运？（2）女孩儿是怎么帮助大卫的？提示词语：有一天；找不到；V来V去；往……走；然后。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            108,
+            109
+          ],
+          "printed_pages": [
+            97,
+            98
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-108.txt",
+            ".tmp/ocr-elementary-ii/page-109.txt"
+          ],
+          "audio_labels": [
+            "Audio 10-14",
+            "Audio 10-15"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 10-14",
+        "Audio 10-15"
+      ],
+      "teacher_notes": [],
+      "layout_note": "内容审阅稿；内容量和分页待批准后另行设计，未进行版式验证。"
+    },
+    {
+      "index": 10,
+      "kind": "speaking",
+      "title": "复述旅行中的一件事",
+      "student_visible_text": [
+        "复述旅行中的一件事",
+        "课本第98页「综合练习」一：听 Audio 10-16，根据提示词语复述听到的短文。",
+        "提示词语：贴着；最喜欢；蓝天；阳光；开心；热情；记不清楚；可能；有意思；水饺；睡觉；想吃；听成；认识；找不到；帮助；是……的。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "复述旅行中的一件事",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "课本第98页「综合练习」一：听 Audio 10-16，根据提示词语复述听到的短文。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "提示词语：贴着；最喜欢；蓝天；阳光；开心；热情；记不清楚；可能；有意思；水饺；睡觉；想吃；听成；认识；找不到；帮助；是……的。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            109
+          ],
+          "printed_pages": [
+            98
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-109.txt"
+          ],
+          "audio_labels": [
+            "Audio 10-16"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 10-16"
+      ],
+      "teacher_notes": [],
+      "layout_note": "内容审阅稿；内容量和分页待批准后另行设计，未进行版式验证。"
+    },
+    {
+      "index": 11,
+      "kind": "speaking",
+      "title": "介绍一次旅行并做小调查",
+      "student_visible_text": [
+        "介绍一次旅行并做小调查",
+        "课本第99页「综合练习」二：和同学扮演不同的角色，完成下面的对话。",
+        "（1）去过哪儿旅行：A：你喜欢旅行吗？ B：……。 A：你去过哪儿？ B：我去过……。 A：你最喜欢的地方是哪儿？ B：……，因为……。",
+        "（2）在旅行时最开心的事儿：A：你去……玩儿得怎么样？ B：我玩儿得……。 A：有什么有意思的事儿吗？给我讲讲吧。 B：我记得……。 A：在旅行时，你遇到过什么困难吗？ B：……。",
+        "（3）还想去哪儿旅行：A：如果你有时间，你还想去哪儿旅行？ B：我想去……。 A：为什么？ B：因为……。 A：我也想去……，如果有机会，我们一起去吧！ B：……。",
+        "课本第99—100页「综合练习」三：根据参考词语和句式，给大家讲一讲你的一次旅行。1. 你去哪儿旅行了？2. 你玩儿得怎么样？3. 旅行中你遇到了什么有意思的事情？4. 你还想去什么地方旅行？为什么？",
+        "参考词语：拍（相片）、有意思、开心、环境、阳光、热情、幸运。参考句式：V＋着、找不到、听不懂、一边……一边……、记不清楚、往……走、（往）……拐。",
+        "课本第100页「综合练习」四：问三至五个朋友关于旅行的问题，将调查结果在班里报告。可以问：1. 你喜欢旅行吗？为什么？2. 你喜欢和谁一起去旅行？为什么？3. 你喜欢去什么样的地方旅行？4. 你觉得旅行会给你带来什么？",
+        "线上预习：先根据上面四个问题准备自己的回答和调查记录；与朋友调查及班里报告按课本要求进行。",
+        "课本第100页「常用句子」：1. 我家墙上贴着很多旅行时照的照片。2. 我记不清楚了，可能是2018年去的那儿。3. 那儿蓝天白云，阳光灿烂，真漂亮！4. 那儿的人很热情，好吃的东西又多，所以我很喜欢那儿。5. 我在旅行中交了几个新朋友。6. 我一边说，一边做动作，服务员才明白我要“水饺”。7. 我找不到宾馆了，急得我在路上走来走去。8. 这个时候，我看见一个人走过来，她帮助了我。9. 我真幸运！"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "介绍一次旅行并做小调查",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "课本第99页「综合练习」二：和同学扮演不同的角色，完成下面的对话。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "（1）去过哪儿旅行：A：你喜欢旅行吗？ B：……。 A：你去过哪儿？ B：我去过……。 A：你最喜欢的地方是哪儿？ B：……，因为……。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "（2）在旅行时最开心的事儿：A：你去……玩儿得怎么样？ B：我玩儿得……。 A：有什么有意思的事儿吗？给我讲讲吧。 B：我记得……。 A：在旅行时，你遇到过什么困难吗？ B：……。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "（3）还想去哪儿旅行：A：如果你有时间，你还想去哪儿旅行？ B：我想去……。 A：为什么？ B：因为……。 A：我也想去……，如果有机会，我们一起去吧！ B：……。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "课本第99—100页「综合练习」三：根据参考词语和句式，给大家讲一讲你的一次旅行。1. 你去哪儿旅行了？2. 你玩儿得怎么样？3. 旅行中你遇到了什么有意思的事情？4. 你还想去什么地方旅行？为什么？",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "参考词语：拍（相片）、有意思、开心、环境、阳光、热情、幸运。参考句式：V＋着、找不到、听不懂、一边……一边……、记不清楚、往……走、（往）……拐。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "课本第100页「综合练习」四：问三至五个朋友关于旅行的问题，将调查结果在班里报告。可以问：1. 你喜欢旅行吗？为什么？2. 你喜欢和谁一起去旅行？为什么？3. 你喜欢去什么样的地方旅行？4. 你觉得旅行会给你带来什么？",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "线上预习：先根据上面四个问题准备自己的回答和调查记录；与朋友调查及班里报告按课本要求进行。",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        },
+        {
+          "type": "text",
+          "text": "课本第100页「常用句子」：1. 我家墙上贴着很多旅行时照的照片。2. 我记不清楚了，可能是2018年去的那儿。3. 那儿蓝天白云，阳光灿烂，真漂亮！4. 那儿的人很热情，好吃的东西又多，所以我很喜欢那儿。5. 我在旅行中交了几个新朋友。6. 我一边说，一边做动作，服务员才明白我要“水饺”。7. 我找不到宾馆了，急得我在路上走来走去。8. 这个时候，我看见一个人走过来，她帮助了我。9. 我真幸运！",
+          "text_role": "primary",
+          "layout_status": "pending_after_content_approval"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            110,
+            111
+          ],
+          "printed_pages": [
+            99,
+            100
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-110.txt",
+            ".tmp/ocr-elementary-ii/page-111.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [],
+      "teacher_notes": [
+        "将教材同伴任务改为个人预习准备；实际同伴交流留待课堂，不要求在线配对。"
+      ],
+      "layout_note": "内容审阅稿；内容量和分页待批准后另行设计，未进行版式验证。"
+    }
+  ],
+  "source_coverage": [
+    {
+      "tracks": [
+        "10-1",
+        "10-2"
+      ],
+      "printed_pages": [
+        91,
+        92
+      ],
+      "input": "22项词语及补拼音/标声调任务",
+      "response": "跟读词语并补写拼音声调。"
+    },
+    {
+      "tracks": [
+        "10-3",
+        "10-4"
+      ],
+      "printed_pages": [
+        93
+      ],
+      "input": "图片词语与旅行信息分类表",
+      "response": "写图词并把旅行信息放到相应类别。"
+    },
+    {
+      "tracks": [
+        "10-5",
+        "10-6",
+        "10-7"
+      ],
+      "printed_pages": [
+        94
+      ],
+      "input": "短语补全、短语朗读和句子补全",
+      "response": "按录音补全并朗读词语短语句子。"
+    },
+    {
+      "tracks": [
+        "10-8",
+        "10-9",
+        "10-10",
+        "10-11"
+      ],
+      "printed_pages": [
+        95,
+        96
+      ],
+      "input": "句子回应、图片序号、句子朗读及口头问题",
+      "response": "选择回应、配图并口头作答。"
+    },
+    {
+      "tracks": [
+        "10-12",
+        "10-13",
+        "10-14",
+        "10-15"
+      ],
+      "printed_pages": [
+        96,
+        97,
+        98
+      ],
+      "input": "四段旅行对话、听力问题与复述提示",
+      "response": "听后记录并按提示词复述，不放标准答案。"
+    },
+    {
+      "tracks": [
+        "10-16"
+      ],
+      "printed_pages": [
+        98
+      ],
+      "input": "综合短文提示词",
+      "response": "口头复述旅行中的趣事。"
+    },
+    {
+      "tracks": [],
+      "printed_pages": [
+        99,
+        100
+      ],
+      "input": "旅行对话框架、个人旅行介绍和3—5人小调查",
+      "response": "先独立准备旅行介绍、调查问题及汇报句；实际调查留待课堂。"
+    }
+  ],
+  "notes": [
+    "本文件仅为逐页内容审阅稿，不是批准记录、PPT、图片、音频或发布包。",
+    "学生文案为简体中文；不含答案。",
+    "线上预习任务仅要求个人完成准备；教材中的同伴交流与课堂互动在课上进行。"
+  ],
+  "vocabulary_inventory": [
+    {
+      "word": "照",
+      "pinyin": "zhào",
+      "part_of_speech": "动词",
+      "meaning_vi": "chụp (ảnh)",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我们一起照相吧。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这张相片是我旅行时照的。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          102
+        ],
+        "printed_pages": [
+          91
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-102.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "拐",
+      "pinyin": "guǎi",
+      "part_of_speech": "动词",
+      "meaning_vi": "rẽ, quẹo",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "前面往右拐。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "过了银行再往左拐。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          102
+        ],
+        "printed_pages": [
+          91
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-102.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "交",
+      "pinyin": "jiāo",
+      "part_of_speech": "动词",
+      "meaning_vi": "kết (bạn)",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我在旅行中交了新朋友。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "她喜欢交朋友。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          102
+        ],
+        "printed_pages": [
+          91
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-102.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "摆",
+      "pinyin": "bǎi",
+      "part_of_speech": "动词",
+      "meaning_vi": "tạo, làm (động tác, tư thế); bày",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "照相时，他摆了一个动作。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "桌上摆着几张相片。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          102
+        ],
+        "printed_pages": [
+          91
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-102.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "墙",
+      "pinyin": "qiáng",
+      "part_of_speech": "名词",
+      "meaning_vi": "tường",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "墙上贴着一张相片。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这面墙是白色的。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          102
+        ],
+        "printed_pages": [
+          91
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-102.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "相片",
+      "pinyin": "xiàngpiàn",
+      "part_of_speech": "名词",
+      "meaning_vi": "ảnh, tấm ảnh",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "这张相片是我在四川照的。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "墙上有很多相片。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          102
+        ],
+        "printed_pages": [
+          91
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-102.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "阳光",
+      "pinyin": "yángguāng",
+      "part_of_speech": "名词",
+      "meaning_vi": "ánh nắng",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "今天阳光很好。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "早上的阳光照进房间。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          102
+        ],
+        "printed_pages": [
+          91
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-102.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "灿烂",
+      "pinyin": "cànlàn",
+      "part_of_speech": "形容词",
+      "meaning_vi": "rực rỡ",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "今天阳光灿烂。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "她笑得很灿烂。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          102
+        ],
+        "printed_pages": [
+          91
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-102.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "水饺",
+      "pinyin": "shuǐjiǎo",
+      "part_of_speech": "名词",
+      "meaning_vi": "sủi cảo",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我想吃水饺。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "妈妈做的水饺很好吃。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          102
+        ],
+        "printed_pages": [
+          91
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-102.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "回",
+      "pinyin": "huí",
+      "part_of_speech": "量词",
+      "meaning_vi": "lần (lượng từ chỉ số lần)",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我去过四川两回。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这个故事我听过一回。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          102
+        ],
+        "printed_pages": [
+          91
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-102.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "感到",
+      "pinyin": "gǎndào",
+      "part_of_speech": "动词",
+      "meaning_vi": "cảm thấy",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我感到很开心。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "听到这个消息，他感到很奇怪。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          102
+        ],
+        "printed_pages": [
+          91
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-102.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "奇怪",
+      "pinyin": "qíguài",
+      "part_of_speech": "形容词",
+      "meaning_vi": "lạ, kỳ lạ",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "这件事很奇怪。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "他今天没来，我觉得很奇怪。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          102
+        ],
+        "printed_pages": [
+          91
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-102.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "右",
+      "pinyin": "yòu",
+      "part_of_speech": "名词/方位词",
+      "meaning_vi": "bên phải",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "前面往右拐。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "我的右手拿着手机。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          102
+        ],
+        "printed_pages": [
+          91
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-102.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "食指",
+      "pinyin": "shízhǐ",
+      "part_of_speech": "名词",
+      "meaning_vi": "ngón trỏ",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "他用食指指着相片。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "请伸出你的食指。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          102
+        ],
+        "printed_pages": [
+          91
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-102.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "一边",
+      "pinyin": "yìbiān",
+      "part_of_speech": "副词",
+      "meaning_vi": "vừa... vừa...",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "她一边说一边笑。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "我一边吃饭一边看电视。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          102
+        ],
+        "printed_pages": [
+          91
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-102.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "中指",
+      "pinyin": "zhōngzhǐ",
+      "part_of_speech": "名词",
+      "meaning_vi": "ngón giữa",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "他伸出食指和中指。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "我的中指有点儿疼。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          102
+        ],
+        "printed_pages": [
+          91
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-102.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "动作",
+      "pinyin": "dòngzuò",
+      "part_of_speech": "名词",
+      "meaning_vi": "động tác",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "他做了一个吃饭的动作。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这个动作很简单。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          103
+        ],
+        "printed_pages": [
+          92
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-103.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "幸运",
+      "pinyin": "xìngyùn",
+      "part_of_speech": "形容词",
+      "meaning_vi": "may mắn",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "找不到路时有人帮我，我真幸运。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "她很幸运，找到了钱包。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          103
+        ],
+        "printed_pages": [
+          92
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-103.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "外卖",
+      "pinyin": "wàimài",
+      "part_of_speech": "名词",
+      "meaning_vi": "đồ ăn giao tận nơi",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我们在网上订外卖吧。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "外卖送到了，快来吃饭。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          103
+        ],
+        "printed_pages": [
+          92
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-103.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "帮助",
+      "pinyin": "bāngzhù",
+      "part_of_speech": "动词",
+      "meaning_vi": "giúp đỡ",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "谢谢你帮助我。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "她帮助我找到了宾馆。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          103
+        ],
+        "printed_pages": [
+          92
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-103.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "开心",
+      "pinyin": "kāixīn",
+      "part_of_speech": "形容词",
+      "meaning_vi": "vui, vui vẻ",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我们玩得很开心。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "见到老朋友，我很开心。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          103
+        ],
+        "printed_pages": [
+          92
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-103.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    },
+    {
+      "word": "笑",
+      "pinyin": "xiào",
+      "part_of_speech": "动词",
+      "meaning_vi": "cười",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "她看见我就笑了。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "大家听了都笑了。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          103
+        ],
+        "printed_pages": [
+          92
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-103.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "verification": {
+        "textbook_wordlist": "已逐项对照原教材词表扫描页的字形、拼音和词性；原词性字段中的补充分类保留。",
+        "context": "已结合本课印刷页短语、句子及听力练习提示核对用法；例句为自行撰写。",
+        "status": "draft_pending_review"
+      }
+    }
+  ],
+  "content_gaps": [
+    "词语越文释义及例句均为待审草稿，班级语言范围尚未核实。",
+    "音轨仅对照原页编号，语义、解码与实际播放未核验。"
+  ],
+  "vocabulary_review_v02": {
+    "status": "draft_pending_review",
+    "scope": "仅补充词语越南语释义及每词两句中文例句；保留 v01 其他内容。",
+    "source_check": "原教材 PDF 第 102–103 页（印刷页 91–92）逐项核对词表；参考本课练习中的短语、句子和听力问题语境。",
+    "limitations": [
+      "未逐轨试听或核对听力文本，语境依据教材可见练习与提示；尚待教师逐项审阅释义、例句及适用程度。",
+      "班级目标 HSK 标准版本和实际已学词语未在本次核实；例句用于审阅，不能视为已确认适合学生。",
+      "保留的 v01 幻灯片文案和版面未随词条补充同步修改；未来生成前须建立内容约定、同步并核对。"
+    ],
+    "human_approval": "未获批准",
+    "source_notes": [
+      "教材词表将“拐”英译为 to limp；本课印刷页94、96、98、100的“右拐／往右拐”指转弯，本稿按该语境释义，差异待教师确认。",
+      "词表位于 PDF 102–103 页；v01 词条 source_ref 误列 102、111，保留原记录并以此更正提示。",
+      "“右”教材标名词，v01 补充方位词，保留原分类。"
+    ]
+  },
+  "content_gaps_v02": [
+    "越南语释义及例句已补齐，均为 draft_pending_review，尚待教师逐项审阅。",
+    "尚无本教材专属在线内容约定和例句库；音轨尚未逐段试听/核对。",
+    "v01 content_gaps 和 future_generation_gates 为原版历史记录；有关词条留空的描述不代表 v02 当前状态。"
+  ],
+  "independent_review_v03": {
+    "status": "incomplete_draft_pending_review",
+    "completed": "依据教材 OCR 对学生页 5、6、8、9（第10课另含第7页）补充课本页码、题目位置及复述提示；保留原有来源映射，未录入答案。",
+    "limitations": [
+      "尚未完成逐页扫描、配套听力文本及全部词条、越文释义和两句例句的独立核对；不能把本稿视为第二轮复核完成。",
+      "教材图片和选项仍依赖学生持有课本；音轨语义、解码和播放尚未核验。",
+      "第16课原书154—155缺页不属于本课范围，本次未处理。"
+    ],
+    "approval": "not_approved"
+  },
+  "v04_source_review": {
+    "status": "draft_pending_human_review",
+    "base": "content-review-v03.json",
+    "scope": "仅 boya-elementary-ii:lesson-10；逐页核对 PDF 102–111（印刷 91–100）及对应 OCR，补齐练习内容，不制作 PPT。",
+    "audio_page_map": {
+      "10-1": "91–92 词语",
+      "10-2": "92 听说词语一",
+      "10-3": "93 听说词语二",
+      "10-4": "93 听说词语三",
+      "10-5": "94 听说短语一",
+      "10-6": "94 听说短语二",
+      "10-7": "94 听说短语三",
+      "10-8": "95 听说句子一",
+      "10-9": "95 听说句子二",
+      "10-10": "96 听说句子三",
+      "10-11": "96 听说句子四",
+      "10-12": "96–97 第一段",
+      "10-13": "97 第二段",
+      "10-14": "97–98 第三段",
+      "10-15": "98 第四段",
+      "10-16": "98 综合练习一"
+    },
+    "image_source": "图片题使用课本印刷页93的图1–4和第95页的图（1）–（4），均按左上、右上、左下、右下顺序；不以文字代替图片。",
+    "limitations": [
+      "Audio 10-11 的问题仅在录音中，原书未印出；须听录音作答，录音内容尚未试听核对。",
+      "原书第98页第四段第1题（3）B选项标点保留原样，语意待审。",
+      "词语越文释义及例句保留 v03 草稿，尚待教师审核；教材“拐”英文释义与本课转弯语境差异待审。",
+      "历史 v02/v03 审阅记录为当时状态，不代表 v04 当前缺口；本稿未获内容批准。",
+      "学生页面为内容审阅结构，内容较多，不代表已完成实际投影布局。"
+    ]
+  }
+}

@@ -1,0 +1,2620 @@
+{
+  "identity": {
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-03",
+    "lesson_key": "boya-elementary-ii:lesson-03",
+    "artifact_id": "content-review-v06",
+    "registry_status": "pending_registration",
+    "offering_textbook_binding_status": "pending"
+  },
+  "artifact_status": "design_draft_for_content_review",
+  "approval_status": "not_approved",
+  "release_status": "not_released",
+  "book": {
+    "title": "《博雅汉语听说·初级起步篇 II》",
+    "source_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+    "pdf_page_range": [
+      34,
+      43
+    ],
+    "printed_page_range": [
+      23,
+      32
+    ],
+    "ocr_range": [
+      ".tmp/ocr-elementary-ii/page-034.txt",
+      ".tmp/ocr-elementary-ii/page-035.txt",
+      ".tmp/ocr-elementary-ii/page-036.txt",
+      ".tmp/ocr-elementary-ii/page-037.txt",
+      ".tmp/ocr-elementary-ii/page-038.txt",
+      ".tmp/ocr-elementary-ii/page-039.txt",
+      ".tmp/ocr-elementary-ii/page-040.txt",
+      ".tmp/ocr-elementary-ii/page-041.txt",
+      ".tmp/ocr-elementary-ii/page-042.txt",
+      ".tmp/ocr-elementary-ii/page-043.txt"
+    ],
+    "source_check": "v06核查PDF第34—43页扫描及对应OCR；音频内容、解码和播放未核查。",
+    "ocr_corrections_and_risks": [
+      "OCR 对繁体/简体字、数字、标点、拼音声调及词类表格有误识；本稿词语抄录以原PDF画面复核。",
+      "音频内容尚未逐段听核，文件存在不代表文件与教材轨目语义相符。",
+      "配套《听力文本及参考答案》扫描PDF本次未使用；不将答案或转写内容加入学生可见稿。"
+    ]
+  },
+  "source_inventory": {
+    "audio_directory": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-03",
+    "tracks": [
+      {
+        "label": "Audio 3-1",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-03/3-1.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 3-2",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-03/3-2.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 3-3",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-03/3-3.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 3-4",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-03/3-4.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 3-5",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-03/3-5.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 3-6",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-03/3-6.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 3-7",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-03/3-7.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 3-8",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-03/3-8.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 3-9",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-03/3-9.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 3-10",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-03/3-10.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 3-11",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-03/3-11.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 3-12",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-03/3-12.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 3-13",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-03/3-13.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 3-14",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-03/3-14.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      },
+      {
+        "label": "Audio 3-15",
+        "source_path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-03/3-15.mp3",
+        "file_exists": true,
+        "source_verified": false,
+        "semantic_verified": false,
+        "decode_verified": false,
+        "playback_verified": false,
+        "limitation": "本次只核对教材出现的音轨编号与本地文件名存在；未逐段比对内容、解码或實播。"
+      }
+    ]
+  },
+  "future_generation_gates": [
+    "当前 registry 未登记 boya-elementary-ii，当前提供的 2027-spring offering 与该教材绑定均待补登记。",
+    "新课线上 PPT 制作前须读取本教材适用的 boya-online-content-contract.json 与 boya-example-bank.json；当前分支没有这两份本教材配置。",
+    "词语越文释义与每词两条例句均为待审初稿，须完成审阅并登记至本教材适用的例句库。",
+    "需先核准本稿具体内容，再做 PPT / 图片 / 其他视觉稿。"
+  ],
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "title": "第3课｜我丢了一个钱包",
+      "student_visible_text": [
+        "第3课｜我丢了一个钱包",
+        "博雅汉语听说·初级起步篇 II",
+        "一年级下学期全班｜线上预习内容审阅稿 v06"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "第3课｜我丢了一个钱包",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "博雅汉语听说·初级起步篇 II",
+          "x": 0.85,
+          "y": 1.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "一年级下学期全班｜线上预习内容审阅稿 v06",
+          "x": 0.85,
+          "y": 2.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            34
+          ],
+          "printed_pages": [
+            23
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-034.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [],
+      "teacher_notes": [
+        "封面标题逐字核对教材第23页。书上QR只标“听力录音”；此审阅稿不收录或改写QR目标链接。"
+      ],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 2,
+      "kind": "learning_flow",
+      "title": "学习流程图",
+      "student_visible_text": [
+        "学习流程图",
+        "先认读本课词语，再听词语、短语和句子。",
+        "接着听四段对话与一段短文，练习抓取信息并复述。",
+        "最后准备说明钱包特征、写寻物启事和告知拾到者联系方式。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "学习流程图",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "先认读本课词语，再听词语、短语和句子。",
+          "x": 0.85,
+          "y": 1.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "接着听四段对话与一段短文，练习抓取信息并复述。",
+          "x": 0.85,
+          "y": 2.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "最后准备说明钱包特征、写寻物启事和告知拾到者联系方式。",
+          "x": 0.85,
+          "y": 3.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            34,
+            37,
+            39,
+            41,
+            42
+          ],
+          "printed_pages": [
+            23,
+            26,
+            28,
+            30,
+            31
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-034.txt",
+            ".tmp/ocr-elementary-ii/page-037.txt",
+            ".tmp/ocr-elementary-ii/page-039.txt",
+            ".tmp/ocr-elementary-ii/page-041.txt",
+            ".tmp/ocr-elementary-ii/page-042.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [],
+      "teacher_notes": [
+        "目标为依据本课练习所作的审阅稿概括，待教师确认；不是教材原文目标。"
+      ],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 3,
+      "kind": "vocabulary",
+      "title": "词语｜1—8",
+      "student_visible_text": [
+        "词语｜1—8",
+        "丢  diū  动词",
+        "钱包  qiánbāo  名词",
+        "穿  chuān  动词",
+        "先  xiān  副词",
+        "好像  hǎoxiàng  副词",
+        "跑步  pǎobù  词类原书未标",
+        "刚才  gāngcái  名词",
+        "样子  yàngzi  名词"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "词语｜1—8",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "丢  diū  动词",
+          "x": 0.8,
+          "y": 1.55,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "钱包  qiánbāo  名词",
+          "x": 0.8,
+          "y": 2.7,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "穿  chuān  动词",
+          "x": 0.8,
+          "y": 3.8499999999999996,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "先  xiān  副词",
+          "x": 0.8,
+          "y": 5.0,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "好像  hǎoxiàng  副词",
+          "x": 6.8,
+          "y": 1.55,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "跑步  pǎobù  词类原书未标",
+          "x": 6.8,
+          "y": 2.7,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "刚才  gāngcái  名词",
+          "x": 6.8,
+          "y": 3.8499999999999996,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "样子  yàngzi  名词",
+          "x": 6.8,
+          "y": 5.0,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            34,
+            35
+          ],
+          "printed_pages": [
+            23,
+            24
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-034.txt",
+            ".tmp/ocr-elementary-ii/page-035.txt"
+          ],
+          "audio_labels": [
+            "3-1"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 3-1"
+      ],
+      "teacher_notes": [
+        "词类及拼音逐项据教材词语表转录；越文释义和独立例句尚未补入或审核，不能进入生成稿。"
+      ],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 4,
+      "kind": "vocabulary",
+      "title": "词语｜9—16",
+      "student_visible_text": [
+        "词语｜9—16",
+        "头发  tóufa  名词",
+        "眼睛  yǎnjing  名词",
+        "个子  gèzi  名词",
+        "衬衫  chènshān  名词",
+        "左右  zuǒyòu  名词",
+        "操场  cāochǎng  名词",
+        "联系  liánxì  动词",
+        "牛仔裤  niúzǎikù  名词"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "词语｜9—16",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "头发  tóufa  名词",
+          "x": 0.8,
+          "y": 1.55,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "眼睛  yǎnjing  名词",
+          "x": 0.8,
+          "y": 2.7,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "个子  gèzi  名词",
+          "x": 0.8,
+          "y": 3.8499999999999996,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "衬衫  chènshān  名词",
+          "x": 0.8,
+          "y": 5.0,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "左右  zuǒyòu  名词",
+          "x": 6.8,
+          "y": 1.55,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "操场  cāochǎng  名词",
+          "x": 6.8,
+          "y": 2.7,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "联系  liánxì  动词",
+          "x": 6.8,
+          "y": 3.8499999999999996,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "牛仔裤  niúzǎikù  名词",
+          "x": 6.8,
+          "y": 5.0,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            34,
+            35
+          ],
+          "printed_pages": [
+            23,
+            24
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-034.txt",
+            ".tmp/ocr-elementary-ii/page-035.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [],
+      "teacher_notes": [
+        "词类及拼音逐项据教材词语表转录；越文释义和独立例句尚未补入或审核，不能进入生成稿。"
+      ],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 5,
+      "kind": "vocabulary",
+      "title": "词语｜17—24",
+      "student_visible_text": [
+        "词语｜17—24",
+        "拾到者  shídàozhě  名词",
+        "寻物启事  xúnwù qǐshì  原书未标词类",
+        "书包  shūbāo  名词",
+        "着  zhe  助词",
+        "里面  lǐmiàn  名词",
+        "长  zhǎng  动词",
+        "背  bēi  动词",
+        "照片  zhàopiàn  名词"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "词语｜17—24",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "拾到者  shídàozhě  名词",
+          "x": 0.8,
+          "y": 1.55,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "寻物启事  xúnwù qǐshì  原书未标词类",
+          "x": 0.8,
+          "y": 2.7,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "书包  shūbāo  名词",
+          "x": 0.8,
+          "y": 3.8499999999999996,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "着  zhe  助词",
+          "x": 0.8,
+          "y": 5.0,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "里面  lǐmiàn  名词",
+          "x": 6.8,
+          "y": 1.55,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "长  zhǎng  动词",
+          "x": 6.8,
+          "y": 2.7,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "背  bēi  动词",
+          "x": 6.8,
+          "y": 3.8499999999999996,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "照片  zhàopiàn  名词",
+          "x": 6.8,
+          "y": 5.0,
+          "w": 5.55,
+          "h": 0.9,
+          "font_size": 25,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            34,
+            35
+          ],
+          "printed_pages": [
+            23,
+            24
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-034.txt",
+            ".tmp/ocr-elementary-ii/page-035.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [],
+      "teacher_notes": [
+        "词类及拼音逐项据教材词语表转录；越文释义和独立例句尚未补入或审核，不能进入生成稿。"
+      ],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 6,
+      "kind": "listening",
+      "title": "听词语与看图说词语",
+      "student_visible_text": [
+        "听词语与看图说词语",
+        "打开课本第24页，听 Audio 3-2，补全24个词语的拼音和声调，再大声朗读。",
+        "打开课本第25页，听 Audio 3-3，把听到的词语写在对应图片下面，并大声朗读。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "听词语与看图说词语",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "打开课本第24页，听 Audio 3-2，补全24个词语的拼音和声调，再大声朗读。",
+          "x": 0.85,
+          "y": 1.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "打开课本第25页，听 Audio 3-3，把听到的词语写在对应图片下面，并大声朗读。",
+          "x": 0.85,
+          "y": 2.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            35,
+            36
+          ],
+          "printed_pages": [
+            24,
+            25
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-035.txt",
+            ".tmp/ocr-elementary-ii/page-036.txt"
+          ],
+          "audio_labels": [
+            "3-2",
+            "3-3"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 3-2",
+        "Audio 3-3"
+      ],
+      "teacher_notes": [
+        "回应类型：补写拼音和声调；把听到的词语与图片配对并书写。音频语义尚未逐段核验。"
+      ],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 7,
+      "kind": "speaking",
+      "title": "描述人物与物品",
+      "student_visible_text": [
+        "描述人物与物品",
+        "看课本第25页听说词语三的男孩儿图，用词语框中的词语描述他的样子和带的东西；每句话可以用一个或两个词语。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "描述人物与物品",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "看课本第25页听说词语三的男孩儿图，用词语框中的词语描述他的样子和带的东西；每句话可以用一个或两个词语。",
+          "x": 0.85,
+          "y": 1.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            36
+          ],
+          "printed_pages": [
+            25
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-036.txt"
+          ],
+          "audio_labels": [],
+          "note": ""
+        }
+      ],
+      "audio": [],
+      "teacher_notes": [
+        "保留教材给出的示例；其他图片描述不预填，避免替学生作答。"
+      ],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 8,
+      "kind": "listening",
+      "title": "听短语与句子",
+      "student_visible_text": [
+        "听短语与句子",
+        "打开课本第26页，听 Audio 3-4，补全7个短语；听 Audio 3-5，跟读短语。",
+        "继续听 Audio 3-6，补全句子，再大声朗读。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "听短语与句子",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "打开课本第26页，听 Audio 3-4，补全7个短语；听 Audio 3-5，跟读短语。",
+          "x": 0.85,
+          "y": 1.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "继续听 Audio 3-6，补全句子，再大声朗读。",
+          "x": 0.85,
+          "y": 2.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            37
+          ],
+          "printed_pages": [
+            26
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-037.txt"
+          ],
+          "audio_labels": [
+            "3-4",
+            "3-5",
+            "3-6"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 3-4",
+        "Audio 3-5",
+        "Audio 3-6"
+      ],
+      "teacher_notes": [
+        "回应类型：听辨后填词；跟读；按录音补写句子。具体填词答案不提供。"
+      ],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 9,
+      "kind": "listening",
+      "title": "听句子并回答",
+      "student_visible_text": [
+        "听句子并回答",
+        "听 Audio 3-7，从每题两个回答中选出合适的一项，并把选项写在课本第27页括号里。",
+        "打开课本第27页，听 Audio 3-8，把句子序号写在对应图片下方，并大声朗读。",
+        "听 Audio 3-9，跟读课本第27—28页的句子；再听 Audio 3-10，口头回答录音中的问题。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "听句子并回答",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "听 Audio 3-7，从每题两个回答中选出合适的一项，并把选项写在课本第27页括号里。",
+          "x": 0.85,
+          "y": 1.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "打开课本第27页，听 Audio 3-8，把句子序号写在对应图片下方，并大声朗读。",
+          "x": 0.85,
+          "y": 2.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "听 Audio 3-9，跟读课本第27—28页的句子；再听 Audio 3-10，口头回答录音中的问题。",
+          "x": 0.85,
+          "y": 3.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            38,
+            39
+          ],
+          "printed_pages": [
+            27,
+            28
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-038.txt",
+            ".tmp/ocr-elementary-ii/page-039.txt"
+          ],
+          "audio_labels": [
+            "3-7",
+            "3-8",
+            "3-9",
+            "3-10"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 3-7",
+        "Audio 3-8",
+        "Audio 3-9",
+        "Audio 3-10"
+      ],
+      "teacher_notes": [
+        "回应类型：选择、图片编号、跟读、口头回答。教材中的问题和选项可见，答案不在此稿提供。"
+      ],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 10,
+      "kind": "listening",
+      "title": "听四段对话，抓住关键信息",
+      "student_visible_text": [
+        "听四段对话，抓住关键信息",
+        "打开课本第28—30页，依次听 Audio 3-11 至 Audio 3-14：每段先做选择题，再听一遍，依据提示问题和词语复述。",
+        "复述时说明事情经过、时间或地点、钱包特征，以及怎样联系失主。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "听四段对话，抓住关键信息",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "打开课本第28—30页，依次听 Audio 3-11 至 Audio 3-14：每段先做选择题，再听一遍，依据提示问题和词语复述。",
+          "x": 0.85,
+          "y": 1.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "复述时说明事情经过、时间或地点、钱包特征，以及怎样联系失主。",
+          "x": 0.85,
+          "y": 2.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            39,
+            40,
+            41
+          ],
+          "printed_pages": [
+            28,
+            29,
+            30
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-039.txt",
+            ".tmp/ocr-elementary-ii/page-040.txt",
+            ".tmp/ocr-elementary-ii/page-041.txt"
+          ],
+          "audio_labels": [
+            "3-11",
+            "3-12",
+            "3-13",
+            "3-14"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 3-11",
+        "Audio 3-12",
+        "Audio 3-13",
+        "Audio 3-14"
+      ],
+      "teacher_notes": [
+        "覆盖四段：钱包丢了；写寻物启事；钱包里面有什么；拾到钱包。响应包括选择和口头复述；未依据答案册填入答案。"
+      ],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    },
+    {
+      "index": 11,
+      "kind": "speaking",
+      "title": "综合练习：说明并寻找失物",
+      "student_visible_text": [
+        "综合练习：说明并寻找失物",
+        "听 Audio 3-15，依据课本第30页提示词语复述短文，不要照读词语表。",
+        "口头说明：你什么时候、在哪里丢了什么；失物是什么样、里面有什么；拾到者怎样联系你。",
+        "打开课本第30—31页，按三个情境提示准备对话；本页只作个人预习，不要求在线寻找同伴。"
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "text": "综合练习：说明并寻找失物",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 11.8,
+          "h": 0.65,
+          "font_size": 34,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "听 Audio 3-15，依据课本第30页提示词语复述短文，不要照读词语表。",
+          "x": 0.85,
+          "y": 1.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "口头说明：你什么时候、在哪里丢了什么；失物是什么样、里面有什么；拾到者怎样联系你。",
+          "x": 0.85,
+          "y": 2.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        },
+        {
+          "type": "text",
+          "text": "打开课本第30—31页，按三个情境提示准备对话；本页只作个人预习，不要求在线寻找同伴。",
+          "x": 0.85,
+          "y": 3.5,
+          "w": 11.2,
+          "h": 0.9,
+          "font_size": 27,
+          "text_role": "primary"
+        }
+      ],
+      "source_refs": [
+        {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "pdf_pages": [
+            41,
+            42
+          ],
+          "printed_pages": [
+            30,
+            31
+          ],
+          "ocr_project_paths": [
+            ".tmp/ocr-elementary-ii/page-041.txt",
+            ".tmp/ocr-elementary-ii/page-042.txt"
+          ],
+          "audio_labels": [
+            "3-15"
+          ],
+          "note": ""
+        }
+      ],
+      "audio": [
+        "Audio 3-15"
+      ],
+      "teacher_notes": [
+        "本页将教材综合练习转为线上个人预习；书中“同学一起想办法”和教室寻物活动保留为课堂活动，不要求学生在线完成。"
+      ],
+      "layout_note": "草稿版面：简洁浅底、深蓝/青绿标题；每条学生主要内容不少于25 pt。最终布局需再绑定核准的在线PPT参考模板。"
+    }
+  ],
+  "source_coverage": [
+    {
+      "tracks": [
+        "3-1"
+      ],
+      "printed_pages": [
+        23,
+        24
+      ],
+      "input": "教材词语表；跟读词语录音",
+      "response": "听读词语，24项词语表。"
+    },
+    {
+      "tracks": [
+        "3-2"
+      ],
+      "printed_pages": [
+        24
+      ],
+      "input": "缺声调/拼音的24项词语",
+      "response": "补拼音、标声调并朗读。"
+    },
+    {
+      "tracks": [
+        "3-3"
+      ],
+      "printed_pages": [
+        25
+      ],
+      "input": "六幅图片与录音词语",
+      "response": "词语写在相应图片下。"
+    },
+    {
+      "tracks": [
+        "3-4"
+      ],
+      "printed_pages": [
+        25
+      ],
+      "input": "男孩/女孩图片及词语框",
+      "response": "每句用词语框一或两个词描述外貌/携带物。"
+    },
+    {
+      "tracks": [
+        "3-4",
+        "3-5",
+        "3-6"
+      ],
+      "printed_pages": [
+        26
+      ],
+      "input": "短语空格、句子空格及录音",
+      "response": "填空、跟读。"
+    },
+    {
+      "tracks": [
+        "3-7",
+        "3-8",
+        "3-9",
+        "3-10"
+      ],
+      "printed_pages": [
+        27,
+        28
+      ],
+      "input": "两项选择、图片、课本句子及录音问题",
+      "response": "选择、图片排序编号、朗读、口头回答。"
+    },
+    {
+      "tracks": [
+        "3-11",
+        "3-12",
+        "3-13",
+        "3-14"
+      ],
+      "printed_pages": [
+        28,
+        29
+      ],
+      "input": "四段对话；每段选择题和提示问题/词语",
+      "response": "选择；再次听后口头复述。"
+    },
+    {
+      "tracks": [
+        "3-15"
+      ],
+      "printed_pages": [
+        30
+      ],
+      "input": "一段短文与复述提示词",
+      "response": "按提示词口头复述。"
+    },
+    {
+      "tracks": [],
+      "printed_pages": [
+        30,
+        31
+      ],
+      "input": "失物情境、失物启事要点、实物和教室空间",
+      "response": "对话、写寻物启事、线下教室找物活动。后两项需课堂情境，不改造成线上同伴任务。"
+    }
+  ],
+  "notes": [
+    "本文件仅为逐页内容审阅稿，不是批准记录、PPT、图片、音频或发布包。",
+    "学生文案统一为简体中文；答案未编写。"
+  ],
+  "vocabulary_inventory": [
+    {
+      "word": "丢",
+      "pinyin": "diū",
+      "part_of_speech": "动词",
+      "meaning_vi": "làm mất",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我丢了钱包。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "他丢了一本书。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "钱包",
+      "pinyin": "qiánbāo",
+      "part_of_speech": "名词",
+      "meaning_vi": "ví tiền",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我的钱包是黑色的。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "你看到我的钱包了吗？",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "穿",
+      "pinyin": "chuān",
+      "part_of_speech": "动词",
+      "meaning_vi": "mặc; đi (giày)",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "她穿着白衬衫。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "今天你穿什么衣服？",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "先",
+      "pinyin": "xiān",
+      "part_of_speech": "副词",
+      "meaning_vi": "trước, trước tiên",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我们先去教室。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "请先写名字。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "好像",
+      "pinyin": "hǎoxiàng",
+      "part_of_speech": "副词",
+      "meaning_vi": "hình như, có vẻ",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "他好像是老师。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "钱包好像在桌子上。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "跑步",
+      "pinyin": "pǎobù",
+      "part_of_speech": "词类原书未标",
+      "meaning_vi": "chạy bộ",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我每天早上跑步。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "他在操场上跑步。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "刚才",
+      "pinyin": "gāngcái",
+      "part_of_speech": "名词",
+      "meaning_vi": "vừa nãy",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "他刚才在教室。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "刚才是谁来了？",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "样子",
+      "pinyin": "yàngzi",
+      "part_of_speech": "名词",
+      "meaning_vi": "dáng vẻ, hình dạng",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "你记得他的样子吗？",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这个包是什么样子的？",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "头发",
+      "pinyin": "tóufa",
+      "part_of_speech": "名词",
+      "meaning_vi": "tóc",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "她的头发很长。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "他的头发是黑色的。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "眼睛",
+      "pinyin": "yǎnjing",
+      "part_of_speech": "名词",
+      "meaning_vi": "mắt",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "她的眼睛很大。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "他的眼睛很漂亮。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "个子",
+      "pinyin": "gèzi",
+      "part_of_speech": "名词",
+      "meaning_vi": "chiều cao, vóc dáng",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "他的个子很高。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "她的个子不高。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "衬衫",
+      "pinyin": "chènshān",
+      "part_of_speech": "名词",
+      "meaning_vi": "áo sơ mi",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "他穿着一件白衬衫。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这件衬衫多少钱？",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "左右",
+      "pinyin": "zuǒyòu",
+      "part_of_speech": "名词",
+      "meaning_vi": "khoảng, chừng",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "他二十岁左右。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "我八点左右到学校。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "操场",
+      "pinyin": "cāochǎng",
+      "part_of_speech": "名词",
+      "meaning_vi": "sân thể dục",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "他们在操场上跑步。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "学校的操场很大。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "联系",
+      "pinyin": "liánxì",
+      "part_of_speech": "动词",
+      "meaning_vi": "liên lạc",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "请联系我的老师。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "你怎么联系他？",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "牛仔裤",
+      "pinyin": "niúzǎikù",
+      "part_of_speech": "名词",
+      "meaning_vi": "quần bò",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "她穿着蓝色牛仔裤。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这条牛仔裤很漂亮。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "拾到者",
+      "pinyin": "shídàozhě",
+      "part_of_speech": "名词",
+      "meaning_vi": "người nhặt được",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "请拾到者联系我。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "拾到者把钱包送来了。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "寻物启事",
+      "pinyin": "xúnwù qǐshì",
+      "part_of_speech": "原书未标词类",
+      "meaning_vi": "thông báo tìm đồ thất lạc",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "他写了一张寻物启事。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这里有一张寻物启事。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "书包",
+      "pinyin": "shūbāo",
+      "part_of_speech": "名词",
+      "meaning_vi": "cặp sách",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "我的书包在椅子上。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这个书包是谁的？",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "着",
+      "pinyin": "zhe",
+      "part_of_speech": "助词",
+      "meaning_vi": "trợ từ chỉ trạng thái đang duy trì",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "他穿着一件白衬衫。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "门开着。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "里面",
+      "pinyin": "lǐmiàn",
+      "part_of_speech": "名词",
+      "meaning_vi": "bên trong",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "钱包里面有一张照片。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "书包里面有什么？",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "长",
+      "pinyin": "zhǎng",
+      "part_of_speech": "动词",
+      "meaning_vi": "mọc; phát triển (tóc, cây...)",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "她的头发长得很快。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "树上长着很多叶子。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "背",
+      "pinyin": "bēi",
+      "part_of_speech": "动词",
+      "meaning_vi": "đeo trên lưng",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "他背着一个书包。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "她背着黑色的包。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    },
+    {
+      "word": "照片",
+      "pinyin": "zhàopiàn",
+      "part_of_speech": "名词",
+      "meaning_vi": "ảnh, bức ảnh",
+      "meaning_vi_status": "draft_pending_review",
+      "examples": [
+        {
+          "text": "钱包里有一张照片。",
+          "status": "draft_pending_review"
+        },
+        {
+          "text": "这张照片很好看。",
+          "status": "draft_pending_review"
+        }
+      ],
+      "source_ref": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "pdf_pages": [
+          34,
+          35
+        ],
+        "printed_pages": [
+          23,
+          24
+        ],
+        "ocr_project_paths": [
+          ".tmp/ocr-elementary-ii/page-034.txt",
+          ".tmp/ocr-elementary-ii/page-035.txt"
+        ],
+        "audio_labels": [],
+        "note": ""
+      },
+      "example_source": "newly authored draft; pending review and dedicated example bank registration"
+    }
+  ],
+  "content_gaps": [
+    "词语越文释义和每词两条例句已补为待审初稿，尚未完成逐项审定。",
+    "需建立并审阅本教材专用的线上内容合同和例句库，才能进入线上PPT生成预检。",
+    "全部词语的越文释义、拼音和两条例句尚未完成本轮独立逐项审查，保留待审状态。",
+    "录音内容、解码和实际播放尚未核验；不将存在的文件视作内容验证。",
+    "人工未批准；不得将本稿视为可生成或发布的批准版本。",
+    "教材第28页听说句子四（Audio 3-10）的问题仅见录音，书页未印；音频尚未听核，问题内容待审。",
+    "第25页听说词语二第1图内的寻物启事小字在扫描中不清；该练习只需识别整幅图，保留原图，不转录图中文字。",
+    "第31页综合练习三书包的丢失时间、地点、内部物品与联系方式未由图及题干指定，供学生自行构思，不视为已知事实。"
+  ],
+  "version": "v06",
+  "supplementary_status": "Vietnamese meanings and authored examples supplied as drafts; not teacher approved or linked to a reviewed example bank.",
+  "v03_review": {
+    "status": "draft_pending_review",
+    "basis": "以 content-review-v02.json 为基础；对照教材 PDF 词语表原页及本课主题，逐项检查词形、拼音、词类、越文词义和两条例句。例句为自编，不是教材原句。",
+    "source_pages": "PDF 34–35，教材 23–24 页",
+    "checked_word_count": 24,
+    "checked_examples": 48,
+    "changes": [
+      {
+        "word": "长",
+        "field": "meaning_vi",
+        "before": "dài",
+        "after": "mọc; phát triển (tóc, cây...)",
+        "reason": "原书 zhǎng，动词，to grow。"
+      },
+      {
+        "word": "长",
+        "field": "examples",
+        "before": [
+          {
+            "text": "她的头发很长。",
+            "status": "draft_pending_review"
+          },
+          {
+            "text": "这条路很长。",
+            "status": "draft_pending_review"
+          }
+        ],
+        "after": [
+          {
+            "text": "她的头发长得很快。",
+            "status": "draft_pending_review"
+          },
+          {
+            "text": "树上长着很多叶子。",
+            "status": "draft_pending_review"
+          }
+        ],
+        "reason": "原例句的长为 cháng，形容词，与本课词义不同。"
+      },
+      {
+        "word": "寻物启事",
+        "field": "part_of_speech",
+        "before": "名词",
+        "after": "原书未标词类",
+        "reason": "教材词语表该项词类栏空白。"
+      }
+    ],
+    "outstanding": [
+      "待教师逐项审阅越文词义与例句并决定是否批准；本记录不代表人类批准。",
+      "教材音频及听力文本未逐段听核，不能据此确认具体听力语境。",
+      "原稿 slides 的词类或旧版说明可能与本次词汇清单修正不一致；依照本次范围保留，后续生成前需同步核对。",
+      "例句库登记及课程注册、教材绑定仍待完成。"
+    ],
+    "input_sha256": "bfa461a15c4086d91803dd7e391cafe8acffdb68856f57d1df0137236915139c"
+  },
+  "v04_review": {
+    "status": "partial_independent_review_not_complete",
+    "scope_completed": "已读取两课全部OCR；仅对原PDF第34、35、44—47页进行本轮视觉核对，并检查上述具体页码与词类差异。",
+    "changes": [
+      "第5页：寻物启事  xúnwù qǐshì  名词 → 寻物启事  xúnwù qǐshì  原书未标词类",
+      "第11页：打开课本第31页，按三个情境提示准备对话或寻物启事；本页只作个人预习，不要求在线寻找同伴。 → 打开课本第30—31页，按三个情境提示准备对话；本页只作个人预习，不要求在线寻找同伴。"
+    ],
+    "outstanding": [
+      "其余教材扫描页尚未完成本轮逐页视觉核对；题目、选项、图片、信息及音轨映射仍需逐项复核。",
+      "全部词语的越文释义、拼音和两条例句尚未完成本轮独立逐项审查，保留待审状态。",
+      "录音内容、解码和实际播放尚未核验；不将存在的文件视作内容验证。",
+      "人工未批准；不得将本稿视为可生成或发布的批准版本。"
+    ]
+  },
+  "v05_student_supplement": [
+    {
+      "printed_pages": [
+        24
+      ],
+      "pdf_pages": [
+        35
+      ],
+      "exercise": "听说词语一",
+      "audio": "3-2",
+      "student_content": [
+        "听录音，补全拼音并标声调，大声朗读：",
+        "1. di__（丢）；2. chu__n（穿）；3. xi__n（先）；4. h__oxi__ng（好像）；5. p__o b__（跑步）；6. qi__nb__o（钱包）；7. g__ngc__i（刚才）；8. y__ngz__（样子）；9. t__uf__（头发）；10. y__nj__ng（眼睛）；11. g__z__（个子）；12. ch__nsh__n（衬衫）；13. zu__y__u（左右）；14. c__och__ng（操场）；15. li__nx__（联系）；16. ni__z__ik__（牛仔裤）；17. sh__d__ozh__（拾到者）；18. x__nw__ q__sh__（寻物启事）；19. sh__b__o（书包）；20. zh__（着）；21. l__mi__n（里面）；22. zh__ng（长）；23. b__i（背）；24. zh__opi__n（照片）。"
+      ],
+      "images": [],
+      "status": "draft_pending_review",
+      "related_review_slide": 6
+    },
+    {
+      "printed_pages": [
+        25
+      ],
+      "pdf_pages": [
+        36
+      ],
+      "exercise": "听说词语二",
+      "audio": "3-3",
+      "student_content": [
+        "把听到的词语写在相应图片下面，并大声朗读。"
+      ],
+      "images": [
+        "教材第25页听说词语二：第1—6图，按书中编号、从左到右、从上到下使用。"
+      ],
+      "status": "draft_pending_review",
+      "related_review_slide": 6
+    },
+    {
+      "printed_pages": [
+        25
+      ],
+      "pdf_pages": [
+        36
+      ],
+      "exercise": "听说词语三",
+      "audio": null,
+      "student_content": [
+        "从词语框选择词语，描述男孩儿的样子以及带的东西；每句话可以用一个或两个词语。",
+        "词语框：男孩儿、女孩儿、先生、小姐；双、支、本、条、件；黑色、红色、蓝色、黄色；头发、眼睛；衬衫、裤子、书包、鞋。"
+      ],
+      "images": [
+        "教材第25页听说词语三：词语框下方唯一的男孩儿插图。"
+      ],
+      "status": "draft_pending_review",
+      "related_review_slide": 7
+    },
+    {
+      "printed_pages": [
+        26
+      ],
+      "pdf_pages": [
+        37
+      ],
+      "exercise": "听说短语一",
+      "audio": "3-4",
+      "student_content": [
+        "听录音，补全短语并大声朗读：1. 穿____一条牛仔裤；2. ____什么样子；3. 五十块钱____；4. 一____衬衫；5. 一____裤子；6. 一____钱包；7. 找____它。"
+      ],
+      "images": [],
+      "status": "draft_pending_review",
+      "related_review_slide": 8
+    },
+    {
+      "printed_pages": [
+        26
+      ],
+      "pdf_pages": [
+        37
+      ],
+      "exercise": "听说短语二",
+      "audio": "3-5",
+      "student_content": [
+        "跟录音大声朗读：写一个寻物启事；有五六十块钱；是在操场丢的；穿着蓝色的衬衫；下午五六点钟；别着急；和我联系；写好了。"
+      ],
+      "images": [],
+      "status": "draft_pending_review",
+      "related_review_slide": 8
+    },
+    {
+      "printed_pages": [
+        26
+      ],
+      "pdf_pages": [
+        37
+      ],
+      "exercise": "听说短语三",
+      "audio": "3-6",
+      "student_content": [
+        "听录音，补全句子并大声朗读：1. 钱包里面________。2. 我的钱包________。3. ________！我帮你找找。4. ________丢了书包。5. 拾到者请________。6. ________写好了。7. 你是在操场________吗？"
+      ],
+      "images": [],
+      "status": "draft_pending_review",
+      "related_review_slide": 8
+    },
+    {
+      "printed_pages": [
+        27
+      ],
+      "pdf_pages": [
+        38
+      ],
+      "exercise": "听说句子一",
+      "audio": "3-7",
+      "student_content": [
+        "听句子，选择正确回答：",
+        "1. A. 我的钱包　B. 快帮我找找",
+        "2. A. 昨天下午　B. 操场上",
+        "3. A. 下午五六点钟　B. 明天下午",
+        "4. A. 书包里面有几件衣服　B. 书包上面有一朵花儿",
+        "5. A. 写寻物启事　B. 给我打电话"
+      ],
+      "images": [],
+      "status": "draft_pending_review",
+      "related_review_slide": 9
+    },
+    {
+      "printed_pages": [
+        27
+      ],
+      "pdf_pages": [
+        38
+      ],
+      "exercise": "听说句子二",
+      "audio": "3-8",
+      "student_content": [
+        "把听到的句子的序号填到相应图片下面，并大声朗读。"
+      ],
+      "images": [
+        "教材第27页听说句子二：第（1）—（4）图，按书中编号、从左到右、从上到下使用。"
+      ],
+      "status": "draft_pending_review",
+      "related_review_slide": 9
+    },
+    {
+      "printed_pages": [
+        27,
+        28
+      ],
+      "pdf_pages": [
+        38,
+        39
+      ],
+      "exercise": "听说句子三",
+      "audio": "3-9",
+      "student_content": [
+        "跟录音大声朗读：1. 我丢了一个钱包。2. 他的个子不太高，眼睛大大的。3. 拾到者请给我打电话。4. 钱包里面有钱，两百块左右。5. 我是在操场跑步的时候丢的钱包。6. 我穿着白色的衬衫，蓝色的牛仔裤。"
+      ],
+      "images": [],
+      "status": "draft_pending_review",
+      "related_review_slide": 9
+    },
+    {
+      "printed_pages": [
+        28
+      ],
+      "pdf_pages": [
+        39
+      ],
+      "exercise": "听说句子四",
+      "audio": "3-10",
+      "student_content": [
+        "回答录音中的问题。题目只在录音中，教材未印出问题。"
+      ],
+      "images": [],
+      "status": "draft_pending_review",
+      "related_review_slide": 9
+    },
+    {
+      "printed_pages": [
+        28
+      ],
+      "pdf_pages": [
+        39
+      ],
+      "exercise": "听说一段话第一段 钱包丢了",
+      "audio": "3-11",
+      "student_content": [
+        "听录音，选择正确答案：",
+        "1（1）大卫在做什么？ A. 找钱 B. 找包 C. 找钱包 D. 在操场跑步",
+        "1（2）大卫的钱包可能是什么时候丢的？ A. 去操场的时候 B. 跑步的时候 C. 和张红聊天儿的时候 D. 找东西的时候",
+        "2. 再听一遍，根据问题和提示词复述：（1）大卫发生了什么事情？（2）张红让大卫做什么？提示词语：钱包；丢；是……的；跑步；去……找找。"
+      ],
+      "images": [],
+      "status": "draft_pending_review",
+      "related_review_slide": 10
+    },
+    {
+      "printed_pages": [
+        28,
+        29
+      ],
+      "pdf_pages": [
+        39,
+        40
+      ],
+      "exercise": "听说一段话第二段 写寻物启事",
+      "audio": "3-12",
+      "student_content": [
+        "听录音，选择正确答案：",
+        "1（1）张红要怎么帮助大卫？ A. 写寻物启事 B. 让别人帮大卫找钱包 C. 去操场帮大卫找钱包 D. 去跑步的时候帮大卫找钱包",
+        "1（2）大卫是什么时候去的操场？ A. 上午五点 B. 上午五六点 C. 下午五点 D. 下午五六点",
+        "2. 再听一遍，根据问题和提示词复述：寻物启事上写什么？提示词语：钱包；操场；是……的。"
+      ],
+      "images": [],
+      "status": "draft_pending_review",
+      "related_review_slide": 10
+    },
+    {
+      "printed_pages": [
+        29
+      ],
+      "pdf_pages": [
+        40
+      ],
+      "exercise": "听说一段话第三段 钱包里面有什么",
+      "audio": "3-13",
+      "student_content": [
+        "听录音，选择正确答案：",
+        "1（1）钱包里面没有什么？ A. 钱 B. 机票 C. 照片 D. 寻物启事",
+        "1（2）那张照片上是谁？ A. 大卫 B. 大卫的女朋友 C. 大卫和女朋友 D. 大卫的爸爸妈妈",
+        "2. 再听一遍，根据问题和提示词复述：（1）大卫的妈妈长什么样子？（2）大卫的爸爸长什么样子？穿着什么？提示词语：头发；眼睛；比；穿着；一件；一条。"
+      ],
+      "images": [],
+      "status": "draft_pending_review",
+      "related_review_slide": 10
+    },
+    {
+      "printed_pages": [
+        29,
+        30
+      ],
+      "pdf_pages": [
+        40,
+        41
+      ],
+      "exercise": "听说一段话第四段 拾到钱包",
+      "audio": "3-14",
+      "student_content": [
+        "听录音，选择正确答案：",
+        "1（1）拾到者怎么还给大卫钱包？ A. 和大卫见面 B. 给张红 C. 送到教室 D. 给大卫打电话",
+        "1（2）大卫的电话是多少？ A. 62279586 B. 62779586 C. 62779886 D. 62778586",
+        "2. 再听一遍，根据问题和提示词复述：如果有人拾到钱包，应该怎么做？提示词语：打电话；电话是……。"
+      ],
+      "images": [],
+      "status": "draft_pending_review",
+      "related_review_slide": 10
+    },
+    {
+      "printed_pages": [
+        30
+      ],
+      "pdf_pages": [
+        41
+      ],
+      "exercise": "综合练习一",
+      "audio": "3-15",
+      "student_content": [
+        "根据提示词语，复述听到的短文：丢；好像；是……的；操场；没找到；……里面有……；……左右；一张；照片上；头发；眼睛；穿着；一件；一条；联系。"
+      ],
+      "images": [],
+      "status": "draft_pending_review",
+      "related_review_slide": 11
+    },
+    {
+      "printed_pages": [
+        30,
+        31
+      ],
+      "pdf_pages": [
+        41,
+        42
+      ],
+      "exercise": "综合练习二（1）—（3）",
+      "audio": null,
+      "student_content": [
+        "你的钱包丢了，和同学一起想办法找钱包，完成对话。个人预习时可先准备双方的话。",
+        "（1）你是怎么丢的钱包：\nA：我的钱包好像丢了。\nB：你是……的？\nA：……。（时间）\nB：在哪儿丢的？\nA：……。\nB：别着急，你可以先去……找找。\nA：好吧。",
+        "（2）写一个寻物启事：\nA：怎么办？我没找到我的钱包。\nB：那我们写个……吧，让大家帮你……。\nA：好！怎么写寻物启事？\nB：寻物启事上要写……。\nA：好！还有吗？\nB：……。\nA：我的钱包是……色的，上面有……，里面有……。",
+        "（3）拾到者怎么和你联系：\nA：哦，对了。拾到者怎么和你联系？\nB：他可以……。\nA：好，写好了！\nB：谢谢你帮我！\nA：……！"
+      ],
+      "images": [],
+      "status": "draft_pending_review",
+      "related_review_slide": 11
+    },
+    {
+      "printed_pages": [
+        31
+      ],
+      "pdf_pages": [
+        42
+      ],
+      "exercise": "综合练习三",
+      "audio": null,
+      "student_content": [
+        "大卫丢了书包。看图帮大卫写寻物启事，可以包括：1. 书包是什么时候丢的？2. 书包是在哪儿丢的？3. 书包是什么样的？4. 书包里面有什么？5. 拾到者应该怎么联系大卫？"
+      ],
+      "images": [
+        "教材第31页综合练习三：题干下方唯一的书包插图。"
+      ],
+      "status": "draft_pending_review",
+      "related_review_slide": 11
+    },
+    {
+      "printed_pages": [
+        31
+      ],
+      "pdf_pages": [
+        42
+      ],
+      "exercise": "综合练习四",
+      "audio": null,
+      "student_content": [
+        "拿出钱包、书包或本子等一样东西交给老师，闭上眼睛，由老师把东西放在教室不同地方。告诉同学你丢了什么、东西什么样、里面有什么，请同学一起找。此项为课堂活动。"
+      ],
+      "images": [],
+      "status": "draft_pending_review",
+      "related_review_slide": 11
+    },
+    {
+      "printed_pages": [
+        31,
+        32
+      ],
+      "pdf_pages": [
+        42,
+        43
+      ],
+      "exercise": "常用句子1—7",
+      "audio": null,
+      "student_content": [
+        "1. 我的钱包好像丢了。",
+        "2. 我的钱包可能是在跑步的时候丢的。",
+        "3. 钱包里面有五十块钱左右。",
+        "4. 钱包里有我的照片。我黄头发，穿着一件蓝色的衬衫。",
+        "5. 我们先去操场找找吧。",
+        "6. 我们先写个寻物启事吧。",
+        "7. 拾到者怎么和你联系？"
+      ],
+      "images": [],
+      "status": "draft_pending_review",
+      "related_review_slide": 11
+    }
+  ],
+  "v05_review": {
+    "status": "draft_pending_review",
+    "basis": "仅第3课；依据v04逐页对照教材第23—32页（PDF第34—43页）及对应OCR；新增内容集中于v05_student_supplement，供审阅后安排页面，旧稿布局不代表已排版。",
+    "input_sha256": "0e348540599c0fee28519de73e0edac05270c4fed44c8d316a1ea15c3855fa31",
+    "audio_page_map": {
+      "3-1": "23",
+      "3-2": "24",
+      "3-3": "25",
+      "3-4": "26",
+      "3-5": "26",
+      "3-6": "26",
+      "3-7": "27",
+      "3-8": "27",
+      "3-9": "27—28",
+      "3-10": "28",
+      "3-11": "28",
+      "3-12": "28—29",
+      "3-13": "29",
+      "3-14": "29—30",
+      "3-15": "30"
+    },
+    "outstanding": [
+      "音轨编号已按纸面图标核对；音频文件内容、解码及实际播放未核验。",
+      "词汇越文释义及自编例句仍待教师审阅；本轮不扩大至词汇独立审校。",
+      "第25页第1图中的小字无法可靠辨认；保留原图。",
+      "未获内容批准，未生成PPT。"
+    ]
+  },
+  "v06_review": {
+    "status": "draft_pending_review",
+    "baseline": "content-review-v05.json",
+    "baseline_sha256": "85fd7cc9a687ad6483038fc6fec224349550c2698aa772d18850a5de06a98084",
+    "record": "double-check-v01.md",
+    "scope": "仅 boya-elementary-ii:lesson-03；逐页检查PDF 34—43及对应OCR",
+    "limitations": [
+      "音轨语义、解码及实际播放未核查。",
+      "所有越文释义及自编例句仍待审，未获人类批准。",
+      "第25页第一张图片的小字未逐字辨认。"
+    ]
+  }
+}

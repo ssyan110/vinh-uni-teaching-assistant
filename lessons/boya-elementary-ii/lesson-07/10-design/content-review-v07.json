@@ -1,0 +1,1198 @@
+{
+  "artifact_type": "online_prestudy_content_review",
+  "version": "v07",
+  "status": "draft_pending_review",
+  "approval_status": "not_approved",
+  "production_scope": "content_review_only_no_slides_images_or_audio_generated",
+  "identity": {
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-07",
+    "lesson_key": "boya-elementary-ii:lesson-07",
+    "registry_status": "pending_offering_and_lesson_registry_registration"
+  },
+  "textbook": {
+    "title": "博雅汉语听说·初级起步篇II",
+    "lesson_title": "去动物园",
+    "printed_page_range": [
+      63,
+      71
+    ],
+    "source_pdf_page_range": [
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82
+    ],
+    "primary_source_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+    "listening_transcript_and_answer_key_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/4. 博雅汉语听说-初级起步篇II-听力文本及参考答案.pdf",
+    "answer_key_handling": "used_only_for_source_cross-check; no answer-key content appears in student_visible_copy"
+  },
+  "audio": {
+    "directory": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-07",
+    "expected_tracks": [
+      "7-1",
+      "7-2",
+      "7-3",
+      "7-4",
+      "7-5",
+      "7-6",
+      "7-7",
+      "7-8",
+      "7-9",
+      "7-10",
+      "7-11",
+      "7-12",
+      "7-13",
+      "7-14",
+      "7-15",
+      "7-16"
+    ],
+    "duplicate_files_note": "7-1, 7-2 and 7-3 have byte-identical -duplicate copies in source folder; labels use canonical track names only",
+    "student_display_rule": "Use plain, non-clickable upper-right label Audio n-n; never embed audio or add a button/link.",
+    "mapping_note": "7-1至7-16对照原书页边标识；文件存在，内容及实际播放尚未逐一核听。",
+    "integration_check": "本轮核实 1–16 音轨文件存在；教材扫描标号核对见 exercise_copy_integration；未试听或重做解码，语义及学生设备播放未验证。"
+  },
+  "content_review_notes": {
+    "student_language": "简体中文",
+    "vocabulary_support_status": "draft_pending_review",
+    "vietnamese_glosses_and_examples": "Suggested vocabulary support only; all items remain unreviewed and unapproved.",
+    "uncertainties": [
+      "第67页听说句子四的具体问题未印在原页；音轨7-11内容尚未核听。",
+      "7-1至7-16文件存在，文件内容和实际播放未逐一核听。",
+      "词语越文释义与例句为待审建议；越中双语人工审阅及班级实际已学范围尚未核实。",
+      "第65页听说词语二依赖学生查看原书图1—4；此稿不含图片。",
+      "第21页教材双人对话需要同伴；个人预习时按两个角色轮流说，仍需实际使用验证。"
+    ]
+  },
+  "slides": [
+    {
+      "slide_id": "01",
+      "page_type": "cover",
+      "title": "第七课｜去动物园",
+      "student_visible_copy": "你和朋友要去动物园，先做什么？路上怎样找地方、说清动物的样子？",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          63
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null
+    },
+    {
+      "slide_id": "02",
+      "page_type": "learning_flow",
+      "title": "本课学习路线",
+      "student_visible_copy": "学完本课，你可以：\n1. 听懂约去动物园、等地铁和园内安排的信息。\n2. 用“往……走”“离……不远”“该……了”说明路线和安排。\n3. 描述动物的样子与自己喜欢它的原因。\n\n预习顺序：认识词语 → 听辨短语 → 跟读句子 → 听对话记录信息 → 介绍喜欢的动物。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          63,
+          71
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null
+    },
+    {
+      "slide_id": "03",
+      "page_type": "vocabulary",
+      "title": "动物园与出行",
+      "student_visible_copy": "动物园｜挤｜趟｜巧｜云｜往｜报｜打算｜起来｜准备｜再说｜该｜慢｜满\n\n跟读词语。圈出和“去动物园、坐地铁、问路”有关的词。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          63,
+          64
+        ]
+      },
+      "audio_label": "Audio 7-1",
+      "teacher_note": "词语越文释义与例句在词汇支持区，均为待审建议。"
+    },
+    {
+      "slide_id": "04",
+      "page_type": "vocabulary",
+      "title": "动物与吃的",
+      "student_visible_copy": "甜｜辣｜蛋糕｜熊猫｜可爱｜大象｜耳朵｜鼻子｜胖｜睡懒觉｜中餐馆｜动物\n\n选两个动物词，描述它们的样子；再说你想不想去看它。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          63,
+          64
+        ]
+      },
+      "audio_label": "Audio 7-1",
+      "teacher_note": "词语越文释义与例句在词汇支持区，均为待审建议。"
+    },
+    {
+      "slide_id": "EX-01",
+      "page_type": "textbook_exercise",
+      "title": "听说词语一",
+      "student_visible_copy": "听说词语一｜教材第64–65页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          64,
+          65
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 7-2",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-02",
+      "page_type": "textbook_exercise",
+      "title": "听说词语二",
+      "student_visible_copy": "听说词语二｜教材第65页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          65
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 7-3",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-03",
+      "page_type": "textbook_exercise",
+      "title": "听说词语三",
+      "student_visible_copy": "听说词语三｜教材第65页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          65
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 7-4",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "06",
+      "page_type": "sentence_patterns",
+      "title": "说路线、样子和安排",
+      "student_visible_copy": "往前走，就能看见动物园。\n那儿离这儿不远，走路十分钟就到了。\n大熊猫胖胖的，眼睛黑黑的。\n该吃午饭了。\n\n先朗读，再替换：往前／往左；走路十分钟／坐地铁两站；胖胖的／耳朵大大的。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          66,
+          67,
+          71
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": "本页为v03自编句型整理，不对应单一音轨；教材音轨见下列原题。"
+    },
+    {
+      "slide_id": "EX-04",
+      "page_type": "textbook_exercise",
+      "title": "听说短语一",
+      "student_visible_copy": "听说短语一｜教材第66页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          66
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 7-5",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-05",
+      "page_type": "textbook_exercise",
+      "title": "听说短语二",
+      "student_visible_copy": "听说短语二｜教材第66页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          66
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 7-6",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-06",
+      "page_type": "textbook_exercise",
+      "title": "听说短语三",
+      "student_visible_copy": "听说短语三｜教材第66页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          66
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 7-7",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-07",
+      "page_type": "textbook_exercise",
+      "title": "听说句子一",
+      "student_visible_copy": "听说句子一｜教材第67页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          67
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 7-8",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-08",
+      "page_type": "textbook_exercise",
+      "title": "听说句子二",
+      "student_visible_copy": "听说句子二｜教材第67页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          67
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 7-9",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-09",
+      "page_type": "textbook_exercise",
+      "title": "听说句子三",
+      "student_visible_copy": "听说句子三｜教材第67页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          67
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 7-10",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-10",
+      "page_type": "textbook_exercise",
+      "title": "听说句子四",
+      "student_visible_copy": "听说句子四｜教材第67页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          67
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 7-11",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-11",
+      "page_type": "textbook_exercise",
+      "title": "听说一段话：第一段录音《玛丽给大卫打电话》，第1、2题",
+      "student_visible_copy": "听说一段话：第一段录音《玛丽给大卫打电话》，第1、2题｜教材第68页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          68
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 7-12",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-12",
+      "page_type": "textbook_exercise",
+      "title": "听说一段话：第二段录音《等地铁》，第1、2题",
+      "student_visible_copy": "听说一段话：第二段录音《等地铁》，第1、2题｜教材第68–69页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          68,
+          69
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 7-13",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-13",
+      "page_type": "textbook_exercise",
+      "title": "听说一段话：第三段录音《到动物园》，第1、2题",
+      "student_visible_copy": "听说一段话：第三段录音《到动物园》，第1、2题｜教材第69页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          69
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 7-14",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-14",
+      "page_type": "textbook_exercise",
+      "title": "听说一段话：第四段录音《离开动物园》，第1、2题",
+      "student_visible_copy": "听说一段话：第四段录音《离开动物园》，第1、2题｜教材第69–70页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          69,
+          70
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 7-15",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-15",
+      "page_type": "textbook_exercise",
+      "title": "综合练习一",
+      "student_visible_copy": "综合练习一｜教材第70页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          70
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 7-16",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-16",
+      "page_type": "textbook_exercise",
+      "title": "综合练习二（1）、（2）",
+      "student_visible_copy": "综合练习二（1）、（2）｜教材第70页。\n个人预习时，先看课本中的两个对话，分别练习 A、B 两个角色；之后和同学分角色，完成两个对话。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          70
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": null,
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-17",
+      "page_type": "textbook_exercise",
+      "title": "综合练习三",
+      "student_visible_copy": "综合练习三｜教材第71页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          71
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": null,
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-18",
+      "page_type": "textbook_exercise",
+      "title": "综合练习四",
+      "student_visible_copy": "综合练习四｜教材第71页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          71
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": null,
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "23",
+      "page_type": "source_exercise",
+      "title": "常用句子",
+      "student_visible_copy": "1. 你今天不是打算去动物园吗？\n2. 快起来吧！报上说，睡懒觉对身体不好。\n3. 去动物园的人一定比别的时候都多。\n4. 你看，地铁上挤得满满的。\n5. 一直往前走就是大熊猫馆。\n6. 大熊猫胖胖的，真可爱。\n7. 该吃午饭了，咱们在附近买点儿吃的吧。\n8. 那儿离这儿不远，走路十分钟就到了。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          71
+        ],
+        "exercise": "常用句子，第1—8句"
+      },
+      "audio_label": null,
+      "teacher_note": null
+    }
+  ],
+  "vocabulary_support": {
+    "status": "draft_pending_review",
+    "visibility": "teacher_review_support_not_automatically_student_visible",
+    "items": [
+      {
+        "word": "动物园",
+        "gloss_vi": "sở thú",
+        "example_sentences": [
+          "我们周末去动物园。",
+          "动物园里有很多动物。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "dòngwùyuán",
+        "part_of_speech_textbook": "名",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "挤",
+        "gloss_vi": "chen, lách; chen chúc",
+        "example_sentences": [
+          "地铁上人很多，我们挤上了车。",
+          "人太多，我挤不上去。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "jǐ",
+        "part_of_speech_textbook": "动",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "趟",
+        "gloss_vi": "lượng từ chỉ chuyến, lượt (xe hoặc đi lại)",
+        "example_sentences": [
+          "下一趟车几点来？",
+          "我今天去了两趟动物园。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "tàng",
+        "part_of_speech_textbook": "量",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "巧",
+        "gloss_vi": "trùng hợp; tình cờ",
+        "example_sentences": [
+          "真巧，我们在这儿见面了。",
+          "真巧，你也要去动物园！"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "qiǎo",
+        "part_of_speech_textbook": "形",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "云",
+        "gloss_vi": "mây",
+        "example_sentences": [
+          "天上有很多云。",
+          "今天的云很白。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "yún",
+        "part_of_speech_textbook": "名",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "往",
+        "gloss_vi": "hướng về; về phía",
+        "example_sentences": [
+          "请往前走。",
+          "他往动物园走。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "wǎng",
+        "part_of_speech_textbook": "介",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "甜",
+        "gloss_vi": "ngọt",
+        "example_sentences": [
+          "这个蛋糕很甜。",
+          "我喜欢吃甜的东西。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "tián",
+        "part_of_speech_textbook": "形",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "辣",
+        "gloss_vi": "cay",
+        "example_sentences": [
+          "这道菜有点儿辣。",
+          "你能吃辣吗？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "là",
+        "part_of_speech_textbook": "形",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "报",
+        "gloss_vi": "báo; tờ báo",
+        "example_sentences": [
+          "报上说今天天气很好。",
+          "我每天看报。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "bào",
+        "part_of_speech_textbook": "名",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "打算",
+        "gloss_vi": "dự định",
+        "example_sentences": [
+          "我们打算去动物园。",
+          "你周末打算做什么？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "dǎsuàn",
+        "part_of_speech_textbook": "动",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "蛋糕",
+        "gloss_vi": "bánh ngọt; bánh kem",
+        "example_sentences": [
+          "我想吃一块蛋糕。",
+          "这个蛋糕不太甜。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "dàngāo",
+        "part_of_speech_textbook": "名",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "熊猫",
+        "gloss_vi": "gấu trúc",
+        "example_sentences": [
+          "我最想看熊猫。",
+          "熊猫胖胖的，很可爱。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "xióngmāo",
+        "part_of_speech_textbook": "名",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "可爱",
+        "gloss_vi": "đáng yêu",
+        "example_sentences": [
+          "这只小狗很可爱。",
+          "大熊猫真可爱。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "kě’ài",
+        "part_of_speech_textbook": "形",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "大象",
+        "gloss_vi": "voi",
+        "example_sentences": [
+          "大象的鼻子很长。",
+          "我们先去看大象。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "dàxiàng",
+        "part_of_speech_textbook": "名",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "耳朵",
+        "gloss_vi": "tai",
+        "example_sentences": [
+          "兔子的耳朵很长。",
+          "大象的耳朵大大的。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "ěrduo",
+        "part_of_speech_textbook": "名",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "鼻子",
+        "gloss_vi": "mũi",
+        "example_sentences": [
+          "大象的鼻子很长。",
+          "他的鼻子有点儿红。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "bízi",
+        "part_of_speech_textbook": "名",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "胖",
+        "gloss_vi": "béo; mập",
+        "example_sentences": [
+          "这只熊猫胖胖的。",
+          "那只小猫胖胖的，很可爱。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "pàng",
+        "part_of_speech_textbook": "形",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "睡懒觉",
+        "gloss_vi": "ngủ nướng",
+        "example_sentences": [
+          "星期天我喜欢睡懒觉。",
+          "别睡懒觉了，快起来吧。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "shuì lǎnjiào",
+        "part_of_speech_textbook": null,
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "中餐馆",
+        "gloss_vi": "nhà hàng Trung Quốc",
+        "example_sentences": [
+          "附近有一家中餐馆。",
+          "我们中午去中餐馆吃饭。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "zhōngcānguǎn",
+        "part_of_speech_textbook": "名",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "起来",
+        "gloss_vi": "lên (đặt sau động từ, chỉ hướng đi lên)",
+        "example_sentences": [
+          "请大家站起来。",
+          "他拿起一本书来。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "qǐ lái",
+        "part_of_speech_textbook": null,
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "准备",
+        "gloss_vi": "chuẩn bị",
+        "example_sentences": [
+          "我们准备去动物园。",
+          "你准备好了吗？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "zhǔnbèi",
+        "part_of_speech_textbook": "动",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "动物",
+        "gloss_vi": "động vật",
+        "example_sentences": [
+          "我喜欢小动物。",
+          "动物园里有很多动物。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "dòngwù",
+        "part_of_speech_textbook": "名",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "再说",
+        "gloss_vi": "hơn nữa; vả lại",
+        "example_sentences": [
+          "今天很热，再说人也多。",
+          "我们先走吧，再说也快到吃饭时间了。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "zàishuō",
+        "part_of_speech_textbook": "连",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "该",
+        "gloss_vi": "nên; đến lúc",
+        "example_sentences": [
+          "都十二点了，该吃饭了。",
+          "快下雨了，该回家了。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "gāi",
+        "part_of_speech_textbook": "助",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "慢",
+        "gloss_vi": "chậm",
+        "example_sentences": [
+          "这趟车开得很慢。",
+          "请慢一点儿说。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "màn",
+        "part_of_speech_textbook": "形",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "满",
+        "gloss_vi": "đầy; kín",
+        "example_sentences": [
+          "公共汽车上挤得满满的。",
+          "杯子里装得满满的。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "mǎn",
+        "part_of_speech_textbook": "形",
+        "gloss_and_examples_status": "draft_pending_review"
+      }
+    ],
+    "review_v02": {
+      "status": "draft_pending_review",
+      "source": "教材扫描词表：第63–64页；课文练习上下文参考项目内OCR，未逐页复核扫描。",
+      "source_v01_sha256": "b99af95a38890d48f940d18abe475049e5b8736495493a200ed7d57e7e355b03",
+      "method": "逐条检查现有越文释义及两条例句；拼音和词性对照教材词表。词性为 null 表示教材词表该项未标词性，不代表没有词性。",
+      "changes": [
+        {
+          "word": "挤",
+          "v01": {
+            "gloss_vi": "chen chúc; đông đúc",
+            "example_sentences": [
+              "地铁里很挤。",
+              "人太多，我挤不上去。"
+            ]
+          },
+          "reason": "按教材词义或例句自然度修订；新内容待人工审阅。"
+        },
+        {
+          "word": "趟",
+          "v01": {
+            "gloss_vi": "lượng từ cho chuyến/lượt",
+            "example_sentences": [
+              "下一趟车几点来？",
+              "我坐过两趟地铁。"
+            ]
+          },
+          "reason": "按教材词义或例句自然度修订；新内容待人工审阅。"
+        },
+        {
+          "word": "巧",
+          "v01": {
+            "gloss_vi": "khéo; đúng lúc",
+            "example_sentences": [
+              "真巧，我们在这儿见面了。",
+              "你来得真巧。"
+            ]
+          },
+          "reason": "按教材词义或例句自然度修订；新内容待人工审阅。"
+        },
+        {
+          "word": "蛋糕",
+          "v01": {
+            "gloss_vi": "bánh kem",
+            "example_sentences": [
+              "我想吃一块蛋糕。",
+              "这个蛋糕不太甜。"
+            ]
+          },
+          "reason": "按教材词义或例句自然度修订；新内容待人工审阅。"
+        },
+        {
+          "word": "胖",
+          "v01": {
+            "gloss_vi": "mập; béo",
+            "example_sentences": [
+              "这只熊猫胖胖的。",
+              "小猫吃得胖胖的。"
+            ]
+          },
+          "reason": "按教材词义或例句自然度修订；新内容待人工审阅。"
+        },
+        {
+          "word": "起来",
+          "v01": {
+            "gloss_vi": "dậy; đứng lên",
+            "example_sentences": [
+              "快起来吧，要出门了。",
+              "听到闹钟以后，他起来了。"
+            ]
+          },
+          "reason": "按教材词义或例句自然度修订；新内容待人工审阅。"
+        }
+      ],
+      "unfinished": [
+        "全部越文释义与例句仍需具备越中双语能力的人工审阅；不代表人类批准。",
+        "课文上下文依项目内OCR及教材题目核对，OCR可能有误；尚需逐页对照原扫描及听力文本、播放音频。",
+        "班级实际已学语言范围尚未核实；投用前须检查例句可理解性。",
+        "保留v01的其他内容；本次未复核非词汇页面及音频映射。"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "type": "textbook_scan",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+      "pdf_pages": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "printed_pages": [
+        63,
+        71
+      ],
+      "use": "visually checked source authority"
+    },
+    {
+      "type": "ocr_aid",
+      "path": ".tmp/ocr-elementary-ii/page-074.txt through page-082.txt",
+      "use": "navigation and draft transcription aid; scan is authority"
+    },
+    {
+      "type": "audio_inventory",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-07",
+      "tracks": "7-1.mp3 through 7-16.mp3",
+      "use": "filename inventory only; not played"
+    },
+    {
+      "type": "answer_key_reference",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/4. 博雅汉语听说-初级起步篇II-听力文本及参考答案.pdf",
+      "use": "source cross-check only; never expose answers in student slides"
+    }
+  ],
+  "second_review": {
+    "status": "superseded_by_v04_scan_review",
+    "basis": "content-review-v02.json; OCR PDF pages 74–82 (lesson 07) or 83–92 (lesson 08)",
+    "verified": "对照教材 OCR 检查了页码、现有页面文案与可见的练习结构；修正下列明显问题。OCR 不等同于逐页扫描复核。",
+    "remaining": [
+      "第67页听说句子四的具体问题只存在录音中，原页未印出；本次未转录音频，保留听录音回答的原题，具体问题待核听。",
+      "所有音轨编号已核对原书标识，但音频文件未逐一播放，内容与播放可用性待核听。",
+      "词语越文释义、例句及班级已学语言范围仍待人工核查；内容稿尚未批准。",
+      "第65页听说词语二须使用原书第65页图1—4；本稿只指明图序，未复制或生成图片。"
+    ],
+    "human_approval": "not_approved",
+    "changes": [
+      "第05页改为带具体题目的拼音练习，去除依赖未提供图片的指令。",
+      "第09页将短文复述与四段对话分开，并只标示短文对应音轨。"
+    ]
+  },
+  "revision_v04": {
+    "basis": "content-review-v03.json",
+    "basis_sha256": "9b4a9eb545be5dbd9f93db24a67322e821e0936bbcf32d2680b77934762d0aec",
+    "scope": "仅第七课内容审阅；原稿保留；未制作PPT",
+    "scan_review": "逐页查看原PDF第74—82页（印刷第63—71页）并对照对应OCR；音轨编号按原页耳机标识核对。",
+    "coverage": "原v03第7—12页概括任务由本版按原题补全的练习页取代；原v03第6页保留为自编句型整理且不再错误标注多个音轨。",
+    "pending_review": [
+      "第67页听说句子四的具体问题只存在录音中，原页未印出；本次未转录音频，保留听录音回答的原题，具体问题待核听。",
+      "所有音轨编号已核对原书标识，但音频文件未逐一播放，内容与播放可用性待核听。",
+      "词语越文释义、例句及班级已学语言范围仍待人工核查；内容稿尚未批准。",
+      "第65页听说词语二须使用原书第65页图1—4；本稿只指明图序，未复制或生成图片。"
+    ]
+  },
+  "double_check_v05": {
+    "status": "incomplete",
+    "scope": "独立逐页核对尚未完成；不得据此视为来源核查通过或人工批准。",
+    "completed": "对照项目 OCR PDF 74–92 页；识别第08课学生文案中的内部字段引用。",
+    "pending": "逐页实际检查教材扫描与答案册，核对所有词语、例句、题目、图页和音轨；实际音频语义及播放仍待核听。"
+  },
+  "double_check_v06": {
+    "status": "scan_and_ocr_checked_pending_review",
+    "basis": "content-review-v05.json",
+    "basis_sha256": "ab1f053e578ba78aaede47b5028dc2d2386c891de433e0cb8679bba2cead4755",
+    "report": "double-check-v02.md",
+    "scope": "仅boya-elementary-ii:lesson-07；逐页对照原书PDF 74–82和OCR；音频仅核对原页标签与文件名。",
+    "changes": [
+      "第06页无音轨，将“跟读后替换”改为“先朗读，再替换”。",
+      "第21页增加个人预习时分别说A、B角色的操作。"
+    ],
+    "approval": "not_approved"
+  },
+  "exercise_copy_integration": {
+    "source_path": "lessons/boya-elementary-ii/lesson-07/10-design/exercise-slide-copy-v01.md",
+    "source_sha256": "9bde9f8cbf5d93d588fbd4564c58c2872aaf9f8e36af3122f943bcab18e6edd5",
+    "base_version": "content-review-v06.json",
+    "base_sha256": "4fab9c9c4efe10606898ec5a2200e05ff53740ddacf8a3e26320321f85f7a9ad",
+    "rule": "教材练习显示原书栏目及题号或题名、印刷页码与适用音轨；学生须取得完整原题。",
+    "verification": "本轮查看教材PDF扫描总览，核对各练习栏目、印刷页范围与音轨标记；逐项复核依既有 double-check-v02.md。核实本课1–16音频文件存在；既有音频解码记录为历史证据。本轮未试听、未重新逐轨解码或语义核对。",
+    "teacher_reference_original_slides": [
+      {
+        "slide_id": "05",
+        "page_type": "listening_practice",
+        "title": "听词语，补全拼音",
+        "student_visible_copy": "听录音，把词语的拼音补充完整，标好声调，并大声朗读。\n1. j__（挤） 2. t__ng（趟） 3. qi__o（巧） 4. y__n（云） 5. w__ng（往） 6. ti__n（甜） 7. l__（辣） 8. b__o（报）\n9. d__su__n（打算） 10. d__ng__o（蛋糕） 11. xi__ngm__o（熊猫） 12. k__’__i（可爱） 13. d__xi__ng（大象） 14. __rdu__（耳朵） 15. b__z__（鼻子） 16. p__ng（胖）\n17. shu__ l__nji__o（睡懒觉） 18. d__ngw__yu__n（动物园） 19. zh__ngc__ngu__n（中餐馆） 20. q__ l__i（起来） 21. zh__nb__i（准备） 22. d__ngw__（动物） 23. z__ishu__（再说） 24. g__i（该） 25. m__n（慢） 26. m__n（满）",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            64,
+            65
+          ]
+        },
+        "audio_label": "Audio 7-2",
+        "teacher_note": "原书第64—65页「听说词语」一，第1—26题。"
+      },
+      {
+        "slide_id": "07",
+        "page_type": "source_exercise",
+        "title": "听说词语二：听音看图",
+        "student_visible_copy": "听录音，把听到的词语写在相应的图片下面，并大声朗读。请看课本第65页第二题图1、图2、图3、图4；每图下面各写一个词。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            65
+          ],
+          "exercise": "二，图1—4",
+          "image_references": [
+            "第65页第二题图1（左上）",
+            "第65页第二题图2（右上）",
+            "第65页第二题图3（左下）",
+            "第65页第二题图4（右下）"
+          ]
+        },
+        "audio_label": "Audio 7-3",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "08",
+        "page_type": "source_exercise",
+        "title": "听说词语三：填表",
+        "student_visible_copy": "听录音，把听到的词语填到表中相应的位置，并大声朗读。\n动物园 → 大熊猫：眼睛 ____ 的；耳朵 ____ 的。\n动物园 → 大象：耳朵 ____ 的；鼻子 ____ 的；走路 ____ 的。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            65
+          ],
+          "exercise": "三"
+        },
+        "audio_label": "Audio 7-4",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "09",
+        "page_type": "source_exercise",
+        "title": "听说短语一：补充短语",
+        "student_visible_copy": "听录音，把下面的短语补充完整，并大声朗读。\n1. 挤____满满的  2. ____身体不好  3. ____八点  4. 准备____  5. ____别的时候多\n6. 走路十分钟____到了  7. ____吃午饭了  8. 天蓝蓝____  9. 一____地铁  10. 比上一趟人____多",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            66
+          ],
+          "exercise": "一，第1—10题"
+        },
+        "audio_label": "Audio 7-5",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "10",
+        "page_type": "source_exercise",
+        "title": "听说短语二：跟读",
+        "student_visible_copy": "跟着录音大声朗读下面的短语。\n1. 睡懒觉；报上说；对身体不好；挤得满满的；你说对了；人真多。\n2. 穿着蓝衬衫的女孩儿；往前走；离这儿不远；A比B多多了；胖胖的；甜甜的。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            66
+          ],
+          "exercise": "二，第1—2组"
+        },
+        "audio_label": "Audio 7-6",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "11",
+        "page_type": "source_exercise",
+        "title": "听说短语三：补充句子",
+        "student_visible_copy": "听录音，把下面的句子补充完整，并大声朗读。\n1. 我喜欢____。\n2. ____，今天天气特别好。\n3. 睡懒觉____。\n4. 地铁里的人太多了，____。\n5. ____，公园里的人真多啊！\n6. 你认识那个____？\n7. 一直____，就能看见动物园。\n8. 中餐馆____。\n9. 这一趟车____上一趟车的人____。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            66
+          ],
+          "exercise": "三，第1—9题"
+        },
+        "audio_label": "Audio 7-7",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "12",
+        "page_type": "source_exercise",
+        "title": "听说句子一：选择回答",
+        "student_visible_copy": "听句子，选择正确的回答，把答案填在括号里。\n1.（ ）A. 我还没起床呢  B. 我想睡会儿懒觉  C. 我还没准备好\n2.（ ）A. 天蓝蓝的  B. 云白白的  C. 今天天气比昨天好\n3.（ ）A. 动物园不开门  B. 动物园关门了  C. 去晚了地铁上人很多\n4.（ ）A. 大熊猫很可爱  B. 我想看大熊猫  C. 一直走可以看到动物\n5.（ ）A. 离这儿不远  B. 比蛋糕店近  C. 走路就行",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            67
+          ],
+          "exercise": "一，第1—5题"
+        },
+        "audio_label": "Audio 7-8",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "13",
+        "page_type": "source_exercise",
+        "title": "听说句子二：连线",
+        "student_visible_copy": "听录音，将左边句子与右边相应内容连线。\n左边：1. 今天天气特别好  2. 去动物园的人真多啊  3. 大象耳朵大大的，鼻子长长的  4. 下午一点了，我饿了\n右边：可爱极了；该吃午饭了；去动物园的人比别的时候多；地铁里挤得满满的。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            67
+          ],
+          "exercise": "二，第1—4题"
+        },
+        "audio_label": "Audio 7-9",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "14",
+        "page_type": "source_exercise",
+        "title": "听说句子三：跟读",
+        "student_visible_copy": "跟着录音大声朗读下面的句子。\n1. 我还没起床呢。\n2. 都九点了！睡懒觉对身体不好。\n3. 天气真好！天蓝蓝的，云白白的。\n4. 今天天气好，去动物园的人比别的时候多。\n5. 我们先去大熊猫馆吧。\n6. 一直往前走就到了。\n7. 我最想看的动物是大象。\n8. 大熊猫非常可爱，胖胖的，眼睛黑黑的。\n9. 下一趟地铁上的人可能比这一趟还多。\n10. 四川饭馆儿走路十分钟就到了。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            67
+          ],
+          "exercise": "三，第1—10题"
+        },
+        "audio_label": "Audio 7-10",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "15",
+        "page_type": "source_exercise",
+        "title": "听说句子四：回答问题",
+        "student_visible_copy": "听录音，回答录音中的问题。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            67
+          ],
+          "exercise": "四"
+        },
+        "audio_label": "Audio 7-11",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "16",
+        "page_type": "source_exercise",
+        "title": "第一段：玛丽给大卫打电话",
+        "student_visible_copy": "听录音，选择正确答案。\n（1）现在几点？（ ）A. 六点  B. 八点  C. 九点  D. 十点\n（2）玛丽和大卫今天打算做什么？（ ）A. 睡懒觉  B. 运动  C. 去公园  D. 去动物园\n（3）是谁说的睡懒觉对身体不好？（ ）A. 玛丽  B. 大卫  C. 玛丽的爸爸  D. 报上\n再听一遍，根据提示问题与词语复述：玛丽和大卫为什么要早去动物园？提示词语：天气；比；再说；所以。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            68
+          ],
+          "exercise": "听说一段话第一段，1（1）—（3）、2"
+        },
+        "audio_label": "Audio 7-12",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "17",
+        "page_type": "source_exercise",
+        "title": "第二段：等地铁",
+        "student_visible_copy": "听录音，选择正确答案。\n（1）玛丽说对了什么事情？（ ）A. 今天天气很好  B. 下一趟地铁人少  C. 地铁上人不多  D. 去动物园的人很多\n（2）大卫看到的女孩儿好像是谁？（ ）A. 玛丽的朋友  B. 大卫不认识她  C. 茶社团的同学  D. 话剧社团的同学\n（3）和上一趟地铁比，这趟地铁上的人多吗？（ ）A. 一样多  B. 没有上一趟多  C. 差不多  D. 比上一趟人多\n再听一遍，根据提示问题与词语复述：（1）大卫看见的女孩儿穿什么衣服？（2）那个女孩儿是谁？提示词语：穿着……；好像。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            68,
+            69
+          ],
+          "exercise": "听说一段话第二段，1（1）—（3）、2（1）—（2）"
+        },
+        "audio_label": "Audio 7-13",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "18",
+        "page_type": "source_exercise",
+        "title": "第三段：到动物园",
+        "student_visible_copy": "听录音，选择正确答案。\n（1）今天天气怎么样？（ ）A. 多云  B. 阴天  C. 天气非常好  D. 天气不好\n（2）大卫和玛丽先做什么？（ ）A. 去看大象  B. 去看大熊猫  C. 去动物园  D. 不知道\n（3）大熊猫馆在哪儿？（ ）A. 一直往后走  B. 一直往前走  C. 一直往左走  D. 一直往右走\n再听一遍，根据提示问题与词语复述：在动物园里，大卫和玛丽想看的动物长什么样？提示词语：大熊猫；adj.+adj.+的；可爱；大象；鼻子；走路。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            69
+          ],
+          "exercise": "听说一段话第三段，1（1）—（3）、2"
+        },
+        "audio_label": "Audio 7-14",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "19",
+        "page_type": "source_exercise",
+        "title": "第四段：离开动物园",
+        "student_visible_copy": "听录音，选择正确答案。\n（1）现在几点了？（ ）A. 下午一点  B. 下午一点十分  C. 上午十一点  D. 上午十一点十分\n（2）玛丽说什么很好吃？（ ）A. 面包  B. 蛋糕  C. 汉堡包  D. 面条儿\n（3）最后，玛丽和大卫要去吃什么？（ ）A. 西餐  B. 蛋糕  C. 甜的东西  D. 四川菜\n再听一遍，根据提示问题与词语复述：（1）玛丽和大卫离开动物园后要做什么？（2）他们怎么去那儿？提示词语：都……了；该……了；离……不远；走路。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            69,
+            70
+          ],
+          "exercise": "听说一段话第四段，1（1）—（3）、2（1）—（2）"
+        },
+        "audio_label": "Audio 7-15",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "20",
+        "page_type": "source_exercise",
+        "title": "综合练习一：复述短文",
+        "student_visible_copy": "根据提示词语，复述听到的短文：打算；睡懒觉；还没……；因为……所以……；比……多；挤得满满的；大熊猫馆；adj.+adj.+的；离……不远；中餐馆。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            70
+          ],
+          "exercise": "一"
+        },
+        "audio_label": "Audio 7-16",
+        "teacher_note": null
+      },
+      {
+        "slide_id": "21",
+        "page_type": "source_exercise",
+        "title": "综合练习二：角色对话",
+        "student_visible_copy": "请你和同学扮演不同的角色，完成下面的对话。如果一个人预习，就分别说出A和B的话。\n（1）最喜欢的动物\nA：如果我们在动物园，你会先去看哪种动物？\nB：我会先去……。\nA：为什么？\nB：因为……。\nA：它长什么样？\nB：……的，……。\n（2）喜欢这个动物的原因\nA：你更喜欢……还是……？\nB：我更喜欢……，因为……比……还……。\nA：那你最喜欢什么动物？\nB：我最喜欢……。\nA：为什么？\nB：……，所以……。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            70
+          ],
+          "exercise": "二（1）—（2）"
+        },
+        "audio_label": null,
+        "teacher_note": null
+      },
+      {
+        "slide_id": "22",
+        "page_type": "source_exercise",
+        "title": "综合练习三、四：介绍动物",
+        "student_visible_copy": "三、根据提示问题与参考句式，说一说你最喜欢的动物。\n提示问题：1. 这种动物的名字是什么？2. 这种动物生活在什么地方？3. 这种动物长什么样？4. 你为什么喜欢这种动物？\n参考句式：离……不远；又……又……；虽然……但是……；adj.+adj.+的；再说。\n四、如果你有宠物，请给大家介绍一下儿你的宠物。如果你没有宠物，那么你希望你的宠物是什么？为什么？",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            71
+          ],
+          "exercise": "三、四"
+        },
+        "audio_label": null,
+        "teacher_note": null
+      }
+    ],
+    "exercise_item_count": 18,
+    "non_exercise_note": "保留词汇、自编句型与常用句子。",
+    "outstanding": "学生获取教材及音频、人工逐轨听审、语义匹配、学生设备播放及释义例句双语审阅均未验证。"
+  }
+}

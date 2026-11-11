@@ -1,0 +1,204 @@
+{
+  "schema_version": "content-review-draft-v01",
+  "status": "draft_pending_human_review",
+  "registry_status": "pending",
+  "identity": {
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-06",
+    "lesson_key": "boya-elementary-ii:lesson-06",
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "artifact_scope": "online",
+    "artifact_type": "prestudy_content_review"
+  },
+  "lesson": {
+    "title": "参加学校社团",
+    "book_print_pages": "53-62",
+    "pdf_pages_1_indexed": "64-73",
+    "learner_language": "简体中文",
+    "production_state": "content review only; no PPT, image, or audio production authorized by this draft"
+  },
+  "sources": [
+    {
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+      "use": "primary textbook source",
+      "pages": "printed 53-62; PDF pages 64-73",
+      "verification": "Rendered original pages 64-73 as contact sheet and visually checked against .tmp/ocr-elementary-ii/page-064.txt through page-073.txt. Lesson opener, vocabulary, practice, notice, comprehension tasks, integrated roleplays and common sentences correspond. Detail page 65 notice was visually checked; individual dense exercise wording should be rechecked during content approval."
+    },
+    {
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/4. 博雅汉语听说-初级起步篇II-听力文本及参考答案.pdf",
+      "use": "source cross-check only",
+      "verification": "Scanned companion used only to check task/source alignment. No answer key or listening script is reproduced in learner-facing copy."
+    },
+    {
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-06/",
+      "use": "existing textbook audio inventory",
+      "verification": "Files 6-1.mp3 through 6-16.mp3 exist. Separate 6-1-duplicate.mp3 through 6-4-duplicate.mp3 also exist; draft references canonical numbered track labels only. No audio was copied or modified."
+    }
+  ],
+  "vocabulary_review": {
+    "status": "pending_review",
+    "gap": "Every vocabulary row below has the original Chinese headword and pinyin, but Vietnamese meaning and two short example sentences are intentionally blank pending a reviewed contract/example bank. This is a content gap and blocks vocabulary-slide production until reviewed values are supplied.",
+    "do_not_infer": "Do not fill Vietnamese meanings or examples by unreviewed machine translation or knowledge outside the source."
+  },
+  "audio_policy": "Audio labels are plain references for later authoring; no links, buttons, embedding, or playback claims are included in this review copy.",
+  "pages": [
+    {
+      "page": 1,
+      "page_type": "cover",
+      "title": "第6课　参加学校社团",
+      "student_copy": ["博雅汉语听说·初级起步篇 II", "一年级下学期｜2027春季", "参加学校社团"],
+      "audio_label": null,
+      "sources": [{"printed_pages": "53", "pdf_pages": "64"}],
+      "teacher_notes": "固定封面页。标题、课次和教材信息以原书为准。"
+    },
+    {
+      "page": 2,
+      "page_type": "learning_flow",
+      "title": "这节课怎么学",
+      "student_copy": ["先认识社团、报名和通知里的常用词语。", "再听通知和对话，找出活动、时间、地点和报名材料。", "最后练习介绍社团、约时间和填写报名信息。", "学完后，试着告诉新同学怎样选择并报名参加一个社团。"],
+      "audio_label": null,
+      "sources": [{"printed_pages": "53-62", "pdf_pages": "64-73"}],
+      "teacher_notes": "固定第二页路线。路线按教材从词语到听说练习、综合表达排列；本页不承诺报名信息的现实有效性。"
+    },
+    {
+      "page": 3,
+      "page_type": "vocabulary",
+      "title": "参加活动和报名｜词语 1",
+      "student_copy": [
+        {"word": "参加", "pinyin": "cānjiā", "part_of_speech": "动", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "社团", "pinyin": "shètuán", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "报名", "pinyin": "bàomíng", "part_of_speech": null, "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "通知", "pinyin": "tōngzhī", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "学期", "pinyin": "xuéqī", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "地点", "pinyin": "dìdiǎn", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "贴", "pinyin": "tiē", "part_of_speech": "动", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"}
+      ],
+      "audio_label": "Audio 6-1",
+      "sources": [{"printed_pages": "53-54", "pdf_pages": "64-65", "source_section": "词语 6-1"}],
+      "teacher_notes": "报名一词原书未标词性；不补造词性。"
+    },
+    {
+      "page": 4,
+      "page_type": "vocabulary",
+      "title": "学校和社团生活｜词语 2",
+      "student_copy": [
+        {"word": "话剧", "pinyin": "huàjù", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "欢迎", "pinyin": "huānyíng", "part_of_speech": "动", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "学生会", "pinyin": "xuéshēnghuì", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "办公室", "pinyin": "bàngōngshì", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "茶", "pinyin": "chá", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "学生证", "pinyin": "xuéshēngzhèng", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "报名表", "pinyin": "bàomíngbiǎo", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "专业", "pinyin": "zhuānyè", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"}
+      ],
+      "audio_label": "Audio 6-1",
+      "sources": [{"printed_pages": "53-54", "pdf_pages": "64-65", "source_section": "词语 6-1"}],
+      "teacher_notes": "词性按原书标注；专业采用教材拼音 zhuānyè。"
+    },
+    {
+      "page": 5,
+      "page_type": "vocabulary",
+      "title": "说原因和约定｜词语 3",
+      "student_copy": [
+        {"word": "不但", "pinyin": "bùdàn", "part_of_speech": "连", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "而且", "pinyin": "érqiě", "part_of_speech": "连", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "门口", "pinyin": "ménkǒu", "part_of_speech": "名", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "听说", "pinyin": "tīngshuō", "part_of_speech": "动", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "不见不散", "pinyin": "bú jiàn bú sàn", "part_of_speech": null, "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"},
+        {"word": "为了", "pinyin": "wèile", "part_of_speech": "介", "vietnamese_meaning": null, "example_sentences": null, "review_status": "pending_review"}
+      ],
+      "audio_label": "Audio 6-1",
+      "sources": [{"printed_pages": "54-55", "pdf_pages": "65-66", "source_section": "词语 6-1"}],
+      "teacher_notes": "词语总计21项。原书给“不但”“而且”“为了”的词性；“不见不散”原书未标词性。"
+    },
+    {
+      "page": 6,
+      "page_type": "notice_reading",
+      "title": "读通知，找报名信息",
+      "student_copy": ["先打开课本第54—55页，听录音，把听到的词语写在对应图片下面。", "再读这张通知：", "茶会", "茶学社新学期第一次茶会时间是下周日（9月8日）下午三点，地点在学生会办公室（办公楼402）。欢迎同学们前来品茶。", "茶学社　9月2日", "读完通知，写下：活动是什么？哪一天、几点？在哪儿？谁欢迎同学参加？"],
+      "audio_label": "Audio 6-3",
+      "sources": [{"printed_pages": "54", "pdf_pages": "65", "source_section": "听说词语练习 6-3 图片通知"}],
+      "teacher_notes": "通知文字据原页图像人工核对，OCR中的日期错字已修正为图中“9月8日”；学生任务不提供答案。茶会是教材情境，不表示现实报名安排。"
+    },
+    {
+      "page": 7,
+      "page_type": "language_chunks",
+      "title": "通知里常见的说法",
+      "student_copy": ["先听录音，把短语补完整。", "1. 门口____着通知　2. 通知上____着____　3. 一个星期____", "4. 在报名表____写____　5. 喝____茶写字　6. 带学生证____行了", "7. 写____了　8. ____报名表　9. 见____散　10. 看____你的学生证", "听完后，读一读：报名参加社团；报名地点；不但……而且……；为了练习口语；带学生证。"],
+      "audio_label": "Audio 6-5；Audio 6-6",
+      "sources": [{"printed_pages": "55-56", "pdf_pages": "66-67", "source_section": "听说短语 6-5、6-6"}],
+      "teacher_notes": "不显示补全答案。学生可以用“贴着、写着”等已学词猜测结构，但以音频为准。"
+    },
+    {
+      "page": 8,
+      "page_type": "sentence_practice",
+      "title": "听句子，补全报名信息",
+      "student_copy": ["听录音，把句子补完整。", "1. 我____报名表了。　2. 我应该____报名？　3. 报名地点是____。", "4. 我还____哪个社团。　5. 新学期，我想____。", "6. 在报名表上____。　7. ____，我可以参加话剧社团。", "8. 希望有一天，我也可以____。　9. 明天下午两点，宿舍楼门口，____。", "10. 参加社团____可以交朋友，____还可以练习汉语。"],
+      "audio_label": "Audio 6-7",
+      "sources": [{"printed_pages": "56", "pdf_pages": "67", "source_section": "听说短语/句子练习 6-7"}],
+      "teacher_notes": "按原书的填空形式保留。用音频补全后，学生可任选两句朗读。"
+    },
+    {
+      "page": 9,
+      "page_type": "listening_comprehension",
+      "title": "听通知和社团对话",
+      "student_copy": ["听第一段录音，选择答案。", "1. 安娜找玛丽什么事？　A. 让玛丽去看通知　B. 让玛丽去报名　C. 告诉玛丽一个通知　D. 让玛丽去宿舍楼", "2. 通知贴在哪儿？　A. 社团门口　B. 公寓门口　C. 教室门口　D. 宿舍楼门口", "3. 学校社团什么时候开始报名？　A. 上个星期　B. 现在　C. 下个星期　D. 下个月", "再听一次，说说哪儿有通知、通知写了什么。用：贴着、写着、报名。", "听第二段录音，选择答案。", "4. 报名地点在哪儿？　A. 社团办公室　B. 宿舍楼门口　C. 学生会办公室　D. 学生会教室", "5. 玛丽想参加什么社团？　A. 学生会　B. 茶社团　C. 话剧社团　D. 汉字社团", "6. 大卫想参加什么社团？　A. 学生会　B. 茶社团　C. 话剧社团　D. 汉字社团", "再听一次，说说大卫觉得参加社团有什么好处，以及他想参加什么社团。"],
+      "audio_label": "Audio 6-12；Audio 6-13",
+      "sources": [{"printed_pages": "58-59", "pdf_pages": "69-70", "source_section": "第一段录音：通知；第二段录音：学校社团"}],
+      "teacher_notes": "原选择项完整保留，不提供答案。复述时可用教材提示词“不但……而且……；交朋友；练习；V着……V”。"
+    },
+    {
+      "page": 10,
+      "page_type": "listening_comprehension",
+      "title": "听约时间和报名对话",
+      "student_copy": ["听第三段录音，选择答案。", "1. 大卫想和玛丽一起做什么？　A. 去留学生宿舍楼　B. 取学生证　C. 在宿舍楼门口等　D. 报名参加社团", "2. 两人什么时候见面？　A. 星期一下午两点　B. 星期二下午一点　C. 下星期一下午两点　D. 下星期二下午一点", "3. 报名时带什么？　A. 护照　B. 钱　C. 学生证　D. 通知", "听第四段录音，选择答案。", "4. 玛丽为什么想参加话剧社团？　A. 练习口语　B. 学习汉字　C. 喜欢茶文化", "5. 报名表上不用写什么？　A. 名字　B. 学生证号　C. 专业", "再听一次，说说怎么报名、大卫为什么想参加茶社团、玛丽为什么想参加话剧社团。"],
+      "audio_label": "Audio 6-14；Audio 6-15",
+      "sources": [{"printed_pages": "59-60", "pdf_pages": "70-71", "source_section": "第三段录音：一起去报名；第四段录音：报名"}],
+      "teacher_notes": "保留原选项，不加答案。复述提示词：时间+地点+V；带；……就行了；学生证；报名表；因为；茶文化；练习口语。"
+    },
+    {
+      "page": 11,
+      "page_type": "roleplay_task",
+      "title": "介绍一个社团，邀请朋友报名",
+      "student_copy": ["两人一组，一人介绍社团，一人询问并决定是否报名。", "介绍者：说一个社团做什么、在哪里报名，以及参加社团的一个好处。", "询问者：问社团活动、报名地点和要带什么；再说自己想参加什么社团和原因。", "最后一起约一个见面时间和地点。", "可以用：参加社团不但……而且……。／为了……，我想参加……。／报名地点是……。／带上学生证去报名就行了。／我们……见，不见不散。"],
+      "audio_label": null,
+      "sources": [{"printed_pages": "60-61", "pdf_pages": "71-72", "source_section": "综合练习二、三"}],
+      "teacher_notes": "使用教材中的话剧社团、茶社团或学生会作情境。教材未提供现实报名数据；学生扮演时仅使用本课文本已出现的信息，不宣称现实社团仍在招新。"
+    },
+    {
+      "page": 12,
+      "page_type": "speaking_task",
+      "title": "给新同学介绍学校社团",
+      "student_copy": ["想一想，介绍你们大学的社团。", "1. 你们大学有哪些社团？　2. 这些社团做什么？", "3. 参加社团对学习和生活有什么帮助？　4. 怎么报名？", "说完后，检查：我介绍了社团、活动和报名方法，也说了一项参加社团的好处。", "如果你不知道某个信息，可以说“我还不知道”，不要猜。"],
+      "audio_label": null,
+      "sources": [{"printed_pages": "61", "pdf_pages": "72", "source_section": "综合练习三"}],
+      "teacher_notes": "口头输出以教材四个提示问题为依据。末句为真实性支架，避免学生把未知的现实招新信息当作事实。"
+    },
+    {
+      "page": 13,
+      "page_type": "listening_review",
+      "title": "听完整段话，再复述",
+      "student_copy": ["听录音，记下通知、社团和报名信息。", "复述时尽量说到：贴通知；报名；学生会；没想好；不但……而且……；为了……；因为……所以……；在哪儿见面；看一下儿；……就行了。", "用完整句子复述，不必照提示词的顺序。"],
+      "audio_label": "Audio 6-16",
+      "sources": [{"printed_pages": "60", "pdf_pages": "71", "source_section": "综合练习一"}],
+      "teacher_notes": "教材给提示词与复述任务；不显示复述答案或配套听力文本。"
+    },
+    {
+      "page": 14,
+      "page_type": "self_check",
+      "title": "预习后，我能……",
+      "student_copy": ["□ 说出社团、通知、报名地点和学生证。", "□ 听出活动、时间、地点和报名要带的材料。", "□ 用“不但……而且……”介绍参加社团的好处。", "□ 说明自己想参加什么社团，以及原因。"],
+      "audio_label": null,
+      "sources": [{"printed_pages": "53-62", "pdf_pages": "64-73", "source_section": "本课词语、听力与综合练习"}],
+      "teacher_notes": "此自检页为在线预习稿新增，不是教材原页；待审核确认是否纳入。不得被视为学习完成证据或正式评分。"
+    }
+  ],
+  "review_gates": [
+    "registry record and lesson-specific source status remain pending; resolve through the course registry before any downstream production",
+    "review or provide Vietnamese meanings and two short example sentences for all 21 textbook vocabulary items; the empty fields currently block vocabulary-slide production",
+    "review whether the added final self-check page should remain",
+    "review the exact listening-task wording on dense pages against the source during content approval",
+    "obtain explicit approval of this exact content version before producing visuals or PPT"
+  ]
+}

@@ -1,0 +1,710 @@
+{
+  "artifact_type": "online_prestudy_content_review",
+  "version": "v01",
+  "status": "draft_pending_review",
+  "approval_status": "not_approved",
+  "production_scope": "content_review_only_no_slides_images_or_audio_generated",
+  "identity": {
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-12",
+    "lesson_key": "boya-elementary-ii:lesson-12",
+    "registry_status": "pending_offering_and_lesson_registry_registration"
+  },
+  "textbook": {
+    "title": "博雅汉语听说·初级起步篇II",
+    "lesson_title": "搬进学校的宿舍",
+    "printed_page_range": [
+      112,
+      121
+    ],
+    "source_pdf_page_range": [
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132
+    ],
+    "primary_source_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+    "listening_transcript_and_answer_key_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/4. 博雅汉语听说-初级起步篇II-听力文本及参考答案.pdf",
+    "answer_key_handling": "仅供教师核验；学生内容不得出现参考答案"
+  },
+  "audio": {
+    "directory": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-12",
+    "existing_tracks": [
+      "12-1",
+      "12-2",
+      "12-3",
+      "12-4",
+      "12-5",
+      "12-6",
+      "12-7",
+      "12-8",
+      "12-9",
+      "12-10",
+      "12-11",
+      "12-12",
+      "12-13",
+      "12-14",
+      "12-15"
+    ],
+    "verification": "仅核对文件存在，未试听或核验内容",
+    "mapping_note": "音轨与练习编号按教材页标注；制作前须试听核对"
+  },
+  "source_page_review": [
+    {
+      "printed_page": 112,
+      "source_pdf_page": 123,
+      "content": "搬家与宿舍词语1–18；音轨12-1"
+    },
+    {
+      "printed_page": 113,
+      "source_pdf_page": 124,
+      "content": "词语19–26；拼音补全和朗读12-2"
+    },
+    {
+      "printed_page": 114,
+      "source_pdf_page": 125,
+      "content": "拼音续；听词配图12-3；短语补全12-4"
+    },
+    {
+      "printed_page": 115,
+      "source_pdf_page": 126,
+      "content": "短语跟读12-5；句子补全12-6；听句选回应12-7"
+    },
+    {
+      "printed_page": 116,
+      "source_pdf_page": 127,
+      "content": "选择续；听句配图12-8；句子跟读12-9"
+    },
+    {
+      "printed_page": 117,
+      "source_pdf_page": 128,
+      "content": "句子跟读续；回答录音问题12-10；第一段大卫要搬家12-11"
+    },
+    {
+      "printed_page": 118,
+      "source_pdf_page": 129,
+      "content": "第二段收拾东西12-12；第三段找搬家公司12-13"
+    },
+    {
+      "printed_page": 119,
+      "source_pdf_page": 130,
+      "content": "第四段宿舍条件12-14；短文复述12-15；角色对话开始"
+    },
+    {
+      "printed_page": 120,
+      "source_pdf_page": 131,
+      "content": "请朋友及搬家公司帮忙角色对话续；介绍理想住房与周围环境"
+    },
+    {
+      "printed_page": 121,
+      "source_pdf_page": 132,
+      "content": "“把”字句整理教室课堂活动；常用句子十句"
+    }
+  ],
+  "vocabulary": [
+    {
+      "number": 1,
+      "word": "重",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "zhòng",
+      "part_of_speech": "形"
+    },
+    {
+      "number": 2,
+      "word": "湖",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "hú",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 3,
+      "word": "搬家",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "bānjiā",
+      "part_of_speech": "动"
+    },
+    {
+      "number": 4,
+      "word": "收拾",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "shōushi",
+      "part_of_speech": "动"
+    },
+    {
+      "number": 5,
+      "word": "房间",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "fángjiān",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 6,
+      "word": "号码",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "hàomǎ",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 7,
+      "word": "聪明",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "cōngming",
+      "part_of_speech": "形"
+    },
+    {
+      "number": 8,
+      "word": "箱子",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "xiāngzi",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 9,
+      "word": "家具",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "jiājù",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 10,
+      "word": "条件",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "tiáojiàn",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 11,
+      "word": "风景",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "fēngjǐng",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 12,
+      "word": "散步",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "sànbù",
+      "part_of_speech": "动"
+    },
+    {
+      "number": 13,
+      "word": "西边",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "xībian",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 14,
+      "word": "南边",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "nánbian",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 15,
+      "word": "担心",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "dānxīn",
+      "part_of_speech": "动"
+    },
+    {
+      "number": 16,
+      "word": "公司",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "gōngsī",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 17,
+      "word": "纸",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "zhǐ",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 18,
+      "word": "咦",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "yí",
+      "part_of_speech": "叹"
+    },
+    {
+      "number": 19,
+      "word": "按",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "àn",
+      "part_of_speech": "介"
+    },
+    {
+      "number": 20,
+      "word": "北边",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "běibian",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 21,
+      "word": "东边",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "dōngbian",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 22,
+      "word": "安静",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "ānjìng",
+      "part_of_speech": "形"
+    },
+    {
+      "number": 23,
+      "word": "东门",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "dōngmén",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 24,
+      "word": "公园",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "gōngyuán",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 25,
+      "word": "树",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "shù",
+      "part_of_speech": "名"
+    },
+    {
+      "number": 26,
+      "word": "桌子",
+      "vietnamese_meaning": null,
+      "examples": [
+        null,
+        null
+      ],
+      "status": "pending_review",
+      "pinyin": "zhuōzi",
+      "part_of_speech": "名"
+    }
+  ],
+  "expressions": [
+    "把东西放在箱子里",
+    "如果……放不下……",
+    "不但……而且……",
+    "又大又干净",
+    "离东门不远",
+    "一边散步一边练习中文"
+  ],
+  "exercise_chain": "词语及拼音 → 听词辨图与分类 → 短语和句子听说 → 四段对话听辨与复述 → 综合复述和交际表达",
+  "limitations": [
+    "基于教材扫描页缩略渲染及逐页OCR整理；细节与拼音尚待逐页人工核对。",
+    "未找到本课专属已审批词库；越文词义与两句例句均留空待审核。",
+    "课堂活动须另行判断如何适配线上自主预习；此稿不构成学生页或内容批准。",
+    "音频只核文件存在，未试听；答案不纳入学生内容。"
+  ],
+  "slides": [
+    {
+      "slide_id": "01",
+      "page_type": "cover",
+      "title": "第12课｜搬进学校的宿舍",
+      "student_visible_copy": "预习主题：搬进学校的宿舍",
+      "input": "课题",
+      "expected_response": "了解本课主题",
+      "source": {
+        "printed_pages": [
+          112
+        ],
+        "source_pdf_pages": [
+          123
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "02",
+      "page_type": "learning_flow",
+      "title": "本课预习路线",
+      "student_visible_copy": "认识词语 → 听辨短语和句子 → 听四段对话 → 复述并练习表达。",
+      "input": "课本及配套录音",
+      "expected_response": "跟随步骤听、说并完成练习",
+      "source": {
+        "printed_pages": [
+          112,
+          121
+        ],
+        "source_pdf_pages": [
+          123,
+          132
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "03",
+      "page_type": "vocabulary",
+      "title": "词语 1–8",
+      "student_visible_copy": "听词语录音，跟读并认识下面的词语：\n重（zhòng，形）；湖（hú，名）；搬家（bānjiā，动）；收拾（shōushi，动）；房间（fángjiān，名）；号码（hàomǎ，名）；聪明（cōngming，形）；箱子（xiāngzi，名）",
+      "input": "Audio 12-1 和本页词语",
+      "expected_response": "听后跟读每个词语；词义和例句待审定",
+      "source": {
+        "printed_pages": [
+          112
+        ],
+        "source_pdf_pages": [
+          123
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "04",
+      "page_type": "vocabulary",
+      "title": "词语 9–16",
+      "student_visible_copy": "听词语录音，跟读并认识下面的词语：\n家具（jiājù，名）；条件（tiáojiàn，名）；风景（fēngjǐng，名）；散步（sànbù，动）；西边（xībian，名）；南边（nánbian，名）；担心（dānxīn，动）；公司（gōngsī，名）",
+      "input": "Audio 12-1 和本页词语",
+      "expected_response": "听后跟读每个词语；词义和例句待审定",
+      "source": {
+        "printed_pages": [
+          112
+        ],
+        "source_pdf_pages": [
+          123
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "05",
+      "page_type": "vocabulary",
+      "title": "词语 17–24",
+      "student_visible_copy": "听词语录音，跟读并认识下面的词语：\n纸（zhǐ，名）；咦（yí，叹）；按（àn，介）；北边（běibian，名）；东边（dōngbian，名）；安静（ānjìng，形）；东门（dōngmén，名）；公园（gōngyuán，名）",
+      "input": "Audio 12-1 和本页词语",
+      "expected_response": "听后跟读每个词语；词义和例句待审定",
+      "source": {
+        "printed_pages": [
+          112
+        ],
+        "source_pdf_pages": [
+          123
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "06",
+      "page_type": "vocabulary",
+      "title": "词语 25–26",
+      "student_visible_copy": "听词语录音，跟读并认识下面的词语：\n树（shù，名）；桌子（zhuōzi，名）",
+      "input": "Audio 12-1 和本页词语",
+      "expected_response": "听后跟读每个词语；词义和例句待审定",
+      "source": {
+        "printed_pages": [
+          113
+        ],
+        "source_pdf_pages": [
+          124
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "07",
+      "page_type": "activity",
+      "title": "听说词语",
+      "student_visible_copy": "听录音，补全词语的拼音并标声调；再听录音，在相应图片下写出词语并朗读。",
+      "input": "12-2、12-3及课本图片",
+      "expected_response": "填写拼音和词语并朗读",
+      "source": {
+        "printed_pages": [
+          113,
+          114
+        ],
+        "source_pdf_pages": [
+          124,
+          125
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "08",
+      "page_type": "activity",
+      "title": "听说短语",
+      "student_visible_copy": "听录音补全短语并朗读；跟读短语，再听录音补全句子。",
+      "input": "12-4至12-6及课本空格",
+      "expected_response": "填写并朗读短语和句子",
+      "source": {
+        "printed_pages": [
+          114,
+          115
+        ],
+        "source_pdf_pages": [
+          125,
+          126
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "09",
+      "page_type": "activity",
+      "title": "听说句子",
+      "student_visible_copy": "听句子，选择合适回答；听句子给图片编号，跟读句子，再回答录音中的问题。",
+      "input": "12-7至12-10及课本选项和图片",
+      "expected_response": "选出回应、填写编号并口头回答",
+      "source": {
+        "printed_pages": [
+          115,
+          116,
+          117
+        ],
+        "source_pdf_pages": [
+          126,
+          127,
+          128
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "10",
+      "page_type": "activity",
+      "title": "第一段：大卫要搬家",
+      "student_visible_copy": "听对话，完成课本选择题；再听一遍，说说大卫搬到哪里、需要什么帮助。",
+      "input": "12-11及课本提示词",
+      "expected_response": "选择并用搬家、搬到、收拾、帮复述",
+      "source": {
+        "printed_pages": [
+          117
+        ],
+        "source_pdf_pages": [
+          128
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "11",
+      "page_type": "activity",
+      "title": "第二段：收拾东西",
+      "student_visible_copy": "听对话，完成课本选择题；再听一遍，说说安娜帮忙做什么、箱子上的号码有什么用。",
+      "input": "12-12及课本提示词",
+      "expected_response": "选择并用提示词复述",
+      "source": {
+        "printed_pages": [
+          118
+        ],
+        "source_pdf_pages": [
+          129
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "12",
+      "page_type": "activity",
+      "title": "第三段：找搬家公司",
+      "student_visible_copy": "听对话，完成课本选择题；再听一遍，说说要搬什么、箱子为什么重。",
+      "input": "12-13及课本提示词",
+      "expected_response": "选择并用提示词复述",
+      "source": {
+        "printed_pages": [
+          118
+        ],
+        "source_pdf_pages": [
+          129
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "13",
+      "page_type": "activity",
+      "title": "第四段：宿舍的条件",
+      "student_visible_copy": "听对话，完成课本选择题；再听一遍，介绍房间条件及周围环境。",
+      "input": "12-14及课本提示词",
+      "expected_response": "选择并用方位词复述",
+      "source": {
+        "printed_pages": [
+          119
+        ],
+        "source_pdf_pages": [
+          130
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "14",
+      "page_type": "activity",
+      "title": "综合表达",
+      "student_visible_copy": "听短文，用课本提示词复述搬家经过和新宿舍环境。",
+      "input": "12-15及课本提示词",
+      "expected_response": "口头复述搬家、房间条件和周围环境",
+      "source": {
+        "printed_pages": [
+          119
+        ],
+        "source_pdf_pages": [
+          130
+        ]
+      },
+      "status": "draft_pending_review"
+    },
+    {
+      "slide_id": "15",
+      "page_type": "activity",
+      "title": "介绍理想的房子",
+      "student_visible_copy": "根据课本问题，说说你希望住什么样的房子、里面有什么，以及周围风景怎么样。",
+      "input": "课本问题、方位词与参考句式",
+      "expected_response": "口头介绍房子、室内设施与周围环境",
+      "source": {
+        "printed_pages": [
+          120,
+          121
+        ],
+        "source_pdf_pages": [
+          131,
+          132
+        ]
+      },
+      "status": "draft_pending_review"
+    }
+  ]
+}

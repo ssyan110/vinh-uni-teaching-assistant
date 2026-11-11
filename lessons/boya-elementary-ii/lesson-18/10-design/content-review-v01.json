@@ -1,0 +1,456 @@
+{
+  "artifact_type": "online_prestudy_content_review",
+  "version": "v01",
+  "status": "draft_pending_review",
+  "approval_status": "not_approved",
+  "production_scope": "content_review_only_no_slides_images_or_audio_generated",
+  "identity": {
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-18",
+    "lesson_key": "boya-elementary-ii:lesson-18",
+    "registry_status": "pending_offering_and_lesson_registry_registration"
+  },
+  "textbook": {
+    "title": "博雅汉语听说·初级起步篇II",
+    "lesson_title": "去打工",
+    "printed_page_range": [
+      169,
+      178
+    ],
+    "source_pdf_page_range": [
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187
+    ],
+    "primary_source_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+    "answer_key_handling": "No answer-key content in student_visible_copy"
+  },
+  "audio": {
+    "directory": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-18",
+    "expected_tracks": [
+      "18-1",
+      "18-2",
+      "18-3",
+      "18-4",
+      "18-5",
+      "18-6",
+      "18-7",
+      "18-8",
+      "18-9",
+      "18-10",
+      "18-11",
+      "18-12",
+      "18-13",
+      "18-14",
+      "18-15",
+      "18-16"
+    ],
+    "file_exists": {
+      "18-1": true,
+      "18-2": true,
+      "18-3": true,
+      "18-4": true,
+      "18-5": true,
+      "18-6": true,
+      "18-7": true,
+      "18-8": true,
+      "18-9": true,
+      "18-10": true,
+      "18-11": true,
+      "18-12": true,
+      "18-13": true,
+      "18-14": true,
+      "18-15": true,
+      "18-16": true
+    },
+    "verification": "File presence only; playback and recording content not checked. Labels follow printed textbook.",
+    "student_display_rule": "Plain non-clickable Audio n-n; no embedded audio or links."
+  },
+  "content_review_notes": {
+    "student_language": "简体中文",
+    "source_check": "Visual spot checks of rendered original pages and OCR aid; scan is authority.",
+    "vocabulary_support_status": "pending_review",
+    "uncertainties": [
+      "Proposed content needs explicit approval before production.",
+      "Audio recording content and playback not checked.",
+      "Students need textbook pages for source exercises, images and choices.",
+      "Textbook lists no part of speech for some entries; these are null rather than inferred."
+    ]
+  },
+  "slides": [
+    {
+      "slide_id": "01",
+      "page_type": "cover",
+      "title": "第十八课｜去打工",
+      "student_visible_copy": "想找一份工作时，怎样介绍自己和准备面试？",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          169
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null
+    },
+    {
+      "slide_id": "02",
+      "page_type": "learning_flow",
+      "title": "本课学习路线",
+      "student_visible_copy": "认识求职词语 → 听词句 → 听大卫找工作的经历 → 准备简历并练习面试。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          169,
+          174,
+          177
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null
+    },
+    {
+      "slide_id": "03",
+      "page_type": "vocabulary",
+      "title": "求职与经验",
+      "student_visible_copy": "打工｜非……不可｜招聘｜点心｜信心｜经验｜优点｜曾经｜面试｜同时\n听录音跟读；打开教材第170页补全拼音并标声调。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          169,
+          170
+        ]
+      },
+      "audio_label": "Audio 18-1 / 18-2",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "04",
+      "page_type": "vocabulary",
+      "title": "准备与表现",
+      "student_visible_copy": "帅｜真正｜抽空儿｜愿意｜影响｜表现｜简历｜口｜从来｜被\n听录音跟读；完成教材第170页的拼音练习。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          169,
+          170
+        ]
+      },
+      "audio_label": "Audio 18-1 / 18-2",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "05",
+      "page_type": "listening",
+      "title": "听词语，看图填写",
+      "student_visible_copy": "打开教材第170—171页：听录音，在四张图片下写词语，再补全找工作的关系图。大声读出填写的词语。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          170,
+          171
+        ]
+      },
+      "audio_label": "Audio 18-3 / 18-4",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "06",
+      "page_type": "listening",
+      "title": "听短语与句子",
+      "student_visible_copy": "打开教材第171—173页：听录音补全短语和句子并跟读；听句子选择回答、把序号填到图片下，跟读并回答录音中的问题。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          171,
+          172,
+          173,
+          174
+        ]
+      },
+      "audio_label": "Audio 18-5 / 18-6 / 18-7 / 18-8 / 18-9 / 18-10 / 18-11",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "07",
+      "page_type": "listening",
+      "title": "找工作与写简历",
+      "student_visible_copy": "打开教材第174—175页：听第一、二段录音完成选择题；再听一遍，说说大卫想找什么工作、他的优点，以及简历需要准备什么。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          174,
+          175
+        ]
+      },
+      "audio_label": "Audio 18-12 / 18-13",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "08",
+      "page_type": "listening",
+      "title": "面试与学习",
+      "student_visible_copy": "打开教材第175—176页：听第三、四段录音完成选择题；再听一遍，说说怎样准备面试，以及大卫和玛丽对同时打工与学习的看法。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          175,
+          176
+        ]
+      },
+      "audio_label": "Audio 18-14 / 18-15",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "09",
+      "page_type": "practice",
+      "title": "复述与求职对话",
+      "student_visible_copy": "打开教材第176—177页：听短文，用提示词复述。参照对话提示，练习询问工作、介绍自己的优点、回答面试问题并讨论学习时间。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          176,
+          177
+        ]
+      },
+      "audio_label": "Audio 18-16",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "10",
+      "page_type": "practice",
+      "title": "准备一份简历",
+      "student_visible_copy": "参照教材第177页简历表，写一份真实或虚构的练习简历，包括姓名、专业、特长、想找的工作、经验和优点。练习介绍；联系电话可使用虚构信息。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          177
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null
+    },
+    {
+      "slide_id": "11",
+      "page_type": "practice",
+      "title": "准备面试",
+      "student_visible_copy": "参照教材第177—178页，说说你的基本情况、工作经历、优点和计划。使用“虽然……但是……”或“只要……就……”回答为什么适合这份工作。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          177,
+          178
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null
+    }
+  ],
+  "vocabulary_support": {
+    "status": "pending_review",
+    "visibility": "teacher_review_support_not_automatically_student_visible",
+    "items": [
+      {
+        "word": "打工",
+        "pinyin": "dǎ gōng",
+        "part_of_speech": null,
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      },
+      {
+        "word": "非……不可",
+        "pinyin": "fēi……bùkě",
+        "part_of_speech": null,
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      },
+      {
+        "word": "招聘",
+        "pinyin": "zhāopìn",
+        "part_of_speech": "动",
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      },
+      {
+        "word": "点心",
+        "pinyin": "diǎnxin",
+        "part_of_speech": "名",
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      },
+      {
+        "word": "信心",
+        "pinyin": "xìnxīn",
+        "part_of_speech": "名",
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      },
+      {
+        "word": "经验",
+        "pinyin": "jīngyàn",
+        "part_of_speech": "名",
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      },
+      {
+        "word": "优点",
+        "pinyin": "yōudiǎn",
+        "part_of_speech": "名",
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      },
+      {
+        "word": "曾经",
+        "pinyin": "céngjīng",
+        "part_of_speech": "副",
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      },
+      {
+        "word": "面试",
+        "pinyin": "miànshì",
+        "part_of_speech": "动",
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      },
+      {
+        "word": "同时",
+        "pinyin": "tóngshí",
+        "part_of_speech": "名",
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      },
+      {
+        "word": "帅",
+        "pinyin": "shuài",
+        "part_of_speech": "形",
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      },
+      {
+        "word": "真正",
+        "pinyin": "zhēnzhèng",
+        "part_of_speech": "形",
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      },
+      {
+        "word": "抽空儿",
+        "pinyin": "chōu kòngr",
+        "part_of_speech": null,
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      },
+      {
+        "word": "愿意",
+        "pinyin": "yuànyì",
+        "part_of_speech": "动",
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      },
+      {
+        "word": "影响",
+        "pinyin": "yǐngxiǎng",
+        "part_of_speech": "动",
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      },
+      {
+        "word": "表现",
+        "pinyin": "biǎoxiàn",
+        "part_of_speech": "动",
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      },
+      {
+        "word": "简历",
+        "pinyin": "jiǎnlì",
+        "part_of_speech": "名",
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      },
+      {
+        "word": "口",
+        "pinyin": "kǒu",
+        "part_of_speech": "量",
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      },
+      {
+        "word": "从来",
+        "pinyin": "cónglái",
+        "part_of_speech": "副",
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      },
+      {
+        "word": "被",
+        "pinyin": "bèi",
+        "part_of_speech": "介",
+        "gloss_vi": null,
+        "example_sentences": [],
+        "status": "pending_review"
+      }
+    ],
+    "proper_nouns": []
+  },
+  "sources": [
+    {
+      "type": "textbook_scan",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+      "pdf_pages": [
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187
+      ],
+      "printed_pages": [
+        169,
+        178
+      ]
+    },
+    {
+      "type": "ocr_aid",
+      "path": ".tmp/ocr-elementary-ii/page-178.txt through page-187.txt",
+      "use": "navigation and draft transcription aid; scan is authority"
+    },
+    {
+      "type": "audio_inventory",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-18",
+      "use": "file existence only"
+    }
+  ]
+}

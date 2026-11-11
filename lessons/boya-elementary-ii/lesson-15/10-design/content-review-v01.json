@@ -1,0 +1,630 @@
+{
+  "artifact_type": "online_prestudy_content_review",
+  "version": "v01",
+  "status": "incomplete_pending_source_and_content_review",
+  "approval_status": "not_approved",
+  "production_scope": "content_review_only_no_slides_images_or_audio_generated",
+  "identity": {
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-15",
+    "lesson_key": "boya-elementary-ii:lesson-15",
+    "registry_status": "pending_offering_and_lesson_registry_registration"
+  },
+  "textbook": {
+    "title": "博雅汉语听说·初级起步篇II",
+    "lesson_title": "我喜欢的咖啡厅",
+    "primary_source_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+    "printed_page_range": [
+      141,
+      149
+    ],
+    "source_pdf_pages": [
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "missing_printed_pages": []
+  },
+  "audio": {
+    "directory": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-15",
+    "file_presence": {
+      "15-1": true,
+      "15-2": true,
+      "15-3": true,
+      "15-4": true,
+      "15-5": true,
+      "15-6": true,
+      "15-7": true,
+      "15-8": true,
+      "15-9": true,
+      "15-10": true,
+      "15-11": true,
+      "15-12": true,
+      "15-13": true,
+      "15-14": true,
+      "15-15": true
+    },
+    "verification": "filename presence only; audio mapping, content and playback not verified"
+  },
+  "review_limitations": [
+    "逐页文案仍有明确待补材料，不是可批准生产的最终审阅稿。",
+    "词语越文释义、两条例句未审核；拼音与词性需要逐词复核。",
+    "音频只核对文件名，语义、播放和部分对应关系未核。"
+  ],
+  "slides": [
+    {
+      "slide_id": "01",
+      "page_type": "封面",
+      "student_visible_copy": "第15课｜我喜欢的咖啡厅",
+      "source_refs": [
+        141
+      ],
+      "audio": [],
+      "teacher_notes": ""
+    },
+    {
+      "slide_id": "02",
+      "page_type": "学习流程",
+      "student_visible_copy": "听词语和短语 → 听句子 → 听对话并复述 → 综合表达",
+      "source_refs": [],
+      "audio": [],
+      "teacher_notes": ""
+    },
+    {
+      "page_type": "词语",
+      "title": "词语 1—7",
+      "student_visible_copy": "听录音并跟读词语，留意读音与词义。\n咖啡厅 kāfēitīng（名）；扫 sǎo（动）；取 qǔ（动）；糖 táng（名）；试 shì（动）；复习 fùxí（动）；图书馆 túshūguǎn（名）",
+      "vocabulary": [
+        {
+          "word": "咖啡厅",
+          "pinyin": "kāfēitīng",
+          "part_of_speech": "名",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 141
+          }
+        },
+        {
+          "word": "扫",
+          "pinyin": "sǎo",
+          "part_of_speech": "动",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 141
+          }
+        },
+        {
+          "word": "取",
+          "pinyin": "qǔ",
+          "part_of_speech": "动",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 141
+          }
+        },
+        {
+          "word": "糖",
+          "pinyin": "táng",
+          "part_of_speech": "名",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 141
+          }
+        },
+        {
+          "word": "试",
+          "pinyin": "shì",
+          "part_of_speech": "动",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 141
+          }
+        },
+        {
+          "word": "复习",
+          "pinyin": "fùxí",
+          "part_of_speech": "动",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 141
+          }
+        },
+        {
+          "word": "图书馆",
+          "pinyin": "túshūguǎn",
+          "part_of_speech": "名",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 141
+          }
+        }
+      ],
+      "source_refs": [
+        141
+      ],
+      "audio": [
+        "15-1"
+      ],
+      "teacher_notes": "越文释义与例句待核定，本稿尚不足以批准生产。",
+      "slide_id": "03"
+    },
+    {
+      "page_type": "词语",
+      "title": "词语 8—14",
+      "student_visible_copy": "听录音并跟读词语，留意读音与词义。\n教室 jiàoshì（名）；立 lì（动）；牌子 páizi（名）；无 wú（动）；块 kuài（量）；灯 dēng（名）；舒服 shūfu（形）",
+      "vocabulary": [
+        {
+          "word": "教室",
+          "pinyin": "jiàoshì",
+          "part_of_speech": "名",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 141
+          }
+        },
+        {
+          "word": "立",
+          "pinyin": "lì",
+          "part_of_speech": "动",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 141
+          }
+        },
+        {
+          "word": "牌子",
+          "pinyin": "páizi",
+          "part_of_speech": "名",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 141
+          }
+        },
+        {
+          "word": "无",
+          "pinyin": "wú",
+          "part_of_speech": "动",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 141
+          }
+        },
+        {
+          "word": "块",
+          "pinyin": "kuài",
+          "part_of_speech": "量",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 141
+          }
+        },
+        {
+          "word": "灯",
+          "pinyin": "dēng",
+          "part_of_speech": "名",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 141
+          }
+        },
+        {
+          "word": "舒服",
+          "pinyin": "shūfu",
+          "part_of_speech": "形",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 141
+          }
+        }
+      ],
+      "source_refs": [
+        141
+      ],
+      "audio": [
+        "15-1"
+      ],
+      "teacher_notes": "越文释义与例句待核定，本稿尚不足以批准生产。",
+      "slide_id": "04"
+    },
+    {
+      "page_type": "词语",
+      "title": "词语 15—21",
+      "student_visible_copy": "听录音并跟读词语，留意读音与词义。\n适合 shìhé（动）；放松 fàngsōng（动）；习惯 xíguàn（动）；沙发 shāfā（名）；种类 zhǒnglèi（名）；嗨 hāi（叹）；经常 jīngcháng（副）",
+      "vocabulary": [
+        {
+          "word": "适合",
+          "pinyin": "shìhé",
+          "part_of_speech": "动",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 141
+          }
+        },
+        {
+          "word": "放松",
+          "pinyin": "fàngsōng",
+          "part_of_speech": "动",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 141
+          }
+        },
+        {
+          "word": "习惯",
+          "pinyin": "xíguàn",
+          "part_of_speech": "动",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 141
+          }
+        },
+        {
+          "word": "沙发",
+          "pinyin": "shāfā",
+          "part_of_speech": "名",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 141
+          }
+        },
+        {
+          "word": "种类",
+          "pinyin": "zhǒnglèi",
+          "part_of_speech": "名",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 142
+          }
+        },
+        {
+          "word": "嗨",
+          "pinyin": "hāi",
+          "part_of_speech": "叹",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 142
+          }
+        },
+        {
+          "word": "经常",
+          "pinyin": "jīngcháng",
+          "part_of_speech": "副",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 142
+          }
+        }
+      ],
+      "source_refs": [
+        141,
+        142
+      ],
+      "audio": [
+        "15-1"
+      ],
+      "teacher_notes": "越文释义与例句待核定，本稿尚不足以批准生产。",
+      "slide_id": "05"
+    },
+    {
+      "page_type": "词语",
+      "title": "词语 22—28",
+      "student_visible_copy": "听录音并跟读词语，留意读音与词义。\n味道 wèidào（名）；如果 rúguǒ（连）；盘子 pánzi（名）；或者 huòzhě（连）；越来越 yuè lái yuè（句式）；过来 guòlái（动）；花儿 huār（名）",
+      "vocabulary": [
+        {
+          "word": "味道",
+          "pinyin": "wèidào",
+          "part_of_speech": "名",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 142
+          }
+        },
+        {
+          "word": "如果",
+          "pinyin": "rúguǒ",
+          "part_of_speech": "连",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 142
+          }
+        },
+        {
+          "word": "盘子",
+          "pinyin": "pánzi",
+          "part_of_speech": "名",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 142
+          }
+        },
+        {
+          "word": "或者",
+          "pinyin": "huòzhě",
+          "part_of_speech": "连",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 142
+          }
+        },
+        {
+          "word": "越来越",
+          "pinyin": "yuè lái yuè",
+          "part_of_speech": "句式",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 142
+          }
+        },
+        {
+          "word": "过来",
+          "pinyin": "guòlái",
+          "part_of_speech": "动",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 142
+          }
+        },
+        {
+          "word": "花儿",
+          "pinyin": "huār",
+          "part_of_speech": "名",
+          "meaning_vi": "",
+          "meaning_vi_status": "pending_review",
+          "examples": [],
+          "examples_status": "pending_review",
+          "source_ref": {
+            "printed_page": 142
+          }
+        }
+      ],
+      "source_refs": [
+        142
+      ],
+      "audio": [
+        "15-1"
+      ],
+      "teacher_notes": "越文释义与例句待核定，本稿尚不足以批准生产。",
+      "slide_id": "06"
+    },
+    {
+      "page_type": "练习",
+      "title": "词语练习",
+      "student_visible_copy": "听录音，补全词语的拼音和声调，再大声朗读。听词语，把听到的词语写在相应图片下面。",
+      "source_refs": [
+        142,
+        143
+      ],
+      "audio": [
+        "15-2",
+        "15-3"
+      ],
+      "teacher_notes": "图片与完整拼音填空材料需逐项配置。",
+      "slide_id": "07"
+    },
+    {
+      "page_type": "练习",
+      "title": "短语练习",
+      "student_visible_copy": "听录音，补全短语：教室……图书馆；……着一块牌子；又安静……舒服；……糖放在盘子……。再跟读：学校周围、越来越方便、适合学习、走来走去、用手机扫一下儿、点咖啡。",
+      "source_refs": [
+        143,
+        144
+      ],
+      "audio": [
+        "15-4",
+        "15-5"
+      ],
+      "teacher_notes": "补全题需保留教材完整十项及备选词，现列代表项。",
+      "slide_id": "08"
+    },
+    {
+      "page_type": "练习",
+      "title": "听句与回答",
+      "student_visible_copy": "听录音，补全句子，再朗读：我喝咖啡，习惯……；这家咖啡厅环境很好，非常……；用手机买单，可以……。听句子，从教材选项中选择恰当回答；再把句子序号写在对应图片下。",
+      "source_refs": [
+        144,
+        145
+      ],
+      "audio": [
+        "15-6",
+        "15-7",
+        "15-8"
+      ],
+      "teacher_notes": "选项、图片与剩余题目须补入；保留答案隐私。",
+      "slide_id": "09"
+    },
+    {
+      "page_type": "练习",
+      "title": "重点句子",
+      "student_visible_copy": "跟读：我经常在咖啡厅复习。那儿的音乐非常好听，能让人放松。那儿的咖啡不但种类多，而且味道好。如果用手机买单，还可以便宜百分之五。请你帮我把糖拿过来。听录音，口头回答听到的问题。",
+      "source_refs": [
+        145,
+        146
+      ],
+      "audio": [
+        "15-9",
+        "15-10"
+      ],
+      "teacher_notes": "教材其余句子待补；听问句音频语义未核。",
+      "slide_id": "10"
+    },
+    {
+      "page_type": "练习",
+      "title": "一起去咖啡厅",
+      "student_visible_copy": "听对话：大卫经常去哪儿复习？A 教室 B 图书馆 C 宿舍 D 咖啡厅。再听一遍，说说咖啡厅在哪儿、门口有什么；用“经常、周围、立着、无人”复述。",
+      "source_refs": [
+        146
+      ],
+      "audio": [
+        "15-11"
+      ],
+      "teacher_notes": "",
+      "slide_id": "11"
+    },
+    {
+      "page_type": "练习",
+      "title": "咖啡厅环境",
+      "student_visible_copy": "听对话，回答：大卫觉得这里适合做什么？音乐怎么样？店里没有什么？再听一遍，说说环境以及玛丽是否喜欢、为什么；尝试用“又……又……、适合、V+着、越来越……”。",
+      "source_refs": [
+        146,
+        147
+      ],
+      "audio": [
+        "15-12"
+      ],
+      "teacher_notes": "选择题选项待逐项补齐。",
+      "slide_id": "12"
+    },
+    {
+      "page_type": "练习",
+      "title": "点咖啡",
+      "student_visible_copy": "听对话，回答：服务员在哪里？手机买单便宜多少？再听一遍，说明怎样点咖啡和咖啡怎么样；尝试用“扫一下儿、只要……就……、不但……而且……”。",
+      "source_refs": [
+        147
+      ],
+      "audio": [
+        "15-13"
+      ],
+      "teacher_notes": "选择题选项待逐项补齐。",
+      "slide_id": "13"
+    },
+    {
+      "page_type": "练习",
+      "title": "取咖啡",
+      "student_visible_copy": "听对话，回答：咖啡好了以后客人在牌子上能看到什么？大卫帮玛丽做什么？再听一遍，说说怎样取咖啡、玛丽对现在生活的看法以及她想怎样加糖。",
+      "source_refs": [
+        147,
+        148
+      ],
+      "audio": [
+        "15-14"
+      ],
+      "teacher_notes": "选择题选项待逐项补齐。",
+      "slide_id": "14"
+    },
+    {
+      "page_type": "练习",
+      "title": "综合练习",
+      "student_visible_copy": "听短文，用“学校周围、复习、放松、不但……而且……、越来越……”复述。练习两段对话：教朋友用手机扫一扫；请朋友帮忙把忘记的东西带过来并归还物品。",
+      "source_refs": [
+        148
+      ],
+      "audio": [
+        "15-15"
+      ],
+      "teacher_notes": "对话完整框架待补入。",
+      "slide_id": "15"
+    },
+    {
+      "page_type": "练习",
+      "title": "介绍与调查",
+      "student_visible_copy": "介绍一家咖啡厅或饭馆：说说环境、音乐和服务；尝试用“不但……而且……、又……又……”等句式。询问至少三位同学生活中越来越方便的地方，汇报调查结果。",
+      "source_refs": [
+        148,
+        149
+      ],
+      "audio": [],
+      "teacher_notes": "调查为教材任务，线上个人预习实施方式待教师确认。",
+      "slide_id": "16"
+    },
+    {
+      "page_type": "练习",
+      "title": "常用句子",
+      "student_visible_copy": "朗读并选择两句介绍咖啡厅：咖啡厅门口立着一个大牌子。这儿的音乐让人很放松。用手机扫一扫桌子上贴着的图片。现在的生活真是越来越方便了。",
+      "source_refs": [
+        149
+      ],
+      "audio": [],
+      "teacher_notes": "其余教材常用句待补。",
+      "slide_id": "17"
+    }
+  ]
+}

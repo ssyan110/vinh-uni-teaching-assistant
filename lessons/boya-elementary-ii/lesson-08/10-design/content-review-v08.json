@@ -1,0 +1,1222 @@
+{
+  "artifact_type": "online_prestudy_content_review",
+  "version": "v08",
+  "status": "draft_pending_review",
+  "approval_status": "not_approved",
+  "production_scope": "content_review_only_no_slides_images_or_audio_generated",
+  "identity": {
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-08",
+    "lesson_key": "boya-elementary-ii:lesson-08",
+    "registry_status": "pending_offering_and_lesson_registry_registration"
+  },
+  "textbook": {
+    "title": "博雅汉语听说·初级起步篇II",
+    "lesson_title": "一场篮球比赛",
+    "printed_page_range": [
+      72,
+      81
+    ],
+    "source_pdf_page_range": [
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92
+    ],
+    "primary_source_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+    "listening_transcript_and_answer_key_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/4. 博雅汉语听说-初级起步篇II-听力文本及参考答案.pdf",
+    "answer_key_handling": "本次未读取配套答案；学生可见内容不提供练习答案。"
+  },
+  "audio": {
+    "directory": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-08",
+    "expected_tracks": [
+      "8-1",
+      "8-2",
+      "8-3",
+      "8-4",
+      "8-5",
+      "8-6",
+      "8-7",
+      "8-8",
+      "8-9",
+      "8-10",
+      "8-11",
+      "8-12",
+      "8-13",
+      "8-14",
+      "8-15",
+      "8-16"
+    ],
+    "duplicate_files_note": "8-1 and 8-2 have byte-identical -duplicate copies in source folder; labels use canonical track names only",
+    "student_display_rule": "Use plain, non-clickable upper-right label Audio n-n; never embed audio or add a button/link.",
+    "mapping_note": "以下音轨编号逐一对照原书页面标注；实际音频尚未逐轨播放或核对内容。",
+    "integration_check": "本轮核实 1–16 音轨文件存在；教材扫描标号核对见 exercise_copy_integration；未试听或重做解码，语义及学生设备播放未验证。"
+  },
+  "content_review_notes": {
+    "student_language": "简体中文",
+    "vocabulary_support_status": "draft_pending_review",
+    "vietnamese_glosses_and_examples": "Suggested vocabulary support only; all items remain unreviewed and unapproved.",
+    "uncertainties": [
+      "第77页听说句子四的问题在录音中；音频实际内容及播放尚未核对。",
+      "音轨编号已与原书印刷标注及文件名核对；尚未逐轨听音验证内容。",
+      "越文释义、例句与班级已学范围待具备相应语言能力的人员审阅；未获人类批准。",
+      "词表与跟读句可能提示前面听力题，播放或展示顺序应避免提前透露答案。",
+      "图片练习依赖学生取得原书第74、77页和对应音频；本稿未嵌入图片。"
+    ]
+  },
+  "slides": [
+    {
+      "slide_id": "01",
+      "page_type": "cover",
+      "title": "第八课｜一场篮球比赛",
+      "student_visible_copy": "比赛那天起晚了怎么办？比赛结果怎样说，怎样请朋友来加油？",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          72
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null
+    },
+    {
+      "slide_id": "02",
+      "page_type": "learning_flow",
+      "title": "本课学习路线",
+      "student_visible_copy": "学完本课，你可以：\n1. 听懂迟到、去学校和比赛结果的信息。\n2. 用“比……”比较交通方式、比分或比赛表现。\n3. 介绍一场比赛，并说明结果和自己的感受。\n\n预习顺序：认识词语 → 听辨短语 → 跟读句子 → 听对话记录信息 → 介绍一场比赛。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          72,
+          81
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null
+    },
+    {
+      "slide_id": "03",
+      "page_type": "vocabulary",
+      "title": "比赛与结果",
+      "student_visible_copy": "场｜篮球｜比赛｜系｜输｜赢｜平｜决赛｜对手｜加油｜结果｜惊喜\n\n跟读词语。想一想：介绍一场比赛时，需要说哪些信息？",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          72,
+          73
+        ]
+      },
+      "audio_label": "Audio 8-1",
+      "teacher_note": "词语越文释义与例句在词汇支持区，均为待审建议。"
+    },
+    {
+      "slide_id": "04",
+      "page_type": "vocabulary",
+      "title": "起床、出行与感受",
+      "student_visible_copy": "醒｜提｜响｜拿｜迟到｜闹钟｜好不｜急忙｜顺利｜厉害｜数学｜精彩｜可惜｜重要｜出租车｜听见｜上去｜一块儿｜比\n\n选两个词，说说比赛日可能遇到的事情。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          72,
+          73
+        ]
+      },
+      "audio_label": "Audio 8-1",
+      "teacher_note": "词语越文释义与例句在词汇支持区，均为待审建议。"
+    },
+    {
+      "slide_id": "EX-01",
+      "page_type": "textbook_exercise",
+      "title": "听说词语一",
+      "student_visible_copy": "听说词语一｜教材第73–74页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          73,
+          74
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 8-2",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-02",
+      "page_type": "textbook_exercise",
+      "title": "听说词语二",
+      "student_visible_copy": "听说词语二｜教材第74页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          74
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 8-3",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-03",
+      "page_type": "textbook_exercise",
+      "title": "听说词语三",
+      "student_visible_copy": "听说词语三｜教材第75页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          75
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 8-4",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-04",
+      "page_type": "textbook_exercise",
+      "title": "听说短语一",
+      "student_visible_copy": "听说短语一｜教材第75页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          75
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 8-5",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-05",
+      "page_type": "textbook_exercise",
+      "title": "听说短语二",
+      "student_visible_copy": "听说短语二｜教材第75页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          75
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 8-6",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-06",
+      "page_type": "textbook_exercise",
+      "title": "听说短语三",
+      "student_visible_copy": "听说短语三｜教材第76页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          76
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 8-7",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-07",
+      "page_type": "textbook_exercise",
+      "title": "听说句子一",
+      "student_visible_copy": "听说句子一｜教材第76页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          76
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 8-8",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-08",
+      "page_type": "textbook_exercise",
+      "title": "听说句子二",
+      "student_visible_copy": "听说句子二｜教材第77页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          77
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 8-9",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-09",
+      "page_type": "textbook_exercise",
+      "title": "听说句子三",
+      "student_visible_copy": "听说句子三｜教材第77页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          77
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 8-10",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-10",
+      "page_type": "textbook_exercise",
+      "title": "听说句子四",
+      "student_visible_copy": "听说句子四｜教材第77页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          77
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 8-11",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-11",
+      "page_type": "textbook_exercise",
+      "title": "听说一段话：第一段录音《起床起晚了》，第1、2题",
+      "student_visible_copy": "听说一段话：第一段录音《起床起晚了》，第1、2题｜教材第78页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          78
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 8-12",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-12",
+      "page_type": "textbook_exercise",
+      "title": "听说一段话：第二段录音《去学校路上》，第1、2题",
+      "student_visible_copy": "听说一段话：第二段录音《去学校路上》，第1、2题｜教材第78–79页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          78,
+          79
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 8-13",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-13",
+      "page_type": "textbook_exercise",
+      "title": "听说一段话：第三段录音《比赛的情况》，第1、2题",
+      "student_visible_copy": "听说一段话：第三段录音《比赛的情况》，第1、2题｜教材第79页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          79
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 8-14",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-14",
+      "page_type": "textbook_exercise",
+      "title": "听说一段话：第四段录音《比赛结果》，第1、2题",
+      "student_visible_copy": "听说一段话：第四段录音《比赛结果》，第1、2题｜教材第79–80页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          79,
+          80
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 8-15",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-15",
+      "page_type": "textbook_exercise",
+      "title": "综合练习一",
+      "student_visible_copy": "综合练习一｜教材第80页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          80
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": "Audio 8-16",
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-16",
+      "page_type": "textbook_exercise",
+      "title": "综合练习二（1）、（2）",
+      "student_visible_copy": "综合练习二（1）、（2）｜教材第80页。\n个人预习时，先看课本中的两个对话，分别练习 A、B 两个角色；之后和同学分角色，完成两个对话。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          80
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": null,
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-17",
+      "page_type": "textbook_exercise",
+      "title": "综合练习三",
+      "student_visible_copy": "综合练习三｜教材第81页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          81
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": null,
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    },
+    {
+      "slide_id": "EX-18",
+      "page_type": "textbook_exercise",
+      "title": "综合练习四",
+      "student_visible_copy": "综合练习四｜教材第81页。\n个人预习时，先按课本要求准备介绍；之后向同学和老师介绍。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          81
+        ],
+        "mapping_note": "教材练习原题见教材；学生须取得完整原题。"
+      },
+      "audio_label": null,
+      "teacher_note": "原稿教材题目及来源核对见 exercise_copy_integration.teacher_reference_original_slides。"
+    }
+  ],
+  "vocabulary_support": {
+    "status": "draft_pending_review",
+    "visibility": "teacher_review_support_not_automatically_student_visible",
+    "items": [
+      {
+        "word": "场",
+        "gloss_vi": "lượng từ cho trận/cuộc",
+        "example_sentences": [
+          "我们看了一场篮球比赛。",
+          "昨天有一场比赛。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "chǎng",
+        "part_of_speech_textbook": "量",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "篮球",
+        "gloss_vi": "bóng rổ",
+        "example_sentences": [
+          "他喜欢打篮球。",
+          "这场篮球比赛很精彩。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "lánqiú",
+        "part_of_speech_textbook": "名",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "比赛",
+        "gloss_vi": "cuộc thi; trận đấu",
+        "example_sentences": [
+          "明天我们有比赛。",
+          "比赛几点开始？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "bǐsài",
+        "part_of_speech_textbook": "名",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "醒",
+        "gloss_vi": "tỉnh; thức",
+        "example_sentences": [
+          "我早上六点醒了。",
+          "闹钟响了，他还没醒。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "xǐng",
+        "part_of_speech_textbook": "动",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "系",
+        "gloss_vi": "khoa (trường đại học)",
+        "example_sentences": [
+          "她是中文系的学生。",
+          "他在数学系学习。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "xì",
+        "part_of_speech_textbook": "名",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "输",
+        "gloss_vi": "thua",
+        "example_sentences": [
+          "我们队输了比赛。",
+          "今天比赛谁输谁赢？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "shū",
+        "part_of_speech_textbook": "动",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "赢",
+        "gloss_vi": "thắng",
+        "example_sentences": [
+          "他们赢了这场比赛。",
+          "你们队赢了几分？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "yíng",
+        "part_of_speech_textbook": "动",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "提",
+        "gloss_vi": "nhắc đến; đề cập",
+        "example_sentences": [
+          "别提昨天的比赛了。",
+          "他说话时提到了这场比赛。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "tí",
+        "part_of_speech_textbook": "动",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "平",
+        "gloss_vi": "hòa; ngang bằng",
+        "example_sentences": [
+          "两队打平了。",
+          "比赛进行到最后，两队的比分还是平的。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "píng",
+        "part_of_speech_textbook": "形",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "响",
+        "gloss_vi": "kêu; reo; phát ra tiếng",
+        "example_sentences": [
+          "闹钟响了。",
+          "上课铃响了。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "xiǎng",
+        "part_of_speech_textbook": "动",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "拿",
+        "gloss_vi": "cầm; lấy",
+        "example_sentences": [
+          "他拿起闹钟看时间。",
+          "请拿好你的书。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "ná",
+        "part_of_speech_textbook": "动",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "迟到",
+        "gloss_vi": "đến muộn",
+        "example_sentences": [
+          "我上课迟到了。",
+          "他比赛迟到了。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "chídào",
+        "part_of_speech_textbook": "动",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "闹钟",
+        "gloss_vi": "đồng hồ báo thức",
+        "example_sentences": [
+          "我的闹钟六点响。",
+          "他没听见闹钟。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "nàozhōng",
+        "part_of_speech_textbook": "名",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "好不",
+        "gloss_vi": "rất; biết bao (đứng trước một số tính từ hai âm tiết)",
+        "example_sentences": [
+          "今天好不热闹！",
+          "这场比赛好不精彩！"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "hǎobù",
+        "part_of_speech_textbook": "副",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "急忙",
+        "gloss_vi": "vội vàng",
+        "example_sentences": [
+          "我急忙打了出租车。",
+          "听到电话，他急忙回家。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "jímáng",
+        "part_of_speech_textbook": "副",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "顺利",
+        "gloss_vi": "suôn sẻ",
+        "example_sentences": [
+          "今天的比赛很顺利。",
+          "祝你一路顺利。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "shùnlì",
+        "part_of_speech_textbook": "形",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "厉害",
+        "gloss_vi": "giỏi; lợi hại",
+        "example_sentences": [
+          "对手打得很厉害。",
+          "她打篮球很厉害。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "lìhai",
+        "part_of_speech_textbook": "形",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "数学",
+        "gloss_vi": "toán học",
+        "example_sentences": [
+          "他是数学系的学生。",
+          "我今天有数学课。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "shùxué",
+        "part_of_speech_textbook": "名",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "精彩",
+        "gloss_vi": "đặc sắc; hấp dẫn",
+        "example_sentences": [
+          "这场比赛很精彩。",
+          "昨天的篮球比赛真精彩。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "jīngcǎi",
+        "part_of_speech_textbook": "形",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "可惜",
+        "gloss_vi": "đáng tiếc",
+        "example_sentences": [
+          "真可惜，我没看到比赛。",
+          "今天下雨了，可惜不能去打球。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "kěxī",
+        "part_of_speech_textbook": "形",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "决赛",
+        "gloss_vi": "trận chung kết",
+        "example_sentences": [
+          "我们下周看决赛。",
+          "他们进入了决赛。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "juésài",
+        "part_of_speech_textbook": "名",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "对手",
+        "gloss_vi": "đối thủ",
+        "example_sentences": [
+          "我们的对手很厉害。",
+          "他认识今天的对手。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "duìshǒu",
+        "part_of_speech_textbook": "名",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "重要",
+        "gloss_vi": "quan trọng",
+        "example_sentences": [
+          "明天有重要的比赛。",
+          "这场决赛很重要。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "zhòngyào",
+        "part_of_speech_textbook": "形",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "加油",
+        "gloss_vi": "cố lên; cổ vũ",
+        "example_sentences": [
+          "同学们给我们加油。",
+          "决赛时请来给我加油。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "jiā yóu",
+        "part_of_speech_textbook": null,
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "结果",
+        "gloss_vi": "kết quả là; cuối cùng thì",
+        "example_sentences": [
+          "他起晚了，结果迟到了。",
+          "我们准备得很认真，结果赢了比赛。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "jiéguǒ",
+        "part_of_speech_textbook": "连",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "惊喜",
+        "gloss_vi": "điều bất ngờ thú vị",
+        "example_sentences": [
+          "这个礼物给了我一个惊喜。",
+          "比赛结果让大家很惊喜。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "jīngxǐ",
+        "part_of_speech_textbook": "名",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "出租车",
+        "gloss_vi": "taxi",
+        "example_sentences": [
+          "我打出租车去学校。",
+          "出租车比公共汽车快。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "chūzūchē",
+        "part_of_speech_textbook": "名",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "听见",
+        "gloss_vi": "nghe thấy",
+        "example_sentences": [
+          "我没听见闹钟响。",
+          "你听见老师说什么了吗？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "tīng jiàn",
+        "part_of_speech_textbook": null,
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "上去",
+        "gloss_vi": "lên; đi lên (chỉ hướng đi xa người nói)",
+        "example_sentences": [
+          "公共汽车太挤，我挤不上去。",
+          "楼上有一间教室，我们上去看看。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "shàng qù",
+        "part_of_speech_textbook": null,
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "一块儿",
+        "gloss_vi": "cùng nhau",
+        "example_sentences": [
+          "我们一块儿去看比赛。",
+          "下课后我们一块儿回家。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "yíkuàir",
+        "part_of_speech_textbook": "副",
+        "gloss_and_examples_status": "draft_pending_review"
+      },
+      {
+        "word": "比",
+        "gloss_vi": "tỷ số ... so với ... (dùng khi nói tỷ số)",
+        "example_sentences": [
+          "比赛结果是二比一。",
+          "我们队以三比二赢了比赛。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "bǐ",
+        "part_of_speech_textbook": "动",
+        "gloss_and_examples_status": "draft_pending_review"
+      }
+    ],
+    "review_v02": {
+      "status": "draft_pending_review",
+      "source": "教材扫描词表：第72–73页；课文练习上下文参考项目内OCR，未逐页复核扫描。",
+      "source_v01_sha256": "011a27b54d8b946317e61a4be37ccd8d7629f6d19aa3e8623e2744fa43dcbe5f",
+      "method": "逐条检查现有越文释义及两条例句；拼音和词性对照教材词表。词性为 null 表示教材词表该项未标词性，不代表没有词性。",
+      "changes": [
+        {
+          "word": "提",
+          "v01": {
+            "gloss_vi": "nhắc đến; đề cập",
+            "example_sentences": [
+              "别提昨天的比赛了。",
+              "他提了一个问题。"
+            ]
+          },
+          "reason": "按教材词义或例句自然度修订；新内容待人工审阅。"
+        },
+        {
+          "word": "平",
+          "v01": {
+            "gloss_vi": "hòa；ngang nhau",
+            "example_sentences": [
+              "两队打平了。",
+              "最后比分是平的。"
+            ]
+          },
+          "reason": "按教材词义或例句自然度修订；新内容待人工审阅。"
+        },
+        {
+          "word": "响",
+          "v01": {
+            "gloss_vi": "reo；响",
+            "example_sentences": [
+              "闹钟响了。",
+              "上课铃响了。"
+            ]
+          },
+          "reason": "按教材词义或例句自然度修订；新内容待人工审阅。"
+        },
+        {
+          "word": "好不",
+          "v01": {
+            "gloss_vi": "rất；十分（置于部分双音节形容词前）",
+            "example_sentences": [
+              "这场比赛好不精彩！",
+              "他们好不容易才到学校。"
+            ]
+          },
+          "reason": "按教材词义或例句自然度修订；新内容待人工审阅。"
+        },
+        {
+          "word": "厉害",
+          "v01": {
+            "gloss_vi": "giỏi；厉害",
+            "example_sentences": [
+              "对手打得很厉害。",
+              "她打篮球很厉害。"
+            ]
+          },
+          "reason": "按教材词义或例句自然度修订；新内容待人工审阅。"
+        },
+        {
+          "word": "结果",
+          "v01": {
+            "gloss_vi": "kết quả",
+            "example_sentences": [
+              "比赛结果怎么样？",
+              "我还不知道比赛结果。"
+            ]
+          },
+          "reason": "按教材词义或例句自然度修订；新内容待人工审阅。"
+        },
+        {
+          "word": "上去",
+          "v01": {
+            "gloss_vi": "lên; đi lên",
+            "example_sentences": [
+              "公共汽车太挤，我上不去。",
+              "请从前门上去。"
+            ]
+          },
+          "reason": "按教材词义或例句自然度修订；新内容待人工审阅。"
+        },
+        {
+          "word": "比",
+          "v01": {
+            "gloss_vi": "so với; hơn",
+            "example_sentences": [
+              "出租车比公共汽车快。",
+              "我们比对手多两分。"
+            ]
+          },
+          "reason": "按教材词义或例句自然度修订；新内容待人工审阅。"
+        }
+      ],
+      "unfinished": [
+        "全部越文释义与例句仍需具备越中双语能力的人工审阅；不代表人类批准。",
+        "课文上下文依项目内OCR及教材题目核对，OCR可能有误；尚需逐页对照原扫描及听力文本、播放音频。",
+        "班级实际已学语言范围尚未核实；投用前须检查例句可理解性。",
+        "保留v01的其他内容；本次未复核非词汇页面及音频映射。"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "type": "textbook_scan",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+      "pdf_pages": [
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "printed_pages": [
+        72,
+        81
+      ],
+      "use": "visually checked source authority"
+    },
+    {
+      "type": "ocr_aid",
+      "path": ".tmp/ocr-elementary-ii/page-083.txt through page-092.txt",
+      "use": "navigation and draft transcription aid; scan is authority"
+    },
+    {
+      "type": "audio_inventory",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-08",
+      "tracks": "8-1.mp3 through 8-16.mp3",
+      "use": "filename inventory only; not played"
+    },
+    {
+      "type": "answer_key_reference",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/4. 博雅汉语听说-初级起步篇II-听力文本及参考答案.pdf",
+      "use": "本次未读取；不作为本次核查证据，不向学生提供答案。"
+    }
+  ],
+  "second_review": {
+    "status": "incomplete",
+    "basis": "content-review-v02.json; OCR PDF pages 74–82 (lesson 07) or 83–92 (lesson 08)",
+    "verified": "对照教材 OCR 检查了页码、现有页面文案与可见的练习结构；修正下列明显问题。OCR 不等同于逐页扫描复核。",
+    "remaining": [
+      "逐页核对原教材扫描，特别是图片、表格、题目和选项。",
+      "逐页核对配套听力文本和参考答案，并确认每条音轨内容与播放。",
+      "逐条核对词语拼音、词性、越文释义及两句例句，核对词表与学生页面。",
+      "检查全部页面的学生可执行性、来源映射及答案隐私。"
+    ],
+    "human_approval": "not_approved",
+    "changes": [
+      "第05页改为带具体题目的拼音练习，去除依赖未提供图片的指令。",
+      "第09页将短文复述与四段对话分开，并只标示短文对应音轨。",
+      "第06页调整“挤不上去公共汽车”的表达。"
+    ]
+  },
+  "source_exercise_content": [
+    {
+      "printed_page": "73–74",
+      "exercise": "听说词语一，第1–31题",
+      "audio_label": "Audio 8-2",
+      "student_visible_copy": "听录音，把下面词语的拼音写完整，标好声调，并大声朗读。\n1. x__ng（醒） 2. x__（系） 3. sh__（输） 4. y__ng（赢） 5. t__（提） 6. p__ng（平） 7. ch__ng（场） 8. xi__ng（响） 9. n__（拿） 10. ch__d__o（迟到）\n11. n__ozh__ng（闹钟） 12. h__ob__（好不） 13. j__m__ng（急忙） 14. sh__nl__（顺利） 15. l__h__i（厉害） 16. sh__xu__（数学） 17. j__ngc__i（精彩） 18. k__x__（可惜） 19. ju__s__i（决赛） 20. du__sh__u（对手） 21. zh__ngy__o（重要） 22. ji__y__u（加油） 23. ji__gu__（结果） 24. j__ngx__（惊喜） 25. ch__z__ch__（出租车） 26. l__nqi__（篮球） 27. b__s__i（比赛） 28. t__ng ji__n（听见） 29. sh__ng q__（上去） 30. y__ku__ir（一块儿） 31. b__（比）"
+    },
+    {
+      "printed_page": 74,
+      "exercise": "听说词语二，第1–4图",
+      "audio_label": "Audio 8-3",
+      "student_visible_copy": "把听到的词语写在相应的图片下面，并大声朗读。请看原书第74页听说词语二第1、2、3、4图，依图号填写。",
+      "image_reference": "第74页听说词语二：第1图左上，第2图右上，第3图左下，第4图右下；须使用原图，图像内容不在此处写出，以免提示答案。"
+    },
+    {
+      "printed_page": 75,
+      "exercise": "听说词语三",
+      "audio_label": "Audio 8-4",
+      "student_visible_copy": "把听到的词语填到表中相应的位置，并大声朗读。\n比赛____ → 赢 → 比对手____\n比赛____ → ____ → 和对手____\n比赛____ → ____ → 比对手____",
+      "note": "三行共享左侧“比赛____”节点，保留原书树状关系；三处左侧为同一空。"
+    },
+    {
+      "printed_page": 75,
+      "exercise": "听说短语一，第1–10题",
+      "audio_label": "Audio 8-5",
+      "student_visible_copy": "听录音，把下面的短语补充完整，并大声朗读。\n1. 起____了  2. ____九点半了  3. 没听____  4. 拿____闹钟  5. 挺快____  6. 好不容易____赢  7. 比坐公共汽车快____  8. 给你们____  9. 挤不____  10. 一____比赛"
+    },
+    {
+      "printed_page": 75,
+      "exercise": "听说短语二，第1–2组",
+      "audio_label": "Audio 8-6",
+      "student_visible_copy": "跟着录音大声朗读下面的短语。\n1. 别提了；起晚了；拿起闹钟一看；都九点半了；急忙打出租车。\n2. 真可惜；给我们加油；好不容易才赢；打平很多次；早点儿回去休息。"
+    },
+    {
+      "printed_page": 76,
+      "exercise": "听说短语三，第1–9题",
+      "audio_label": "Audio 8-7",
+      "student_visible_copy": "听录音，把下面的句子补充完整，并大声朗读。\n1. 你来________________！\n2. ________________，我比赛迟到了。\n3. 我________________，都九点半了。\n4. 比赛____快开始____，我________打出租车到学校。\n5. 对手太厉害了，我们________________。\n6. 这次比赛太精彩了，我们________________。\n7. 为了明天的比赛，今晚我得________________。\n8. 闹钟响了，但是我没听见，所以________________。\n9. 我们比对手少一分，结果我们输了，________________。"
+    },
+    {
+      "printed_page": 76,
+      "exercise": "听说句子一，第1–5题",
+      "audio_label": "Audio 8-8",
+      "student_visible_copy": "听句子，选择正确的回答，把答案填在括号里。\n1.（ ）A. 我起晚了 B. 我迟到了 C. 比赛很精彩\n2.（ ）A. 两个月 B. 一直往前走 C. 坐公共汽车五十分钟\n3.（ ）A. 出租车快点儿 B. 我不想坐公共汽车 C. 出租车更便宜\n4.（ ）A. 哦，比赛不太顺利 B. 对手很厉害，比赛很精彩 C. 没事儿，决赛的时候来给我们加油吧\n5.（ ）A. 没有 B. 打平了 C. 都差不多"
+    },
+    {
+      "printed_page": 77,
+      "exercise": "听说句子二，第1–4图",
+      "audio_label": "Audio 8-9",
+      "student_visible_copy": "把听到的句子的序号填到相应的图片下面，并大声朗读。请看原书第77页听说句子二第（1）、（2）、（3）、（4）图，依图号填写。",
+      "image_reference": "第77页听说句子二：（1）左上、（2）右上、（3）左下、（4）右下；须使用原图。"
+    },
+    {
+      "printed_page": 77,
+      "exercise": "听说句子三，第1–8题",
+      "audio_label": "Audio 8-10",
+      "student_visible_copy": "跟着录音大声朗读下面的句子。\n1. 我们比对手多两分。\n2. 别提了，昨天的比赛我迟到了。\n3. 公共汽车上的人特别多，我挤不上去。\n4. 决赛的时候来给我们加油吧！\n5. 如果堵车的话，可能要一个半小时。\n6. 坐出租车比坐公共汽车快一点儿。\n7. 我们和对手打平了。\n8. 不了，我得早点儿回去休息。"
+    },
+    {
+      "printed_page": 77,
+      "exercise": "听说句子四",
+      "audio_label": "Audio 8-11",
+      "student_visible_copy": "回答录音中的问题。",
+      "source_gap": "原书未印出问题，问题由音轨提供；实际录音内容尚未核对，待审。"
+    },
+    {
+      "printed_page": 78,
+      "exercise": "听说一段话：第一段录音，第1–2题",
+      "audio_label": "Audio 8-12",
+      "student_visible_copy": "［第一段录音］起床起晚了\n1. 听录音，选择正确答案。\n（1）昨天李军怎么了？（ ）A. 睡懒觉 B. 起早了 C. 上课迟到了 D. 比赛迟到了\n（2）堵车的话，从李军家到学校，坐公共汽车一般要多长时间？（ ）A. 半个小时 B. 五十分钟 C. 一个半小时 D. 两个小时左右\n2. 再听一遍录音，根据提示问题与词语复述这段对话。\n（1）昨天早上李军怎么了？为什么会这样？（2）从李军家到学校要多长时间？\n提示词语：闹钟；拿起……一看，都……了；坐；如果……的话。"
+    },
+    {
+      "printed_page": "78–79",
+      "exercise": "听说一段话：第二段录音，第1–2题",
+      "audio_label": "Audio 8-13",
+      "student_visible_copy": "［第二段录音］去学校的路上\n1. 听录音，选择正确答案。\n（1）李军是几点到的学校？（ ）A. 四点 B. 四点十分 C. 十点 D. 十点十分\n（2）李军是怎么去的学校？（ ）A. 走路 B. 坐出租车 C. 坐公共汽车 D. 不知道\n（3）李军为什么坐出租车？（ ）A. 出租车多 B. 出租车便宜 C. 比赛要迟到了 D. 公共汽车太少\n2. 再听一遍录音，根据提示问题与词语复述这段对话。（1）李军坐什么车去的学校？（2）李军为什么不坐公共汽车？\n提示词语：比……快多了；满满的；挤不上去；只好。"
+    },
+    {
+      "printed_page": 79,
+      "exercise": "听说一段话：第三段录音，第1–2题",
+      "audio_label": "Audio 8-14",
+      "student_visible_copy": "［第三段录音］比赛的情况\n1. 听录音，选择正确答案。\n（1）李军他们的对手是谁？（ ）A. 留学生 B. 中文系 C. 数学系 D. 历史系\n（2）为什么李军说“比赛不太顺利”？（ ）A. 因为对手很厉害 B. 因为没人给他们加油 C. 因为李军他们不厉害 D. 因为李军他们准备的时间不长\n（3）明天玛丽来做什么？（ ）A. 看比赛 B. 加油 C. 打比赛 D. 不知道\n2. 再听一遍录音，根据提示问题与词语复述这段对话。（1）昨天的篮球比赛怎么样？（2）李军请玛丽做什么？\n提示词语：不太顺利；精彩；厉害；对手；打平；给……加油。"
+    },
+    {
+      "printed_page": "79–80",
+      "exercise": "听说一段话：第四段录音，第1–2题",
+      "audio_label": "Audio 8-15",
+      "student_visible_copy": "［第四段录音］比赛结果\n1. 听录音，选择正确答案。\n（1）比赛结果怎么样？（ ）A. 李军的队赢了 B. 打平了 C. 李军的队输了 D. 不知道\n（2）比赛结果是多少？（ ）A. 33∶31 B. 35∶33 C. 50∶33 D. 53∶33\n2. 再听一遍录音，根据提示问题与词语复述这段对话。李军为什么不跟玛丽一块儿去吃饭？\n提示词语：重要；早点儿；像……一样。"
+    },
+    {
+      "printed_page": 80,
+      "exercise": "综合练习一",
+      "audio_label": "Audio 8-16",
+      "student_visible_copy": "根据提示词语，复述听到的短文。\n起晚了；没听见；拿起……一看；都……了；急忙；对手；厉害；打平；比赛结果；为了……；希望；像……一样。"
+    },
+    {
+      "printed_page": 80,
+      "exercise": "综合练习二，第（1）–（2）题",
+      "audio_label": null,
+      "student_visible_copy": "请你和同学扮演不同的角色，完成下面的对话。\n（1）介绍一场比赛\nA：……，你参加过什么比赛？\nB：我参加过……。\nA：你是什么时候参加的？\nB：我是……参加的。\nA：和你一起比赛的人，都有谁？\nB：我和……一起比赛，他们都很……。\n（2）介绍比赛的情况\nA：比赛怎么样？\nB：那场比赛很……。\nA：有人给你们加油吗？\nB：……。\nA：比赛的结果是什么？\nB：……。\nA：你从这次比赛中学到了什么？\nB：这次比赛让我……。"
+    },
+    {
+      "printed_page": 81,
+      "exercise": "综合练习三",
+      "audio_label": null,
+      "student_visible_copy": "根据下面的参考词语和句式，介绍一下儿你参加过的或你看过的比赛。\n参考词语：比赛、参加、厉害、顺利、精彩、进行、结果、加油、经验。\n参考句式：如果……的话；给……加油；为了……；像……一样；都……了；好不容易（才）；只好。"
+    },
+    {
+      "printed_page": 81,
+      "exercise": "综合练习四",
+      "audio_label": null,
+      "student_visible_copy": "向你的同学和老师介绍一下儿你最喜欢的运动，并说明原因。另外，介绍一下儿你是否参加过与这个运动相关的比赛。"
+    },
+    {
+      "printed_page": 81,
+      "exercise": "常用句子，第1–8句",
+      "audio_label": null,
+      "student_visible_copy": "1. 昨天的篮球比赛怎么样？\n2. 别提了，我起晚了，比赛迟到了。\n3. 我拿起闹钟一看，都九点半了。\n4. 我挤不上去公共汽车，只好急忙打出租车了。\n5. 两个厉害的队一起比赛，一定很精彩。\n6. 真可惜，这次没看到你们比赛。\n7. 决赛的时候来给我们加油吧！\n8. 我们好不容易才赢了这场比赛，给了你一个惊喜吧？",
+      "note": "第4句保留原书原文；v03第06页的自然表达可供讨论。为避免提示先前听力题，安排在相应练习之后。"
+    }
+  ],
+  "v04_review": {
+    "status": "draft_pending_review",
+    "basis": "content-review-v03.json；原书第72–81页扫描及对应OCR PDF第83–92页",
+    "v03_sha256": "5616dd7641aa80373e4d91623603b4ed16c7f755b741d3f9acfee4ba60e2224b",
+    "scope": "补全原书题目与所需材料；未生成PPT。保留v03既有构想；source_exercise_content是本版完整原书练习材料，后续页面编排须纳入，允许合并但不得省略条件。",
+    "audio_page_mapping": "8-1:72–73；8-2:73–74；8-3:74；8-4、8-5、8-6:75；8-7、8-8:76；8-9、8-10、8-11:77；8-12:78；8-13:78–79；8-14:79；8-15:79–80；8-16:80。编号按印刷页标注核对；音频未播放。",
+    "unresolved": [
+      "第77页听说句子四的问题只存在录音，书页未印；音轨内容待听核。",
+      "图片题依原书第74页听说词语二第1–4图、第77页听说句子二第（1）–（4）图，实际图片未嵌入本JSON。",
+      "全部学生文案及越文词汇支持待人工内容审阅；音频逐轨播放待审。"
+    ],
+    "approval": "not_approved"
+  },
+  "double_check_v05": {
+    "status": "incomplete",
+    "scope": "独立逐页核对尚未完成；不得据此视为来源核查通过或人工批准。",
+    "completed": "对照项目 OCR PDF 74–92 页；识别第08课学生文案中的内部字段引用。",
+    "pending": "逐页实际检查教材扫描与答案册，核对所有词语、例句、题目、图页和音轨；实际音频语义及播放仍待核听。"
+  },
+  "double_check_v06": {
+    "status": "source_scan_checked_pending_audio_and_human_review",
+    "basis": "content-review-v05.json；教材PDF第83–92页逐页扫描及对应OCR",
+    "report": "lessons/boya-elementary-ii/lesson-08/10-design/double-check-v02.md",
+    "human_approval": "not_approved",
+    "audio_playback": "not_checked",
+    "v05_sha256": "6df3e3eca5204a33b16dd855b1d399e1bf3d3ade76004ae83bfae1ad234eab3f"
+  },
+  "exercise_copy_integration": {
+    "source_path": "lessons/boya-elementary-ii/lesson-08/10-design/exercise-slide-copy-v01.md",
+    "source_sha256": "2bdd2445666e1e38c32c4872c2cb333bca84bbf931e97161f411db4aeac87cd2",
+    "base_version": "content-review-v06.json",
+    "base_sha256": "9656512c7fc7e2ea08a644fd2195a3bdd88a8fe952dc5fbf26e4875d233fce1a",
+    "rule": "教材练习显示原书栏目及题号或题名、印刷页码与适用音轨；学生须取得完整原题。",
+    "verification": "本轮查看教材PDF扫描总览，核对各练习栏目、印刷页范围与音轨标记；逐项复核依既有 double-check-v02.md。核实本课1–16音频文件存在；既有音频解码记录为历史证据。本轮未试听、未重新逐轨解码或语义核对。",
+    "teacher_reference_original_slides": [
+      {
+        "slide_id": "05",
+        "page_type": "listening_practice",
+        "title": "听词语，补全拼音",
+        "student_visible_copy": "听录音，完成课本第73—74页“听说词语”第一题的第1—31题：补全拼音，标好声调，再大声朗读。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            73,
+            74
+          ]
+        },
+        "audio_label": "Audio 8-2",
+        "teacher_note": "原书完整题目见 source_exercise_content；先完成听写再展示词表拼音。"
+      },
+      {
+        "slide_id": "06",
+        "page_type": "sentence_patterns",
+        "title": "谈迟到与比分",
+        "student_visible_copy": "跟着录音，大声朗读课本第77页“听说句子”第三题的八个句子。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            77
+          ]
+        },
+        "audio_label": "Audio 8-10",
+        "teacher_note": "原书第77页听说句子三；完整八句见 source_exercise_content。8-7为第76页短语三填空，不能作为本页跟读音轨。"
+      },
+      {
+        "slide_id": "07",
+        "page_type": "listening_comprehension",
+        "title": "听起晚了和去学校",
+        "student_visible_copy": "先听录音，完成课本第78—79页对应的选择题；再听一遍，记录并复述：\n• 他为什么迟到？几点发现起晚了？\n• 从家到学校通常需要多久？\n• 他最后坐什么车？为什么？\n\n用“拿起……一看”“如果……的话”“比……快多了”复述。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            78,
+            79
+          ]
+        },
+        "audio_label": "Audio 8-12 / 8-13",
+        "teacher_note": "完整选择题、选项及复述提示见 source_exercise_content；学生先完成课本选择题，再复述；不显示答案。"
+      },
+      {
+        "slide_id": "08",
+        "page_type": "listening_comprehension",
+        "title": "听比赛经过与结果",
+        "student_visible_copy": "先听录音，完成课本第79—80页对应的选择题；再听一遍，记录并复述：\n• 对手来自哪个系？比赛是否顺利？\n• 两队怎样打平，最后比分是多少？\n• 明天玛丽要做什么？李军为什么不能和她一块儿去？\n\n用“对手、打平、比赛结果、为了……”复述。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            79,
+            80
+          ]
+        },
+        "audio_label": "Audio 8-14 / 8-15",
+        "teacher_note": "完整选择题、选项及复述提示见 source_exercise_content；学生先完成课本选择题，再复述；不显示答案。"
+      },
+      {
+        "slide_id": "09",
+        "page_type": "listening_comprehension",
+        "title": "听短文，复述",
+        "student_visible_copy": "听短文，根据提示词语记录信息：起晚了、没听见、拿起……一看、都……了、急忙、对手、厉害、打平、比赛结果、为了……、希望、像……一样。\n\n再用这些提示复述短文。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            80
+          ]
+        },
+        "audio_label": "Audio 8-16",
+        "teacher_note": "原书为短文复述，音轨内容仍需核对。"
+      },
+      {
+        "slide_id": "10",
+        "page_type": "speaking_roleplay",
+        "title": "对话：介绍一场比赛",
+        "student_visible_copy": "两人一组，一人提问，一人介绍自己参加过的比赛。完成对话：\n1. 说比赛项目、参加时间和一起比赛的人。\n2. 说比赛情况、有没有人加油，以及比赛结果。\n3. 说你从这次比赛中学到了什么。\n\n至少使用：比赛、精彩、加油、结果。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            80
+          ]
+        },
+        "audio_label": null,
+        "teacher_note": "依据第80页综合练习二设计；学生可参照课本两组对话。"
+      },
+      {
+        "slide_id": "11",
+        "page_type": "speaking_task",
+        "title": "介绍你参加或看过的比赛",
+        "student_visible_copy": "选一场你参加过或看过的比赛，向同学介绍：\n• 什么时间、什么比赛、对手是谁？\n• 比赛过程和结果怎样？\n• 你觉得重要、精彩或可惜的地方是什么？\n\n至少说四句话；至少使用“如果……的话、为了……、只好、好不容易”中的一个。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            81
+          ]
+        },
+        "audio_label": null,
+        "teacher_note": null
+      },
+      {
+        "slide_id": "12",
+        "page_type": "speaking_task",
+        "title": "说说你喜欢的运动",
+        "student_visible_copy": "向同学介绍你最喜欢的运动：说运动名称、你什么时候做这项运动、你是否参加过相关比赛以及喜欢它的原因。\n\n至少说三句话。听者追问一项具体信息，例如比赛时间、对手或结果。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            81
+          ]
+        },
+        "audio_label": null,
+        "teacher_note": null
+      }
+    ],
+    "exercise_item_count": 18,
+    "non_exercise_note": "保留词汇及自编句型或补充任务；内容均待审。",
+    "outstanding": "学生获取教材及音频、人工逐轨听审、语义匹配、学生设备播放及释义例句双语审阅均未验证。 自编补充任务与教材综合练习主题重叠，最终顺序及是否重复待审。",
+    "supplementary_task_disposition": "Removed three unapproved adapted speaking tasks from the student draft because their speaking outcomes duplicate textbook comprehensive exercises 2–4; the textbook tasks remain as concise title/page references."
+  }
+}

@@ -1,0 +1,760 @@
+{
+  "artifact_type": "online_prestudy_content_review",
+  "version": "v02",
+  "status": "draft_pending_review",
+  "approval_status": "not_approved",
+  "production_scope": "content_review_only_no_slides_images_or_audio_generated",
+  "identity": {
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-14",
+    "lesson_key": "boya-elementary-ii:lesson-14",
+    "registry_status": "pending_offering_and_lesson_registry_registration"
+  },
+  "textbook": {
+    "title": "博雅汉语听说·初级起步篇II",
+    "lesson_title": "实现理想",
+    "printed_page_range": [
+      132,
+      140
+    ],
+    "source_pdf_page_range": [
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151
+    ],
+    "primary_source_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+    "answer_key_handling": "No answer-key content in student_visible_copy"
+  },
+  "audio": {
+    "directory": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-14",
+    "expected_tracks": [
+      "14-1",
+      "14-2",
+      "14-3",
+      "14-4",
+      "14-5",
+      "14-6",
+      "14-7",
+      "14-8",
+      "14-9",
+      "14-10",
+      "14-11",
+      "14-12",
+      "14-13",
+      "14-14",
+      "14-15"
+    ],
+    "file_exists": {
+      "14-1": true,
+      "14-2": true,
+      "14-3": true,
+      "14-4": true,
+      "14-5": true,
+      "14-6": true,
+      "14-7": true,
+      "14-8": true,
+      "14-9": true,
+      "14-10": true,
+      "14-11": true,
+      "14-12": true,
+      "14-13": true,
+      "14-14": true,
+      "14-15": true
+    },
+    "verification": "File presence only; playback and recording content not checked. Mapping follows printed textbook.",
+    "student_display_rule": "Plain non-clickable Audio n-n; no embedded audio or links."
+  },
+  "content_review_notes": {
+    "student_language": "简体中文",
+    "source_check": "Rendered every textbook page at contact-sheet scale and used OCR as an aid; scan is authority.",
+    "vocabulary_support_status": "draft_pending_review",
+    "uncertainties": [
+      "Student copy is proposed and requires explicit content approval before production.",
+      "Exact audio content and playback remain unchecked.",
+      "The workbook is required for source exercises, images and choices."
+    ]
+  },
+  "slides": [
+    {
+      "slide_id": "01",
+      "page_type": "封面",
+      "title": "第十四课｜实现理想",
+      "student_visible_copy": "你的理想是什么？听一听，说一说为了实现理想可以做什么。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          132
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null
+    },
+    {
+      "slide_id": "02",
+      "page_type": "学习路线",
+      "title": "本课学习路线",
+      "student_visible_copy": "认识理想和职业词语 → 听词语和句子 → 听玛丽的经历 → 谈理想、准备和困难。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          132,
+          136,
+          139
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null
+    },
+    {
+      "slide_id": "03",
+      "page_type": "词语",
+      "title": "理想与行动",
+      "student_visible_copy": "实现｜理想｜当｜歌手｜专门｜唱歌｜坚持｜成为｜辅导｜机会｜相关｜消息｜祝贺｜失败\n听录音，跟读词语；在教材第133页补全拼音并标声调。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          132,
+          133
+        ]
+      },
+      "audio_label": "Audio 14-1 / 14-2",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "04",
+      "page_type": "词语",
+      "title": "工作与沟通",
+      "student_visible_copy": "信息｜幼儿园｜启发｜轻松｜语言｜沟通｜更加｜名｜祝｜成功｜只要｜小时候｜以为\n听录音，跟读词语；完成教材第133—134页的拼音练习。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          132,
+          133,
+          134
+        ]
+      },
+      "audio_label": "Audio 14-1 / 14-2",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "05",
+      "page_type": "听说词语",
+      "title": "听词语，看图填写",
+      "student_visible_copy": "打开教材第134页：听录音，在四张图片下写词语，再大声朗读。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          134
+        ]
+      },
+      "audio_label": "Audio 14-3",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "06",
+      "page_type": "听说短语和句子",
+      "title": "听、补全、朗读",
+      "student_visible_copy": "打开教材第134—136页：听录音，补全短语和句子，跟读短语；听句子选择回答、连线并跟读，然后回答录音中的问题。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          134,
+          135,
+          136
+        ]
+      },
+      "audio_label": "Audio 14-4 / 14-5 / 14-6 / 14-7 / 14-8 / 14-9 / 14-10",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "07",
+      "page_type": "听说一段话",
+      "title": "玛丽的理想",
+      "student_visible_copy": "打开教材第136—137页：听第一、二段录音，完成选择题；再听一遍，按照提示说说玛丽小时候和现在的理想，以及大卫的建议。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          136,
+          137
+        ]
+      },
+      "audio_label": "Audio 14-11 / 14-12",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "08",
+      "page_type": "听说一段话",
+      "title": "玛丽的工作",
+      "student_visible_copy": "打开教材第137—138页：听第三、四段录音，完成选择题；再听一遍，说说玛丽的工作、遇到的问题和她准备怎样解决。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          137,
+          138
+        ]
+      },
+      "audio_label": "Audio 14-13 / 14-14",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "09",
+      "page_type": "综合练习",
+      "title": "复述与对话",
+      "student_visible_copy": "打开教材第138—139页：听短文，用提示词复述。再根据对话提示，练习说小时候和现在的理想、为实现理想做过的努力，以及将来怎么做。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          138,
+          139
+        ]
+      },
+      "audio_label": "Audio 14-15",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "10",
+      "page_type": "综合练习",
+      "title": "说说你的理想",
+      "student_visible_copy": "参照教材第139页，回答：你的理想是什么？你做了什么准备？有理想就一定能实现吗？为什么？用“为了……”“其实……”或“只要……就……”说明自己的想法。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          139
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null
+    },
+    {
+      "slide_id": "11",
+      "page_type": "常用句子",
+      "title": "表达练习",
+      "student_visible_copy": "打开教材第139—140页，朗读常用句子。选择两句，换成自己的理想、经历或计划，再说出来。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          139,
+          140
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null
+    }
+  ],
+  "vocabulary_support": {
+    "status": "draft_pending_review",
+    "visibility": "teacher_review_support_not_automatically_student_visible",
+    "items": [
+      {
+        "word": "实现",
+        "gloss_vi": "thực hiện, biến thành hiện thực",
+        "example_sentences": [
+          "她想实现自己的理想。",
+          "他终于实现了这个目标。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "shíxiàn",
+        "textbook_part_of_speech": "动",
+        "source_check": {
+          "vocabulary_list_printed_page": 132,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "理想",
+        "gloss_vi": "lý tưởng, ước mơ",
+        "example_sentences": [
+          "我的理想是当老师。",
+          "你的理想是什么？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "lǐxiǎng",
+        "textbook_part_of_speech": "名",
+        "source_check": {
+          "vocabulary_list_printed_page": 132,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "当",
+        "gloss_vi": "làm, trở thành (nghề nghiệp)",
+        "example_sentences": [
+          "她想当老师。",
+          "我以前当过服务员。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "dāng",
+        "textbook_part_of_speech": "动",
+        "source_check": {
+          "vocabulary_list_printed_page": 132,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "歌手",
+        "gloss_vi": "ca sĩ",
+        "example_sentences": [
+          "她想成为歌手。",
+          "我很喜欢这位歌手。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "gēshǒu",
+        "textbook_part_of_speech": "名",
+        "source_check": {
+          "vocabulary_list_printed_page": 132,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "专门",
+        "gloss_vi": "chuyên, dành riêng cho",
+        "example_sentences": [
+          "她专门学过唱歌。",
+          "我今天专门来找你。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "zhuānmén",
+        "textbook_part_of_speech": "副",
+        "source_check": {
+          "vocabulary_list_printed_page": 132,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "唱歌",
+        "gloss_vi": "hát",
+        "example_sentences": [
+          "她喜欢唱歌。",
+          "我们一起唱歌吧。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "chàng gē",
+        "textbook_part_of_speech": null,
+        "source_check": {
+          "vocabulary_list_printed_page": 132,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "坚持",
+        "gloss_vi": "kiên trì, tiếp tục",
+        "example_sentences": [
+          "他每天坚持练习。",
+          "她坚持学中文。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "jiānchí",
+        "textbook_part_of_speech": "动",
+        "source_check": {
+          "vocabulary_list_printed_page": 132,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "成为",
+        "gloss_vi": "trở thành",
+        "example_sentences": [
+          "她想成为一名老师。",
+          "他成为了歌手。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "chéngwéi",
+        "textbook_part_of_speech": "动",
+        "source_check": {
+          "vocabulary_list_printed_page": 132,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "辅导",
+        "gloss_vi": "hướng dẫn, kèm học",
+        "example_sentences": [
+          "老师辅导我学习中文。",
+          "她在家辅导孩子做功课。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "fǔdǎo",
+        "textbook_part_of_speech": "动",
+        "source_check": {
+          "vocabulary_list_printed_page": 132,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "机会",
+        "gloss_vi": "cơ hội",
+        "example_sentences": [
+          "这是一个好机会。",
+          "有机会我想去中国。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "jīhuì",
+        "textbook_part_of_speech": "名",
+        "source_check": {
+          "vocabulary_list_printed_page": 132,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "相关",
+        "gloss_vi": "có liên quan",
+        "example_sentences": [
+          "你可以查相关的信息。",
+          "这些问题和工作相关。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "xiāngguān",
+        "textbook_part_of_speech": "动",
+        "source_check": {
+          "vocabulary_list_printed_page": 132,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "消息",
+        "gloss_vi": "tin tức, tin",
+        "example_sentences": [
+          "我有一个好消息。",
+          "你听到这个消息了吗？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "xiāoxi",
+        "textbook_part_of_speech": "名",
+        "source_check": {
+          "vocabulary_list_printed_page": 132,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "祝贺",
+        "gloss_vi": "chúc mừng",
+        "example_sentences": [
+          "祝贺你找到工作！",
+          "大家都来祝贺她。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "zhùhè",
+        "textbook_part_of_speech": "动",
+        "source_check": {
+          "vocabulary_list_printed_page": 132,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "失败",
+        "gloss_vi": "thất bại",
+        "example_sentences": [
+          "他失败了两次。",
+          "这次失败了，下次再试。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "shībài",
+        "textbook_part_of_speech": "动",
+        "source_check": {
+          "vocabulary_list_printed_page": 132,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "信息",
+        "gloss_vi": "thông tin",
+        "example_sentences": [
+          "请上网查信息。",
+          "这个信息很有用。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "xìnxī",
+        "textbook_part_of_speech": "名",
+        "source_check": {
+          "vocabulary_list_printed_page": 132,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "幼儿园",
+        "gloss_vi": "trường mẫu giáo",
+        "example_sentences": [
+          "她在幼儿园工作。",
+          "孩子们在幼儿园唱歌。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "yòu’éryuán",
+        "textbook_part_of_speech": "名",
+        "source_check": {
+          "vocabulary_list_printed_page": 132,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "启发",
+        "gloss_vi": "gợi mở, truyền cảm hứng",
+        "example_sentences": [
+          "老师的话启发了我。",
+          "她的故事启发了大家。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "qǐfā",
+        "textbook_part_of_speech": "动",
+        "source_check": {
+          "vocabulary_list_printed_page": 132,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "轻松",
+        "gloss_vi": "nhẹ nhàng, thoải mái",
+        "example_sentences": [
+          "这份工作不太轻松。",
+          "听音乐让我很轻松。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "qīngsōng",
+        "textbook_part_of_speech": "形",
+        "source_check": {
+          "vocabulary_list_printed_page": 133,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "语言",
+        "gloss_vi": "ngôn ngữ",
+        "example_sentences": [
+          "中文是一种语言。",
+          "学习语言需要时间。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "yǔyán",
+        "textbook_part_of_speech": "名",
+        "source_check": {
+          "vocabulary_list_printed_page": 133,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "沟通",
+        "gloss_vi": "giao tiếp, trao đổi",
+        "example_sentences": [
+          "我想和孩子们沟通。",
+          "有问题要及时沟通。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "gōutōng",
+        "textbook_part_of_speech": "动",
+        "source_check": {
+          "vocabulary_list_printed_page": 133,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "更加",
+        "gloss_vi": "càng, hơn nữa",
+        "example_sentences": [
+          "她学习更加努力了。",
+          "有了经验，他更加自信。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "gèngjiā",
+        "textbook_part_of_speech": "副",
+        "source_check": {
+          "vocabulary_list_printed_page": 133,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "名",
+        "gloss_vi": "lượng từ dùng cho người",
+        "example_sentences": [
+          "她是一名老师。",
+          "我们班有三十名学生。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "míng",
+        "textbook_part_of_speech": "量",
+        "source_check": {
+          "vocabulary_list_printed_page": 133,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "祝",
+        "gloss_vi": "chúc",
+        "example_sentences": [
+          "祝你考试顺利！",
+          "祝你生日快乐！"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "zhù",
+        "textbook_part_of_speech": "动",
+        "source_check": {
+          "vocabulary_list_printed_page": 133,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "成功",
+        "gloss_vi": "thành công",
+        "example_sentences": [
+          "他终于成功了。",
+          "这次我们成功了。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "chénggōng",
+        "textbook_part_of_speech": "动",
+        "source_check": {
+          "vocabulary_list_printed_page": 133,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "只要",
+        "gloss_vi": "chỉ cần",
+        "example_sentences": [
+          "只要有时间，我就去。",
+          "只要你愿意，我就教你。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "zhǐyào",
+        "textbook_part_of_speech": "连",
+        "source_check": {
+          "vocabulary_list_printed_page": 133,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "小时候",
+        "gloss_vi": "lúc còn nhỏ, hồi nhỏ",
+        "example_sentences": [
+          "小时候我喜欢唱歌。",
+          "她小时候住在北京。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "xiǎoshíhou",
+        "textbook_part_of_speech": "名",
+        "source_check": {
+          "vocabulary_list_printed_page": 133,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      },
+      {
+        "word": "以为",
+        "gloss_vi": "tưởng, cứ nghĩ (thường khác thực tế)",
+        "example_sentences": [
+          "我以为你今天不来。",
+          "他以为考试很难，其实不难。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin": "yǐwéi",
+        "textbook_part_of_speech": "动",
+        "source_check": {
+          "vocabulary_list_printed_page": 133,
+          "status": "checked_against_textbook_scan",
+          "context_basis": "第14课理想、职业和努力",
+          "authored_gloss_and_examples": "draft_pending_review"
+        }
+      }
+    ],
+    "verification": {
+      "source": "教材扫描词表：第13课印刷页122–123；第14课印刷页132–133。课文语境参考各课短语、句子及听说练习的可见文字，录音内容未听核。",
+      "method": "逐项对照原词表的词序、拼音与词性；逐句检查释义、例句的词义、搭配及自然度。教材词性栏空白记为null；拼音照教材记法。",
+      "authorship": "越南语释义与中文例句均为自行撰写的草稿，并非教材原句或人类批准内容。",
+      "pending": [
+        "教师逐项审阅越南语释义及中文例句，确认后才可批准具体版本。",
+        "例句中的词汇及句式尚未逐项对照班级实际已学范围和HSK版本；用于学生材料前须核对。",
+        "听力录音内容和播放未核验；听力文本情节不作确定事实。",
+        "offering及lesson registry仍待登记。"
+      ]
+    },
+    "source_v01_sha256": "13df97a6c65f79c050eedd165d507c27eaf352c4ab7744cf2384f3df5f307db4"
+  },
+  "sources": [
+    {
+      "type": "textbook_scan",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+      "pdf_pages": [
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151
+      ],
+      "printed_pages": [
+        132,
+        140
+      ]
+    },
+    {
+      "type": "ocr_aid",
+      "path": ".tmp/ocr-elementary-ii/page-143 through page-151.txt",
+      "use": "navigation and draft transcription aid; scan is authority"
+    },
+    {
+      "type": "audio_inventory",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-14",
+      "use": "file existence only"
+    }
+  ]
+}
