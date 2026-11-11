@@ -1,0 +1,11 @@
+# Jady Inspector isolation test — 2026-10-31
+
+Scope: native Inspector on isolated copies of shared-workspace jady-review-01 and jady-review-02; no live-source writes. Test project is this directory, served on 127.0.0.1:5187. Scripts use installed Google Chrome and Playwright; QA text and positions are intentionally modified here.
+
+Initial and final live index SHA-256: review 01 e4d92bc417aee84ea5112f812558693e8e34c9a22c2154bae3a457a206b30a6b; review 02 07d573f2b31dde611030beccb35faccee66688cd14c0df0d11f543326ea8b22b. Final live CSS SHA-256 both: 869208c93b45c947ae47e5879d2affc4a0bde6aa90cacfcb134ce24974c76fe6.
+
+coverage.cjs: on each of review 01 pages 1–15 and review 02 pages 1–13, selected the first Pinyin text element, changed it using Inspector, saved via /__edit/batch HTTP 200, dragged with pointer, saved HTTP 200. results.json records actions. verify.cjs and reload-results.json record a separate settled reload: all 28 markers and CSS translate values present. Immediate bounding-box readings during page transition are unreliable; they are not used as persistence proof. This covers one Pinyin text element per page, not every element.
+
+On original CSS, review 01 page 5 Chinese instruction click timed out because the page-footer intercepted it. On review 02 page 5 elementFromPoint at instruction center returned FOOTER.page-footer. The isolated CSS candidate adds `.page-footer{pointer-events:none}.page-footer span{pointer-events:auto}` in both copied deck CSS files. With the candidate, extra.cjs selected the page 5 Chinese instruction on each deck, saved HTTP 200 and read back the changed Traditional Chinese after reload; dragged each page 5 comic image, saved HTTP 200, and read back `translate: 74px 48.79px` after reload. Footer child spans remain pointer-targetable by CSS design but were not individually persistence-tested. Candidate changes pointer hit-testing only; no comprehensive visual comparison performed.
+
+The candidate remains solely in isolated copies, which also contain test edits; never copy those whole files into live decks. Source content, approval, all-element editability, full visual QA, playback and classroom acceptance are outside these checks.
