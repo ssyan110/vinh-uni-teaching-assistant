@@ -87,9 +87,7 @@ Existing `build`/`qa` commands are compatibility adapters. New scripts should ca
 A guarded lesson-scoped release writer exists on `vinh-uni-main` as
 `scripts/build_release_package.py`; it is absent from this checkout. Inspect it
 read-only with `git show vinh-uni-main:scripts/build_release_package.py` when needed.
-It is not a locally executable capability. This checkout supports no verified
-native formal release writer; report that limitation rather than manually
-writing authority or release folders. `lessonctl release` remains a target command.
+For native OpenSlide, use the separate `classroom_release.py native-plan` and `--native` writer documented in `docs/open-slide-workspace.md`. `lessonctl release` remains a target command.
 
 Intake modes remain distinct: `--source finalized-pptx` is read-only intake of
 Adam-confirmed external files (currently scoped to the quasi-intermediate corpus);
@@ -133,9 +131,9 @@ The earlier `10-design/storyboard/<lesson_id>-content-approval.json` with `gate:
 
 Online PPTX versioned generation, QA, formal approval and immutable release follow `docs/workflow/online-pptx-lifecycle.md`. Each is independent of classroom production; source and actual audio playback requirements still apply to online content.
 
-Every new or revised Vinh in-person deck, across grades and courses, uses native React pages in the configured shared OpenSlide workspace. The `classroom-native` draft gate requires scoped content approval and a lesson-local output path; its post-authoring verifier checks the registered live React source, rejects HTML/iframe wrappers and requires stable page IDs. Then verify text editing, pointer dragging and save/reopen persistence for every page in OpenSlide and record the evidence. The `classroom-html` draft gate is disabled; its existing sync/release machinery remains for historical registered HTML only. The native format still has no verified equivalent of the formal approval/promotion/release pipeline; report that gap and retain those gates. See `docs/open-slide-workspace.md`.
+Every new or revised Vinh in-person deck, across grades and courses, uses native React pages in the configured shared OpenSlide workspace. The `classroom-native` draft gate requires scoped content approval and a lesson-local output path; its post-authoring verifier checks the registered live React source, rejects HTML/iframe wrappers and requires stable page IDs. Then verify text editing, pointer dragging and save/reopen persistence for every page in OpenSlide and record the evidence. The `classroom-html` draft gate is disabled; its existing sync/release machinery remains for historical registered HTML only. Native package planning binds the registered live source, reviewed page contract, teacher materials and per-page OpenSlide evidence. Promotion and release require exact-candidate human decisions. See `docs/open-slide-workspace.md`.
 
-Historical registered classroom HTML follows `docs/workflow/classroom-html-lifecycle.md`. Its draft gate is disabled; existing registered HTML may use only its documented legacy sync/release operations. New or revised in-person decks must use `classroom-native`. The HTML `scripts/classroom_release.py` route remains separately authorized and does not apply to native React decks. Homepage sync and the legacy PPTX release writer do not approve or publish an HTML deck. Draft completion and formal release remain distinct outcomes.
+Historical registered classroom HTML follows `docs/workflow/classroom-html-lifecycle.md`. Its draft gate is disabled; existing registered HTML may use only its documented legacy sync/release operations. New or revised in-person decks must use `classroom-native`. The default `scripts/classroom_release.py` route uses HTML authority. Native operations explicitly select `--native`. Homepage sync and the legacy PPTX release writer do not approve or publish an HTML deck. Draft completion and formal release remain distinct outcomes.
 
 The earlier `future-semester-workflow-audit-2026-10-27.md` is a preserved point-in-time audit; the implementation and verification follow-up is `future-semester-workflow-implementation-2026-10-27.md`.
 
@@ -173,3 +171,7 @@ The full optimization roadmap is in `docs/workflow/WORKFLOW_V2_OPTIMIZATION_SPEC
 
 <!-- project-rule-repairs-20261105 -->
 Research scope clarification: unchanged pre-2026-11-04 scoped content approvals retain their historical status only after all bound source/review/check/decision hashes pass. New or changed activity content requires the current research gate. Shared combined-lesson packets and independent lesson approval bindings follow `docs/workflow/classroom-chatgpt-research-gate.md`. Run `python3 scripts/check_governance.py` after changes to routing or workflow owners.
+
+## Project Mandarin speech generation
+
+For all newly synthesized Mandarin teaching audio, including exams, dialogues, videos and lesson exercises, use the shared offline Kokoro-82M-v1.1-zh engine in `tools/listening-exam/project_speech.py` with the existing exam Python environment. Default to 24 kHz, speed 0.93, female zf_001 and male zm_009. Use the actual generated takes to time captions and character actions. If unavailable, report the missing dependency rather than substituting system speech. Preserve publisher audio, teacher recordings and existing approved assets.

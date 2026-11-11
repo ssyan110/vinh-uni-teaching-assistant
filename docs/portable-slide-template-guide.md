@@ -1,6 +1,8 @@
 # Portable Slide Template Guide
 
-> Scope: This HTML presenter guidance is for legacy or other explicitly requested formats. Future Vinh in-person OpenSlide decks must use directly editable text and draggable elements, without wrapped HTML or iframes; see `docs/open-slide-workspace.md`. Existing content and approval gates remain in force.
+> Font-size scope (2026-11-04): smaller sizes below belong to this historical template. For future new Vinh native classroom decks, use the classroom standard: body 56 px by default, minimum 54 px on a 1920×1080 canvas, scaled proportionally for other canvas sizes. Reuse layout principles only; do not copy the old body sizes. Existing decks and online PPTX remain unchanged.
+
+> Historical HTML presenter reference only. Online pre-study uses editable PPTX (`docs/workflow/online-pptx-lifecycle.md`); new/revised Vinh in-person decks use native React OpenSlide (`docs/open-slide-workspace.md`). Neither current route uses the HTML workflow below. Reuse confirmed style; old requests to choose a style on every deck are superseded. Preserve existing artifacts and their approval records.
 
 Use this guide when a future project already has approved slide content and needs the same **Soft Classroom Presenter** slides as this project—without repeating lesson discovery, content extraction, or design exploration.
 

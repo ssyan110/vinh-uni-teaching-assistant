@@ -13,7 +13,7 @@ npm ci --prefix tools/workflow-verification --ignore-scripts --no-audit --no-fun
 python3 -B scripts/check_governance.py
 ```
 
-Use Python 3.11 or later and Node 20 or later. The tested host used Python 3.14.4 and Node 20.15.1. Test results and retained synthetic fixtures are written under `.agent/runs/workflow-verification-*`; the runner prints the exact result path. A successful test run must have zero failures, errors and unexpected skips. It runs from a fresh source checkout without real lesson directories. Native-route tests create their own synthetic identities; the dashboard grouping test injects a synthetic import-time context. It never imports a real exam to create test approvals. All test approval records are synthetic and live inside test fixture directories.
+Use Python 3.11 or later and Node 20 or later. The tested host used Python 3.14.4 and Node 20.15.1. Test results and retained synthetic fixtures are written under `.agent/runs/workflow-verification-*`; the runner prints the exact result path. A successful test run must have zero failures, errors and unexpected skips. The portable allowlist runs synthetic tests with placeholder lesson directories. The full working checkout also runs the historical HTML integration tests against its real registered decks and retained W06 fixture. Native-route tests create their own synthetic identities; the dashboard grouping test injects a synthetic import-time context. It never imports a real exam to create test approvals. All test approval records are synthetic and live inside test fixture directories.
 
 Create a portable source snapshot without staging existing changes:
 

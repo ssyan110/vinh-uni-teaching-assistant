@@ -1,6 +1,8 @@
 # Lesson Slide Template Guide
 
-> Scope: This HTML presenter guidance is for legacy or other explicitly requested formats. Future Vinh in-person OpenSlide decks must use directly editable text and draggable elements, without wrapped HTML or iframes; see `docs/open-slide-workspace.md`. Existing content and approval gates remain in force.
+> Font-size scope (2026-11-04): smaller sizes below belong to this historical template. For future new Vinh native classroom decks, use the classroom standard: body 56 px by default, minimum 54 px on a 1920×1080 canvas, scaled proportionally for other canvas sizes. Reuse layout principles only; do not copy the old body sizes. Existing decks and online PPTX remain unchanged.
+
+> Historical HTML presenter reference only. Online pre-study uses editable PPTX (`docs/workflow/online-pptx-lifecycle.md`); new/revised Vinh in-person decks use native React OpenSlide (`docs/open-slide-workspace.md`). Neither current route uses the HTML workflow below. Reuse confirmed style; old requests to choose a style on every deck are superseded. Preserve existing artifacts and their approval records.
 
 Use Lesson 01 as the template for future regular lessons:
 
@@ -12,7 +14,7 @@ The classroom format is HTML-first. Open the lesson-root `index.html` in class. 
 
 ## Formal Course Design Choice
 
-Before starting any new formal course slide or deck — regular textbook lessons and Pinyin lessons included — ask Adam to choose a design option. Do not silently assume the most recently used option.
+For authorized maintenance of this historical template, preserve its confirmed design option. Ask about style only when the requested scope has no established choice. The options below describe the historical variants, not a required choice for every new Vinh deck.
 
 - **Design Option 1 — Original Course:** use the course's established canonical template: Lesson 01 / Lesson 10 cover language for regular textbook lessons, or Pinyin Lesson 1 for Pinyin lessons.
 - **Design Option 2 — Coral Studio:** use the warm paper, coral, and indigo Coral Studio visual system while preserving the selected course's canonical content structure, title positions, teaching templates, and interactions. Pinyin reference trial: `output/pinyin/pinyin-01/design-prototypes/coral-studio-full-deck/slides/index.html`.

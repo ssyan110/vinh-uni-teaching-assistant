@@ -16,6 +16,8 @@ Write a compact treatment before building visuals: the core idea or learning out
 
 Map each scene or beat to its source material, spoken line, shot or visual, in/out timing, caption, sound cue, and intended audience response. For course videos, preserve approved wording and plan enough time for learners to hear, read, and respond. A storyboard or rendered style frame is optional: use it when visual continuity is uncertain, the style is new, or the user requests one.
 
+For future video text treatments, including over-the-shoulder text, consult the [Kittenjam Motion Library](https://kittenjam-motion-library.vercel.app/) for motion ideas. Pick an effect that supports the message and shot, then adapt its timing, scale and movement to the footage and audience; keep text readable and avoid covering faces, captions or important action. Treat the library as inspiration, not a mandatory style. Its first 75 entries reference creator-shared text effects, while the previews are recreated demonstrations.
+
 ## 3. Choose the production method
 
 Use the project's existing editor and render path when they fit the material. A code-directed, frame-by-frame film is an optional method for designed animation, motion graphics, visual explanations, or data stories. [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) is a useful reference for style prompts paired with code-built demo films and for its directing, shot planning, sound, and review practices. Its toolkit is tuned for Claude Opus 5.5 and has a separate dependency and rendering pipeline; this project does not require installing it or adopting its renderer.
@@ -38,3 +40,7 @@ Hand off the export, editable project/source where available, captions, treatmen
 - [Lemo-Opuscar skill](../../.codex/skills/lemo-opuscar/SKILL.md)
 - [Lemo-Opuscar directing guide](https://github.com/lemomo-ai/lemo-opuscar/blob/main/DIRECTOR.md)
 - [Lemo-Opuscar technique guide](https://github.com/lemomo-ai/lemo-opuscar/blob/main/TECHNIQUE.md)
+
+## Project Mandarin speech generation
+
+For all newly synthesized Mandarin teaching audio, including exams, dialogues, videos and lesson exercises, use the shared offline Kokoro-82M-v1.1-zh engine in `tools/listening-exam/project_speech.py` with the existing exam Python environment. Default to 24 kHz, speed 0.93, female zf_001 and male zm_009. Use the actual generated takes to time captions and character actions. If unavailable, report the missing dependency rather than substituting system speech. Preserve publisher audio, teacher recordings and existing approved assets.

@@ -15,7 +15,7 @@
 
 ## 当前实体课格式与输出
 
-按[2026-10-07实体课标准](../../classroom-html-standard-2026-10-07.md)使用HTML、同样视觉与TBL活动方式及TOCFL风格测验。本学期一年级新教材产出放在 `lessons/boya-elementary-i/`；下列既有course文件是来源／规划索引，不因此迁移或覆盖。
+按[实体课活动流程](../../classroom-activity-workflow.md)设计 TBL 活动和 TOCFL 风格测验。在[共享 OpenSlide 工作区](../../open-slide-workspace.md)制作实体课件，逐项核验文字编辑、元素拖动及保存后重新打开的效果。本学期一年级新教材产出放在 `lessons/boya-elementary-i/`；下列既有course文件是来源／规划索引，不因此迁移或覆盖。
 
 ## 本班课程文件
 

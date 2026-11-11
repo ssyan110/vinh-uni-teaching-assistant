@@ -1,6 +1,10 @@
 # Image Asset Workflow
 
-This workflow is required for every lesson with classroom slides.
+Image provenance, semantic checks and visual QA apply to all lesson images. The VP/HTML paths and npm commands below belong to the classic HTML system only; use them only for that system. For current online PPTX, embed images and record them in the version build manifest; for native OpenSlide, keep local assets with the registered live deck and verify offline rendering. Follow the applicable production workflow rather than running HTML replacement commands on PPTX or React source.
+
+## Current cover-image decision — 2026-11-05
+
+Adam explicitly prohibits watercolor style and vector-image substitutes. Use actual GPT generation and the approved same-course **minimal educational textbook style**, matching the current Lessons16–17 cover: clean outlines, natural textbook figures, simple clean color areas, restrained smooth shading, white background, navy/teal and modest warm yellow. No watercolor washes, paper texture, painterly grain, photorealism or fuzzy edges. Do not substitute CSS/SVG drawings or assembled icons. “No vector images” does not authorize choosing a different art direction. Native OpenSlide text remains editable independently of the raster illustration.
 
 ## Why This Exists
 
@@ -71,7 +75,7 @@ npm run assets:crop-contact-sheet -- \
 
 Use this after generating one contact sheet in Chrome/ChatGPT. It maps record IDs to their full vocabulary order in the manifest, crops only the requested records, and rebuilds the manifest. It does not regenerate slides or the lesson.
 
-For pinyin vocabulary batches, use `.kiro/skills/pinyin-vocab-contact-sheet-images/SKILL.md`. The default is Google Chrome + ChatGPT, one large contact sheet for the whole batch, then `assets:crop-contact-sheet`. Do not generate pinyin vocabulary images one by one unless Adam explicitly asks.
+For pinyin vocabulary batches, use `.codex/skills/pinyin-vocab-contact-sheet-images/SKILL.md`. The default is Google Chrome + ChatGPT, one large contact sheet for the whole batch, then `assets:crop-contact-sheet`. Do not generate pinyin vocabulary images one by one unless Adam explicitly asks.
 
 Before writing files, preview the crop mapping:
 

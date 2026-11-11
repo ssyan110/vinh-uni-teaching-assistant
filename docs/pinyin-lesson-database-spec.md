@@ -1,5 +1,8 @@
 # Pinyin Lesson Database Specification
 
+> Scope boundary: this specification owns the independent pinyin source/database rules. Its historical HTML presenter, palette and closing-page examples do not select the format for new Vinh decks. Apply `AGENTS.md` and the current online PPTX/native OpenSlide route; do not import a pinyin-specific rule into a Boya course.
+
+
 > Authoritative spec for the independent pinyin course (6 lessons).
 > Source: `Pinyin lessons/` — AI Mandarin independent pinyin materials (NOT 漢語教程 語音部分).
 > Approved: 2026-06-04
