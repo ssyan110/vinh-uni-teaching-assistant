@@ -1,0 +1,56 @@
+{
+  "schema_version": "native-openslide-output-manifest-v1",
+  "version": "y2-w10-l06-native-v09",
+  "status": "draft_visual_and_live_editor_qa_complete",
+  "offering_id": "2026-fall",
+  "artifact_id": "y2-w10-l06",
+  "title": "准中级加速篇 I｜第6–7课｜爱好与社团生活、运动爱好与经历（16页）",
+  "lesson_keys": [
+    "boya-quasi-intermediate-i:lesson-06",
+    "boya-quasi-intermediate-i:lesson-07"
+  ],
+  "class_scope": [
+    "LT_01",
+    "LT_02",
+    "LT_03"
+  ],
+  "content_approvals": {
+    "boya-quasi-intermediate-i:lesson-06": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/approvals/y2-w10-l06-v08-content.json",
+    "boya-quasi-intermediate-i:lesson-07": "lessons/boya-quasi-intermediate-i/lesson-07/10-design/approvals/y2-w10-l07-v04-content.json"
+  },
+  "native_source": {
+    "path": "lessons/boya-elementary-i/lesson-04-05-06/10-design/open-slide-draft/w02-lessons-04-06/slides/y2-w10-l06/index.tsx",
+    "sha256": "da018a2f68451e1221da52d2a9dd278cee6db533d23ef855b663dc0702f2ec59"
+  },
+  "style_source": {
+    "path": "lessons/boya-elementary-i/lesson-04-05-06/10-design/open-slide-draft/w02-lessons-04-06/slides/y2-w10-l06/styles.css",
+    "sha256": "2a1f34b092d6fb77d8dcf5ee152e791f7a3c312ac2d3f0a42b73ea2e74a5ae47"
+  },
+  "pages": 16,
+  "added_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "generated_assets": [
+    {
+      "path": "lessons/boya-elementary-i/lesson-04-05-06/10-design/open-slide-draft/w02-lessons-04-06/slides/y2-w10-l06/assets/comic-hiking-xiaowen-v04.png",
+      "sha256": "2bddb830df2c246b99a36a9c8c873f790994c046da411b886aec5297f7b55db4",
+      "source": "OpenAI ImageGen generated 2026-11-02; six-panel image only"
+    }
+  ],
+  "content_contract": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/open-slide-draft/2026-fall/y2-w10-l06/v09/slide-contract.json",
+  "reference_map": "lessons/boya-quasi-intermediate-i/lesson-07/10-design/reviewed/y2-w10-l07-v04-review/page-map.md",
+  "qa": {
+    "preflight": "ready",
+    "post_authoring_native_verification": "ready: 16 pages, 202 editable text boundaries, no blockers",
+    "render_review": "complete: pages 11–16; page 14 no-fabrication sentence restored",
+    "homepage_registration": "verified: shared OpenSlide card shows combined title and 16 pages",
+    "live_edit_drag_save_reload": "passed: page 16 text and object; temporary changes restored; reload verified",
+    "classroom_rehearsal": "not_performed",
+    "release_approval": "not_granted"
+  }
+}

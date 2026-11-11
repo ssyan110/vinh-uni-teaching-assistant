@@ -1,0 +1,28 @@
+{
+  "version": "y2-w10-l06-native-v08",
+  "status": "technical_check_passed_pending_classroom_rehearsal_and_release_approval",
+  "lesson_key": "boya-quasi-intermediate-i:lesson-06",
+  "offering_id": "2026-fall",
+  "artifact_id": "y2-w10-l06",
+  "class_scope": ["LT_01", "LT_02", "LT_03"],
+  "content_approval": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/approvals/y2-w10-l06-v08-content.json",
+  "native_source": {
+    "path": "lessons/boya-elementary-i/lesson-04-05-06/10-design/open-slide-draft/w02-lessons-04-06/slides/y2-w10-l06/index.tsx",
+    "sha256": "8c2dfacaee501f8ca0e53bd7c582b44048c9aa911e89c44917a65d6ab3294fa9"
+  },
+  "generated_image_asset": {
+    "path": "lessons/boya-elementary-i/lesson-04-05-06/10-design/open-slide-draft/w02-lessons-04-06/slides/y2-w10-l06/assets/activity-menu-six-panels-v08.png",
+    "sha256": "622aa5c07e3fb96466ab1de265a39d1613d64593b702ced6651a0f351340e986",
+    "purpose": "six-panel activity illustrations only; course facts remain editable native text"
+  },
+  "pages": 10,
+  "editable_text_boundaries": 132,
+  "changed_pages": [7, 10],
+  "preflight": "ready",
+  "post_authoring_native_verification": "ready",
+  "direct_open_slide_build": "passed",
+  "live_edit_drag_save_reload": "passed_representative_page_7_text_boundary_and_restored",
+  "full_deck_visual_review": "all_10_pages_reviewed_in_live_openslide_overview",
+  "classroom_rehearsal": "not_performed",
+  "release_approval": "not_granted"
+}
