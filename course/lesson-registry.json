@@ -68,6 +68,20 @@
       "offering_ids": [
         "2027-spring"
       ]
+    },
+    {
+      "textbook_id": "boya-quasi-intermediate-ii",
+      "title": "博雅汉语听说·准中级加速篇 II",
+      "status": "source_intake_in_progress",
+      "lesson_count": 12,
+      "lesson_key_prefix": "boya-quasi-intermediate-ii:",
+      "lesson_root": "lessons/boya-quasi-intermediate-ii",
+      "manifest": "textbooks/boya-quasi-intermediate-ii/textbook.json",
+      "source_inventory": "textbooks/boya-quasi-intermediate-ii/source/source-inventory.json",
+      "source_database": "textbooks/boya-quasi-intermediate-ii/source/derived/teaching-materials-database.sqlite",
+      "offering_ids": [
+        "2027-spring"
+      ]
     }
   ],
   "lessons": [
@@ -1324,6 +1338,432 @@
         "source_status": "not_approved",
         "approval_status": "not_approved",
         "known_gap": ""
+      }
+    },
+    {
+      "lesson_key": "boya-quasi-intermediate-ii:lesson-01",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2027-spring"
+      ],
+      "textbook_id": "boya-quasi-intermediate-ii",
+      "lesson_id": "lesson-01",
+      "lesson_number": 1,
+      "title": "人生的烦恼",
+      "lesson_path": "lessons/boya-quasi-intermediate-ii/lesson-01",
+      "source_manifest": "lessons/boya-quasi-intermediate-ii/lesson-01/00-source/source-manifest.json",
+      "authority_manifest": null,
+      "source_inventory": "textbooks/boya-quasi-intermediate-ii/source/source-inventory.json",
+      "source_database": "textbooks/boya-quasi-intermediate-ii/source/derived/teaching-materials-database.sqlite",
+      "printed_pages": "1–13",
+      "pdf_page": 14,
+      "status": {
+        "stage": "source_intake",
+        "source_status": "not_approved",
+        "approval_status": "not_approved"
+      }
+    },
+    {
+      "lesson_key": "boya-quasi-intermediate-ii:lesson-02",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2027-spring"
+      ],
+      "textbook_id": "boya-quasi-intermediate-ii",
+      "lesson_id": "lesson-02",
+      "lesson_number": 2,
+      "title": "狼来了",
+      "lesson_path": "lessons/boya-quasi-intermediate-ii/lesson-02",
+      "source_manifest": "lessons/boya-quasi-intermediate-ii/lesson-02/00-source/source-manifest.json",
+      "authority_manifest": null,
+      "source_inventory": "textbooks/boya-quasi-intermediate-ii/source/source-inventory.json",
+      "source_database": "textbooks/boya-quasi-intermediate-ii/source/derived/teaching-materials-database.sqlite",
+      "printed_pages": "14–26",
+      "pdf_page": 27,
+      "status": {
+        "stage": "source_intake",
+        "source_status": "not_approved",
+        "approval_status": "not_approved"
+      }
+    },
+    {
+      "lesson_key": "boya-quasi-intermediate-ii:lesson-03",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2027-spring"
+      ],
+      "textbook_id": "boya-quasi-intermediate-ii",
+      "lesson_id": "lesson-03",
+      "lesson_number": 3,
+      "title": "找工作",
+      "lesson_path": "lessons/boya-quasi-intermediate-ii/lesson-03",
+      "source_manifest": "lessons/boya-quasi-intermediate-ii/lesson-03/00-source/source-manifest.json",
+      "authority_manifest": null,
+      "source_inventory": "textbooks/boya-quasi-intermediate-ii/source/source-inventory.json",
+      "source_database": "textbooks/boya-quasi-intermediate-ii/source/derived/teaching-materials-database.sqlite",
+      "printed_pages": "27–40",
+      "pdf_page": 40,
+      "status": {
+        "stage": "source_intake",
+        "source_status": "not_approved",
+        "approval_status": "not_approved"
+      }
+    },
+    {
+      "lesson_key": "boya-quasi-intermediate-ii:lesson-04",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2027-spring"
+      ],
+      "textbook_id": "boya-quasi-intermediate-ii",
+      "lesson_id": "lesson-04",
+      "lesson_number": 4,
+      "title": "蜜蜂、蜂蜜和熊",
+      "lesson_path": "lessons/boya-quasi-intermediate-ii/lesson-04",
+      "source_manifest": "lessons/boya-quasi-intermediate-ii/lesson-04/00-source/source-manifest.json",
+      "authority_manifest": null,
+      "source_inventory": "textbooks/boya-quasi-intermediate-ii/source/source-inventory.json",
+      "source_database": "textbooks/boya-quasi-intermediate-ii/source/derived/teaching-materials-database.sqlite",
+      "printed_pages": "41–52",
+      "pdf_page": 54,
+      "status": {
+        "stage": "source_intake",
+        "source_status": "not_approved",
+        "approval_status": "not_approved"
+      }
+    },
+    {
+      "lesson_key": "boya-quasi-intermediate-ii:lesson-05",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2027-spring"
+      ],
+      "textbook_id": "boya-quasi-intermediate-ii",
+      "lesson_id": "lesson-05",
+      "lesson_number": 5,
+      "title": "怎样才能快乐",
+      "lesson_path": "lessons/boya-quasi-intermediate-ii/lesson-05",
+      "source_manifest": "lessons/boya-quasi-intermediate-ii/lesson-05/00-source/source-manifest.json",
+      "authority_manifest": null,
+      "source_inventory": "textbooks/boya-quasi-intermediate-ii/source/source-inventory.json",
+      "source_database": "textbooks/boya-quasi-intermediate-ii/source/derived/teaching-materials-database.sqlite",
+      "printed_pages": "53–64",
+      "pdf_page": 66,
+      "status": {
+        "stage": "source_intake",
+        "source_status": "not_approved",
+        "approval_status": "not_approved"
+      }
+    },
+    {
+      "lesson_key": "boya-quasi-intermediate-ii:lesson-06",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2027-spring"
+      ],
+      "textbook_id": "boya-quasi-intermediate-ii",
+      "lesson_id": "lesson-06",
+      "lesson_number": 6,
+      "title": "理想的家庭",
+      "lesson_path": "lessons/boya-quasi-intermediate-ii/lesson-06",
+      "source_manifest": "lessons/boya-quasi-intermediate-ii/lesson-06/00-source/source-manifest.json",
+      "authority_manifest": null,
+      "source_inventory": "textbooks/boya-quasi-intermediate-ii/source/source-inventory.json",
+      "source_database": "textbooks/boya-quasi-intermediate-ii/source/derived/teaching-materials-database.sqlite",
+      "printed_pages": "65–78",
+      "pdf_page": 78,
+      "status": {
+        "stage": "source_intake",
+        "source_status": "not_approved",
+        "approval_status": "not_approved"
+      }
+    },
+    {
+      "lesson_key": "boya-quasi-intermediate-ii:lesson-07",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2027-spring"
+      ],
+      "textbook_id": "boya-quasi-intermediate-ii",
+      "lesson_id": "lesson-07",
+      "lesson_number": 7,
+      "title": "送礼",
+      "lesson_path": "lessons/boya-quasi-intermediate-ii/lesson-07",
+      "source_manifest": "lessons/boya-quasi-intermediate-ii/lesson-07/00-source/source-manifest.json",
+      "authority_manifest": null,
+      "source_inventory": "textbooks/boya-quasi-intermediate-ii/source/source-inventory.json",
+      "source_database": "textbooks/boya-quasi-intermediate-ii/source/derived/teaching-materials-database.sqlite",
+      "printed_pages": "79–93",
+      "pdf_page": 92,
+      "status": {
+        "stage": "source_intake",
+        "source_status": "not_approved",
+        "approval_status": "not_approved"
+      }
+    },
+    {
+      "lesson_key": "boya-quasi-intermediate-ii:lesson-08",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2027-spring"
+      ],
+      "textbook_id": "boya-quasi-intermediate-ii",
+      "lesson_id": "lesson-08",
+      "lesson_number": 8,
+      "title": "中国的变化",
+      "lesson_path": "lessons/boya-quasi-intermediate-ii/lesson-08",
+      "source_manifest": "lessons/boya-quasi-intermediate-ii/lesson-08/00-source/source-manifest.json",
+      "authority_manifest": null,
+      "source_inventory": "textbooks/boya-quasi-intermediate-ii/source/source-inventory.json",
+      "source_database": "textbooks/boya-quasi-intermediate-ii/source/derived/teaching-materials-database.sqlite",
+      "printed_pages": "94–108",
+      "pdf_page": 107,
+      "status": {
+        "stage": "source_intake",
+        "source_status": "not_approved",
+        "approval_status": "not_approved"
+      }
+    },
+    {
+      "lesson_key": "boya-quasi-intermediate-ii:lesson-09",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2027-spring"
+      ],
+      "textbook_id": "boya-quasi-intermediate-ii",
+      "lesson_id": "lesson-09",
+      "lesson_number": 9,
+      "title": "生命在于运动",
+      "lesson_path": "lessons/boya-quasi-intermediate-ii/lesson-09",
+      "source_manifest": "lessons/boya-quasi-intermediate-ii/lesson-09/00-source/source-manifest.json",
+      "authority_manifest": null,
+      "source_inventory": "textbooks/boya-quasi-intermediate-ii/source/source-inventory.json",
+      "source_database": "textbooks/boya-quasi-intermediate-ii/source/derived/teaching-materials-database.sqlite",
+      "printed_pages": "109–125",
+      "pdf_page": 122,
+      "status": {
+        "stage": "source_intake",
+        "source_status": "not_approved",
+        "approval_status": "not_approved"
+      }
+    },
+    {
+      "lesson_key": "boya-quasi-intermediate-ii:lesson-10",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2027-spring"
+      ],
+      "textbook_id": "boya-quasi-intermediate-ii",
+      "lesson_id": "lesson-10",
+      "lesson_number": 10,
+      "title": "营养与健康",
+      "lesson_path": "lessons/boya-quasi-intermediate-ii/lesson-10",
+      "source_manifest": "lessons/boya-quasi-intermediate-ii/lesson-10/00-source/source-manifest.json",
+      "authority_manifest": null,
+      "source_inventory": "textbooks/boya-quasi-intermediate-ii/source/source-inventory.json",
+      "source_database": "textbooks/boya-quasi-intermediate-ii/source/derived/teaching-materials-database.sqlite",
+      "printed_pages": "126–139",
+      "pdf_page": 139,
+      "status": {
+        "stage": "source_intake",
+        "source_status": "not_approved",
+        "approval_status": "not_approved"
+      }
+    },
+    {
+      "lesson_key": "boya-quasi-intermediate-ii:lesson-11",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2027-spring"
+      ],
+      "textbook_id": "boya-quasi-intermediate-ii",
+      "lesson_id": "lesson-11",
+      "lesson_number": 11,
+      "title": "城市与建筑",
+      "lesson_path": "lessons/boya-quasi-intermediate-ii/lesson-11",
+      "source_manifest": "lessons/boya-quasi-intermediate-ii/lesson-11/00-source/source-manifest.json",
+      "authority_manifest": null,
+      "source_inventory": "textbooks/boya-quasi-intermediate-ii/source/source-inventory.json",
+      "source_database": "textbooks/boya-quasi-intermediate-ii/source/derived/teaching-materials-database.sqlite",
+      "printed_pages": "140–152",
+      "pdf_page": 153,
+      "status": {
+        "stage": "source_intake",
+        "source_status": "not_approved",
+        "approval_status": "not_approved"
+      }
+    },
+    {
+      "lesson_key": "boya-quasi-intermediate-ii:lesson-12",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2027-spring"
+      ],
+      "textbook_id": "boya-quasi-intermediate-ii",
+      "lesson_id": "lesson-12",
+      "lesson_number": 12,
+      "title": "休闲与旅游",
+      "lesson_path": "lessons/boya-quasi-intermediate-ii/lesson-12",
+      "source_manifest": "lessons/boya-quasi-intermediate-ii/lesson-12/00-source/source-manifest.json",
+      "authority_manifest": null,
+      "source_inventory": "textbooks/boya-quasi-intermediate-ii/source/source-inventory.json",
+      "source_database": "textbooks/boya-quasi-intermediate-ii/source/derived/teaching-materials-database.sqlite",
+      "printed_pages": "153–166",
+      "pdf_page": 166,
+      "status": {
+        "stage": "source_intake",
+        "source_status": "not_approved",
+        "approval_status": "not_approved"
+      }
+    },
+    {
+      "lesson_key": "boya-elementary-i:lesson-05",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2026-fall"
+      ],
+      "textbook_id": "boya-elementary-i",
+      "lesson_id": "lesson-05",
+      "lesson_number": 5,
+      "title": "认识你很高兴",
+      "lesson_path": "lessons/boya-elementary-i/lesson-05",
+      "status": {
+        "source_status": "pdf_ocr_extracted_needs_translation_and_manual_review"
+      }
+    },
+    {
+      "lesson_key": "boya-elementary-i:lesson-06",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2026-fall"
+      ],
+      "textbook_id": "boya-elementary-i",
+      "lesson_id": "lesson-06",
+      "lesson_number": 6,
+      "title": "这是什么",
+      "lesson_path": "lessons/boya-elementary-i/lesson-06",
+      "status": {
+        "source_status": "pdf_ocr_extracted_needs_translation_and_manual_review"
+      }
+    },
+    {
+      "lesson_key": "boya-elementary-i:lesson-07",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2026-fall"
+      ],
+      "textbook_id": "boya-elementary-i",
+      "lesson_id": "lesson-07",
+      "lesson_number": 7,
+      "title": "欢迎去我家玩儿",
+      "lesson_path": "lessons/boya-elementary-i/lesson-07",
+      "status": {
+        "source_status": "pdf_ocr_extracted_needs_translation_and_manual_review"
+      }
+    },
+    {
+      "lesson_key": "boya-elementary-i:lesson-08",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2026-fall"
+      ],
+      "textbook_id": "boya-elementary-i",
+      "lesson_id": "lesson-08",
+      "lesson_number": 8,
+      "title": "明天晚上你有时间吗",
+      "lesson_path": "lessons/boya-elementary-i/lesson-08",
+      "status": {
+        "source_status": "pdf_ocr_extracted_needs_translation_and_manual_review"
+      }
+    },
+    {
+      "lesson_key": "boya-elementary-i:lesson-20",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2026-fall"
+      ],
+      "textbook_id": "boya-elementary-i",
+      "lesson_id": "lesson-20",
+      "lesson_number": 20,
+      "title": "我想请一天假",
+      "lesson_path": "lessons/boya-elementary-i/lesson-20",
+      "status": {
+        "source_status": "pdf_ocr_extracted_needs_translation_and_manual_review"
+      }
+    },
+    {
+      "lesson_key": "boya-elementary-i:lesson-21",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2026-fall"
+      ],
+      "textbook_id": "boya-elementary-i",
+      "lesson_id": "lesson-21",
+      "lesson_number": 21,
+      "title": "每个人要说多长时间",
+      "lesson_path": "lessons/boya-elementary-i/lesson-21",
+      "status": {
+        "source_status": "pdf_ocr_extracted_needs_translation_and_manual_review"
+      }
+    },
+    {
+      "lesson_key": "boya-elementary-i:lesson-22",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2026-fall"
+      ],
+      "textbook_id": "boya-elementary-i",
+      "lesson_id": "lesson-22",
+      "lesson_number": 22,
+      "title": "明天你下了课去哪儿",
+      "lesson_path": "lessons/boya-elementary-i/lesson-22",
+      "status": {
+        "source_status": "pdf_ocr_extracted_needs_translation_and_manual_review"
+      }
+    },
+    {
+      "lesson_key": "boya-elementary-i:lesson-23",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2026-fall"
+      ],
+      "textbook_id": "boya-elementary-i",
+      "lesson_id": "lesson-23",
+      "lesson_number": 23,
+      "title": "假期有什么打算",
+      "lesson_path": "lessons/boya-elementary-i/lesson-23",
+      "status": {
+        "source_status": "pdf_ocr_extracted_needs_translation_and_manual_review"
+      }
+    },
+    {
+      "lesson_key": "boya-elementary-i:lesson-24",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2026-fall"
+      ],
+      "textbook_id": "boya-elementary-i",
+      "lesson_id": "lesson-24",
+      "lesson_number": 24,
+      "title": "学得怎么样",
+      "lesson_path": "lessons/boya-elementary-i/lesson-24",
+      "status": {
+        "source_status": "pdf_ocr_extracted_needs_translation_and_manual_review"
+      }
+    },
+    {
+      "lesson_key": "boya-elementary-i:lesson-25",
+      "course_id": "vinh-chinese-listening-speaking",
+      "offering_ids": [
+        "2026-fall"
+      ],
+      "textbook_id": "boya-elementary-i",
+      "lesson_id": "lesson-25",
+      "lesson_number": 25,
+      "title": "准备好了吗",
+      "lesson_path": "lessons/boya-elementary-i/lesson-25",
+      "status": {
+        "source_status": "pdf_ocr_extracted_needs_translation_and_manual_review"
       }
     }
   ]
