@@ -1,0 +1,70 @@
+{
+  "schema_version": "boya-material-db-v0.1",
+  "lesson_id": "lesson-06",
+  "lesson_number": 6,
+  "lesson_title": "挑战",
+  "course_title": "博雅汉语听说·中级冲刺篇 I",
+  "extraction_stage": "confirmed_metadata_and_audio_inventory",
+  "source": {
+    "project_root": "/Users/ssyan110/Development/ai-teaching-material-system",
+    "source_pdf": "textbooks/boya-intermediate-i/source/raw/博雅汉语听说-中级冲刺篇I.pdf",
+    "audio_root": "/Users/ssyan110/Development/ai-teaching-material-system/textbooks/boya-intermediate-i/source/audio/lesson-06",
+    "qr_root": "textbooks/boya-intermediate-i/source/qr"
+  },
+  "page_range": {
+    "textbook_page": { "start": 79, "end": 95 },
+    "source_pdf_page": { "start": 90, "end": 106 }
+  },
+  "sections": [],
+  "content": {
+    "vocabulary": [],
+    "dialogues_or_texts": [],
+    "grammar_or_sentence_patterns": [],
+    "exercises": [],
+    "visual_or_cultural_prompts": []
+  },
+  "audio": [
+    { "file": "audio/lesson-06/1-1.mp3", "track_label": "1-1", "duration_seconds": 66.691, "related_section": null, "status": "pending_mapping" },
+    { "file": "audio/lesson-06/1-2.mp3", "track_label": "1-2", "duration_seconds": 124.996, "related_section": null, "status": "pending_mapping" },
+    { "file": "audio/lesson-06/1-3.mp3", "track_label": "1-3", "duration_seconds": 59.638, "related_section": null, "status": "pending_mapping" },
+    { "file": "audio/lesson-06/1-4.mp3", "track_label": "1-4", "duration_seconds": 61.388, "related_section": null, "status": "pending_mapping" },
+    { "file": "audio/lesson-06/1-5.mp3", "track_label": "1-5", "duration_seconds": 65.646, "related_section": null, "status": "pending_mapping" },
+    { "file": "audio/lesson-06/1-6.mp3", "track_label": "1-6", "duration_seconds": 240.013, "related_section": null, "status": "pending_mapping" },
+    { "file": "audio/lesson-06/2-1.mp3", "track_label": "2-1", "duration_seconds": 56.137, "related_section": null, "status": "pending_mapping" },
+    { "file": "audio/lesson-06/2-2.mp3", "track_label": "2-2", "duration_seconds": 113.267, "related_section": null, "status": "pending_mapping" },
+    { "file": "audio/lesson-06/2-3.mp3", "track_label": "2-3", "duration_seconds": 72.594, "related_section": null, "status": "pending_mapping" },
+    { "file": "audio/lesson-06/2-4.mp3", "track_label": "2-4", "duration_seconds": 64.131, "related_section": null, "status": "pending_mapping" },
+    { "file": "audio/lesson-06/2-5.mp3", "track_label": "2-5", "duration_seconds": 58.593, "related_section": null, "status": "pending_mapping" },
+    { "file": "audio/lesson-06/2-6.mp3", "track_label": "2-6", "duration_seconds": 199.654, "related_section": null, "status": "pending_mapping" }
+  ],
+  "translations": [],
+  "counts": {
+    "textbook_pages_in_range": 17,
+    "source_pdf_pages_in_range": 17,
+    "sections_confirmed": 0,
+    "vocabulary_items": 0,
+    "dialogues_or_texts": 0,
+    "grammar_or_sentence_patterns": 0,
+    "exercise_items": 0,
+    "visual_or_cultural_prompts": 0,
+    "audio_files": 12
+  },
+  "source_checks": [
+    { "check": "lesson_title_and_page_mapping", "status": "confirmed_by_user", "value": "第6课《挑战》；教材印刷页79–95；PDF页90–106" },
+    { "check": "source_pdf_exists_and_total_pages", "status": "verified_local", "value": "PDF存在；共148页" },
+    { "check": "audio_inventory", "status": "verified_local", "value": "audio/lesson-06 中找到12个MP3文件；时长已由ffprobe读取" },
+    { "check": "qr_directory", "status": "present_not_yet_mapped", "value": "二维码目录已提供，尚未完成逐课QR与音频映射" }
+  ],
+  "uncertainties": [
+    { "field": "sections", "status": "pending_review", "reason": "尚未完成第6课PDF第90–106页的逐页OCR与视觉核对；不提前推断小节标题" },
+    { "field": "content", "status": "pending_review", "reason": "词语、对话/短文、语法句型、练习题与插图提示待逐页抽取" },
+    { "field": "audio.related_section", "status": "pending_review", "reason": "仅确认文件名与时长，尚未依据教材页面确认对应小节" },
+    { "field": "audio.status", "status": "pending_review", "reason": "音频文件已发现，但内容与小节的逐项对应仍待核对" }
+  ],
+  "pending_review": [
+    "逐页核对PDF页90–106与教材印刷页79–95",
+    "从扫描页面抽取并保留简体中文原文",
+    "建立音频1-1至2-6与教材小节的可确认对应关系",
+    "标注所有OCR无法确认的字词、拼音、词性、释义与答案"
+  ]
+}
