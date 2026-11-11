@@ -1,0 +1,57 @@
+{
+  "provider": "ChatGPT",
+  "status": "captured",
+  "lesson_keys": [
+    "boya-quasi-intermediate-i:lesson-10"
+  ],
+  "offering_id": "2026-fall",
+  "artifact_id": "y2-w13-l10",
+  "class_scope": "LT_01/LT_02/LT_03",
+  "conversation_url": "https://chatgpt.com/c/6aec54ee-56a8-83ec-9b89-c49f9019b23c",
+  "captured_at": "2026-11-05T17:15:08.581166+07:00",
+  "adapted_at": "2026-11-05T17:28:14.487916+07:00",
+  "sources_verified": true,
+  "prompt": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-10/10-design/research/y2-w13-l10/v01/chatgpt-prompt.txt",
+    "sha256": "7ee4c2e3f3fe7a27f4dc1205d62e8009232be4978925f8cd74157a37043f535a"
+  },
+  "response": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-10/10-design/research/y2-w13-l10/v01/chatgpt-response.txt",
+    "sha256": "1b65f392b93c2fd4ef7570ec7a3a7e2a64b0427107a44d53eb6b6469927be389"
+  },
+  "sources": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-10/10-design/research/y2-w13-l10/v01/sources.md",
+    "sha256": "34badf60835e5f43fb9759f7572403609bfccae06c42e3a56bd1eca4292aa151"
+  },
+  "adaptation": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-10/10-design/research/y2-w13-l10/v01/adaptation.md",
+    "sha256": "602f20078967fd83d49b184c84f2494d82aa51521353042723e59b241ccd4765"
+  },
+  "review": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-10/10-design/reviewed/y2-w13-l10-v01-review/full-review.md",
+    "sha256": "b33b43214e8f6a25e2625b968cc4a745afa69ea46d006b888f7a67a5cf665f0a"
+  },
+  "coverage_check": {
+    "student_copy": {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-10/10-design/reviewed/y2-w13-l10-v01-review/student.md",
+      "sha256": "91cc6147e86125ac7168dd149ba25a971da89a561f40fa389d0b2a767af2d5f8"
+    },
+    "lessons": {
+      "boya-quasi-intermediate-i:lesson-10": [
+        {
+          "requirement": "说明聚餐安排及理由，用本课表达解释取舍",
+          "student_action": "根据三方案选择并说明时间、口味、花费依据",
+          "review_excerpt": "两人选一个方案，说明它怎样照顾大家的时间、口味和花费；需要时提出一项调整。"
+        },
+        {
+          "requirement": "个人听说表现、反馈改进与新情境迁移",
+          "student_action": "提出个人建议，反馈后重说，再向在外地朋友提出联系办法",
+          "review_excerpt": "说60—90秒；听完老师的反馈，改清楚一项理由，再说一次。"
+        }
+      ]
+    },
+    "user_requests": [],
+    "no_explicit_activity_requests": true
+  },
+  "capture_note": "Full rendered assistant reply. Only table whitespace collapsed by /\\n\\s*\\n/g to two newlines; no words omitted. Raw link targets stored separately. User prompt matches observed submitted string by length and FNV."
+}
