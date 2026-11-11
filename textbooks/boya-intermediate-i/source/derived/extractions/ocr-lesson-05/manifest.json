@@ -1,0 +1,188 @@
+{
+  "manifest_type": "lesson-ocr-package",
+  "lesson_id": "boya-intermediate-i-lesson-05",
+  "lesson_title": "音乐的魅力",
+  "source_pdf": "textbooks/boya-intermediate-i/source/raw/博雅汉语听说-中级冲刺篇I.pdf",
+  "source_pdf_sha256": "c7aa70b16496aecc7d9979bc2744dbe22701650511e48e2433ed19d439d70ad9",
+  "source_pdf_pages": {
+    "start": 74,
+    "end": 89
+  },
+  "textbook_printed_pages": {
+    "start": 63,
+    "end": 78
+  },
+  "render_dpi": 144,
+  "recognition_languages": [
+    "zh-Hans",
+    "en-US"
+  ],
+  "reuse_status": "reused_after_pdf_render_comparison",
+  "legacy_manifest_note": "旧 lesson-05/ocr/manifest.json 记录的 render_dpi 为 200；本包以当前 PDF 144 dpi 重新渲染，16/16 页图字节一致，因此记录实际核验值 144。OCR 文本保留待逐字人工复核。",
+  "pages": [
+    {
+      "pdf_page": 74,
+      "textbook_page": 63,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-05/page-074.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-05/page-074.png",
+      "ocr_sha256": "059929edb157c99b447a177554cf89dcf9c26cdecc0096d5cd3f04ef20927ddf",
+      "page_image_sha256": "5e470437f920f31d4f40669bc364e953396d204b01ae584f76699e0f8b228cfd",
+      "visual_status": "checked_against_pdf_render",
+      "text_status": "reused_ocr_pending_manual_review"
+    },
+    {
+      "pdf_page": 75,
+      "textbook_page": 64,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-05/page-075.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-05/page-075.png",
+      "ocr_sha256": "e2b2bc1479a381c154523b7278e4124654be49c32d674edfc677ef80bc895c60",
+      "page_image_sha256": "2fe6692043d0dcac4b6d5a4166416d685f9cdabd0276573f7462990834805829",
+      "visual_status": "checked_against_pdf_render",
+      "text_status": "reused_ocr_pending_manual_review"
+    },
+    {
+      "pdf_page": 76,
+      "textbook_page": 65,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-05/page-076.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-05/page-076.png",
+      "ocr_sha256": "ccc8b6c2a86ab17e0b0370aeb1f24a771dd161d907c57a12e6c122c318b95a99",
+      "page_image_sha256": "68577a2c7031300cf1fce341a282bc5ebe40060500ae03c603b5f79ea47ecd94",
+      "visual_status": "checked_against_pdf_render",
+      "text_status": "reused_ocr_pending_manual_review"
+    },
+    {
+      "pdf_page": 77,
+      "textbook_page": 66,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-05/page-077.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-05/page-077.png",
+      "ocr_sha256": "e7f81d5414cbdc2c01f03fd05f087e81c8085c8abb98436c44350dc060f8e4f2",
+      "page_image_sha256": "98c4eeb41cb0f13564bea2310af65095a4283eda14fd3c30ff342c1eabddeaf4",
+      "visual_status": "checked_against_pdf_render",
+      "text_status": "reused_ocr_pending_manual_review"
+    },
+    {
+      "pdf_page": 78,
+      "textbook_page": 67,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-05/page-078.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-05/page-078.png",
+      "ocr_sha256": "2efebfa7c090fef96f76e1ca3ef71dc0c212631f2141f2976ff0f96a9b3cabf1",
+      "page_image_sha256": "459664e0de949ee8c49e959842603c73cc807dfb7ca2a0c1346d37369dafa56c",
+      "visual_status": "checked_against_pdf_render",
+      "text_status": "reused_ocr_pending_manual_review"
+    },
+    {
+      "pdf_page": 79,
+      "textbook_page": 68,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-05/page-079.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-05/page-079.png",
+      "ocr_sha256": "24cdab7b84ae294f2f7ed10791f861ce4dfd8861ed547253ed85cf89061bc2ac",
+      "page_image_sha256": "ba46e8fdc53546fd8d890c681630fb1998289309bf49ef13737b5274d81353f9",
+      "visual_status": "checked_against_pdf_render",
+      "text_status": "reused_ocr_pending_manual_review"
+    },
+    {
+      "pdf_page": 80,
+      "textbook_page": 69,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-05/page-080.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-05/page-080.png",
+      "ocr_sha256": "fcf23d1a40b72dd831f387b7d85b57d452d61607127f90f7b568b3daac6ebf0a",
+      "page_image_sha256": "b0ca1fb869070a9e97aaf421a305b60f0180fbc9ac8beec0f20f9b4a423b7ef0",
+      "visual_status": "checked_against_pdf_render",
+      "text_status": "reused_ocr_pending_manual_review"
+    },
+    {
+      "pdf_page": 81,
+      "textbook_page": 70,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-05/page-081.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-05/page-081.png",
+      "ocr_sha256": "7015606fea5fd73299648459d884888efc24a16693eab5556180b87a46264820",
+      "page_image_sha256": "522430e0742aeaefc856f3c56fb2a2b66bbea9f7aeeb894bedc5726982ae0b9f",
+      "visual_status": "checked_against_pdf_render",
+      "text_status": "reused_ocr_pending_manual_review"
+    },
+    {
+      "pdf_page": 82,
+      "textbook_page": 71,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-05/page-082.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-05/page-082.png",
+      "ocr_sha256": "74a1301c5ca8e6a02eaa937257534c6254e7aa137b99ea30aa8d268aee870d52",
+      "page_image_sha256": "de3b22005d17e6d7085b826c54a7a89258c7243968e53d8b85df195a01924994",
+      "visual_status": "checked_against_pdf_render",
+      "text_status": "reused_ocr_pending_manual_review"
+    },
+    {
+      "pdf_page": 83,
+      "textbook_page": 72,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-05/page-083.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-05/page-083.png",
+      "ocr_sha256": "1df11b0b62efbe41b3229ee470fab4999e0823be124d24f052162acb61528ba8",
+      "page_image_sha256": "78b9397e681eeda9a25b5b7158740c35acfad9a6e2f656bb2f5fb23fe2ae8482",
+      "visual_status": "checked_against_pdf_render",
+      "text_status": "reused_ocr_pending_manual_review"
+    },
+    {
+      "pdf_page": 84,
+      "textbook_page": 73,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-05/page-084.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-05/page-084.png",
+      "ocr_sha256": "beb664f02a425404d9c62c8cc927c8e7911655c9014cad350290e131c43c8334",
+      "page_image_sha256": "300d7d2291416d3466408c514f86986c970458ed948d6850dc4be0edb0ea5c55",
+      "visual_status": "checked_against_pdf_render",
+      "text_status": "reused_ocr_pending_manual_review"
+    },
+    {
+      "pdf_page": 85,
+      "textbook_page": 74,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-05/page-085.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-05/page-085.png",
+      "ocr_sha256": "fea1dcc58c836df720d24789b19cfbb627278982fcb422953a0187012eae4049",
+      "page_image_sha256": "07e9083e9fc3fe3d19d22dec5bc4b709cbb80307356e861e49035949ab5a8436",
+      "visual_status": "checked_against_pdf_render",
+      "text_status": "reused_ocr_pending_manual_review"
+    },
+    {
+      "pdf_page": 86,
+      "textbook_page": 75,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-05/page-086.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-05/page-086.png",
+      "ocr_sha256": "7d52caa23d827181d8b82fa5e45a89a8d547476326b5290ccffbee3adeab0f9f",
+      "page_image_sha256": "8bd8e720725fad320c3e973894d18b6d29193f5adb2c312d348808e7299b0f53",
+      "visual_status": "checked_against_pdf_render",
+      "text_status": "reused_ocr_pending_manual_review"
+    },
+    {
+      "pdf_page": 87,
+      "textbook_page": 76,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-05/page-087.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-05/page-087.png",
+      "ocr_sha256": "b5d716064f797587fee371874f4c4778bf56a51d6247936990de55825536a716",
+      "page_image_sha256": "7f4684e273012c922ab4ff93ce2bba15f02a77be6eae375aaa730cecd1c28c1a",
+      "visual_status": "checked_against_pdf_render",
+      "text_status": "reused_ocr_pending_manual_review"
+    },
+    {
+      "pdf_page": 88,
+      "textbook_page": 77,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-05/page-088.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-05/page-088.png",
+      "ocr_sha256": "b59ea2e5166b0fbadf76fa06cea70d7adb39972f7c9430aa3273035fdeaed774",
+      "page_image_sha256": "fecb6fd5ae96846a9fd23392d736940637e756e40310f1e86364c2422e0384b2",
+      "visual_status": "checked_against_pdf_render",
+      "text_status": "reused_ocr_pending_manual_review"
+    },
+    {
+      "pdf_page": 89,
+      "textbook_page": 78,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-05/page-089.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-05/page-089.png",
+      "ocr_sha256": "c199cd3e728dd4828a99d140c459e74752504686966a03717c7425783b497357",
+      "page_image_sha256": "7810d7edb50908d8fc7efaf5b1cd940b7a5c9c267cdf294460b19f8ad303ca94",
+      "visual_status": "checked_against_pdf_render",
+      "text_status": "reused_ocr_pending_manual_review"
+    }
+  ],
+  "unresolved": [
+    "OCR 文字仍需以页面图像逐字复核，尤其是声调、标点、词语分隔、填空线和个别扫描误识字。",
+    "页面图像已验证为当前 PDF 的对应页面，但这不等于教材文字全部完成人工校对。"
+  ]
+}

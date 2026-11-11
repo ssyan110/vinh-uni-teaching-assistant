@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "manifest_type": "lesson-ocr-inventory",
+  "lesson_id": "boya-intermediate-i-lesson-03",
+  "source_pdf": {
+    "path": "textbooks/boya-intermediate-i/source/raw/博雅汉语听说-中级冲刺篇I.pdf",
+    "sha256": "c7aa70b16496aecc7d9979bc2744dbe22701650511e48e2433ed19d439d70ad9",
+    "total_pages": 148,
+    "textbook_page_range": "32–45",
+    "pdf_page_range": "43–56",
+    "page_count_in_review": 14,
+    "format": "scanned_image_pdf",
+    "text_layer_status": "empty; use OCR plus visual confirmation"
+  },
+  "ocr_helper": "current project OCR output under work/boya-intermediate/ocr; lesson-scoped copies are recorded here",
+  "manual_corrections": [
+    {
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-03/page-043.txt:27",
+      "textbook_page": 32,
+      "pdf_page": 43,
+      "raw_ocr": "一千二净",
+      "corrected_value": "一干二净",
+      "status": "confirmed_by_visual_check"
+    },
+    {
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-03/page-044.txt:47",
+      "textbook_page": 33,
+      "pdf_page": 44,
+      "raw_ocr": "jidoshi",
+      "corrected_value": "jiāoshí",
+      "status": "confirmed_by_visual_check"
+    },
+    {
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-03/page-051.txt:50",
+      "textbook_page": 40,
+      "pdf_page": 51,
+      "raw_ocr": "wimai",
+      "corrected_value": "wùmái",
+      "status": "confirmed_by_visual_check"
+    },
+    {
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-03/page-051.txt:57",
+      "textbook_page": 40,
+      "pdf_page": 51,
+      "raw_ocr": "zdishuo",
+      "corrected_value": "zàishuō",
+      "status": "confirmed_by_visual_check"
+    }
+  ],
+  "render_dpi": 200,
+  "recognition_languages": [
+    "zh-Hans",
+    "en-US"
+  ],
+  "pages": [
+    {
+      "textbook_page": 32,
+      "pdf_page": 43,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-03/page-043.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-03/page-043.png",
+      "visual_status": "checked",
+      "inventory_status": "source_review_materialized",
+      "content": "课名；听说（一）；课前准备；词语1–12；音频1-1"
+    },
+    {
+      "textbook_page": 33,
+      "pdf_page": 44,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-03/page-044.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-03/page-044.png",
+      "visual_status": "checked",
+      "inventory_status": "source_review_materialized",
+      "content": "词语13–28；课堂小组交流；三分钟演讲准备"
+    },
+    {
+      "textbook_page": 34,
+      "pdf_page": 45,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-03/page-045.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-03/page-045.png",
+      "visual_status": "checked",
+      "inventory_status": "source_review_materialized",
+      "content": "词语理解；音频1-2听对话回答问题；音频1-3近义句选择起始"
+    },
+    {
+      "textbook_page": 35,
+      "pdf_page": 46,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-03/page-046.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-03/page-046.png",
+      "visual_status": "checked",
+      "inventory_status": "source_review_materialized",
+      "content": "音频1-3近义句选择续；三至五句话回答；音频1-4跟读与看法；音频1-5成语听读"
+    },
+    {
+      "textbook_page": 36,
+      "pdf_page": 47,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-03/page-047.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-03/page-047.png",
+      "visual_status": "checked",
+      "inventory_status": "source_review_materialized",
+      "content": "语段内容提示；音频1-6听第一遍填空起始"
+    },
+    {
+      "textbook_page": 37,
+      "pdf_page": 48,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-03/page-048.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-03/page-048.png",
+      "visual_status": "checked",
+      "inventory_status": "source_review_materialized",
+      "content": "音频1-6填空续、判断与听后回答；口语句式"
+    },
+    {
+      "textbook_page": 38,
+      "pdf_page": 49,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-03/page-049.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-03/page-049.png",
+      "visual_status": "checked",
+      "inventory_status": "source_review_materialized",
+      "content": "口语句式练习；文化知识讨论；《北京是一座绿色城市》阅读起始"
+    },
+    {
+      "textbook_page": 39,
+      "pdf_page": 50,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-03/page-050.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-03/page-050.png",
+      "visual_status": "checked",
+      "inventory_status": "source_review_materialized",
+      "content": "阅读续；读后回答；三分钟演讲、模拟空间、国际交流、旅游线路设计"
+    },
+    {
+      "textbook_page": 40,
+      "pdf_page": 51,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-03/page-051.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-03/page-051.png",
+      "visual_status": "checked",
+      "inventory_status": "source_review_materialized",
+      "content": "听说（二）《常回家看看》；课前准备；词语1–13；音频2-1"
+    },
+    {
+      "textbook_page": 41,
+      "pdf_page": 52,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-03/page-052.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-03/page-052.png",
+      "visual_status": "checked",
+      "inventory_status": "source_review_materialized",
+      "content": "词语14–17；课堂小组交流；采访；音频2-2听对话、音频2-3近义句选择起始"
+    },
+    {
+      "textbook_page": 42,
+      "pdf_page": 53,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-03/page-053.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-03/page-053.png",
+      "visual_status": "checked",
+      "inventory_status": "source_review_materialized",
+      "content": "音频2-3近义句选择续；三至五句话回答；音频2-4；语段内容提示；音频2-5起始"
+    },
+    {
+      "textbook_page": 43,
+      "pdf_page": 54,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-03/page-054.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-03/page-054.png",
+      "visual_status": "checked",
+      "inventory_status": "source_review_materialized",
+      "content": "音频2-5填空、判断、听后回答；口语句式"
+    },
+    {
+      "textbook_page": 44,
+      "pdf_page": 55,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-03/page-055.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-03/page-055.png",
+      "visual_status": "checked",
+      "inventory_status": "source_review_materialized",
+      "content": "口语句式练习；文化知识讨论；《我为什么选择住在农村而不住在城市？》阅读起始"
+    },
+    {
+      "textbook_page": 45,
+      "pdf_page": 56,
+      "ocr_text": "work/boya-intermediate/extractions/ocr-lesson-03/page-056.txt",
+      "page_image": "work/boya-intermediate/extractions/pages-preview/lesson-03/page-056.png",
+      "visual_status": "checked",
+      "inventory_status": "source_review_materialized",
+      "content": "阅读续；读后回答；小辩论、成段叙述、采访、演讲等拓展练习"
+    }
+  ]
+}
