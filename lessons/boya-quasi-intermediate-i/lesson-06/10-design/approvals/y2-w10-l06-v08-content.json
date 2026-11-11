@@ -1,0 +1,51 @@
+{
+  "status": "approved",
+  "gate": "artifact-content",
+  "lesson_key": "boya-quasi-intermediate-i:lesson-06",
+  "offering_id": "2026-fall",
+  "artifact_scope": "classroom",
+  "artifact_id": "y2-w10-l06",
+  "class_scope": "LT_01/LT_02/LT_03",
+  "approved_by": "Adam",
+  "approved_at": "2026-11-02T17:09:41+07:00",
+  "approved_at_basis": "recording observation timestamp; exact platform message timestamp unavailable",
+  "source_path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/source-snapshots/y2-w10-l06/canonical-source.json",
+  "review_path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/reviewed/y2-w10-l06-v08-review/student.md",
+  "source_check_path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/reviewed/y2-w10-l06-v08-review/source-check.md",
+  "artifacts": [
+    {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/source-snapshots/y2-w10-l06/canonical-source.json",
+      "sha256": "d4233f801616869451703ead1981ee1ba4f19d2796e89074fe7854c2272ac70c"
+    },
+    {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/reviewed/y2-w10-l06-v08-review/student.md",
+      "sha256": "ae4a0102868dd59763976aadd83f40245692360ac009f9c53ae2861c42886485"
+    },
+    {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/reviewed/y2-w10-l06-v08-review/teacher.md",
+      "sha256": "ab8ecbdcf7b0ba0697ff25be1973f79b80ea3b2b193c8fdc3a04d114b51f0d64"
+    },
+    {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/reviewed/y2-w10-l06-v08-review/source-check.md",
+      "sha256": "c6a2adfe54d845a82d3ed14fd47030505324c4b7791bf128954dfd3c378076dd"
+    },
+    {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/reviewed/y2-w10-l06-v08-review/change-map.md",
+      "sha256": "004cbcdb9a828f9278ba871dfe0bfa77a64a102dd83a6ba3d35b44c8ff15bca6"
+    },
+    {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/reviewed/y2-w10-l06-v07/location-check.md",
+      "sha256": "289d87fed0686403110963a8dbb84eb0f9164ac441da0df26c5868c32d3c5116"
+    },
+    {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/reviewed/y2-w10-l06-v07/student.md",
+      "sha256": "35ff9719917b0bb36159e6e0bdcb1cd4eb1a2abf0747648150e63c079e96270f"
+    },
+    {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/reviewed/y2-w10-l06-v07/teacher.md",
+      "sha256": "34166764cd408a0daf378c167b64c62cab15c2461847810fa5dc6c028e85a6e8"
+    }
+  ],
+  "evidence": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/approvals/y2-w10-l06-v08-decision.md",
+  "evidence_sha256": "d8fd7f985f8f5a5f4267910e1f413ea379a2455c132412a5951149c5fa0b1dee"
+}

@@ -1,0 +1,39 @@
+{
+  "status": "approved",
+  "gate": "artifact-content",
+  "lesson_key": "boya-quasi-intermediate-i:lesson-06",
+  "offering_id": "2026-fall",
+  "artifact_scope": "classroom",
+  "artifact_id": "y2-w10-l06",
+  "class_scope": "LT_01/LT_02/LT_03",
+  "approved_by": "Adam",
+  "approved_at": "2026-10-29T12:24:38+07:00",
+  "approved_at_basis": "observation timestamp; exact message timestamp unavailable",
+  "source_path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/source-snapshots/y2-w10-l06/canonical-source.json",
+  "review_path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/reviewed/y2-w10-l06-v07/student.md",
+  "source_check_path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/reviewed/y2-w10-l06-v07/source-check.md",
+  "artifacts": [
+    {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/source-snapshots/y2-w10-l06/canonical-source.json",
+      "sha256": "d4233f801616869451703ead1981ee1ba4f19d2796e89074fe7854c2272ac70c"
+    },
+    {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/reviewed/y2-w10-l06-v07/student.md",
+      "sha256": "35ff9719917b0bb36159e6e0bdcb1cd4eb1a2abf0747648150e63c079e96270f"
+    },
+    {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/reviewed/y2-w10-l06-v07/teacher.md",
+      "sha256": "34166764cd408a0daf378c167b64c62cab15c2461847810fa5dc6c028e85a6e8"
+    },
+    {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/reviewed/y2-w10-l06-v07/source-check.md",
+      "sha256": "f69d1a6711a2d2e5e7ed8cb95a7129f964230a028f81b1f4a1ff3b4370b09bcf"
+    },
+    {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/reviewed/y2-w10-l06-v07/location-check.md",
+      "sha256": "289d87fed0686403110963a8dbb84eb0f9164ac441da0df26c5868c32d3c5116"
+    }
+  ],
+  "evidence": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/approvals/y2-w10-l06-v07-decision.md",
+  "evidence_sha256": "c2bf6ebad07d0e6a855824c1d423f6f8911a8322f256f94b724ff78bb6e1f2b0"
+}
