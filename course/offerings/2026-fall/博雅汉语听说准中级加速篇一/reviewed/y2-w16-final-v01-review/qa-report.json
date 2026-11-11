@@ -1,0 +1,28 @@
+{
+  "artifact_id": "y2-w16-final",
+  "status": "candidate_qa_with_blockers",
+  "page_count": 6,
+  "checks": {
+    "response_exact_transfer_length": 12310,
+    "response_exact_transfer_hash32": 820676117,
+    "consecutive_student_page_numbers": true,
+    "full_review_contains_exact_student_copy_and_materials": true,
+    "all_bound_hashes_match": true,
+    "independent_answer_basis_for_8_listening_questions": true,
+    "private_AB_cards_separate_from_projection_copy": true,
+    "reference_actual_page_functions_read": true,
+    "reviewed_as_facilitator_and_student_without_chat": true,
+    "no_visuals_generated": true
+  },
+  "unverified": [
+    "book_SQLite_review_availability",
+    "cohort_actual_taught_lexical_and_grammar_coverage",
+    "actual_class_counts_and_scheduling",
+    "teacher_reading_audio_and_classroom_playback",
+    "student_trial",
+    "rendered_reference_visual_comparison"
+  ],
+  "gate_status": "blocked",
+  "gate_blocker": "classroom ChatGPT research: explicit safe textbook:lesson key is required",
+  "notes": "Course scope lesson_keys=[] preserved; no fabricated lesson13 or bypass. Actual individual block conservative budget fits only 8 at 49min; actual N unresolved."
+}

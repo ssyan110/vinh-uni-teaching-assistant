@@ -1,0 +1,187 @@
+{
+  "provider": "ChatGPT",
+  "status": "captured",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-01",
+    "boya-elementary-i:lesson-02",
+    "boya-elementary-i:lesson-03",
+    "boya-elementary-i:lesson-04",
+    "boya-elementary-i:lesson-05",
+    "boya-elementary-i:lesson-06",
+    "boya-elementary-i:lesson-07",
+    "boya-elementary-i:lesson-08",
+    "boya-elementary-i:lesson-09",
+    "boya-elementary-i:lesson-10",
+    "boya-elementary-i:lesson-11",
+    "boya-elementary-i:lesson-12",
+    "boya-elementary-i:lesson-13",
+    "boya-elementary-i:lesson-14",
+    "boya-elementary-i:lesson-15",
+    "boya-elementary-i:lesson-16",
+    "boya-elementary-i:lesson-17",
+    "boya-elementary-i:lesson-18",
+    "boya-elementary-i:lesson-19",
+    "boya-elementary-i:lesson-20",
+    "boya-elementary-i:lesson-21",
+    "boya-elementary-i:lesson-22",
+    "boya-elementary-i:lesson-23",
+    "boya-elementary-i:lesson-24",
+    "boya-elementary-i:lesson-25"
+  ],
+  "offering_id": "2026-fall",
+  "artifact_id": "y1-w13-full-book-review",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "conversation_url": "https://chatgpt.com/c/6aec5585-d354-83ec-b3e2-b530bfe21d91",
+  "captured_at": "2026-11-05T17:22:42+07:00",
+  "adapted_at": "2026-11-05T17:37:28.279272+07:00",
+  "sources_verified": true,
+  "prompt": {
+    "path": "lessons/boya-elementary-i/lesson-01/10-design/research/y1-w13-full-book-review/v01/prompt-original.txt",
+    "sha256": "63592658798a8962b08d93b9c8256f7fcbe9c633dc9e001ad15c6c1f24c7f3be"
+  },
+  "response": {
+    "path": "lessons/boya-elementary-i/lesson-01/10-design/research/y1-w13-full-book-review/v01/response-original.txt",
+    "sha256": "a793b1ddc206ef67632a765ecc9c3226ccf54b43be30ff3990e0eb8739ce40f7"
+  },
+  "sources": {
+    "path": "lessons/boya-elementary-i/lesson-01/10-design/research/y1-w13-full-book-review/v01/sources-checked.md",
+    "sha256": "d34c701aad4999f50d15e072dc93b5d67c77f2dde2d37f9b1173d68945971ec0"
+  },
+  "adaptation": {
+    "path": "lessons/boya-elementary-i/lesson-01/10-design/research/y1-w13-full-book-review/v01/adaptation.md",
+    "sha256": "d7752f6f3a69543d4e62dded84971f732db054512ca65a8f620baf985f0113f3"
+  },
+  "review": {
+    "path": "lessons/boya-elementary-i/lesson-01/10-design/research/y1-w13-full-book-review/v01/review.md",
+    "sha256": "729ed58ed0877bf0136a9448842793d171334ae43401beb91d0e701f396ab9d5"
+  },
+  "coverage_check": {
+    "student_copy": {
+      "path": "lessons/boya-elementary-i/lesson-01/10-design/research/y1-w13-full-book-review/v01/student.md",
+      "sha256": "59636dec58604a6b89bc9473c5921c43fcc7ead80f06eb7002d8edca1feb7ee1"
+    },
+    "lessons": {
+      "boya-elementary-i:lesson-01": [],
+      "boya-elementary-i:lesson-02": [],
+      "boya-elementary-i:lesson-03": [],
+      "boya-elementary-i:lesson-04": [],
+      "boya-elementary-i:lesson-05": [],
+      "boya-elementary-i:lesson-06": [],
+      "boya-elementary-i:lesson-07": [],
+      "boya-elementary-i:lesson-08": [
+        {
+          "requirement": "邀请与共同时间",
+          "student_action": "按双方时段约定并说明理由",
+          "review_excerpt": "两人选一个都能参加的活动，说明理由。"
+        }
+      ],
+      "boya-elementary-i:lesson-09": [
+        {
+          "requirement": "交通与路程信息",
+          "student_action": "用步行时间安排见面",
+          "review_excerpt": "从学校走到商店要10分钟"
+        }
+      ],
+      "boya-elementary-i:lesson-10": [
+        {
+          "requirement": "价格与购买选择",
+          "student_action": "按100元选择并说明价格理由",
+          "review_excerpt": "蓝衣服120元，白衣服90元；你有100元"
+        }
+      ],
+      "boya-elementary-i:lesson-11": [],
+      "boya-elementary-i:lesson-12": [],
+      "boya-elementary-i:lesson-13": [
+        {
+          "requirement": "衣服选择与合适程度",
+          "student_action": "按价钱和大小重新作选择",
+          "review_excerpt": "白衣服没有你穿的大小"
+        }
+      ],
+      "boya-elementary-i:lesson-14": [
+        {
+          "requirement": "生日礼物安排",
+          "student_action": "讨论共同购买礼物的时间和安排",
+          "review_excerpt": "两人商量在学校门口几点见面、怎么买礼物"
+        }
+      ],
+      "boya-elementary-i:lesson-15": [],
+      "boya-elementary-i:lesson-16": [],
+      "boya-elementary-i:lesson-17": [],
+      "boya-elementary-i:lesson-18": [
+        {
+          "requirement": "才与可用时间",
+          "student_action": "说明自己何时才有空",
+          "review_excerpt": "我……才有空"
+        }
+      ],
+      "boya-elementary-i:lesson-19": [
+        {
+          "requirement": "安排变化与原因",
+          "student_action": "重新确认最后约定",
+          "review_excerpt": "各自说明为什么要改，再确认最后的时间、地点和先后安排"
+        }
+      ],
+      "boya-elementary-i:lesson-20": [
+        {
+          "requirement": "模拟请假和补做确认",
+          "student_action": "请求并说明具体后续内容",
+          "review_excerpt": "请求请假，并确认补做的内容、日期和时间"
+        }
+      ],
+      "boya-elementary-i:lesson-21": [
+        {
+          "requirement": "时长与练习安排",
+          "student_action": "核对十分钟练习改变后的时段",
+          "review_excerpt": "十分钟听力练习改到14:30—14:40"
+        }
+      ],
+      "boya-elementary-i:lesson-22": [
+        {
+          "requirement": "活动建议与回应",
+          "student_action": "共同选择活动并回应新消息",
+          "review_excerpt": "两人选一个都能参加的活动"
+        }
+      ],
+      "boya-elementary-i:lesson-23": [
+        {
+          "requirement": "个人计划",
+          "student_action": "说明下周计划、顺序与变化处理",
+          "review_excerpt": "选下周你想做的一件事，也可以说模拟计划"
+        }
+      ],
+      "boya-elementary-i:lesson-24": [],
+      "boya-elementary-i:lesson-25": []
+    },
+    "user_requests": [],
+    "no_explicit_activity_requests": true
+  },
+  "coverage_pending": {
+    "reason": "Full-book planning scope is real, but not every lesson has a concrete student task in this representative sample. W13 B actual uncompleted tasks are unknown. Empty coverage lists are intentional and must block the classroom research gate; do not invent 25 mandatory activities.",
+    "lesson_keys": [
+      "boya-elementary-i:lesson-01",
+      "boya-elementary-i:lesson-02",
+      "boya-elementary-i:lesson-03",
+      "boya-elementary-i:lesson-04",
+      "boya-elementary-i:lesson-05",
+      "boya-elementary-i:lesson-06",
+      "boya-elementary-i:lesson-07",
+      "boya-elementary-i:lesson-11",
+      "boya-elementary-i:lesson-12",
+      "boya-elementary-i:lesson-15",
+      "boya-elementary-i:lesson-16",
+      "boya-elementary-i:lesson-17",
+      "boya-elementary-i:lesson-24",
+      "boya-elementary-i:lesson-25"
+    ]
+  },
+  "shared_research": {
+    "weeks": [
+      "W13",
+      "W14"
+    ],
+    "conversation_and_original_response_shared": true,
+    "weekly_review_and_adaptation_separate": true
+  },
+  "production_status": "blocked_pending_real_scope_and_coverage"
+}

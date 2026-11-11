@@ -1,0 +1,53 @@
+{
+  "artifact_id": "y2-w16-final",
+  "scope_type": "course",
+  "lesson_keys": [],
+  "offering_id": "2026-fall",
+  "class_scope": "LT_01/LT_02/LT_03",
+  "version": "v01",
+  "page_count": 6,
+  "status": "candidate_blocked_before_review_submission",
+  "content_approval": false,
+  "visual_production": false,
+  "research_captured": true,
+  "formal_use_blockers": [
+    "course-level research/native gate unsupported",
+    "textbook SQLite master and book review availability unresolved",
+    "actual cohort taught-language mapping not verified",
+    "actual class size and 200-minute implementation unresolved"
+  ],
+  "artifacts": [
+    {
+      "path": "course/offerings/2026-fall/博雅汉语听说准中级加速篇一/reviewed/y2-w16-final-v01-review/student.md",
+      "sha256": "e70df45c57ccaea3e8cc25a8b9ca8f42cf4870ec8a07a98455bc42b289292308"
+    },
+    {
+      "path": "course/offerings/2026-fall/博雅汉语听说准中级加速篇一/reviewed/y2-w16-final-v01-review/student-materials.md",
+      "sha256": "a633963706a1b6ebef62a687efab593fdd93dbbe90bbaa028f8ab43f2eaf2bbb"
+    },
+    {
+      "path": "course/offerings/2026-fall/博雅汉语听说准中级加速篇一/reviewed/y2-w16-final-v01-review/teacher.md",
+      "sha256": "b36dfe7d011e868850e4e66fc347f33862ec464c2d47ee15e74331e2c1851bdf"
+    },
+    {
+      "path": "course/offerings/2026-fall/博雅汉语听说准中级加速篇一/reviewed/y2-w16-final-v01-review/source-check.md",
+      "sha256": "6b47fed4bec34546d1c5366da14df4ee74d301310a45be12698c627ff56ba5d2"
+    },
+    {
+      "path": "course/offerings/2026-fall/博雅汉语听说准中级加速篇一/reviewed/y2-w16-final-v01-review/page-map.md",
+      "sha256": "21ed56951bd0d4e03ae930bf2d18274e1f230ac3cf528d11e26ae6bd7cd63ce8"
+    },
+    {
+      "path": "course/offerings/2026-fall/博雅汉语听说准中级加速篇一/reviewed/y2-w16-final-v01-review/full-review.md",
+      "sha256": "11f6ce4dc646d8fd63dfff38259446d91645c16cacb125758bc61877b33e2f65"
+    }
+  ],
+  "research_record": {
+    "path": "course/offerings/2026-fall/博雅汉语听说准中级加速篇一/research/y2-w16-final/v01/research-record.json",
+    "sha256": "1300149ea253d506589c48069c4003e67cacfbc9ddb8531d92a7ac0ea905a6ba"
+  },
+  "reference": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/lesson-04-05-实体课.html",
+    "sha256": "1ff42a811e80715a3297d83bd20bfb2a0b1bcd799cb72aec8b949002a0832b08"
+  }
+}

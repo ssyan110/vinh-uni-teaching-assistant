@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "python3",
+    "scripts/production_gate.py",
+    "--purpose",
+    "classroom-research",
+    "--offering-id",
+    "2026-fall",
+    "--artifact-id",
+    "y2-w16-final",
+    "--class-scope",
+    "LT_01/LT_02/LT_03",
+    "--research-record",
+    "course/offerings/2026-fall/博雅汉语听说准中级加速篇一/research/y2-w16-final/v01/research-record.json"
+  ],
+  "exit_code": 1,
+  "stderr": "",
+  "run_at": "2026-11-05T17:23:02.205707+07:00"
+}

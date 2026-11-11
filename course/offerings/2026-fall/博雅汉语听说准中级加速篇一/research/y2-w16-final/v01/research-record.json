@@ -1,0 +1,44 @@
+{
+  "provider": "ChatGPT",
+  "status": "captured",
+  "scope_type": "course",
+  "lesson_keys": [],
+  "offering_id": "2026-fall",
+  "artifact_id": "y2-w16-final",
+  "class_scope": "LT_01/LT_02/LT_03",
+  "conversation_url": "https://chatgpt.com/c/6aec54d1-b04c-83ec-afe1-184fcb158f58",
+  "captured_at": "2026-11-05T17:17:14+07:00",
+  "adapted_at": "2026-11-05T17:23:02.128979+07:00",
+  "sources_verified": true,
+  "sources_verification_note": "Only adopted claims in source-check verified; inaccessible/unverified original citations explicitly excluded as authority. See source-access-log.json.",
+  "prompt": {
+    "path": "course/offerings/2026-fall/博雅汉语听说准中级加速篇一/research/y2-w16-final/v01/chatgpt-prompt.txt",
+    "sha256": "eaded7289e27cb950685ba6d1b6c2866f930ec34f7e55b225072f122ce7543a1"
+  },
+  "response": {
+    "path": "course/offerings/2026-fall/博雅汉语听说准中级加速篇一/research/y2-w16-final/v01/chatgpt-response.md",
+    "sha256": "ed5e48bc7cbb2363575e1982b09b2396c2dc614017ea9e273163ae89ad0b9e8b"
+  },
+  "sources": {
+    "path": "course/offerings/2026-fall/博雅汉语听说准中级加速篇一/reviewed/y2-w16-final-v01-review/source-check.md",
+    "sha256": "6b47fed4bec34546d1c5366da14df4ee74d301310a45be12698c627ff56ba5d2"
+  },
+  "adaptation": {
+    "path": "course/offerings/2026-fall/博雅汉语听说准中级加速篇一/research/y2-w16-final/v01/adaptation.md",
+    "sha256": "e9eb9bf9598dd511eec5432d7cd271f8631c11818edbe0298c1ded95a405ddaf"
+  },
+  "review": {
+    "path": "course/offerings/2026-fall/博雅汉语听说准中级加速篇一/reviewed/y2-w16-final-v01-review/full-review.md",
+    "sha256": "11f6ce4dc646d8fd63dfff38259446d91645c16cacb125758bc61877b33e2f65"
+  },
+  "coverage_check": {
+    "student_copy": {
+      "path": "course/offerings/2026-fall/博雅汉语听说准中级加速篇一/reviewed/y2-w16-final-v01-review/student.md",
+      "sha256": "e70df45c57ccaea3e8cc25a8b9ca8f42cf4870ec8a07a98455bc42b289292308"
+    },
+    "lessons": {},
+    "user_requests": [],
+    "no_explicit_activity_requests": true
+  },
+  "gate_support": "unsupported_course_scope; record is actual course-level evidence, not a passing lesson-level record"
+}

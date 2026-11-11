@@ -4,7 +4,7 @@
   "course_id": "vinh-chinese-listening-speaking",
   "status": "source_review_pending",
   "schedule_status": "not_registered",
-  "class_scope": "一年级下学期全班",
+  "class_scope": "一年级、二年级下学期（各教材班级范围见 textbooks）",
   "textbooks": [
     {
       "textbook_id": "boya-elementary-ii",
@@ -17,7 +17,32 @@
       "source_database": "textbooks/boya-elementary-ii/source/derived/teaching-materials-database.sqlite",
       "offering_ids": [
         "2027-spring"
-      ]
+      ],
+      "class_scope": "一年级下学期全班"
+    },
+    {
+      "textbook_id": "boya-quasi-intermediate-ii",
+      "title": "博雅汉语听说·准中级加速篇 II",
+      "status": "source_intake_in_progress",
+      "lesson_count": 12,
+      "lesson_key_prefix": "boya-quasi-intermediate-ii:",
+      "lesson_root": "lessons/boya-quasi-intermediate-ii",
+      "manifest": "textbooks/boya-quasi-intermediate-ii/textbook.json",
+      "source_inventory": "textbooks/boya-quasi-intermediate-ii/source/source-inventory.json",
+      "source_database": "textbooks/boya-quasi-intermediate-ii/source/derived/teaching-materials-database.sqlite",
+      "offering_ids": [
+        "2027-spring"
+      ],
+      "class_scope": "二年级下学期（具体班号待确认）",
+      "registration_source": {
+        "path": "textbooks/boya-quasi-intermediate-ii/source/derived/teaching-materials-database.sqlite",
+        "sha256": "e13ee7971a5292aff0fae8932d4c3675e91bc2111b2a115b821fe34c10cf8fbd",
+        "tables": [
+          "course_index",
+          "lesson_index"
+        ],
+        "purpose": "identity registration only; no source or content approval"
+      }
     }
   ],
   "registration_source": {

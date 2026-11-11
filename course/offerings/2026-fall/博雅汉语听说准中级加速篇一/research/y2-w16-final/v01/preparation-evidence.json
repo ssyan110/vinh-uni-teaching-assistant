@@ -1,0 +1,32 @@
+{
+  "status": "research_preparation_only",
+  "artifact_id": "y2-w16-final",
+  "offering_id": "2026-fall",
+  "class_scope": "LT_01/LT_02/LT_03",
+  "lesson_keys": [],
+  "research_captured": false,
+  "review_copy_created": false,
+  "production_authorized": false,
+  "inputs": [
+    {
+      "path": "course/offerings/2026-fall/offering.json",
+      "sha256": "0c5c26432b35081973a03d657518afe38a7ce05d486102265646ecc49b3f7a35"
+    },
+    {
+      "path": "course/offerings/2026-fall/博雅汉语听说准中级加速篇一/semester-teacher-manual.docx",
+      "sha256": "e8449ad6c125d866440250dac6ed9804dcacbb1c507bf02e1f0479a16d93afd6"
+    },
+    {
+      "path": "course/offerings/2026-fall/博雅汉语听说准中级加速篇一/2026-fall-排课基线与第7课整理-20261102.md",
+      "sha256": "a672241c2b0427ec8ebe2166b2860cc4e293b051909d0ea5b0549487126345fc"
+    },
+    {
+      "path": "scripts/classroom_research_gate.py",
+      "sha256": "e0dec9d758388c6ba521a2fcc477128cd20ac8d9e9075880b5fcf814ae93a8d3"
+    },
+    {
+      "path": "scripts/production_gate.py",
+      "sha256": "8bb82c9b7923b1faaaa5e325b985949155bf861f19879c1e848538ce513bf1ab"
+    }
+  ]
+}

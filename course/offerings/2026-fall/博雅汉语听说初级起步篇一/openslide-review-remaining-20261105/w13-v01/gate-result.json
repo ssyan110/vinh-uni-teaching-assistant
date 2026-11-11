@@ -1,0 +1,22 @@
+{
+  "command": [
+    "python3",
+    "scripts/production_gate.py",
+    "--purpose",
+    "classroom-research",
+    "--lesson-key",
+    "boya-elementary-i:lesson-01",
+    "--offering-id",
+    "2026-fall",
+    "--artifact-id",
+    "y1-w13-full-book-review",
+    "--class-scope",
+    "BOYA-LS-E1-Y1S1-2026F",
+    "--research-record",
+    "lessons/boya-elementary-i/lesson-01/10-design/research/y1-w13-full-book-review/v01/research-record.json"
+  ],
+  "exit_code": 1,
+  "stdout": "{\n  \"status\": \"blocked\",\n  \"blockers\": [\n    \"classroom ChatGPT research: boya-elementary-i:lesson-01 needs at least one concrete objective and student action\"\n  ],\n  \"write_performed\": false,\n  \"evidence_authenticity\": \"requires actual observed ChatGPT session; hashes establish integrity only\"\n}\n",
+  "stderr": "",
+  "interpretation": "Expected truthful coverage blocker; full-book scope is not 25 completed individual student tasks."
+}
