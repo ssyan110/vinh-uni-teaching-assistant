@@ -1,0 +1,12 @@
+import React from 'react';
+import './jady.css';
+type Pair=[string,string];
+type Slide={title:Pair; instruction?:Pair; items?:Pair[]; story?:string; kind?:string};
+const PairText=({pair,kind='body'}:{pair:Pair;kind?:string})=><div className={'pair '+kind}><div className="py">{pair[0]}</div><div className="zh">{pair[1]}</div></div>;
+export function buildSlides(slides:Slide[], lesson:string){return slides.map((data,i)=>function Page(){
+ const isCover=i===0, isRoute=i===1, isListen=data.title[1].startsWith('聽一聽'), isComic=!!data.story&&!isCover, isData=!!data.items&&!isRoute;
+ const footer=<footer className="page-footer"><span>Jady · Yī duì yī ／ 一對一</span><span>{String(i+1).padStart(2,'0')} / {slides.length}</span></footer>;
+ if(isCover)return <div className="jady-page cover"><div className="cover-tag">{lesson} · Dì èr cè<br/><span>複習課・第二冊</span></div><div className="cover-grid"><div><PairText pair={data.title} kind="cover-title"/><div className="teal-rule"/>{data.instruction&&<PairText pair={data.instruction} kind="cover-intro"/>}</div><div className="cover-art"><img src={data.story} alt="課程情境六格圖"/></div></div>{footer}</div>;
+ if(isRoute)return <div className="jady-page route"><PairText pair={data.title} kind="heading"/><div className="route-grid">{data.items?.map((x,j)=><article className="route-card" key={j}><div className="route-num">0{j+1}</div><PairText pair={x} kind="route-text"/></article>)}</div>{footer}</div>;
+ return <div className={'jady-page activity '+(isComic?'comic-page':'')}><header className="page-header"><div className="lesson-tag">Dāngdài Zhōngwén · Dì èr cè <span>當代中文課程・第二冊</span></div><div className="activity-label">{lesson} · {String(i+1).padStart(2,'0')}</div><PairText pair={data.title} kind="heading"/><div className="teal-rule"/></header>{isListen?<div className="listen-layout"><div className="listen-callout"><PairText pair={['Tīng lǎoshī dú','聽老師讀']} kind="listen-strong"/></div><div className="question-grid"><div className="question-card">{data.instruction&&<PairText pair={data.instruction}/>}</div></div></div>:isComic?<><div className="comic-layout"><img src={data.story} alt="課堂情境圖片"/></div>{data.instruction&&<div className="comic-instruction"><PairText pair={data.instruction}/></div>}</>:<main>{data.instruction&&<PairText pair={data.instruction} kind="instruction"/>}{isData&&<div className="data-grid">{data.items?.map((x,j)=><article className="question-card" key={j}><PairText pair={x}/></article>)}</div>}</main>}{footer}</div>
+ });}
