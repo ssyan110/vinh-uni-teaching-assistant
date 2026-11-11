@@ -1,0 +1,63 @@
+{
+  "provider": "ChatGPT",
+  "status": "captured",
+  "lesson_keys": [
+    "boya-quasi-intermediate-i:lesson-11"
+  ],
+  "offering_id": "2026-fall",
+  "artifact_id": "y2-w14-l11",
+  "class_scope": "LT_01/LT_02/LT_03",
+  "conversation_url": "https://chatgpt.com/c/6aec54cb-7c84-83ec-93ac-3de31b05c4fd",
+  "captured_at": "2026-11-05T17:15:37.942862+07:00",
+  "adapted_at": "2026-11-05T17:23:08.005952+07:00",
+  "sources_verified": true,
+  "source_verification_scope": "Adopted evidence verified; rejected/inaccessible original citations recorded with limits in source-check, not claimed verified.",
+  "coverage_check": {
+    "student_copy": {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-11/10-design/reviewed/y2-w14-l11-v01-review/student.md",
+      "sha256": "6682e70bd78f157468f287a101e557a03e4ef02f90da2f92293534e600acd1dd"
+    },
+    "lessons": {
+      "boya-quasi-intermediate-i:lesson-11": [
+        {
+          "requirement": "根据关系和时间理解问候方式",
+          "student_action": "听记两次相遇，按笔记介绍对象、动作、回应和原因",
+          "review_excerpt": "遇见谁 → 怎样问候 → 对方的回应与原因"
+        },
+        {
+          "requirement": "根据距离、时间和天气说明选择",
+          "student_action": "选择人物和方式，情况改变后解释决定",
+          "review_excerpt": "两人各选一人，推荐一种方式，说清距离、时间和理由。再换成“今天下雨，两人都不愿意骑车”的情况，说明是否改变选择。"
+        },
+        {
+          "requirement": "叙述理解变化并回应关心",
+          "student_action": "介绍小文起初与后来的认识；根据具体情境表达下一步",
+          "review_excerpt": "可以接受，也可以说明不同想法。回答要让对方知道你准备怎样做。"
+        }
+      ]
+    },
+    "user_requests": [],
+    "no_explicit_activity_requests": true,
+    "request_context": "用户要求完成二年级剩余各周OpenSlide审核稿，没有指定新增活动数或每课故事数；本稿按真实周次编排，W15保留课程基线的期末准备。"
+  },
+  "prompt": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-11/10-design/research/y2-w14-l11/v01/chatgpt-prompt.txt",
+    "sha256": "a473ea15dc14bc5513cd1f5080a460b3f44ca6abf469928c58ae60860d86a26f"
+  },
+  "response": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-11/10-design/research/y2-w14-l11/v01/chatgpt-response.txt",
+    "sha256": "2f5420fd118242b530f60542168ed8a39538f10bd32198b5141839129dd4776a"
+  },
+  "sources": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-11/10-design/reviewed/y2-w14-l11-v01-review/source-check.md",
+    "sha256": "82eb8bf60c1c4f1aa425a46f460040eb98148d7d723561effb758fbce69c055c"
+  },
+  "adaptation": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-11/10-design/reviewed/y2-w14-l11-v01-review/adaptation.md",
+    "sha256": "f6395b1cbe07a335ce63b2206812e5d0bd9817e4819eb79306999c17fd7c2cfd"
+  },
+  "review": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-11/10-design/reviewed/y2-w14-l11-v01-review/full-review.md",
+    "sha256": "d876bd1a1d8d4a583fe4d2cb93d503eb40007c9642cee58bb88bb2cbaac316ef"
+  }
+}
