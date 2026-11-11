@@ -1,0 +1,82 @@
+{
+  "schema_version": "classroom-chatgpt-research-v1",
+  "provider": "ChatGPT",
+  "status": "captured",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-16",
+    "boya-elementary-i:lesson-17"
+  ],
+  "offering_id": "2026-fall",
+  "artifact_id": "y1-w08-l16-l17",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "conversation_url": "https://chatgpt.com/c/6af07ed3-4860-83ec-8c8c-adf079acad05",
+  "captured_at": "2026-11-08T20:56:41+07:00",
+  "adapted_at": "2026-11-08T21:00:25.047809+07:00",
+  "sources_verified": true,
+  "source_verification_scope": "British Council search-index body, Cambridge and ACTFL direct primary pages verified; exact limits recorded in sources.md",
+  "prompt": {
+    "path": "lessons/boya-elementary-i/lesson-16/10-design/research/y1-w08-l16-l17-listening-layout/v02/prompt.md",
+    "sha256": "66bc8a2b54d0634ca7a441a2e29209a1486381bb807e91d59c86c9388f7c5539"
+  },
+  "response": {
+    "path": "lessons/boya-elementary-i/lesson-16/10-design/research/y1-w08-l16-l17-listening-layout/v02/response.md",
+    "sha256": "a251bddfad4df0095f113d72b5fb0da296ef63d6346536379962aac36adac089"
+  },
+  "sources": {
+    "path": "lessons/boya-elementary-i/lesson-16/10-design/research/y1-w08-l16-l17-listening-layout/v02/sources.md",
+    "sha256": "0257364c9c81f3cbe38cf75eef5aa1d98c8155089a34674fb391c8ab0461aa3d"
+  },
+  "adaptation": {
+    "path": "lessons/boya-elementary-i/lesson-16/10-design/research/y1-w08-l16-l17-listening-layout/v02/adaptation.md",
+    "sha256": "22291fea1e1ebf94a8b75aba14f29d293eb64cc99601d128f6939bf69a248ab2"
+  },
+  "review": {
+    "path": "lessons/boya-elementary-i/lesson-16/10-design/research/y1-w08-l16-l17-listening-layout/v02/review.md",
+    "sha256": "9ee466c2ab3f0bec42302820dda28e8ec658f733dbda8cdb9d40efc99be570c3"
+  },
+  "content_approval": "pending",
+  "coverage_check": {
+    "student_copy": {
+      "path": "lessons/boya-elementary-i/lesson-16/10-design/research/y1-w08-l16-l17-listening-layout/v02/student-v09-review.md",
+      "sha256": "8eaa4e3d3b0f4846494000173814f1d5751cd04036cbb43adb673bca4e9af6f2"
+    },
+    "lessons": {
+      "boya-elementary-i:lesson-16": [
+        {
+          "requirement": "点餐短文听记与口头介绍",
+          "student_action": "听两遍，回答最终订单问题，核对后轮流介绍",
+          "review_excerpt": "看笔记轮流介绍两位客人最后点了什么、服务员怎样确认。"
+        }
+      ],
+      "boya-elementary-i:lesson-17": [
+        {
+          "requirement": "待客短文听记与口头介绍",
+          "student_action": "听两遍，回答小美做客问题，核对后轮流介绍",
+          "review_excerpt": "看笔记轮流介绍小美喝了什么、帮了什么忙，最后谁煮面。"
+        }
+      ]
+    },
+    "user_requests": [
+      {
+        "requirement": "听故事第一页简短提示、第二页简短核对与发表，沿用截图固定格式",
+        "student_action": "先听教师读两次并记关键词，再和同学核对并口头介绍",
+        "review_excerpt": "先和同学核对信息。"
+      },
+      {
+        "requirement": "朋友来你的老家玩应为活动06",
+        "student_action": "第12页独立安排接待来老家的朋友",
+        "review_excerpt": "## 第12页｜活动06｜接待来老家的朋友"
+      },
+      {
+        "requirement": "检查全套活动编号",
+        "student_action": "路线页与15页按01至08排列",
+        "review_excerpt": "| 路线与待客 | 活动04—06 |"
+      },
+      {
+        "requirement": "不做Blooket",
+        "student_action": "本稿不含Blooket任务",
+        "review_excerpt": "## 第15页｜活动08｜根据影片回答"
+      }
+    ]
+  }
+}

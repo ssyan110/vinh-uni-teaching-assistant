@@ -1,0 +1,91 @@
+{
+  "approved_student_sha256": "ddcda3e628280a2e236fd2bb410d0a6ea2173da39f62b01d40b5889bc709c132",
+  "page3_mode": "approved fallback; original homework link remains unverified",
+  "expected_text_built_from": "approved Markdown quotes/tables plus explicit reference shell and map labels; never from output DOM",
+  "page_types": {
+    "1": "cover",
+    "2": "route",
+    "3": "activity",
+    "4": "activity",
+    "9": "activity",
+    "5": "report",
+    "6": "activity",
+    "7": "activity",
+    "8": "activity",
+    "10": "activity",
+    "11": "comic",
+    "12": "activity",
+    "13": "discussion"
+  },
+  "reference_pages": {
+    "3": {
+      "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+      "page_index": 13
+    },
+    "4": {
+      "path": "lessons/boya-elementary-i/lesson-13/10-design/open-slide-draft/w06-l13-l14/lesson-13-14-实体课.html",
+      "page_index": 2
+    },
+    "9": {
+      "path": "lessons/boya-elementary-i/lesson-13/10-design/open-slide-draft/w06-l13-l14/lesson-13-14-实体课.html",
+      "page_index": 2
+    },
+    "5": {
+      "path": "lessons/boya-elementary-i/lesson-13/10-design/open-slide-draft/w06-l13-l14/lesson-13-14-实体课.html",
+      "page_index": 3
+    },
+    "6": {
+      "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+      "page_index": 13
+    },
+    "7": {
+      "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+      "page_index": 3
+    },
+    "8": {
+      "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+      "page_index": 13
+    },
+    "10": {
+      "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+      "page_index": 13
+    },
+    "11": {
+      "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+      "page_index": 6
+    },
+    "12": {
+      "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+      "page_index": 3
+    },
+    "13": {
+      "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+      "page_index": 19
+    }
+  },
+  "route_projection_equivalence": {
+    "scope": "User requested concise navigation preserving task meanings, relationships and activity numbering. Approved source unchanged. Parent authorized equivalent projection shortening. Main task pages preserve detailed completion conditions.",
+    "mapping": [
+      {
+        "activity": "活动01",
+        "approved": "复习词语，介绍自己的作业。",
+        "projection": "复习词语，介绍作业。"
+      },
+      {
+        "activity": "活动02—03",
+        "approved": "听清订单，用图片菜单点餐。",
+        "projection": "听订单，看图片菜单点餐。"
+      },
+      {
+        "activity": "活动04—05",
+        "approved": "找到朋友家，选饮品、分工。",
+        "projection": "找朋友家；选饮品、分工"
+      },
+      {
+        "activity": "活动06—07",
+        "approved": "讲完整故事，为朋友推荐午餐。",
+        "projection": "讲故事，为朋友推荐午餐。"
+      }
+    ]
+  }
+}

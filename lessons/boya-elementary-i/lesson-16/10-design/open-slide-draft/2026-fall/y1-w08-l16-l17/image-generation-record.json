@@ -1,0 +1,58 @@
+{
+  "tool": "image_gen built-in",
+  "mode": "generate; one call per asset",
+  "style": "scientific-educational, white background, clean textbook illustration, navy outline, natural food color, teal crockery, no text/price",
+  "assets": [
+    {
+      "key": "pork-cabbage-dumplings",
+      "prompt": "A plate of Chinese boiled dumplings, one cut open revealing pork and cabbage filling",
+      "path": "/Users/ssyan110/.codex/generated_images/01a185f0-b91c-71d3-b894-70a644e7d55c/exec-0d0a8ff3-120e-419e-bd64-4349bd765827.png"
+    },
+    {
+      "key": "cabbage-egg-dumplings",
+      "prompt": "A plate of Chinese boiled dumplings, one cut open revealing cabbage and yellow scrambled egg filling. Vegetarian, absolutely no meat",
+      "path": "/Users/ssyan110/.codex/generated_images/01a185f0-b91c-71d3-b894-70a644e7d55c/exec-117d22e2-b58b-4bbf-a114-2aa6684b1f91.png"
+    },
+    {
+      "key": "chicken-mushroom-noodles",
+      "prompt": "A bowl of Chinese noodles with clearly visible chicken pieces and mushrooms",
+      "path": "/Users/ssyan110/.codex/generated_images/01a185f0-b91c-71d3-b894-70a644e7d55c/exec-9896b7be-ad59-48cc-9207-1c12bec35139.png"
+    },
+    {
+      "key": "rice",
+      "prompt": "A small plain bowl of cooked white rice, no toppings or side dishes",
+      "path": "/Users/ssyan110/.codex/generated_images/01a185f0-b91c-71d3-b894-70a644e7d55c/exec-36076431-2f2d-4456-b021-e3539f8c5feb.png"
+    },
+    {
+      "key": "egg-fried-rice",
+      "prompt": "A plate of egg fried rice with yellow scrambled egg and a few green vegetables, no meat",
+      "path": "/Users/ssyan110/.codex/generated_images/01a185f0-b91c-71d3-b894-70a644e7d55c/exec-3e2427dd-46a9-4695-9b4f-841e27465002.png"
+    },
+    {
+      "key": "vegetable-fried-noodles",
+      "prompt": "A plate of Chinese stir fried noodles with green vegetables and carrot, no meat",
+      "path": "/Users/ssyan110/.codex/generated_images/01a185f0-b91c-71d3-b894-70a644e7d55c/exec-ac854e7b-2c2b-4e35-b54f-b557ac16b147.png"
+    },
+    {
+      "key": "vegetarian-spring-rolls",
+      "prompt": "A serving of golden spring rolls, one cut open showing vegetable filling, no meat",
+      "path": "/Users/ssyan110/.codex/generated_images/01a185f0-b91c-71d3-b894-70a644e7d55c/exec-3fbe173b-cb35-4116-b316-c76aeb3fbb79.png"
+    },
+    {
+      "key": "tofu-soup",
+      "prompt": "A bowl of clear soup with visible white tofu cubes and green vegetables, no meat",
+      "path": "/Users/ssyan110/.codex/generated_images/01a185f0-b91c-71d3-b894-70a644e7d55c/exec-83a87ce1-8372-45f9-adaa-32e9289b16b0.png"
+    },
+    {
+      "key": "tea",
+      "prompt": "One transparent glass cup of pale brown brewed tea, no teapot, no milk, no bubbles",
+      "path": "/Users/ssyan110/.codex/generated_images/01a185f0-b91c-71d3-b894-70a644e7d55c/exec-d5275fa3-f162-491f-874a-471cdc43dd71.png"
+    },
+    {
+      "key": "water",
+      "prompt": "One transparent glass cup of clear drinking water, no packaging, no ice, no sugar",
+      "path": "/Users/ssyan110/.codex/generated_images/01a185f0-b91c-71d3-b894-70a644e7d55c/exec-f0a98f6c-2864-48a4-af29-528ebd1a6420.png"
+    }
+  ],
+  "inspection": "Inspected all ten original images: correct food subjects, visible cut fillings, meatless vegetables/tofu, distinct tea and water, no generated typography. Names/quantities/prices remain native HTML text."
+}

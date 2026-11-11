@@ -1,0 +1,69 @@
+{
+  "provider": "ChatGPT",
+  "status": "captured",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-16",
+    "boya-elementary-i:lesson-17"
+  ],
+  "offering_id": "2026-fall",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "artifact_id": "y1-w08-animation",
+  "conversation_url": "https://chatgpt.com/c/6aedab7d-0c48-83ec-8907-7a099ad75d0b",
+  "captured_at": "2026-11-06T17:28:19.665066+07:00",
+  "adapted_at": "2026-11-06T17:29:14.176926+07:00",
+  "sources_verified": true,
+  "coverage_check": {
+    "student_copy": {
+      "path": "lessons/boya-elementary-i/lesson-16/10-design/research/y1-w08-animation/v01/student.md",
+      "sha256": "6ef79776a3534d8c31ae78b7402e574263b3ad73912c60bc0f9ea5e342dd6390"
+    },
+    "lessons": {
+      "boya-elementary-i:lesson-16": [
+        {
+          "requirement": "点餐信息",
+          "student_action": "听记份数和馅儿",
+          "review_excerpt": "饺子是什么馅儿的？"
+        }
+      ],
+      "boya-elementary-i:lesson-17": [
+        {
+          "requirement": "指路、待客",
+          "student_action": "记方向和饮品",
+          "review_excerpt": "到了小林家，小安想喝什么？"
+        }
+      ]
+    },
+    "user_requests": [
+      {
+        "requirement": "看两分钟故事，理解因果",
+        "student_action": "看后说明打电话的原因",
+        "review_excerpt": "小安买好饺子，为什么又给小林打电话？"
+      },
+      {
+        "requirement": "记重点后答题",
+        "student_action": "写关键词或箭头再回答",
+        "review_excerpt": "看完以后，用笔记回答："
+      }
+    ]
+  },
+  "prompt": {
+    "path": "lessons/boya-elementary-i/lesson-16/10-design/research/y1-w08-animation/v01/prompt.md",
+    "sha256": "66bb1dd482e048952d2e3e44eab77a9d5cd2d04f445e31fd3757f14c85f5e2bf"
+  },
+  "response": {
+    "path": "lessons/boya-elementary-i/lesson-16/10-design/research/y1-w08-animation/v01/response.md",
+    "sha256": "be69a1dbd64eee2d3c4cd1d859a4aa944494010da14666c6022d4dbd06bd62e3"
+  },
+  "sources": {
+    "path": "lessons/boya-elementary-i/lesson-16/10-design/research/y1-w08-animation/v01/sources.md",
+    "sha256": "9366327d1b26fcedab10aa54d65304cd14c83de3472a076b4b3febb6af09c15d"
+  },
+  "adaptation": {
+    "path": "lessons/boya-elementary-i/lesson-16/10-design/research/y1-w08-animation/v01/adaptation.md",
+    "sha256": "bb7a8854288c636257e945a95018b559e1914d63b64d1d0993ba6bfe1fddbf59"
+  },
+  "review": {
+    "path": "lessons/boya-elementary-i/lesson-16/10-design/research/y1-w08-animation/v01/剧本.md",
+    "sha256": "c1a50879a8efdedb5d4b44069b8b731c5f434e60eae376e8132e75b6821378a8"
+  }
+}

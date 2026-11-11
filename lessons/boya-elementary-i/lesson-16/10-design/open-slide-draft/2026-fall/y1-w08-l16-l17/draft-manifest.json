@@ -1,0 +1,105 @@
+{
+  "schema_version": "openslide-draft-manifest-v1",
+  "deck_id": "y1-w08-l16-l17",
+  "title": "初级起步篇 I｜第16—17课｜点餐与待客（13页）",
+  "status": "design-draft",
+  "offering_id": "2026-fall",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-16",
+    "boya-elementary-i:lesson-17"
+  ],
+  "format": "OpenSlide HTML",
+  "entry_file": "slides.html",
+  "entry_sha256": "fc68074ba387597732d97174b85b4b1471986dc7a0d507ac40f3bf1187471f1b",
+  "slide_count": 13,
+  "teacher_guide": {
+    "path": "teacher.pdf",
+    "sha256": "e42bbfcbe12a4801d2a4da0c4966d2d9c455f15acd2c8a63a74f819c3681308a"
+  },
+  "teacher_html": {
+    "path": "teacher.html",
+    "sha256": "f2726012790bad96d5a5ece40860b32c0e118376ae9bf67b3e4295336a12c12f"
+  },
+  "assets": [
+    {
+      "path": "assets/comic.png",
+      "sha256": "83f242ce4ba60d669fcc32e64721e64c88874a46e70698f1ac6a4a10da4f8306"
+    },
+    {
+      "path": "assets/cover.png",
+      "sha256": "c0dc9b66b93c3ed99e6c76dbb54b7aa345a4c09da1fb0da808bc0c9417b64cb1"
+    },
+    {
+      "path": "assets/food/cabbage-egg-dumplings.png",
+      "sha256": "ba96380a97b160aac543f37dd42157b69573bfa7ab3ec5f243a07083060b4688"
+    },
+    {
+      "path": "assets/food/chicken-mushroom-noodles.png",
+      "sha256": "38057df6cc77ee399a9a55f0b4c16e011863b807aa11a1fbfc9ee3e0b4e91588"
+    },
+    {
+      "path": "assets/food/egg-fried-rice.png",
+      "sha256": "b1c5b337b0d0abbbc854482a482b6a79b0056191ce048d0e0162b882becf27e8"
+    },
+    {
+      "path": "assets/food/pork-cabbage-dumplings.png",
+      "sha256": "c650f8f548ee895300f9c2f812758ab5d4d264e04e1106015b5241d49264e101"
+    },
+    {
+      "path": "assets/food/rice.png",
+      "sha256": "8869b539435c7940faf1c4a28e408e9d9f44f58e611c43227a27fba77abf515a"
+    },
+    {
+      "path": "assets/food/tea.png",
+      "sha256": "4f9344d88c778c4923c5fafc134c5d5a6fd9aa9b419aa21b2512a68db1a1a0de"
+    },
+    {
+      "path": "assets/food/tofu-soup.png",
+      "sha256": "559111f9567585453db3c6794f36e9d106f3876abbc6884c55d59319336b8166"
+    },
+    {
+      "path": "assets/food/vegetable-fried-noodles.png",
+      "sha256": "4a4e9f23edc4a4f2aeee1b1414d2362b12952f66ab0b72797ff8d05fec2b01d2"
+    },
+    {
+      "path": "assets/food/vegetarian-spring-rolls.png",
+      "sha256": "b57e877a2621f12405d59dc9550960f1efbfdb78cba8734eed94130230a0e4e0"
+    },
+    {
+      "path": "assets/food/water.png",
+      "sha256": "bf3af0bfef28008b8165718c9a039b25d14e3777682c4533d875a40f688e7cbd"
+    },
+    {
+      "path": "assets/icons/book-pencil.png",
+      "sha256": "b97842336f3e54a843c0782393177e8bf20ed30638c0e8611cc9850282792a75"
+    },
+    {
+      "path": "assets/icons/conversation.png",
+      "sha256": "96491bb767d6e33d464f8957bed229cdf88eb566b50c59bb3d6806171bed7d3f"
+    },
+    {
+      "path": "assets/icons/listen.png",
+      "sha256": "3a16f13ea2c003a234c62f30f9fd4c019cc87e1ce97ad5ffa967ed080cfb133e"
+    },
+    {
+      "path": "assets/icons/location.png",
+      "sha256": "ab0d5b82c428355936830dd4037f49d9524437ab2ed595572ca80b0a3ffe5244"
+    },
+    {
+      "path": "assets/icons/notes.png",
+      "sha256": "1d0d9995b40db4470c4b203efb5568f8af800de91c9f5da7ef5de2460b6ae996"
+    }
+  ],
+  "qa": "qa/rendered-layout.json",
+  "classroom_rehearsal": "pending",
+  "audio_playback": "pending",
+  "content_contract": "slide-contract.json",
+  "projection_revision": {
+    "version": "v05",
+    "reason": "Explicitly approved user edits: 13 pages, 10-item picture menu, three role games, data before support, removed final check and recap",
+    "copy": "projection-source-map.json",
+    "page_count_unchanged": false
+  },
+  "content_version": "approved-v05-user-edits-20261029"
+}

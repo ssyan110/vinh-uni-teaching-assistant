@@ -1,0 +1,305 @@
+{
+  "schema_version": "classroom-slide-contract-v2",
+  "offering_id": "2026-fall",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "owner_lesson_key": "boya-elementary-i:lesson-16",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-16",
+    "boya-elementary-i:lesson-17"
+  ],
+  "source_identity": {
+    "textbook_id": "boya-elementary-i",
+    "owner_lesson_key": "boya-elementary-i:lesson-16",
+    "path": "lessons/boya-elementary-i/lesson-16/10-design/source-snapshots/y1-w08-l16-l17/source-intake.json",
+    "sha256": "fea113f44091fb5047adf759dd1ea1e90f0692385991d7bb6c25a2b054a6d5ea"
+  },
+  "copy_inputs": [
+    {
+      "path": "lessons/boya-elementary-i/lesson-16/10-design/reviewed/y1-w08-l16-l17-v05/student.md",
+      "sha256": "ddcda3e628280a2e236fd2bb410d0a6ea2173da39f62b01d40b5889bc709c132",
+      "page_scope": "Explicitly approved v05 student"
+    },
+    {
+      "path": "lessons/boya-elementary-i/lesson-16/10-design/reviewed/y1-w08-l16-l17-v05/teacher.md",
+      "sha256": "7e56ecfcc6f68067490975ef0f00aa2bea7264d245780c13d5990121e2bd1e76",
+      "page_scope": "Explicitly approved v05 teacher"
+    },
+    {
+      "path": "lessons/boya-elementary-i/lesson-16/10-design/reviewed/y1-w08-l16-l17-v05/image-spec.md",
+      "sha256": "5b2597fa997f4103df8cb9b2f16d7fb591bb7efe3768d557d9cb34fedb56ca87",
+      "page_scope": "Explicitly approved v05 image-spec"
+    }
+  ],
+  "references": {
+    "cover": {
+      "path": "lessons/boya-elementary-i/lesson-09-10/10-design/openslide-image-first-20261006/lesson-09-10.html",
+      "sha256": "b15e98e2c020c4455f106c7982365e003bf8f2e0cc14e5815f45d35931caac63",
+      "page_index": 0
+    },
+    "route": {
+      "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+      "sha256": "3ff376220782b1c31e706a44d8c9c539230625c0a930e852d2f3d43fee812ffb",
+      "page_index": 1
+    }
+  },
+  "footer_text": "博雅汉语 · 初级听说",
+  "pages": [
+    {
+      "id": "y1-w08-l16-l17-01",
+      "role": "cover",
+      "expected_text_source": "approved v05 student page 1; explicit source field composition, not DOM extraction",
+      "expected_text": "第16—17课 · 实体课 点餐与待客 说明路线，确认餐食和饮品。 点餐 · 问路 · 做客 《博雅汉语听说·初级起步篇 I》P129—149 博雅汉语 · 初级听说 01 / 13",
+      "expected_images": [
+        "assets/cover.png"
+      ]
+    },
+    {
+      "id": "y1-w08-l16-l17-02",
+      "role": "route",
+      "expected_text_source": "approved v05 student page 2; explicit source field composition, not DOM extraction",
+      "expected_text": "今天我们会做什么 复习与报告 活动01 复习词语，介绍作业。 听单与接单 活动02—03 听订单，看图片菜单点餐。 路线与待客 活动04—05 找朋友家；选饮品、分工 故事与午餐 活动06—07 讲故事，为朋友推荐午餐。",
+      "expected_images": [
+        "assets/icons/book-pencil.png",
+        "assets/icons/listen.png",
+        "assets/icons/location.png",
+        "assets/icons/conversation.png"
+      ],
+      "expected_route_cards": 4,
+      "expected_route_columns": 4,
+      "footer_exempt": true
+    },
+    {
+      "id": "y1-w08-l16-l17-03",
+      "role": "activity",
+      "expected_text_source": "approved v05 student page 3; explicit source field composition, not DOM extraction",
+      "expected_text": "第16—17课 · 实体课 活动01｜个人报告 介绍你常去的食堂 介绍你常去的一个学校食堂：在哪里？什么菜好吃？你为什么常去？ 只记关键词，再介绍给同学。听者记下食堂和推荐的菜；没听清菜名时，请对方再说一次。 博雅汉语 · 初级听说 03 / 13",
+      "expected_images": [
+        "assets/icons/conversation.png",
+        "assets/icons/location.png",
+        "assets/icons/shopping-bag.png",
+        "assets/icons/conversation.png",
+        "assets/icons/notes.png"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+        "sha256": "3ff376220782b1c31e706a44d8c9c539230625c0a930e852d2f3d43fee812ffb",
+        "page_index": 13
+      },
+      "required_classes": [
+        "activity",
+        "single",
+        "steps"
+      ]
+    },
+    {
+      "id": "y1-w08-l16-l17-04",
+      "role": "activity",
+      "expected_text_source": "approved v05 student page 4; explicit source field composition, not DOM extraction",
+      "expected_text": "第16—17课 · 实体课 活动02｜听点餐，记订单 听点餐，记下订单 先看要记什么，圈出关键词。听老师读两次，自己记要点。 听老师读两遍，自己记。 1 人数：____ 2 饺子：什么馅儿____；多少____ 3 面条儿：什么面____；多少____ 4 饮品：喝什么____；多少____ 博雅汉语 · 初级听说 04 / 13",
+      "expected_images": [
+        "assets/icons/listen.png"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-elementary-i/lesson-13/10-design/open-slide-draft/w06-l13-l14/lesson-13-14-实体课.html",
+        "sha256": "9ee3b24a73662ead2f0f3054b74dd6466ec74b85b280a131a212c56bbda6ddac",
+        "page_index": 2
+      },
+      "required_classes": [
+        "activity",
+        "listen-layout",
+        "listen-callout",
+        "question-grid",
+        "question-card"
+      ]
+    },
+    {
+      "id": "y1-w08-l16-l17-05",
+      "role": "report",
+      "expected_text_source": "approved v05 student page 5; explicit source field composition, not DOM extraction",
+      "expected_text": "第16—17课 · 实体课 活动02｜核对订单并复述 核对记录，说清订单 核对食物、数量和饮品 → 各自说完整订单 核对方法 对照两人的记录，找出食物、数量或饮品不同的地方；请老师重读那一句。 可选进阶 服务员重复了哪些信息？这样能避免听错什么？ 可用词句：他们____位。点了____，还要____。一共要____杯____。 博雅汉语 · 初级听说 05 / 13",
+      "expected_images": [
+        "assets/icons/notes.png",
+        "assets/icons/conversation.png"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-elementary-i/lesson-13/10-design/open-slide-draft/w06-l13-l14/lesson-13-14-实体课.html",
+        "sha256": "9ee3b24a73662ead2f0f3054b74dd6466ec74b85b280a131a212c56bbda6ddac",
+        "page_index": 3
+      },
+      "required_classes": [
+        "activity",
+        "paired-flow",
+        "paired-card",
+        "retell-levels"
+      ]
+    },
+    {
+      "id": "y1-w08-l16-l17-06",
+      "role": "activity",
+      "expected_text_source": "approved v05 student page 6; explicit source field composition, not DOM extraction",
+      "expected_text": "第16—17课 · 实体课 活动03｜图片菜单接单员 图片菜单接单员 一人做客人，一人做服务员。看下一页菜单，替小安和小美点餐，两人最多花30元。 小安 小美 半斤猪肉白菜饺子、水。 不想吃肉；半斤白菜鸡蛋饺子、茶。 客人口述订单，先不指图。服务员听后指菜图，记数量、饮品，算总价；客人核对，改正错单。 换角色：为自己和一位朋友各选餐食、饮品，两人最多30元；说明选餐理由。 可用词句：给我们来____。／还要____。／一共____元，对吗？／我选____，因为____。 博雅汉语 · 初级听说 06 / 13",
+      "expected_images": [
+        "assets/icons/conversation.png",
+        "assets/icons/notes.png",
+        "assets/icons/listen.png",
+        "assets/icons/conversation.png"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+        "sha256": "3ff376220782b1c31e706a44d8c9c539230625c0a930e852d2f3d43fee812ffb",
+        "page_index": 13
+      },
+      "required_classes": [
+        "activity",
+        "single",
+        "steps"
+      ]
+    },
+    {
+      "id": "y1-w08-l16-l17-07",
+      "role": "activity",
+      "expected_text_source": "approved v05 student page 7; explicit source field composition, not DOM extraction",
+      "expected_text": "第16—17课 · 实体课 活动03｜图片菜单接单员 图片菜单 图片菜单｜课堂模拟价格｜人民币 猪肉白菜饺子 半斤12元一斤24元 白菜鸡蛋饺子 半斤10元一斤20元 鸡肉蘑菇面 一碗16元 米饭 二两2元 鸡蛋炒饭 一盘12元 蔬菜炒面 一盘10元 素春卷 一份6元 豆腐汤 一碗8元 茶 一杯3元 水 一杯0元 本店一斤＝500克，一斤＝十两。 本店蔬菜炒面、素春卷、豆腐汤都不放肉。 博雅汉语 · 初级听说 07 / 13",
+      "expected_images": [
+        "assets/food/pork-cabbage-dumplings.png",
+        "assets/food/cabbage-egg-dumplings.png",
+        "assets/food/chicken-mushroom-noodles.png",
+        "assets/food/rice.png",
+        "assets/food/egg-fried-rice.png",
+        "assets/food/vegetable-fried-noodles.png",
+        "assets/food/vegetarian-spring-rolls.png",
+        "assets/food/tofu-soup.png",
+        "assets/food/tea.png",
+        "assets/food/water.png"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+        "sha256": "3ff376220782b1c31e706a44d8c9c539230625c0a930e852d2f3d43fee812ffb",
+        "page_index": 3
+      },
+      "required_classes": [
+        "activity",
+        "data-page",
+        "food-grid"
+      ]
+    },
+    {
+      "id": "y1-w08-l16-l17-08",
+      "role": "activity",
+      "expected_text_source": "approved v05 student page 8; explicit source field composition, not DOM extraction",
+      "expected_text": "第16—17课 · 实体课 活动04｜听路线，找到朋友家 听路线，找到朋友家 学校南门 第一个路口 第二个路口 书店 便利店 小林家 北 ↑ 北↑　东→　南↓　西← 从学校南门出发，听老师读两遍，自己记：第几个路口转？往哪边？最后到哪里？ 看记录告诉同学怎么走；同学沿地图指出终点。走到不同地方时，核对转弯的路口和方向，再从南门指一次。 可用词句：从____出来／先往____走／到第____个路口／再往____走／在____旁边。 博雅汉语 · 初级听说 08 / 13",
+      "expected_images": [
+        "assets/icons/listen.png",
+        "assets/icons/conversation.png"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+        "sha256": "3ff376220782b1c31e706a44d8c9c539230625c0a930e852d2f3d43fee812ffb",
+        "page_index": 13
+      },
+      "required_classes": [
+        "activity",
+        "single",
+        "map-task"
+      ]
+    },
+    {
+      "id": "y1-w08-l16-l17-09",
+      "role": "activity",
+      "expected_text_source": "approved v05 student page 9; explicit source field composition, not DOM extraction",
+      "expected_text": "第16—17课 · 实体课 活动05｜听小安招待小美 先听小安招待小美 小美来小安家做客。听老师读他们的对话两遍，自己填三项： 听老师读两遍，自己记。 1 小美喝：____。 2 小美帮忙：____；数量：____。 3 煮面的人：____。 先写自己的答案，再告诉同学：客人选了什么，主人请她做什么。 博雅汉语 · 初级听说 09 / 13",
+      "expected_images": [
+        "assets/icons/listen.png"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-elementary-i/lesson-13/10-design/open-slide-draft/w06-l13-l14/lesson-13-14-实体课.html",
+        "sha256": "9ee3b24a73662ead2f0f3054b74dd6466ec74b85b280a131a212c56bbda6ddac",
+        "page_index": 2
+      },
+      "required_classes": [
+        "activity",
+        "listen-layout",
+        "listen-callout",
+        "question-grid",
+        "question-card"
+      ]
+    },
+    {
+      "id": "y1-w08-l16-l17-10",
+      "role": "activity",
+      "expected_text_source": "approved v05 student page 10; explicit source field composition, not DOM extraction",
+      "expected_text": "第16—17课 · 实体课 活动05｜朋友敲门了 现在你来招待朋友 一人做主人，一人做客人。桌边就是朋友家：客人敲门，主人请进。 家里有茶、咖啡、水；要包饺子、煮面。 主人 客人 会包饺子，面自己煮；还需要摆三个杯子。 会摆杯子，不会包饺子。客人从三种饮品中选一种，先不告诉主人。 主人问饮品，客人选饮品并提出帮忙；主人请客人摆杯子，客人摆出三个空杯或画三个圈。主人说出客人的饮品，客人说出自己的工作。换角色再招待一次。 可用词句：你喝____还是____？／我喝____就行。／要我帮忙吗？／请你帮我____。／面我自己煮就行。 博雅汉语 · 初级听说 10 / 13",
+      "expected_images": [
+        "assets/icons/conversation.png",
+        "assets/icons/conversation.png"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+        "sha256": "3ff376220782b1c31e706a44d8c9c539230625c0a930e852d2f3d43fee812ffb",
+        "page_index": 13
+      },
+      "required_classes": [
+        "activity",
+        "single"
+      ]
+    },
+    {
+      "id": "y1-w08-l16-l17-11",
+      "role": "comic",
+      "expected_text_source": "approved v05 student page 11; explicit source field composition, not DOM extraction",
+      "expected_text": "第16—17课 · 实体课 活动06｜看图说故事 看图说故事 自己按①到⑥讲完整故事：小安怎么到小林家？喝什么？谁帮忙？ 听者对照六格，指出讲述漏掉的路口、饮品或分工；讲述者补全后再讲完整故事。 可用词句：先……然后……｜路口｜往左｜请进｜还是｜帮忙｜不用 博雅汉语 · 初级听说 11 / 13",
+      "expected_images": [
+        "assets/comic.png"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+        "sha256": "3ff376220782b1c31e706a44d8c9c539230625c0a930e852d2f3d43fee812ffb",
+        "page_index": 6
+      },
+      "required_classes": [
+        "activity",
+        "comic-page",
+        "comic-layout",
+        "comic"
+      ]
+    },
+    {
+      "id": "y1-w08-l16-l17-12",
+      "role": "activity",
+      "expected_text_source": "approved v05 student page 12; explicit source field composition, not DOM extraction",
+      "expected_text": "第16—17课 · 实体课 活动07｜午餐顾问 先看两种午餐安排 周六，朋友来家里。两个人只有12:00—13:00有空，最多花120,000越南盾。 安排 时间 两人共花多少 可以一起做什么 在家做饭 准备、做饭40分钟；吃饭20分钟 60,000越南盾 一起准备、做饭 校门旁餐馆 去程5分钟；等餐10分钟；吃饭30分钟；回程5分钟 100,000越南盾 一起点餐、吃饭 两种安排都从家出发并回到家；在家方案不用走路。 这些时间和价格用于课堂讨论。 博雅汉语 · 初级听说 12 / 13",
+      "expected_images": [
+        "assets/icons/location.png",
+        "assets/icons/location.png"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+        "sha256": "3ff376220782b1c31e706a44d8c9c539230625c0a930e852d2f3d43fee812ffb",
+        "page_index": 3
+      },
+      "required_classes": [
+        "activity",
+        "data-page"
+      ]
+    },
+    {
+      "id": "y1-w08-l16-l17-13",
+      "role": "discussion",
+      "expected_text_source": "approved v05 student page 13; explicit source field composition, not DOM extraction",
+      "expected_text": "第16—17课 · 实体课 活动07｜午餐顾问 给朋友一个午餐建议 一人做来访的朋友，一人做午餐顾问。朋友选自己更在意的一项：省钱／早点吃完回家／一起做饭，并告诉顾问。 顾问用第12页资料推荐一种安排，说清两人花多少钱、几点结束，以及为什么适合朋友。朋友核对是否符合自己的需要。换角色，为另一人的需要推荐。 朋友说 我更想____。 这个安排适合我，因为____。／我更想____，我选____。 顾问说 我建议____。需要____分钟，____点结束，两个人共____越南盾。 因为你想____，所以我推荐____。 可选：听朋友的新消息，重新核对结束时间；原建议还能用吗？说出你的判断依据。 博雅汉语 · 初级听说 13 / 13",
+      "expected_images": [],
+      "reference_page": {
+        "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+        "sha256": "3ff376220782b1c31e706a44d8c9c539230625c0a930e852d2f3d43fee812ffb",
+        "page_index": 19
+      },
+      "required_classes": [
+        "activity",
+        "discussion",
+        "question",
+        "discussion-flow",
+        "levels"
+      ]
+    }
+  ]
+}

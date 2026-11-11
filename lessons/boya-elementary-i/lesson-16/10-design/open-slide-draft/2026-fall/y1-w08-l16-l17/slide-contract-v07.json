@@ -1,0 +1,97 @@
+{
+  "schema_version": "classroom-slide-contract-v07-review",
+  "deck_id": "y1-w08-l16-l17",
+  "offering_id": "2026-fall",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-16",
+    "boya-elementary-i:lesson-17"
+  ],
+  "page_count": 13,
+  "approval_state": "content approved; native React OpenSlide draft verified; classroom use and release pending",
+  "source_copy": "student.md",
+  "teacher_copy": "teacher.md",
+  "expected_text_is_independent": true,
+  "pages": [
+    {
+      "page": 2,
+      "id": "y1-w08-l16-l17-02",
+      "role": "route",
+      "expected_text_source": "student.md page 2",
+      "expected_text": [
+        "01｜复习与报告",
+        "02—03｜听单与接单",
+        "04—05｜路线与待客",
+        "06—07｜故事与影片"
+      ]
+    },
+    {
+      "page": 5,
+      "id": "y1-w08-l16-l17-05",
+      "role": "order retell",
+      "expected_text_source": "student.md page 5",
+      "expected_text": [
+        "看着自己的记录，说出两位客人的完整订单。",
+        "可用词句：他们____位。点了____和____，还要____杯____。"
+      ],
+      "removed": [
+        "核对方法",
+        "可选进阶"
+      ]
+    },
+    {
+      "page": 10,
+      "id": "y1-w08-l16-l17-10",
+      "role": "discussion",
+      "expected_text_source": "student.md page 10",
+      "expected_text": [
+        "想一想老家的一个地方和一种餐食。朋友来玩时，你会带他／她去哪儿、请他／她吃什么、喝什么？按先后说两件事，并说明一个原因。",
+        "听者问一个关于地点或餐食的问题；说话的人回答后交换角色。",
+        "我先带他／她去____，然后带他／她去____。我会请他／她吃____、喝____，因为____。"
+      ]
+    },
+    {
+      "page": 12,
+      "id": "y1-w08-l16-l17-12",
+      "role": "video note-taking",
+      "expected_text_source": "student.md page 12",
+      "expected_text": [
+        "看老师播放的《在餐厅点菜》，边看边记关键词，不用写完整句子；漏听一项先留空。",
+        "两个人为什么去餐厅",
+        "两人的口味",
+        "点的菜和汤",
+        "饮料",
+        "甜点和份数",
+        "下次约好一起做什么"
+      ],
+      "answer_text_projected": false
+    },
+    {
+      "page": 13,
+      "id": "y1-w08-l16-l17-13",
+      "role": "video comprehension questions",
+      "expected_text_source": "student.md page 13",
+      "expected_text": [
+        "他们为什么去餐厅？",
+        "一位客人想吃什么口味？另一位呢？",
+        "他们点了哪道菜和哪种汤？",
+        "他们都想喝什么？",
+        "他们点了什么甜点？一共几份？",
+        "他们约好下次一起做什么？"
+      ],
+      "teacher_answer_key": "teacher.md 教师材料07",
+      "answer_text_projected": false
+    }
+  ],
+  "reference_map": "change-map.md",
+  "new_images_or_media": false,
+  "technical_verification": {
+    "status": "ready",
+    "checked_at": "2026-11-04",
+    "page_count": 13,
+    "editable_text_boundary_count": 91,
+    "source_path": "lessons/boya-elementary-i/lesson-04-05-06/10-design/open-slide-draft/w02-lessons-04-06/slides/y1-w08-l16-l17/index.tsx",
+    "source_sha256": "ed0cf918d2a0bfede50002fc09b568bb4e249eb2b8a3b3deac93b453f71a8db0",
+    "ui_interaction": "text edit and draggable object each saved and verified after reload; original content and position restored"
+  }
+}
