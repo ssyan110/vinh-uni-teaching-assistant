@@ -1,0 +1,68 @@
+{
+  "schema_version": "openslide-draft-manifest-v1",
+  "deck_id": "y2-w10-l06",
+  "title": "准中级加速篇 I｜第6课｜爱好与社团生活（10页）",
+  "status": "design-draft",
+  "offering_id": "2026-fall",
+  "class_scope": "LT_01/LT_02/LT_03",
+  "lesson_keys": [
+    "boya-quasi-intermediate-i:lesson-06"
+  ],
+  "format": "OpenSlide HTML",
+  "entry_file": "slides.html",
+  "entry_sha256": "aa5401a5c45d1040959019065fe4e490ed27f791c7da5dcc83bd22035f7c26a1",
+  "slide_count": 10,
+  "teacher_guide": {
+    "path": "teacher.pdf",
+    "sha256": "aaa79e02240a96d20d8bd86610370db5696a497757925c96fa8d9dff179f29e9",
+    "pages": 5
+  },
+  "teacher_html": {
+    "path": "teacher.html",
+    "sha256": "8f72e601fcdeed85634ef91c6f320c79e87491d09a96190c2365bbe92543630a"
+  },
+  "assets": [
+    {
+      "path": "assets/comic-xiaowen.png",
+      "sha256": "331e67fa527bb89af8f0dbfd4900050941d74a3fd7b5c10387ea126248bddf07",
+      "provenance": "imagegen 2026-10-29, user-approved v07 six-panel storyboard"
+    },
+    {
+      "path": "assets/cover.png",
+      "sha256": "fcc71783839be62a7031c518ac931185a9ea745c0706f85e8cca5aba36385a15",
+      "provenance": "preserved course illustration/icon asset"
+    },
+    {
+      "path": "assets/icons/book-pencil.png",
+      "sha256": "b97842336f3e54a843c0782393177e8bf20ed30638c0e8611cc9850282792a75",
+      "provenance": "preserved course illustration/icon asset"
+    },
+    {
+      "path": "assets/icons/conversation.png",
+      "sha256": "96491bb767d6e33d464f8957bed229cdf88eb566b50c59bb3d6806171bed7d3f",
+      "provenance": "preserved course illustration/icon asset"
+    },
+    {
+      "path": "assets/icons/listen.png",
+      "sha256": "3a16f13ea2c003a234c62f30f9fd4c019cc87e1ce97ad5ffa967ed080cfb133e",
+      "provenance": "preserved course illustration/icon asset"
+    },
+    {
+      "path": "assets/icons/location.png",
+      "sha256": "ab0d5b82c428355936830dd4037f49d9524437ab2ed595572ca80b0a3ffe5244",
+      "provenance": "preserved course illustration/icon asset"
+    },
+    {
+      "path": "assets/icons/notes.png",
+      "sha256": "1d0d9995b40db4470c4b203efb5568f8af800de91c9f5da7ef5de2460b6ae996",
+      "provenance": "preserved course illustration/icon asset"
+    }
+  ],
+  "qa": "qa/rendered-layout.json",
+  "classroom_rehearsal": "pending",
+  "audio_playback": "not-applicable: original teacher reading",
+  "content_contract": "slide-contract.json",
+  "revision": "2026-10-29 approved v07 activity-chain production",
+  "content_version": "v07",
+  "approval_record": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/approvals/y2-w10-l06-v07-content.json"
+}
