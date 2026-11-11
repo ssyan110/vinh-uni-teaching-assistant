@@ -1,0 +1,3398 @@
+{
+  "schema_version": 2,
+  "deck": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/open-slide-draft/2026-fall/y2-w10-l06/slides.html",
+  "deck_sha256": "250130d242108dc8c6f5a45ce96a853c608edbbd509729c19db69f3e56e24262",
+  "checker_sha256": "b2071c4c0a4743cfa0e3fdd2d27ad7e135a709fb461262470e238020c1d88167",
+  "contract_sha256": "b835c1a617720cfe954c90f8af08c7c9c202612de92dd56c65db05212dcb1ef5",
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "policy": {
+    "body_inset_px": 96,
+    "image_inset_px": 64,
+    "footer_clearance_px": 64,
+    "minimum_text_font_px": 26.666666666666668,
+    "critical_text_font_px": 45,
+    "known_role_minimums_px": {
+      "h1": 45,
+      "h2": 40,
+      "lesson_tag": 40,
+      "activity_label": 30,
+      "route_range": 30,
+      "report_example_label": 40,
+      "page_footer": 26.666666666666668,
+      "question_number": 26.666666666666668
+    }
+  },
+  "asset_manifest": [
+    {
+      "path": "assets/cover.png",
+      "bytes": 1377839,
+      "sha256": "fcc71783839be62a7031c518ac931185a9ea745c0706f85e8cca5aba36385a15"
+    },
+    {
+      "path": "assets/icons/book-pencil.png",
+      "bytes": 107557,
+      "sha256": "b97842336f3e54a843c0782393177e8bf20ed30638c0e8611cc9850282792a75"
+    },
+    {
+      "path": "assets/icons/conversation.png",
+      "bytes": 183653,
+      "sha256": "96491bb767d6e33d464f8957bed229cdf88eb566b50c59bb3d6806171bed7d3f"
+    },
+    {
+      "path": "assets/icons/listen.png",
+      "bytes": 206605,
+      "sha256": "3a16f13ea2c003a234c62f30f9fd4c019cc87e1ce97ad5ffa967ed080cfb133e"
+    },
+    {
+      "path": "assets/icons/notes.png",
+      "bytes": 121160,
+      "sha256": "1d0d9995b40db4470c4b203efb5568f8af800de91c9f5da7ef5de2460b6ae996"
+    }
+  ],
+  "asset_manifest_sha256": "34584032d9c55f280f5e192c5644632ba9756216034a1566c2dbd5ec01c3d07c",
+  "footerClearance": 64,
+  "errors": [],
+  "pages": [
+    {
+      "index": 0,
+      "page": 1,
+      "id": "y2-w10-l06-01",
+      "role": "cover",
+      "structure": {
+        "frame": true,
+        "page": true,
+        "visible_page_count": 1,
+        "heading": true,
+        "header": false,
+        "main": false,
+        "visible_body": true,
+        "footer": true,
+        "footer_kind": "brand-page-counter",
+        "footer_top": 950,
+        "synthetic_footer": false
+      },
+      "coverage": {
+        "visible_element_count": 13,
+        "painted_box_count": 3,
+        "text_run_count": 6,
+        "glyph_count": 64,
+        "image_count": 1,
+        "loaded_image_count": 1,
+        "finite": true,
+        "footer": {
+          "kind": "brand-page-counter",
+          "top": 950,
+          "synthetic": false
+        },
+        "content_bottom": 871,
+        "minimum_footer_gap": 79
+      },
+      "text_runs": [
+        {
+          "text": "第6课 · 实体课",
+          "tag": "div",
+          "classes": "",
+          "glyph_count": 7,
+          "bounds": {
+            "x": 96,
+            "y": 87,
+            "right": 442.5,
+            "bottom": 132,
+            "width": 346.5,
+            "height": 45
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "KaiTi, STKaiti, 楷体, \"Times New Roman\", serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "爱好与合唱团",
+          "tag": "h1",
+          "classes": "",
+          "glyph_count": 6,
+          "bounds": {
+            "x": 96,
+            "y": 346.656,
+            "right": 576,
+            "bottom": 428.656,
+            "width": 480,
+            "height": 82
+          },
+          "font_px": 82,
+          "effective_font_px": 82,
+          "font_family": "KaiTi, STKaiti, 楷体, \"Times New Roman\", serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "760"
+        },
+        {
+          "text": "听大岛的经历，说清她为什么参加合唱团，以及参加后的变化。",
+          "tag": "p",
+          "classes": "",
+          "glyph_count": 28,
+          "bounds": {
+            "x": 96,
+            "y": 518.484,
+            "right": 912,
+            "bottom": 631.281,
+            "width": 816,
+            "height": 112.797
+          },
+          "font_px": 48,
+          "effective_font_px": 48,
+          "font_family": "KaiTi, STKaiti, 楷体, \"Times New Roman\", serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        },
+        {
+          "text": "爱好 · 经历 · 变化",
+          "tag": "div",
+          "classes": "",
+          "glyph_count": 8,
+          "bounds": {
+            "x": 96,
+            "y": 683.078,
+            "right": 546,
+            "bottom": 728.078,
+            "width": 450,
+            "height": 45
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "KaiTi, STKaiti, 楷体, \"Times New Roman\", serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "650"
+        },
+        {
+          "text": "博雅汉语 · 准中级听说",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 10,
+          "bounds": {
+            "x": 96,
+            "y": 952,
+            "right": 426,
+            "bottom": 982,
+            "width": 330,
+            "height": 30
+          },
+          "font_px": 30,
+          "effective_font_px": 30,
+          "font_family": "KaiTi, STKaiti, 楷体, \"Times New Roman\", serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        },
+        {
+          "text": "01 / 08",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 5,
+          "bounds": {
+            "x": 1719,
+            "y": 952,
+            "right": 1824,
+            "bottom": 982,
+            "width": 105,
+            "height": 30
+          },
+          "font_px": 30,
+          "effective_font_px": 30,
+          "font_family": "KaiTi, STKaiti, 楷体, \"Times New Roman\", serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        }
+      ],
+      "painted_boxes": [
+        {
+          "tag": "div",
+          "classes": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "right": 1920,
+            "bottom": 1080,
+            "width": 1920,
+            "height": 1080
+          },
+          "background_color": "rgb(255, 255, 255)",
+          "background_image": "none",
+          "border_radius": "0px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "div",
+          "classes": "",
+          "rect": {
+            "x": 96,
+            "y": 468.484,
+            "right": 186,
+            "bottom": 476.484,
+            "width": 90,
+            "height": 8
+          },
+          "background_color": "rgb(8, 126, 139)",
+          "background_image": "none",
+          "border_radius": "4px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "div",
+          "classes": "",
+          "rect": {
+            "x": 1068.891,
+            "y": 251,
+            "right": 1824,
+            "bottom": 871,
+            "width": 755.109,
+            "height": 620
+          },
+          "background_color": "rgba(0, 0, 0, 0)",
+          "background_image": "none",
+          "border_radius": "0px",
+          "box_shadow": "none"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/cover.png",
+          "alt": "学生参加合唱团",
+          "loaded": true,
+          "natural_width": 1536,
+          "natural_height": 1024,
+          "rect": {
+            "x": 1101.938,
+            "y": 266,
+            "right": 1791.938,
+            "bottom": 856,
+            "width": 690,
+            "height": 590
+          }
+        }
+      ],
+      "issues": [],
+      "measurement_sha256": "1a5ed1b876b19367ec3f16ae89ba49c70b99e30195883252eaa0135ee5a173e1",
+      "screenshot": {
+        "file": "slide-01.png",
+        "sha256": "2d77be72ae2bb99860f19d126290936b5ff858c555f6518910ec46fb508135c8",
+        "stable": true,
+        "attempts": 3
+      }
+    },
+    {
+      "index": 1,
+      "page": 2,
+      "id": "y2-w10-l06-02",
+      "role": "route",
+      "structure": {
+        "frame": true,
+        "page": true,
+        "visible_page_count": 1,
+        "heading": true,
+        "header": false,
+        "main": false,
+        "visible_body": true,
+        "footer": false,
+        "footer_kind": "route-bottom-reserve",
+        "footer_top": 1009,
+        "synthetic_footer": true
+      },
+      "coverage": {
+        "visible_element_count": 19,
+        "painted_box_count": 4,
+        "text_run_count": 10,
+        "glyph_count": 56,
+        "image_count": 4,
+        "loaded_image_count": 4,
+        "finite": true,
+        "footer": {
+          "kind": "route-bottom-reserve",
+          "top": 1009,
+          "synthetic": true
+        },
+        "content_bottom": 546,
+        "minimum_footer_gap": 463
+      },
+      "text_runs": [
+        {
+          "text": "今天我们会做什么",
+          "tag": "h1",
+          "classes": "",
+          "glyph_count": 8,
+          "bounds": {
+            "x": 96,
+            "y": 85,
+            "right": 688,
+            "bottom": 159,
+            "width": 592,
+            "height": 74
+          },
+          "font_px": 74,
+          "effective_font_px": 74,
+          "font_family": "KaiTi, \"Times New Roman\", serif",
+          "color": "rgb(23, 50, 77)",
+          "weight": "700"
+        },
+        {
+          "text": "听她的爱好",
+          "tag": "h2",
+          "classes": "",
+          "glyph_count": 5,
+          "bounds": {
+            "x": 117,
+            "y": 390,
+            "right": 337,
+            "bottom": 434,
+            "width": 220,
+            "height": 44
+          },
+          "font_px": 44,
+          "effective_font_px": 44,
+          "font_family": "KaiTi, \"Times New Roman\", serif",
+          "color": "rgb(23, 50, 77)",
+          "weight": "700"
+        },
+        {
+          "text": "活动1",
+          "tag": "p",
+          "classes": "route-range",
+          "glyph_count": 3,
+          "bounds": {
+            "x": 117,
+            "y": 446.594,
+            "right": 207,
+            "bottom": 482.594,
+            "width": 90,
+            "height": 36
+          },
+          "font_px": 36,
+          "effective_font_px": 36,
+          "font_family": "KaiTi, \"Times New Roman\", serif",
+          "color": "rgb(23, 50, 77)",
+          "weight": "400"
+        },
+        {
+          "text": "说参加",
+          "tag": "h2",
+          "classes": "",
+          "glyph_count": 3,
+          "bounds": {
+            "x": 555.5,
+            "y": 390,
+            "right": 687.5,
+            "bottom": 434,
+            "width": 132,
+            "height": 44
+          },
+          "font_px": 44,
+          "effective_font_px": 44,
+          "font_family": "KaiTi, \"Times New Roman\", serif",
+          "color": "rgb(23, 50, 77)",
+          "weight": "700"
+        },
+        {
+          "text": "合唱团的经过",
+          "tag": "h2",
+          "classes": "",
+          "glyph_count": 6,
+          "bounds": {
+            "x": 555.5,
+            "y": 440.594,
+            "right": 819.5,
+            "bottom": 484.594,
+            "width": 264,
+            "height": 44
+          },
+          "font_px": 44,
+          "effective_font_px": 44,
+          "font_family": "KaiTi, \"Times New Roman\", serif",
+          "color": "rgb(23, 50, 77)",
+          "weight": "700"
+        },
+        {
+          "text": "活动2",
+          "tag": "p",
+          "classes": "route-range",
+          "glyph_count": 3,
+          "bounds": {
+            "x": 555.5,
+            "y": 497.188,
+            "right": 645.5,
+            "bottom": 533.188,
+            "width": 90,
+            "height": 36
+          },
+          "font_px": 36,
+          "effective_font_px": 36,
+          "font_family": "KaiTi, \"Times New Roman\", serif",
+          "color": "rgb(23, 50, 77)",
+          "weight": "400"
+        },
+        {
+          "text": "说参加后的变化",
+          "tag": "h2",
+          "classes": "",
+          "glyph_count": 7,
+          "bounds": {
+            "x": 994,
+            "y": 390,
+            "right": 1302,
+            "bottom": 434,
+            "width": 308,
+            "height": 44
+          },
+          "font_px": 44,
+          "effective_font_px": 44,
+          "font_family": "KaiTi, \"Times New Roman\", serif",
+          "color": "rgb(23, 50, 77)",
+          "weight": "700"
+        },
+        {
+          "text": "活动3—4",
+          "tag": "p",
+          "classes": "route-range",
+          "glyph_count": 5,
+          "bounds": {
+            "x": 994,
+            "y": 446.594,
+            "right": 1138,
+            "bottom": 482.594,
+            "width": 144,
+            "height": 36
+          },
+          "font_px": 36,
+          "effective_font_px": 36,
+          "font_family": "KaiTi, \"Times New Roman\", serif",
+          "color": "rgb(23, 50, 77)",
+          "weight": "400"
+        },
+        {
+          "text": "有时间时采访同学并介绍",
+          "tag": "h2",
+          "classes": "",
+          "glyph_count": 11,
+          "bounds": {
+            "x": 1432.5,
+            "y": 390,
+            "right": 1784.5,
+            "bottom": 484.594,
+            "width": 352,
+            "height": 94.594
+          },
+          "font_px": 44,
+          "effective_font_px": 44,
+          "font_family": "KaiTi, \"Times New Roman\", serif",
+          "color": "rgb(23, 50, 77)",
+          "weight": "700"
+        },
+        {
+          "text": "活动5—6",
+          "tag": "p",
+          "classes": "route-range",
+          "glyph_count": 5,
+          "bounds": {
+            "x": 1432.5,
+            "y": 497.188,
+            "right": 1576.5,
+            "bottom": 533.188,
+            "width": 144,
+            "height": 36
+          },
+          "font_px": 36,
+          "effective_font_px": 36,
+          "font_family": "KaiTi, \"Times New Roman\", serif",
+          "color": "rgb(23, 50, 77)",
+          "weight": "400"
+        }
+      ],
+      "painted_boxes": [
+        {
+          "tag": "article",
+          "classes": "route-card",
+          "rect": {
+            "x": 96,
+            "y": 206,
+            "right": 508.5,
+            "bottom": 546,
+            "width": 412.5,
+            "height": 340
+          },
+          "background_color": "rgb(248, 251, 251)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "article",
+          "classes": "route-card",
+          "rect": {
+            "x": 534.5,
+            "y": 206,
+            "right": 947,
+            "bottom": 546,
+            "width": 412.5,
+            "height": 340
+          },
+          "background_color": "rgb(248, 251, 251)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "article",
+          "classes": "route-card",
+          "rect": {
+            "x": 973,
+            "y": 206,
+            "right": 1385.5,
+            "bottom": 546,
+            "width": 412.5,
+            "height": 340
+          },
+          "background_color": "rgb(248, 251, 251)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "article",
+          "classes": "route-card",
+          "rect": {
+            "x": 1411.5,
+            "y": 206,
+            "right": 1824,
+            "bottom": 546,
+            "width": 412.5,
+            "height": 340
+          },
+          "background_color": "rgb(248, 251, 251)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/icons/listen.png",
+          "alt": "",
+          "loaded": true,
+          "natural_width": 512,
+          "natural_height": 512,
+          "rect": {
+            "x": 212.25,
+            "y": 227,
+            "right": 392.25,
+            "bottom": 377,
+            "width": 180,
+            "height": 150
+          }
+        },
+        {
+          "src": "assets/icons/conversation.png",
+          "alt": "",
+          "loaded": true,
+          "natural_width": 512,
+          "natural_height": 512,
+          "rect": {
+            "x": 650.75,
+            "y": 227,
+            "right": 830.75,
+            "bottom": 377,
+            "width": 180,
+            "height": 150
+          }
+        },
+        {
+          "src": "assets/icons/notes.png",
+          "alt": "",
+          "loaded": true,
+          "natural_width": 512,
+          "natural_height": 512,
+          "rect": {
+            "x": 1089.25,
+            "y": 227,
+            "right": 1269.25,
+            "bottom": 377,
+            "width": 180,
+            "height": 150
+          }
+        },
+        {
+          "src": "assets/icons/book-pencil.png",
+          "alt": "",
+          "loaded": true,
+          "natural_width": 512,
+          "natural_height": 512,
+          "rect": {
+            "x": 1527.75,
+            "y": 227,
+            "right": 1707.75,
+            "bottom": 377,
+            "width": 180,
+            "height": 150
+          }
+        }
+      ],
+      "issues": [],
+      "measurement_sha256": "42c2e886f1ae57aec69ef5dbdc206cd82bfe356670f72bc813cc5c1853e3a588",
+      "screenshot": {
+        "file": "slide-02.png",
+        "sha256": "961250041a974b1ee8d6bcd78c04d086f84e83da8efe5cb4ad769a2c6422fdd3",
+        "stable": true,
+        "attempts": 3
+      }
+    },
+    {
+      "index": 2,
+      "page": 3,
+      "id": "y2-w10-l06-03",
+      "role": "activity",
+      "structure": {
+        "frame": true,
+        "page": true,
+        "visible_page_count": 1,
+        "heading": true,
+        "header": true,
+        "main": false,
+        "visible_body": true,
+        "footer": true,
+        "footer_kind": "semantic",
+        "footer_top": 1009,
+        "synthetic_footer": false
+      },
+      "coverage": {
+        "visible_element_count": 24,
+        "painted_box_count": 8,
+        "text_run_count": 15,
+        "glyph_count": 110,
+        "image_count": 1,
+        "loaded_image_count": 1,
+        "finite": true,
+        "footer": {
+          "kind": "semantic",
+          "top": 1009,
+          "synthetic": false
+        },
+        "content_bottom": 757.281,
+        "minimum_footer_gap": 251.719
+      },
+      "text_runs": [
+        {
+          "text": "第6课 · 实体课 · 活动1",
+          "tag": "div",
+          "classes": "lesson-tag",
+          "glyph_count": 11,
+          "bounds": {
+            "x": 96,
+            "y": 76,
+            "right": 598.688,
+            "bottom": 133,
+            "width": 502.688,
+            "height": 57
+          },
+          "font_px": 52,
+          "effective_font_px": 52,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "听爱好",
+          "tag": "h1",
+          "classes": "",
+          "glyph_count": 3,
+          "bounds": {
+            "x": 96,
+            "y": 146.391,
+            "right": 315,
+            "bottom": 228.391,
+            "width": 219,
+            "height": 82
+          },
+          "font_px": 74,
+          "effective_font_px": 74,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "750"
+        },
+        {
+          "text": "Audio 6-4",
+          "tag": "div",
+          "classes": "audio-label",
+          "glyph_count": 8,
+          "bounds": {
+            "x": 1701.5,
+            "y": 26,
+            "right": 1824,
+            "bottom": 59,
+            "width": 122.5,
+            "height": 33
+          },
+          "font_px": 30,
+          "effective_font_px": 30,
+          "font_family": "\"Times New Roman\", serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        },
+        {
+          "text": "听录音",
+          "tag": "div",
+          "classes": "listen-strong",
+          "glyph_count": 3,
+          "bounds": {
+            "x": 130,
+            "y": 445.297,
+            "right": 292,
+            "bottom": 505.297,
+            "width": 162,
+            "height": 60
+          },
+          "font_px": 54,
+          "effective_font_px": 54,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "先看问题，",
+          "tag": "p",
+          "classes": "",
+          "glyph_count": 5,
+          "bounds": {
+            "x": 130,
+            "y": 533.094,
+            "right": 355,
+            "bottom": 583.094,
+            "width": 225,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        },
+        {
+          "text": "听时记关键词。",
+          "tag": "p",
+          "classes": "",
+          "glyph_count": 7,
+          "bounds": {
+            "x": 130,
+            "y": 590.688,
+            "right": 445,
+            "bottom": 640.688,
+            "width": 315,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        },
+        {
+          "text": "1",
+          "tag": "span",
+          "classes": "q-mark",
+          "glyph_count": 1,
+          "bounds": {
+            "x": 585.063,
+            "y": 324.156,
+            "right": 604.063,
+            "bottom": 366.156,
+            "width": 19,
+            "height": 42
+          },
+          "font_px": 38,
+          "effective_font_px": 38,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "大岛学什么专业？",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 8,
+          "bounds": {
+            "x": 641.563,
+            "y": 317.953,
+            "right": 1041.563,
+            "bottom": 373.953,
+            "width": 400,
+            "height": 56
+          },
+          "font_px": 50,
+          "effective_font_px": 50,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "2",
+          "tag": "span",
+          "classes": "q-mark",
+          "glyph_count": 1,
+          "bounds": {
+            "x": 585.063,
+            "y": 457.484,
+            "right": 604.063,
+            "bottom": 499.484,
+            "width": 19,
+            "height": 42
+          },
+          "font_px": 38,
+          "effective_font_px": 38,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "她有哪些业余爱好？",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 9,
+          "bounds": {
+            "x": 641.563,
+            "y": 451.281,
+            "right": 1091.563,
+            "bottom": 507.281,
+            "width": 450,
+            "height": 56
+          },
+          "font_px": 50,
+          "effective_font_px": 50,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "3",
+          "tag": "span",
+          "classes": "q-mark",
+          "glyph_count": 1,
+          "bounds": {
+            "x": 585.063,
+            "y": 590.813,
+            "right": 604.063,
+            "bottom": 632.813,
+            "width": 19,
+            "height": 42
+          },
+          "font_px": 38,
+          "effective_font_px": 38,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "她为什么喜欢看话剧？",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 10,
+          "bounds": {
+            "x": 641.563,
+            "y": 584.609,
+            "right": 1141.563,
+            "bottom": 640.609,
+            "width": 500,
+            "height": 56
+          },
+          "font_px": 50,
+          "effective_font_px": 50,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "和同伴核对。每人说一项爱好，以及她喜欢看话剧的一个原因。",
+          "tag": "p",
+          "classes": "retell-instruction",
+          "glyph_count": 28,
+          "bounds": {
+            "x": 96,
+            "y": 707.281,
+            "right": 1356,
+            "bottom": 757.281,
+            "width": 1260,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "博雅汉语 · 准中级听说",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 10,
+          "bounds": {
+            "x": 96,
+            "y": 1009,
+            "right": 391,
+            "bottom": 1042,
+            "width": 295,
+            "height": 33
+          },
+          "font_px": 30,
+          "effective_font_px": 30,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        },
+        {
+          "text": "03 / 08",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 5,
+          "bounds": {
+            "x": 1740.656,
+            "y": 1009,
+            "right": 1824,
+            "bottom": 1042,
+            "width": 83.344,
+            "height": 33
+          },
+          "font_px": 30,
+          "effective_font_px": 30,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        }
+      ],
+      "painted_boxes": [
+        {
+          "tag": "div",
+          "classes": "teal-rule",
+          "rect": {
+            "x": 96,
+            "y": 250.297,
+            "right": 170,
+            "bottom": 257.297,
+            "width": 74,
+            "height": 7
+          },
+          "background_color": "rgb(8, 126, 139)",
+          "background_image": "none",
+          "border_radius": "4px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "div",
+          "classes": "listen-callout",
+          "rect": {
+            "x": 96,
+            "y": 285.297,
+            "right": 510.563,
+            "bottom": 673.281,
+            "width": 414.563,
+            "height": 387.984
+          },
+          "background_color": "rgb(247, 250, 250)",
+          "background_image": "none",
+          "border_radius": "24px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "div",
+          "classes": "question-card",
+          "rect": {
+            "x": 542.563,
+            "y": 285.297,
+            "right": 1824,
+            "bottom": 406.625,
+            "width": 1281.438,
+            "height": 121.328
+          },
+          "background_color": "rgb(247, 250, 250)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "span",
+          "classes": "q-mark",
+          "rect": {
+            "x": 567.563,
+            "y": 318.953,
+            "right": 621.563,
+            "bottom": 372.953,
+            "width": 54,
+            "height": 54
+          },
+          "background_color": "rgb(230, 242, 242)",
+          "background_image": "none",
+          "border_radius": "50%",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "div",
+          "classes": "question-card",
+          "rect": {
+            "x": 542.563,
+            "y": 418.625,
+            "right": 1824,
+            "bottom": 539.953,
+            "width": 1281.438,
+            "height": 121.328
+          },
+          "background_color": "rgb(247, 250, 250)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "span",
+          "classes": "q-mark",
+          "rect": {
+            "x": 567.563,
+            "y": 452.281,
+            "right": 621.563,
+            "bottom": 506.281,
+            "width": 54,
+            "height": 54
+          },
+          "background_color": "rgb(230, 242, 242)",
+          "background_image": "none",
+          "border_radius": "50%",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "div",
+          "classes": "question-card",
+          "rect": {
+            "x": 542.563,
+            "y": 551.953,
+            "right": 1824,
+            "bottom": 673.281,
+            "width": 1281.438,
+            "height": 121.328
+          },
+          "background_color": "rgb(247, 250, 250)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "span",
+          "classes": "q-mark",
+          "rect": {
+            "x": 567.563,
+            "y": 585.609,
+            "right": 621.563,
+            "bottom": 639.609,
+            "width": 54,
+            "height": 54
+          },
+          "background_color": "rgb(230, 242, 242)",
+          "background_image": "none",
+          "border_radius": "50%",
+          "box_shadow": "none"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/icons/listen.png",
+          "alt": "",
+          "loaded": true,
+          "natural_width": 512,
+          "natural_height": 512,
+          "rect": {
+            "x": 130,
+            "y": 313.297,
+            "right": 242,
+            "bottom": 425.297,
+            "width": 112,
+            "height": 112
+          }
+        }
+      ],
+      "issues": [],
+      "measurement_sha256": "5fad28d5ff0a8be7e505472916404b56c4489cfb9359a13481d9111d0f81288c",
+      "screenshot": {
+        "file": "slide-03.png",
+        "sha256": "c34f0bdce81b8044024e566fd84588d7b9c34ab14ecbc461e3cc81a858937b7e",
+        "stable": true,
+        "attempts": 3
+      }
+    },
+    {
+      "index": 3,
+      "page": 4,
+      "id": "y2-w10-l06-04",
+      "role": "activity",
+      "structure": {
+        "frame": true,
+        "page": true,
+        "visible_page_count": 1,
+        "heading": true,
+        "header": true,
+        "main": false,
+        "visible_body": true,
+        "footer": true,
+        "footer_kind": "semantic",
+        "footer_top": 1009,
+        "synthetic_footer": false
+      },
+      "coverage": {
+        "visible_element_count": 25,
+        "painted_box_count": 8,
+        "text_run_count": 17,
+        "glyph_count": 162,
+        "image_count": 1,
+        "loaded_image_count": 1,
+        "finite": true,
+        "footer": {
+          "kind": "semantic",
+          "top": 1009,
+          "synthetic": false
+        },
+        "content_bottom": 893.375,
+        "minimum_footer_gap": 115.625
+      },
+      "text_runs": [
+        {
+          "text": "第6课 · 实体课 · 活动2",
+          "tag": "div",
+          "classes": "lesson-tag",
+          "glyph_count": 11,
+          "bounds": {
+            "x": 96,
+            "y": 76,
+            "right": 598.688,
+            "bottom": 133,
+            "width": 502.688,
+            "height": 57
+          },
+          "font_px": 52,
+          "effective_font_px": 52,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "她为什么参加？",
+          "tag": "h1",
+          "classes": "",
+          "glyph_count": 7,
+          "bounds": {
+            "x": 96,
+            "y": 146.391,
+            "right": 607,
+            "bottom": 228.391,
+            "width": 511,
+            "height": 82
+          },
+          "font_px": 74,
+          "effective_font_px": 74,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "750"
+        },
+        {
+          "text": "Audio 6-5",
+          "tag": "div",
+          "classes": "audio-label",
+          "glyph_count": 8,
+          "bounds": {
+            "x": 1701.5,
+            "y": 26,
+            "right": 1824,
+            "bottom": 59,
+            "width": 122.5,
+            "height": 33
+          },
+          "font_px": 30,
+          "effective_font_px": 30,
+          "font_family": "\"Times New Roman\", serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        },
+        {
+          "text": "听录音",
+          "tag": "div",
+          "classes": "listen-strong",
+          "glyph_count": 3,
+          "bounds": {
+            "x": 130,
+            "y": 445.297,
+            "right": 292,
+            "bottom": 505.297,
+            "width": 162,
+            "height": 60
+          },
+          "font_px": 54,
+          "effective_font_px": 54,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "先看问题，",
+          "tag": "p",
+          "classes": "",
+          "glyph_count": 5,
+          "bounds": {
+            "x": 130,
+            "y": 533.094,
+            "right": 355,
+            "bottom": 583.094,
+            "width": 225,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        },
+        {
+          "text": "听时记关键词。",
+          "tag": "p",
+          "classes": "",
+          "glyph_count": 7,
+          "bounds": {
+            "x": 130,
+            "y": 590.688,
+            "right": 445,
+            "bottom": 640.688,
+            "width": 315,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        },
+        {
+          "text": "课本 P54—55",
+          "tag": "p",
+          "classes": "",
+          "glyph_count": 8,
+          "bounds": {
+            "x": 130,
+            "y": 648.281,
+            "right": 391.281,
+            "bottom": 698.281,
+            "width": 261.281,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        },
+        {
+          "text": "1",
+          "tag": "span",
+          "classes": "q-mark",
+          "glyph_count": 1,
+          "bounds": {
+            "x": 585.063,
+            "y": 333.75,
+            "right": 604.063,
+            "bottom": 375.75,
+            "width": 19,
+            "height": 42
+          },
+          "font_px": 38,
+          "effective_font_px": 38,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "大岛原来对唱歌有什么想法？",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 13,
+          "bounds": {
+            "x": 641.563,
+            "y": 327.547,
+            "right": 1291.563,
+            "bottom": 383.547,
+            "width": 650,
+            "height": 56
+          },
+          "font_px": 50,
+          "effective_font_px": 50,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "2",
+          "tag": "span",
+          "classes": "q-mark",
+          "glyph_count": 1,
+          "bounds": {
+            "x": 585.063,
+            "y": 486.281,
+            "right": 604.063,
+            "bottom": 528.281,
+            "width": 19,
+            "height": 42
+          },
+          "font_px": 38,
+          "effective_font_px": 38,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "比赛前发生了什么？她为什么答应参加？",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 18,
+          "bounds": {
+            "x": 641.563,
+            "y": 480.078,
+            "right": 1541.563,
+            "bottom": 536.078,
+            "width": 900,
+            "height": 56
+          },
+          "font_px": 50,
+          "effective_font_px": 50,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "3",
+          "tag": "span",
+          "classes": "q-mark",
+          "glyph_count": 1,
+          "bounds": {
+            "x": 585.063,
+            "y": 638.813,
+            "right": 604.063,
+            "bottom": 680.813,
+            "width": 19,
+            "height": 42
+          },
+          "font_px": 38,
+          "effective_font_px": 38,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "比赛结果怎样？比赛后又发生了什么？",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 17,
+          "bounds": {
+            "x": 641.563,
+            "y": 632.609,
+            "right": 1491.563,
+            "bottom": 688.609,
+            "width": 850,
+            "height": 56
+          },
+          "font_px": 50,
+          "effective_font_px": 50,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "两人轮流讲经过；听者问一个没听清的问题，说话的人回答。",
+          "tag": "p",
+          "classes": "retell-instruction",
+          "glyph_count": 27,
+          "bounds": {
+            "x": 96,
+            "y": 764.875,
+            "right": 1311,
+            "bottom": 814.875,
+            "width": 1215,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "可用词句：住院、代替、答应、邀请、同意。",
+          "tag": "p",
+          "classes": "word-support",
+          "glyph_count": 20,
+          "bounds": {
+            "x": 96,
+            "y": 843.375,
+            "right": 996,
+            "bottom": 893.375,
+            "width": 900,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "400"
+        },
+        {
+          "text": "博雅汉语 · 准中级听说",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 10,
+          "bounds": {
+            "x": 96,
+            "y": 1009,
+            "right": 391,
+            "bottom": 1042,
+            "width": 295,
+            "height": 33
+          },
+          "font_px": 30,
+          "effective_font_px": 30,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        },
+        {
+          "text": "04 / 08",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 5,
+          "bounds": {
+            "x": 1740.656,
+            "y": 1009,
+            "right": 1824,
+            "bottom": 1042,
+            "width": 83.344,
+            "height": 33
+          },
+          "font_px": 30,
+          "effective_font_px": 30,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        }
+      ],
+      "painted_boxes": [
+        {
+          "tag": "div",
+          "classes": "teal-rule",
+          "rect": {
+            "x": 96,
+            "y": 250.297,
+            "right": 170,
+            "bottom": 257.297,
+            "width": 74,
+            "height": 7
+          },
+          "background_color": "rgb(8, 126, 139)",
+          "background_image": "none",
+          "border_radius": "4px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "div",
+          "classes": "listen-callout",
+          "rect": {
+            "x": 96,
+            "y": 285.297,
+            "right": 510.563,
+            "bottom": 730.875,
+            "width": 414.563,
+            "height": 445.578
+          },
+          "background_color": "rgb(247, 250, 250)",
+          "background_image": "none",
+          "border_radius": "24px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "div",
+          "classes": "question-card",
+          "rect": {
+            "x": 542.563,
+            "y": 285.297,
+            "right": 1824,
+            "bottom": 425.813,
+            "width": 1281.438,
+            "height": 140.516
+          },
+          "background_color": "rgb(247, 250, 250)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "span",
+          "classes": "q-mark",
+          "rect": {
+            "x": 567.563,
+            "y": 328.547,
+            "right": 621.563,
+            "bottom": 382.547,
+            "width": 54,
+            "height": 54
+          },
+          "background_color": "rgb(230, 242, 242)",
+          "background_image": "none",
+          "border_radius": "50%",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "div",
+          "classes": "question-card",
+          "rect": {
+            "x": 542.563,
+            "y": 437.813,
+            "right": 1824,
+            "bottom": 578.344,
+            "width": 1281.438,
+            "height": 140.531
+          },
+          "background_color": "rgb(247, 250, 250)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "span",
+          "classes": "q-mark",
+          "rect": {
+            "x": 567.563,
+            "y": 481.078,
+            "right": 621.563,
+            "bottom": 535.078,
+            "width": 54,
+            "height": 54
+          },
+          "background_color": "rgb(230, 242, 242)",
+          "background_image": "none",
+          "border_radius": "50%",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "div",
+          "classes": "question-card",
+          "rect": {
+            "x": 542.563,
+            "y": 590.344,
+            "right": 1824,
+            "bottom": 730.875,
+            "width": 1281.438,
+            "height": 140.531
+          },
+          "background_color": "rgb(247, 250, 250)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "span",
+          "classes": "q-mark",
+          "rect": {
+            "x": 567.563,
+            "y": 633.609,
+            "right": 621.563,
+            "bottom": 687.609,
+            "width": 54,
+            "height": 54
+          },
+          "background_color": "rgb(230, 242, 242)",
+          "background_image": "none",
+          "border_radius": "50%",
+          "box_shadow": "none"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/icons/listen.png",
+          "alt": "",
+          "loaded": true,
+          "natural_width": 512,
+          "natural_height": 512,
+          "rect": {
+            "x": 130,
+            "y": 313.297,
+            "right": 242,
+            "bottom": 425.297,
+            "width": 112,
+            "height": 112
+          }
+        }
+      ],
+      "issues": [],
+      "measurement_sha256": "56e285b75c3d63e105fa1517759f68ba6db986aa6bc5552b2048a581cdf87885",
+      "screenshot": {
+        "file": "slide-04.png",
+        "sha256": "046f791b4a5d1b30a2c16578a960a381beb8431d8cbbfa7c99ed934646c32671",
+        "stable": true,
+        "attempts": 3
+      }
+    },
+    {
+      "index": 4,
+      "page": 5,
+      "id": "y2-w10-l06-05",
+      "role": "activity",
+      "structure": {
+        "frame": true,
+        "page": true,
+        "visible_page_count": 1,
+        "heading": true,
+        "header": true,
+        "main": false,
+        "visible_body": true,
+        "footer": true,
+        "footer_kind": "semantic",
+        "footer_top": 1009,
+        "synthetic_footer": false
+      },
+      "coverage": {
+        "visible_element_count": 24,
+        "painted_box_count": 8,
+        "text_run_count": 15,
+        "glyph_count": 125,
+        "image_count": 1,
+        "loaded_image_count": 1,
+        "finite": true,
+        "footer": {
+          "kind": "semantic",
+          "top": 1009,
+          "synthetic": false
+        },
+        "content_bottom": 757.281,
+        "minimum_footer_gap": 251.719
+      },
+      "text_runs": [
+        {
+          "text": "第6课 · 实体课 · 活动3",
+          "tag": "div",
+          "classes": "lesson-tag",
+          "glyph_count": 11,
+          "bounds": {
+            "x": 96,
+            "y": 76,
+            "right": 598.688,
+            "bottom": 133,
+            "width": 502.688,
+            "height": 57
+          },
+          "font_px": 52,
+          "effective_font_px": 52,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "参加以后的变化",
+          "tag": "h1",
+          "classes": "",
+          "glyph_count": 7,
+          "bounds": {
+            "x": 96,
+            "y": 146.391,
+            "right": 607,
+            "bottom": 228.391,
+            "width": 511,
+            "height": 82
+          },
+          "font_px": 74,
+          "effective_font_px": 74,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "750"
+        },
+        {
+          "text": "Audio 6-6",
+          "tag": "div",
+          "classes": "audio-label",
+          "glyph_count": 8,
+          "bounds": {
+            "x": 1701.5,
+            "y": 26,
+            "right": 1824,
+            "bottom": 59,
+            "width": 122.5,
+            "height": 33
+          },
+          "font_px": 30,
+          "effective_font_px": 30,
+          "font_family": "\"Times New Roman\", serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        },
+        {
+          "text": "听录音",
+          "tag": "div",
+          "classes": "listen-strong",
+          "glyph_count": 3,
+          "bounds": {
+            "x": 130,
+            "y": 445.297,
+            "right": 292,
+            "bottom": 505.297,
+            "width": 162,
+            "height": 60
+          },
+          "font_px": 54,
+          "effective_font_px": 54,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "先看问题，",
+          "tag": "p",
+          "classes": "",
+          "glyph_count": 5,
+          "bounds": {
+            "x": 130,
+            "y": 533.094,
+            "right": 355,
+            "bottom": 583.094,
+            "width": 225,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        },
+        {
+          "text": "听时记关键词。",
+          "tag": "p",
+          "classes": "",
+          "glyph_count": 7,
+          "bounds": {
+            "x": 130,
+            "y": 590.688,
+            "right": 445,
+            "bottom": 640.688,
+            "width": 315,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        },
+        {
+          "text": "1",
+          "tag": "span",
+          "classes": "q-mark",
+          "glyph_count": 1,
+          "bounds": {
+            "x": 585.063,
+            "y": 324.156,
+            "right": 604.063,
+            "bottom": 366.156,
+            "width": 19,
+            "height": 42
+          },
+          "font_px": 38,
+          "effective_font_px": 38,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "每周排练几个晚上？",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 9,
+          "bounds": {
+            "x": 641.563,
+            "y": 317.953,
+            "right": 1091.563,
+            "bottom": 373.953,
+            "width": 450,
+            "height": 56
+          },
+          "font_px": 50,
+          "effective_font_px": 50,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "2",
+          "tag": "span",
+          "classes": "q-mark",
+          "glyph_count": 1,
+          "bounds": {
+            "x": 585.063,
+            "y": 457.484,
+            "right": 604.063,
+            "bottom": 499.484,
+            "width": 19,
+            "height": 42
+          },
+          "font_px": 38,
+          "effective_font_px": 38,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "用什么语言交流？唱哪些语言的歌？",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 16,
+          "bounds": {
+            "x": 641.563,
+            "y": 451.281,
+            "right": 1441.563,
+            "bottom": 507.281,
+            "width": 800,
+            "height": 56
+          },
+          "font_px": 50,
+          "effective_font_px": 50,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "3",
+          "tag": "span",
+          "classes": "q-mark",
+          "glyph_count": 1,
+          "bounds": {
+            "x": 585.063,
+            "y": 590.813,
+            "right": 604.063,
+            "bottom": 632.813,
+            "width": 19,
+            "height": 42
+          },
+          "font_px": 38,
+          "effective_font_px": 38,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "大岛有什么收获？做什么的时间少了？",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 17,
+          "bounds": {
+            "x": 641.563,
+            "y": 584.609,
+            "right": 1491.563,
+            "bottom": 640.609,
+            "width": 850,
+            "height": 56
+          },
+          "font_px": 50,
+          "effective_font_px": 50,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "自己记，再和同伴核对。每人说一项收获和一项变化。",
+          "tag": "p",
+          "classes": "retell-instruction",
+          "glyph_count": 24,
+          "bounds": {
+            "x": 96,
+            "y": 707.281,
+            "right": 1176,
+            "bottom": 757.281,
+            "width": 1080,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "博雅汉语 · 准中级听说",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 10,
+          "bounds": {
+            "x": 96,
+            "y": 1009,
+            "right": 391,
+            "bottom": 1042,
+            "width": 295,
+            "height": 33
+          },
+          "font_px": 30,
+          "effective_font_px": 30,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        },
+        {
+          "text": "05 / 08",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 5,
+          "bounds": {
+            "x": 1740.656,
+            "y": 1009,
+            "right": 1824,
+            "bottom": 1042,
+            "width": 83.344,
+            "height": 33
+          },
+          "font_px": 30,
+          "effective_font_px": 30,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        }
+      ],
+      "painted_boxes": [
+        {
+          "tag": "div",
+          "classes": "teal-rule",
+          "rect": {
+            "x": 96,
+            "y": 250.297,
+            "right": 170,
+            "bottom": 257.297,
+            "width": 74,
+            "height": 7
+          },
+          "background_color": "rgb(8, 126, 139)",
+          "background_image": "none",
+          "border_radius": "4px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "div",
+          "classes": "listen-callout",
+          "rect": {
+            "x": 96,
+            "y": 285.297,
+            "right": 510.563,
+            "bottom": 673.281,
+            "width": 414.563,
+            "height": 387.984
+          },
+          "background_color": "rgb(247, 250, 250)",
+          "background_image": "none",
+          "border_radius": "24px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "div",
+          "classes": "question-card",
+          "rect": {
+            "x": 542.563,
+            "y": 285.297,
+            "right": 1824,
+            "bottom": 406.625,
+            "width": 1281.438,
+            "height": 121.328
+          },
+          "background_color": "rgb(247, 250, 250)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "span",
+          "classes": "q-mark",
+          "rect": {
+            "x": 567.563,
+            "y": 318.953,
+            "right": 621.563,
+            "bottom": 372.953,
+            "width": 54,
+            "height": 54
+          },
+          "background_color": "rgb(230, 242, 242)",
+          "background_image": "none",
+          "border_radius": "50%",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "div",
+          "classes": "question-card",
+          "rect": {
+            "x": 542.563,
+            "y": 418.625,
+            "right": 1824,
+            "bottom": 539.953,
+            "width": 1281.438,
+            "height": 121.328
+          },
+          "background_color": "rgb(247, 250, 250)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "span",
+          "classes": "q-mark",
+          "rect": {
+            "x": 567.563,
+            "y": 452.281,
+            "right": 621.563,
+            "bottom": 506.281,
+            "width": 54,
+            "height": 54
+          },
+          "background_color": "rgb(230, 242, 242)",
+          "background_image": "none",
+          "border_radius": "50%",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "div",
+          "classes": "question-card",
+          "rect": {
+            "x": 542.563,
+            "y": 551.953,
+            "right": 1824,
+            "bottom": 673.281,
+            "width": 1281.438,
+            "height": 121.328
+          },
+          "background_color": "rgb(247, 250, 250)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "span",
+          "classes": "q-mark",
+          "rect": {
+            "x": 567.563,
+            "y": 585.609,
+            "right": 621.563,
+            "bottom": 639.609,
+            "width": 54,
+            "height": 54
+          },
+          "background_color": "rgb(230, 242, 242)",
+          "background_image": "none",
+          "border_radius": "50%",
+          "box_shadow": "none"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/icons/listen.png",
+          "alt": "",
+          "loaded": true,
+          "natural_width": 512,
+          "natural_height": 512,
+          "rect": {
+            "x": 130,
+            "y": 313.297,
+            "right": 242,
+            "bottom": 425.297,
+            "width": 112,
+            "height": 112
+          }
+        }
+      ],
+      "issues": [],
+      "measurement_sha256": "dc09a8ad532c5642453c55b7f8ada5534c80a9b6b19c6105031be30e19911e71",
+      "screenshot": {
+        "file": "slide-05.png",
+        "sha256": "2a7ba2480d0ee43637065f596cde374f6ff8bc223737be5e2c43274d2ec29db5",
+        "stable": true,
+        "attempts": 3
+      }
+    },
+    {
+      "index": 5,
+      "page": 6,
+      "id": "y2-w10-l06-06",
+      "role": "activity",
+      "structure": {
+        "frame": true,
+        "page": true,
+        "visible_page_count": 1,
+        "heading": true,
+        "header": true,
+        "main": false,
+        "visible_body": true,
+        "footer": true,
+        "footer_kind": "semantic",
+        "footer_top": 1009,
+        "synthetic_footer": false
+      },
+      "coverage": {
+        "visible_element_count": 17,
+        "painted_box_count": 3,
+        "text_run_count": 13,
+        "glyph_count": 106,
+        "image_count": 2,
+        "loaded_image_count": 2,
+        "finite": true,
+        "footer": {
+          "kind": "semantic",
+          "top": 1009,
+          "synthetic": false
+        },
+        "content_bottom": 889.797,
+        "minimum_footer_gap": 119.203
+      },
+      "text_runs": [
+        {
+          "text": "第6课 · 实体课 · 活动4",
+          "tag": "div",
+          "classes": "lesson-tag",
+          "glyph_count": 11,
+          "bounds": {
+            "x": 96,
+            "y": 76,
+            "right": 598.688,
+            "bottom": 133,
+            "width": 502.688,
+            "height": 57
+          },
+          "font_px": 52,
+          "effective_font_px": 52,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "介绍她的经历",
+          "tag": "h1",
+          "classes": "",
+          "glyph_count": 6,
+          "bounds": {
+            "x": 96,
+            "y": 146.391,
+            "right": 534,
+            "bottom": 228.391,
+            "width": 438,
+            "height": 82
+          },
+          "font_px": 74,
+          "effective_font_px": 74,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "750"
+        },
+        {
+          "text": "看笔记，向同伴介绍大岛。",
+          "tag": "p",
+          "classes": "retell-instruction",
+          "glyph_count": 12,
+          "bounds": {
+            "x": 96,
+            "y": 289.297,
+            "right": 636,
+            "bottom": 339.297,
+            "width": 540,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "她喜欢什么？",
+          "tag": "strong",
+          "classes": "",
+          "glyph_count": 6,
+          "bounds": {
+            "x": 347,
+            "y": 509.797,
+            "right": 641,
+            "bottom": 564.797,
+            "width": 294,
+            "height": 55
+          },
+          "font_px": 49,
+          "effective_font_px": 49,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "700"
+        },
+        {
+          "text": "怎样进入合唱团？",
+          "tag": "strong",
+          "classes": "",
+          "glyph_count": 8,
+          "bounds": {
+            "x": 298,
+            "y": 574.469,
+            "right": 690,
+            "bottom": 629.469,
+            "width": 392,
+            "height": 55
+          },
+          "font_px": 49,
+          "effective_font_px": 49,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "700"
+        },
+        {
+          "text": "参加后有什么变化？",
+          "tag": "strong",
+          "classes": "",
+          "glyph_count": 9,
+          "bounds": {
+            "x": 273.5,
+            "y": 639.141,
+            "right": 714.5,
+            "bottom": 694.141,
+            "width": 441,
+            "height": 55
+          },
+          "font_px": 49,
+          "effective_font_px": 49,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "700"
+        },
+        {
+          "text": "→",
+          "tag": "div",
+          "classes": "paired-arrow",
+          "glyph_count": 1,
+          "bounds": {
+            "x": 925,
+            "y": 552.797,
+            "right": 995,
+            "bottom": 630.797,
+            "width": 70,
+            "height": 78
+          },
+          "font_px": 70,
+          "effective_font_px": 70,
+          "font_family": "Arial, sans-serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "讲清这三部分。",
+          "tag": "strong",
+          "classes": "",
+          "glyph_count": 7,
+          "bounds": {
+            "x": 1254.5,
+            "y": 509.797,
+            "right": 1597.5,
+            "bottom": 564.797,
+            "width": 343,
+            "height": 55
+          },
+          "font_px": 49,
+          "effective_font_px": 49,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "700"
+        },
+        {
+          "text": "听者问一个问题，",
+          "tag": "strong",
+          "classes": "",
+          "glyph_count": 8,
+          "bounds": {
+            "x": 1230,
+            "y": 574.469,
+            "right": 1622,
+            "bottom": 629.469,
+            "width": 392,
+            "height": 55
+          },
+          "font_px": 49,
+          "effective_font_px": 49,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "700"
+        },
+        {
+          "text": "说话的人回答。",
+          "tag": "strong",
+          "classes": "",
+          "glyph_count": 7,
+          "bounds": {
+            "x": 1254.5,
+            "y": 639.141,
+            "right": 1597.5,
+            "bottom": 694.141,
+            "width": 343,
+            "height": 55
+          },
+          "font_px": 49,
+          "effective_font_px": 49,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "700"
+        },
+        {
+          "text": "交换角色，再各自补充或改正一处。",
+          "tag": "p",
+          "classes": "retell-instruction",
+          "glyph_count": 16,
+          "bounds": {
+            "x": 96,
+            "y": 839.797,
+            "right": 816,
+            "bottom": 889.797,
+            "width": 720,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "博雅汉语 · 准中级听说",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 10,
+          "bounds": {
+            "x": 96,
+            "y": 1009,
+            "right": 391,
+            "bottom": 1042,
+            "width": 295,
+            "height": 33
+          },
+          "font_px": 30,
+          "effective_font_px": 30,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        },
+        {
+          "text": "06 / 08",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 5,
+          "bounds": {
+            "x": 1740.656,
+            "y": 1009,
+            "right": 1824,
+            "bottom": 1042,
+            "width": 83.344,
+            "height": 33
+          },
+          "font_px": 30,
+          "effective_font_px": 30,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        }
+      ],
+      "painted_boxes": [
+        {
+          "tag": "div",
+          "classes": "teal-rule",
+          "rect": {
+            "x": 96,
+            "y": 250.297,
+            "right": 170,
+            "bottom": 257.297,
+            "width": 74,
+            "height": 7
+          },
+          "background_color": "rgb(8, 126, 139)",
+          "background_image": "none",
+          "border_radius": "4px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "article",
+          "classes": "paired-card",
+          "rect": {
+            "x": 96,
+            "y": 376.797,
+            "right": 892,
+            "bottom": 806.797,
+            "width": 796,
+            "height": 430
+          },
+          "background_color": "rgb(247, 250, 250)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "article",
+          "classes": "paired-card",
+          "rect": {
+            "x": 1028,
+            "y": 376.797,
+            "right": 1824,
+            "bottom": 806.797,
+            "width": 796,
+            "height": 430
+          },
+          "background_color": "rgb(247, 250, 250)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/icons/notes.png",
+          "alt": "",
+          "loaded": true,
+          "natural_width": 512,
+          "natural_height": 512,
+          "rect": {
+            "x": 449,
+            "y": 405.797,
+            "right": 539,
+            "bottom": 495.797,
+            "width": 90,
+            "height": 90
+          }
+        },
+        {
+          "src": "assets/icons/conversation.png",
+          "alt": "",
+          "loaded": true,
+          "natural_width": 512,
+          "natural_height": 512,
+          "rect": {
+            "x": 1381,
+            "y": 405.797,
+            "right": 1471,
+            "bottom": 495.797,
+            "width": 90,
+            "height": 90
+          }
+        }
+      ],
+      "issues": [],
+      "measurement_sha256": "2882614b41dc2e543e55261382a71767bf666584f055f8d013a71c2858dc80bf",
+      "screenshot": {
+        "file": "slide-06.png",
+        "sha256": "2991c506b27af109215ab3afbe54f0c8f440734a820e10c753042eca2972283a",
+        "stable": true,
+        "attempts": 3
+      }
+    },
+    {
+      "index": 6,
+      "page": 7,
+      "id": "y2-w10-l06-07",
+      "role": "activity",
+      "structure": {
+        "frame": true,
+        "page": true,
+        "visible_page_count": 1,
+        "heading": true,
+        "header": true,
+        "main": false,
+        "visible_body": true,
+        "footer": true,
+        "footer_kind": "semantic",
+        "footer_top": 1009,
+        "synthetic_footer": false
+      },
+      "coverage": {
+        "visible_element_count": 19,
+        "painted_box_count": 3,
+        "text_run_count": 15,
+        "glyph_count": 160,
+        "image_count": 2,
+        "loaded_image_count": 2,
+        "finite": true,
+        "footer": {
+          "kind": "semantic",
+          "top": 1009,
+          "synthetic": false
+        },
+        "content_bottom": 889.797,
+        "minimum_footer_gap": 119.203
+      },
+      "text_runs": [
+        {
+          "text": "第6课 · 实体课 · 活动5",
+          "tag": "div",
+          "classes": "lesson-tag",
+          "glyph_count": 11,
+          "bounds": {
+            "x": 96,
+            "y": 76,
+            "right": 598.688,
+            "bottom": 133,
+            "width": 502.688,
+            "height": 57
+          },
+          "font_px": 52,
+          "effective_font_px": 52,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "采访与介绍",
+          "tag": "h1",
+          "classes": "",
+          "glyph_count": 5,
+          "bounds": {
+            "x": 96,
+            "y": 146.391,
+            "right": 461,
+            "bottom": 228.391,
+            "width": 365,
+            "height": 82
+          },
+          "font_px": 74,
+          "effective_font_px": 74,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "750"
+        },
+        {
+          "text": "两人一组，采访同伴参加过或想参加的活动，记关键词。",
+          "tag": "p",
+          "classes": "retell-instruction",
+          "glyph_count": 25,
+          "bounds": {
+            "x": 96,
+            "y": 289.297,
+            "right": 1221,
+            "bottom": 339.297,
+            "width": 1125,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "什么活动？为什么选择它？",
+          "tag": "strong",
+          "classes": "",
+          "glyph_count": 12,
+          "bounds": {
+            "x": 200,
+            "y": 509.797,
+            "right": 788,
+            "bottom": 564.797,
+            "width": 588,
+            "height": 55
+          },
+          "font_px": 49,
+          "effective_font_px": 49,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "700"
+        },
+        {
+          "text": "什么时候参加？",
+          "tag": "strong",
+          "classes": "",
+          "glyph_count": 7,
+          "bounds": {
+            "x": 322.5,
+            "y": 574.469,
+            "right": 665.5,
+            "bottom": 629.469,
+            "width": 343,
+            "height": 55
+          },
+          "font_px": 49,
+          "effective_font_px": 49,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "700"
+        },
+        {
+          "text": "有什么收获或困难？",
+          "tag": "p",
+          "classes": "",
+          "glyph_count": 9,
+          "bounds": {
+            "x": 291.5,
+            "y": 657.141,
+            "right": 696.5,
+            "bottom": 707.141,
+            "width": 405,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "还没参加，可说可能的收获或困难。",
+          "tag": "p",
+          "classes": "",
+          "glyph_count": 16,
+          "bounds": {
+            "x": 134,
+            "y": 715.641,
+            "right": 854,
+            "bottom": 765.641,
+            "width": 720,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "→",
+          "tag": "div",
+          "classes": "paired-arrow",
+          "glyph_count": 1,
+          "bounds": {
+            "x": 925,
+            "y": 552.797,
+            "right": 995,
+            "bottom": 630.797,
+            "width": 70,
+            "height": 78
+          },
+          "font_px": 70,
+          "effective_font_px": 70,
+          "font_family": "Arial, sans-serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "交换角色，再各自",
+          "tag": "strong",
+          "classes": "",
+          "glyph_count": 8,
+          "bounds": {
+            "x": 1230,
+            "y": 509.797,
+            "right": 1622,
+            "bottom": 564.797,
+            "width": 392,
+            "height": 55
+          },
+          "font_px": 49,
+          "effective_font_px": 49,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "700"
+        },
+        {
+          "text": "向另一组介绍同伴。",
+          "tag": "strong",
+          "classes": "",
+          "glyph_count": 9,
+          "bounds": {
+            "x": 1205.5,
+            "y": 574.469,
+            "right": 1646.5,
+            "bottom": 629.469,
+            "width": 441,
+            "height": 55
+          },
+          "font_px": 49,
+          "effective_font_px": 49,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "700"
+        },
+        {
+          "text": "说清活动、理由，",
+          "tag": "p",
+          "classes": "",
+          "glyph_count": 8,
+          "bounds": {
+            "x": 1246,
+            "y": 657.141,
+            "right": 1606,
+            "bottom": 707.141,
+            "width": 360,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "一项收获或困难。",
+          "tag": "p",
+          "classes": "",
+          "glyph_count": 8,
+          "bounds": {
+            "x": 1246,
+            "y": 715.641,
+            "right": 1606,
+            "bottom": 765.641,
+            "width": 360,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "听者问一个问题，介绍者回答；不确定时，先向同伴确认。",
+          "tag": "p",
+          "classes": "retell-instruction",
+          "glyph_count": 26,
+          "bounds": {
+            "x": 96,
+            "y": 839.797,
+            "right": 1266,
+            "bottom": 889.797,
+            "width": 1170,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "博雅汉语 · 准中级听说",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 10,
+          "bounds": {
+            "x": 96,
+            "y": 1009,
+            "right": 391,
+            "bottom": 1042,
+            "width": 295,
+            "height": 33
+          },
+          "font_px": 30,
+          "effective_font_px": 30,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        },
+        {
+          "text": "07 / 08",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 5,
+          "bounds": {
+            "x": 1740.656,
+            "y": 1009,
+            "right": 1824,
+            "bottom": 1042,
+            "width": 83.344,
+            "height": 33
+          },
+          "font_px": 30,
+          "effective_font_px": 30,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        }
+      ],
+      "painted_boxes": [
+        {
+          "tag": "div",
+          "classes": "teal-rule",
+          "rect": {
+            "x": 96,
+            "y": 250.297,
+            "right": 170,
+            "bottom": 257.297,
+            "width": 74,
+            "height": 7
+          },
+          "background_color": "rgb(8, 126, 139)",
+          "background_image": "none",
+          "border_radius": "4px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "article",
+          "classes": "paired-card",
+          "rect": {
+            "x": 96,
+            "y": 376.797,
+            "right": 892,
+            "bottom": 806.797,
+            "width": 796,
+            "height": 430
+          },
+          "background_color": "rgb(247, 250, 250)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "article",
+          "classes": "paired-card",
+          "rect": {
+            "x": 1028,
+            "y": 376.797,
+            "right": 1824,
+            "bottom": 806.797,
+            "width": 796,
+            "height": 430
+          },
+          "background_color": "rgb(247, 250, 250)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/icons/notes.png",
+          "alt": "",
+          "loaded": true,
+          "natural_width": 512,
+          "natural_height": 512,
+          "rect": {
+            "x": 449,
+            "y": 405.797,
+            "right": 539,
+            "bottom": 495.797,
+            "width": 90,
+            "height": 90
+          }
+        },
+        {
+          "src": "assets/icons/conversation.png",
+          "alt": "",
+          "loaded": true,
+          "natural_width": 512,
+          "natural_height": 512,
+          "rect": {
+            "x": 1381,
+            "y": 405.797,
+            "right": 1471,
+            "bottom": 495.797,
+            "width": 90,
+            "height": 90
+          }
+        }
+      ],
+      "issues": [],
+      "measurement_sha256": "d6311663101ea3515d2cb95885f611e45cc33e25495f68c889a36fc472ab89d5",
+      "screenshot": {
+        "file": "slide-07.png",
+        "sha256": "8849e86d1d0c76c9a1a652a403558ca4674804cc515a980f9ef55e9dfc4bc404",
+        "stable": true,
+        "attempts": 3
+      }
+    },
+    {
+      "index": 7,
+      "page": 8,
+      "id": "y2-w10-l06-08",
+      "role": "activity",
+      "structure": {
+        "frame": true,
+        "page": true,
+        "visible_page_count": 1,
+        "heading": true,
+        "header": true,
+        "main": false,
+        "visible_body": true,
+        "footer": true,
+        "footer_kind": "semantic",
+        "footer_top": 1009,
+        "synthetic_footer": false
+      },
+      "coverage": {
+        "visible_element_count": 19,
+        "painted_box_count": 7,
+        "text_run_count": 13,
+        "glyph_count": 133,
+        "image_count": 0,
+        "loaded_image_count": 0,
+        "finite": true,
+        "footer": {
+          "kind": "semantic",
+          "top": 1009,
+          "synthetic": false
+        },
+        "content_bottom": 861.797,
+        "minimum_footer_gap": 147.203
+      },
+      "text_runs": [
+        {
+          "text": "第6课 · 实体课 · 活动6",
+          "tag": "div",
+          "classes": "lesson-tag",
+          "glyph_count": 11,
+          "bounds": {
+            "x": 96,
+            "y": 76,
+            "right": 598.688,
+            "bottom": 133,
+            "width": 502.688,
+            "height": 57
+          },
+          "font_px": 52,
+          "effective_font_px": 52,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "个人检查",
+          "tag": "h1",
+          "classes": "",
+          "glyph_count": 4,
+          "bounds": {
+            "x": 96,
+            "y": 146.391,
+            "right": 388,
+            "bottom": 228.391,
+            "width": 292,
+            "height": 82
+          },
+          "font_px": 74,
+          "effective_font_px": 74,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "750"
+        },
+        {
+          "text": "不看同伴的笔记，轮流回答。",
+          "tag": "p",
+          "classes": "discussion-action",
+          "glyph_count": 13,
+          "bounds": {
+            "x": 96,
+            "y": 291.297,
+            "right": 681,
+            "bottom": 341.297,
+            "width": 585,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "1",
+          "tag": "span",
+          "classes": "q-mark",
+          "glyph_count": 1,
+          "bounds": {
+            "x": 138.5,
+            "y": 409,
+            "right": 157.5,
+            "bottom": 451,
+            "width": 19,
+            "height": 42
+          },
+          "font_px": 38,
+          "effective_font_px": 38,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "大岛为什么参加那次合唱比赛？",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 14,
+          "bounds": {
+            "x": 195,
+            "y": 402.797,
+            "right": 895,
+            "bottom": 458.797,
+            "width": 700,
+            "height": 56
+          },
+          "font_px": 50,
+          "effective_font_px": 50,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "2",
+          "tag": "span",
+          "classes": "q-mark",
+          "glyph_count": 1,
+          "bounds": {
+            "x": 138.5,
+            "y": 531,
+            "right": 157.5,
+            "bottom": 573,
+            "width": 19,
+            "height": 42
+          },
+          "font_px": 38,
+          "effective_font_px": 38,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "参加合唱团后，她的生活有什么变化？",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 17,
+          "bounds": {
+            "x": 195,
+            "y": 524.797,
+            "right": 1045,
+            "bottom": 580.797,
+            "width": 850,
+            "height": 56
+          },
+          "font_px": 50,
+          "effective_font_px": 50,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "3",
+          "tag": "span",
+          "classes": "q-mark",
+          "glyph_count": 1,
+          "bounds": {
+            "x": 138.5,
+            "y": 677,
+            "right": 157.5,
+            "bottom": 719,
+            "width": 19,
+            "height": 42
+          },
+          "font_px": 38,
+          "effective_font_px": 38,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(8, 126, 139)",
+          "weight": "700"
+        },
+        {
+          "text": "你想参加什么活动？为什么？",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 13,
+          "bounds": {
+            "x": 195,
+            "y": 640.797,
+            "right": 845,
+            "bottom": 696.797,
+            "width": 650,
+            "height": 56
+          },
+          "font_px": 50,
+          "effective_font_px": 50,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "说一个可能的收获或困难。",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 12,
+          "bounds": {
+            "x": 195,
+            "y": 700.797,
+            "right": 795,
+            "bottom": 756.797,
+            "width": 600,
+            "height": 56
+          },
+          "font_px": 50,
+          "effective_font_px": 50,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "听者记一个要点，再问一个问题。交换后听反馈，各自改进一处表达。",
+          "tag": "p",
+          "classes": "discussion-action",
+          "glyph_count": 31,
+          "bounds": {
+            "x": 96,
+            "y": 811.797,
+            "right": 1491,
+            "bottom": 861.797,
+            "width": 1395,
+            "height": 50
+          },
+          "font_px": 45,
+          "effective_font_px": 45,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(16, 42, 67)",
+          "weight": "400"
+        },
+        {
+          "text": "博雅汉语 · 准中级听说",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 10,
+          "bounds": {
+            "x": 96,
+            "y": 1009,
+            "right": 391,
+            "bottom": 1042,
+            "width": 295,
+            "height": 33
+          },
+          "font_px": 30,
+          "effective_font_px": 30,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        },
+        {
+          "text": "08 / 08",
+          "tag": "span",
+          "classes": "",
+          "glyph_count": 5,
+          "bounds": {
+            "x": 1740.656,
+            "y": 1009,
+            "right": 1824,
+            "bottom": 1042,
+            "width": 83.344,
+            "height": 33
+          },
+          "font_px": 30,
+          "effective_font_px": 30,
+          "font_family": "\"Times New Roman\", KaiTi, serif",
+          "color": "rgb(82, 101, 121)",
+          "weight": "400"
+        }
+      ],
+      "painted_boxes": [
+        {
+          "tag": "div",
+          "classes": "teal-rule",
+          "rect": {
+            "x": 96,
+            "y": 250.297,
+            "right": 170,
+            "bottom": 257.297,
+            "width": 74,
+            "height": 7
+          },
+          "background_color": "rgb(8, 126, 139)",
+          "background_image": "none",
+          "border_radius": "4px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "div",
+          "classes": "question-card",
+          "rect": {
+            "x": 96,
+            "y": 375.797,
+            "right": 1824,
+            "bottom": 485.797,
+            "width": 1728,
+            "height": 110
+          },
+          "background_color": "rgb(247, 250, 250)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "span",
+          "classes": "q-mark",
+          "rect": {
+            "x": 121,
+            "y": 403.797,
+            "right": 175,
+            "bottom": 457.797,
+            "width": 54,
+            "height": 54
+          },
+          "background_color": "rgb(230, 242, 242)",
+          "background_image": "none",
+          "border_radius": "50%",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "div",
+          "classes": "question-card",
+          "rect": {
+            "x": 96,
+            "y": 497.797,
+            "right": 1824,
+            "bottom": 607.797,
+            "width": 1728,
+            "height": 110
+          },
+          "background_color": "rgb(247, 250, 250)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "span",
+          "classes": "q-mark",
+          "rect": {
+            "x": 121,
+            "y": 525.797,
+            "right": 175,
+            "bottom": 579.797,
+            "width": 54,
+            "height": 54
+          },
+          "background_color": "rgb(230, 242, 242)",
+          "background_image": "none",
+          "border_radius": "50%",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "div",
+          "classes": "question-card",
+          "rect": {
+            "x": 96,
+            "y": 619.797,
+            "right": 1824,
+            "bottom": 777.797,
+            "width": 1728,
+            "height": 158
+          },
+          "background_color": "rgb(247, 250, 250)",
+          "background_image": "none",
+          "border_radius": "20px",
+          "box_shadow": "none"
+        },
+        {
+          "tag": "span",
+          "classes": "q-mark",
+          "rect": {
+            "x": 121,
+            "y": 671.797,
+            "right": 175,
+            "bottom": 725.797,
+            "width": 54,
+            "height": 54
+          },
+          "background_color": "rgb(230, 242, 242)",
+          "background_image": "none",
+          "border_radius": "50%",
+          "box_shadow": "none"
+        }
+      ],
+      "images": [],
+      "issues": [],
+      "measurement_sha256": "df9d7322c33caee896fe7c9b69643149944b0e63a747d739475105c4624c6c81",
+      "screenshot": {
+        "file": "slide-08.png",
+        "sha256": "cb14197d9a1425d4794b84bc4aeabd92cd16f1ba2b5c6f7eefe77e378a6f0e2e",
+        "stable": true,
+        "attempts": 3
+      }
+    }
+  ],
+  "negative": [
+    {
+      "name": "footer-clearance",
+      "pass": true,
+      "expected_issue": "footer-clearance",
+      "observed_issues": [
+        "footer-clearance"
+      ],
+      "painted_box_count": 0
+    },
+    {
+      "name": "orphan-line",
+      "pass": true,
+      "expected_issue": "orphan-line",
+      "observed_issues": [
+        "orphan-line"
+      ],
+      "painted_box_count": 0
+    },
+    {
+      "name": "arbitrary-offcanvas-content",
+      "pass": true,
+      "expected_issue": "canvas-bounds",
+      "observed_issues": [
+        "canvas-bounds",
+        "body-bounds"
+      ],
+      "painted_box_count": 0
+    },
+    {
+      "name": "arbitrary-offcanvas-painted-box",
+      "pass": true,
+      "expected_issue": "canvas-bounds",
+      "observed_issues": [
+        "canvas-bounds",
+        "body-bounds"
+      ],
+      "painted_box_count": 1
+    },
+    {
+      "name": "tiny-critical-text",
+      "pass": true,
+      "expected_issue": "font-size",
+      "observed_issues": [
+        "font-size"
+      ],
+      "painted_box_count": 0
+    },
+    {
+      "name": "transformed-tiny-critical-text",
+      "pass": true,
+      "expected_issue": "font-size",
+      "observed_issues": [
+        "font-size"
+      ],
+      "painted_box_count": 0
+    },
+    {
+      "name": "wrong-font-family",
+      "pass": true,
+      "expected_issue": "font-family",
+      "observed_issues": [
+        "font-family"
+      ],
+      "painted_box_count": 0
+    },
+    {
+      "name": "missing-footer",
+      "pass": true,
+      "expected_issue": "missing-footer",
+      "observed_issues": [
+        "missing-footer",
+        "incomplete-coverage",
+        "missing-structure"
+      ],
+      "painted_box_count": 0
+    },
+    {
+      "name": "missing-required-structure",
+      "pass": true,
+      "expected_issue": "missing-structure",
+      "observed_issues": [
+        "missing-structure"
+      ],
+      "painted_box_count": 0
+    }
+  ]
+}

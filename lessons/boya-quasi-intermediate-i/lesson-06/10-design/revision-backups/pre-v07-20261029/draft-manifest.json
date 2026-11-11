@@ -1,0 +1,54 @@
+{
+  "schema_version": "openslide-draft-manifest-v1",
+  "deck_id": "y2-w10-l06",
+  "title": "准中级加速篇 I｜第6课｜爱好与合唱团（8页）",
+  "status": "design-draft",
+  "offering_id": "2026-fall",
+  "class_scope": "LT_01/LT_02/LT_03",
+  "lesson_keys": [
+    "boya-quasi-intermediate-i:lesson-06"
+  ],
+  "format": "OpenSlide HTML",
+  "entry_file": "slides.html",
+  "entry_sha256": "250130d242108dc8c6f5a45ce96a853c608edbbd509729c19db69f3e56e24262",
+  "slide_count": 8,
+  "teacher_guide": {
+    "path": "teacher.pdf",
+    "sha256": "38f915b00f8e548fab8e7e7702c0b9b3c4a0f96f618ea658fa4f0fda05e35ead"
+  },
+  "teacher_html": {
+    "path": "teacher.html",
+    "sha256": "4dcfd67ca58783566cb03f5fc373032d45af80cc791220e13f3478d245a08073"
+  },
+  "assets": [
+    {
+      "path": "assets/cover.png",
+      "sha256": "fcc71783839be62a7031c518ac931185a9ea745c0706f85e8cca5aba36385a15"
+    },
+    {
+      "path": "assets/icons/book-pencil.png",
+      "sha256": "b97842336f3e54a843c0782393177e8bf20ed30638c0e8611cc9850282792a75"
+    },
+    {
+      "path": "assets/icons/conversation.png",
+      "sha256": "96491bb767d6e33d464f8957bed229cdf88eb566b50c59bb3d6806171bed7d3f"
+    },
+    {
+      "path": "assets/icons/listen.png",
+      "sha256": "3a16f13ea2c003a234c62f30f9fd4c019cc87e1ce97ad5ffa967ed080cfb133e"
+    },
+    {
+      "path": "assets/icons/location.png",
+      "sha256": "ab0d5b82c428355936830dd4037f49d9524437ab2ed595572ca80b0a3ffe5244"
+    },
+    {
+      "path": "assets/icons/notes.png",
+      "sha256": "1d0d9995b40db4470c4b203efb5568f8af800de91c9f5da7ef5de2460b6ae996"
+    }
+  ],
+  "qa": "qa/rendered-layout.json",
+  "classroom_rehearsal": "pending",
+  "audio_playback": "pending",
+  "content_contract": "slide-contract.json",
+  "revision": "2026-10-29 reference-layout and concise projection revision"
+}

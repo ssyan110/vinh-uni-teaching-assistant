@@ -1,0 +1,217 @@
+{
+  "schema_version": "classroom-slide-contract-v2",
+  "offering_id": "2026-fall",
+  "class_scope": "LT_01/LT_02/LT_03",
+  "owner_lesson_key": "boya-quasi-intermediate-i:lesson-06",
+  "lesson_keys": [
+    "boya-quasi-intermediate-i:lesson-06"
+  ],
+  "source_identity": {
+    "textbook_id": "boya-quasi-intermediate-i",
+    "owner_lesson_key": "boya-quasi-intermediate-i:lesson-06",
+    "path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/source-snapshots/y2-w10-l06/canonical-source.json",
+    "sha256": "d4233f801616869451703ead1981ee1ba4f19d2796e89074fe7854c2272ac70c"
+  },
+  "references": {
+    "cover": {
+      "path": "lessons/boya-elementary-i/lesson-09-10/10-design/openslide-image-first-20261006/lesson-09-10.html",
+      "sha256": "b15e98e2c020c4455f106c7982365e003bf8f2e0cc14e5815f45d35931caac63",
+      "page_index": 0
+    },
+    "route": {
+      "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+      "sha256": "3ff376220782b1c31e706a44d8c9c539230625c0a930e852d2f3d43fee812ffb",
+      "page_index": 1
+    }
+  },
+  "footer_text": "博雅汉语 · 准中级听说",
+  "pages": [
+    {
+      "id": "y2-w10-l06-01",
+      "role": "cover",
+      "expected_text_source": "independently parsed approved v07 student page 01; projected header mapping in same approved document",
+      "expected_text": "第6课 · 实体课 爱好与社团生活 听参加活动的经历，选择适合自己的爱好，说明收获与取舍。 博雅汉语 · 准中级听说 01 / 10",
+      "expected_images": [
+        "assets/cover.png"
+      ]
+    },
+    {
+      "id": "y2-w10-l06-02",
+      "role": "route",
+      "expected_text_source": "independently parsed approved v07 student page 02; projected header mapping in same approved document",
+      "expected_text": "今天我们会做什么 听故事并介绍 活动1—2 选择生活中的活动 活动3 看图说故事 活动4 综合口语 活动综合1",
+      "expected_images": [
+        "assets/icons/listen.png",
+        "assets/icons/location.png",
+        "assets/icons/book-pencil.png",
+        "assets/icons/conversation.png"
+      ],
+      "expected_route_cards": 4,
+      "expected_route_columns": 4,
+      "footer_exempt": true
+    },
+    {
+      "id": "y2-w10-l06-03",
+      "role": "activity",
+      "expected_text_source": "independently parsed approved v07 student page 03; projected header mapping in same approved document",
+      "expected_text": "第6课 · 实体课 活动1｜听加入的经历 小安第一次试唱 先看下面的问题。听老师读小安的故事，记下她的想法和决定；第二遍补全原因。 1 小安为什么不想参加合唱团？ 2 哪些事让她愿意再试一次？ 3 她最后答应了什么？还没有答应什么？为什么？ 博雅汉语 · 准中级听说 03 / 10",
+      "expected_images": [
+        "assets/icons/listen.png"
+      ],
+      "required_classes": [
+        "listen-layout",
+        "listen-callout",
+        "question-grid",
+        "question-card"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/lesson-04-05-实体课.html",
+        "sha256": "1ff42a811e80715a3297d83bd20bfb2a0b1bcd799cb72aec8b949002a0832b08",
+        "page_index": 2
+      }
+    },
+    {
+      "id": "y2-w10-l06-04",
+      "role": "activity",
+      "expected_text_source": "independently parsed approved v07 student page 04; projected header mapping in same approved document",
+      "expected_text": "第6课 · 实体课 活动1｜核对并介绍 介绍小安的经历 对照笔记核对小安最后的决定，再各自介绍她的经历。 → 听同伴是否分清试唱和正式加入；有疑问，就请他说明故事中的依据。 基础 说清原来的想法、参加的原因和最后的决定。 挑战 用故事中的事情说明她为什么改变想法；说明她为什么没有马上答应正式加入。 博雅汉语 · 准中级听说 04 / 10",
+      "expected_images": [
+        "assets/icons/notes.png",
+        "assets/icons/conversation.png"
+      ],
+      "required_classes": [
+        "paired-flow",
+        "paired-card",
+        "tiers"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/lesson-04-05-实体课.html",
+        "sha256": "1ff42a811e80715a3297d83bd20bfb2a0b1bcd799cb72aec8b949002a0832b08",
+        "page_index": 3
+      }
+    },
+    {
+      "id": "y2-w10-l06-05",
+      "role": "activity",
+      "expected_text_source": "independently parsed approved v07 student page 05; projected header mapping in same approved document",
+      "expected_text": "第6课 · 实体课 活动2｜听生活的变化 小林怎样继续自己的爱好 先看下面的问题。听老师读小林的故事，记下她调整前后的安排；第二遍补全变化。 1 参加活动后，小林有什么收获和困难？ 2 她怎样调整安排？ 3 两周后怎样？她还想确认什么？ 博雅汉语 · 准中级听说 05 / 10",
+      "expected_images": [
+        "assets/icons/listen.png"
+      ],
+      "required_classes": [
+        "listen-layout",
+        "listen-callout",
+        "question-grid",
+        "question-card"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/lesson-04-05-实体课.html",
+        "sha256": "1ff42a811e80715a3297d83bd20bfb2a0b1bcd799cb72aec8b949002a0832b08",
+        "page_index": 4
+      }
+    },
+    {
+      "id": "y2-w10-l06-06",
+      "role": "activity",
+      "expected_text_source": "independently parsed approved v07 student page 06; projected header mapping in same approved document",
+      "expected_text": "第6课 · 实体课 活动2｜核对并介绍 介绍小林的调整 对照笔记核对小林的新安排，再各自介绍。 → 听完问同伴：“她解决了什么困难？还有什么没确定？”介绍的人用故事中的事情说明。 基础 说清一项收获、一个困难和她的新安排。 挑战 比较调整前后，说明她保留了什么、暂时放下了什么；用故事中的信息说明新安排还需要怎样检查。 博雅汉语 · 准中级听说 06 / 10",
+      "expected_images": [
+        "assets/icons/notes.png",
+        "assets/icons/conversation.png"
+      ],
+      "required_classes": [
+        "paired-flow",
+        "paired-card",
+        "tiers"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/lesson-04-05-实体课.html",
+        "sha256": "1ff42a811e80715a3297d83bd20bfb2a0b1bcd799cb72aec8b949002a0832b08",
+        "page_index": 3
+      }
+    },
+    {
+      "id": "y2-w10-l06-07",
+      "role": "activity",
+      "expected_text_source": "independently parsed approved v07 student page 07; projected header mapping in same approved document",
+      "expected_text": "第6课 · 实体课 活动3｜选择生活中的活动 你想参加哪项活动？ 设想在台大学习，按兴趣和空闲时间选附近活动；地点真实，活动和时间是假设。 A 中文俱乐部 每周五19:00—20:00 地点：台大二活沃思空间 用中文聊天、玩语言游戏 B 羽毛球活动 每周三17:00—18:00 地点：台大综合体育馆 和伙伴练球；欢迎初学者 C 志愿服务 每周日14:00—16:00 地点：台大总图书馆 整理图书、协助阅读活动 D 合唱体验 每周二、四19:00—20:00 地点：台大雅颂坊 练习中文歌曲；欢迎初学者 E 话剧小组 每周六14:00—16:00 地点：水源剧场 分角色读对白、排练 F 钢琴入门 每周日09:00—10:00 地点：台大第一学生活动中心 跟老师练习；课后另练10分钟 和同伴检查时间是否冲突；都不合适，就提出能参加的时间。下一页说明选择。 博雅汉语 · 准中级听说 07 / 10",
+      "expected_images": [],
+      "required_classes": [
+        "choice-table",
+        "choice-record"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/lesson-04-05-实体课.html",
+        "sha256": "1ff42a811e80715a3297d83bd20bfb2a0b1bcd799cb72aec8b949002a0832b08",
+        "page_index": 6
+      }
+    },
+    {
+      "id": "y2-w10-l06-08",
+      "role": "report",
+      "expected_text_source": "independently parsed approved v07 student page 08; projected header mapping in same approved document",
+      "expected_text": "第6课 · 实体课 活动3｜发表自己的选择 说说你的选择 我想尝试……，时间是……，地点在……。 我选择它，是因为……。 我可能遇到……，准备……。 各自用上面的三句介绍选择。同伴从时间或你提到的困难中选一点问清，例如：“这个时间有别的事怎么办？”说明做法，再说保留原选择还是改选。 挑战 ：比较另一项活动，说明为什么没有选它。 博雅汉语 · 准中级听说 08 / 10",
+      "expected_images": [],
+      "required_classes": [
+        "report-layout",
+        "report-phrase",
+        "report-task"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/lesson-04-05-实体课.html",
+        "sha256": "1ff42a811e80715a3297d83bd20bfb2a0b1bcd799cb72aec8b949002a0832b08",
+        "page_index": 7
+      }
+    },
+    {
+      "id": "y2-w10-l06-09",
+      "role": "comic",
+      "expected_text_source": "independently parsed approved v07 student page 09; projected header mapping in same approved document",
+      "expected_text": "活动4｜看图说故事 看图说故事 博雅汉语 · 准中级听说 09 / 10",
+      "expected_images": [
+        "assets/comic-xiaowen.png"
+      ],
+      "required_classes": [
+        "comic-page",
+        "comic-layout",
+        "comic"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/lesson-04-05-实体课.html",
+        "sha256": "1ff42a811e80715a3297d83bd20bfb2a0b1bcd799cb72aec8b949002a0832b08",
+        "page_index": 8
+      }
+    },
+    {
+      "id": "y2-w10-l06-10",
+      "role": "discussion",
+      "expected_text_source": "independently parsed approved v07 student page 10; projected header mapping in same approved document",
+      "expected_text": "第6课 · 综合口语 活动综合1｜一次尝试会改变想法吗？ 一次尝试会改变想法吗？ 讲一次改变你看法的尝试：原来怎么想？发生什么？后来怎样决定？ 没有这样的经历，就说想尝试什么、会先了解什么。 听完同伴的经历或计划，确认：“你是因为……才这样决定吗？”讲述的人确认或补清自己决定的原因。 挑战 如果它占用另一项重要活动的时间，你会怎么安排？为什么？ 博雅汉语 · 准中级听说 10 / 10",
+      "expected_images": [
+        "assets/icons/conversation.png"
+      ],
+      "required_classes": [
+        "discussion-body",
+        "discussion-question",
+        "discussion-action"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+        "sha256": "3ff376220782b1c31e706a44d8c9c539230625c0a930e852d2f3d43fee812ffb",
+        "page_index": 18
+      }
+    }
+  ],
+  "copy_inputs": [
+    {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/reviewed/y2-w10-l06-v07/student.md",
+      "sha256": "35ff9719917b0bb36159e6e0bdcb1cd4eb1a2abf0747648150e63c079e96270f",
+      "page_scope": "approved v07 student pages 01–10"
+    },
+    {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/reviewed/y2-w10-l06-v07/teacher.md",
+      "sha256": "34166764cd408a0daf378c167b64c62cab15c2461847810fa5dc6c028e85a6e8",
+      "page_scope": "approved v07 complete teacher scripts and answers"
+    }
+  ]
+}
