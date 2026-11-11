@@ -1,0 +1,23 @@
+{
+  "asset": "assets/comic-v01.png",
+  "method": "image_gen imagegen; original generation in this run",
+  "source": "approved v01 six-panel scenario",
+  "text_baked_into_artwork": false,
+  "native_overlays": [
+    "panel numbers",
+    "names",
+    "times",
+    "messages"
+  ],
+  "semantic_checks": [
+    "same teal-shirt boy and yellow-shirt girl in six panels",
+    "prior-day phone agreement",
+    "boy packing in dorm at13:55",
+    "girl at bookstore at14:00",
+    "girl sends one inquiry14:10",
+    "boy replies while walking14:15",
+    "meet and apologize14:20"
+  ],
+  "sha256": "75ee16392c7145804a86cefd4859aa96bfa934dbde0b6ff3725466b4173df89b",
+  "icons": "Reused existing approved same-course icon assets; no new external download"
+}

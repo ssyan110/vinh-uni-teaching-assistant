@@ -1,0 +1,42 @@
+{
+  "deck_id": "y1-w10-l20-l21",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-20",
+    "boya-elementary-i:lesson-21"
+  ],
+  "offering_id": "2026-fall",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "approval_records": {
+    "boya-elementary-i:lesson-20": "lessons/boya-elementary-i/lesson-20/10-design/approvals/y1-w10-l20-l21-content.json",
+    "boya-elementary-i:lesson-21": "lessons/boya-elementary-i/lesson-21/10-design/approvals/y1-w10-l20-l21-content.json"
+  },
+  "research_record": "lessons/boya-elementary-i/lesson-20/10-design/research/y1-w10-l20-l21/v03/research-record.json",
+  "deck_files": {
+    "assets/cover.png": "029911d586426124dbcdd1b4a7ff6176c1579fd43091725774fd37cc06542b86",
+    "assets/icons/conversation.png": "96491bb767d6e33d464f8957bed229cdf88eb566b50c59bb3d6806171bed7d3f",
+    "assets/icons/listen.png": "3a16f13ea2c003a234c62f30f9fd4c019cc87e1ce97ad5ffa967ed080cfb133e",
+    "assets/icons/notes.png": "1d0d9995b40db4470c4b203efb5568f8af800de91c9f5da7ef5de2460b6ae996",
+    "assets/story14.png": "dd82c95a74bc720b4b4af106715d10480eb499aeb9d192663d6ac782838e9e2a",
+    "assets/story9.png": "9eb1cc9e370f2a76772e19a4f85ec37b2e01f1a468b3113d6dbb88f3aab40974",
+    "index.tsx": "5cd5d4da6620495c2d3f6f46e942a67dbf475695aab6e7d87da1f139e006342b",
+    "styles.css": "194d76064cbbcd048b74e469e370779730d31a8c2c826b0f5c1488d9784ef4a8"
+  },
+  "teacher_materials": [
+    {
+      "path": "lessons/boya-elementary-i/lesson-20/10-design/open-slide-draft/2026-fall/y1-w10-l20-l21/教师朗读稿.pdf",
+      "sha256": "2182f100ac1229032eec5d91e5e84ec11e734324abca861c5f1a4f1a462e4004"
+    },
+    {
+      "path": "lessons/boya-elementary-i/lesson-20/10-design/open-slide-draft/2026-fall/y1-w10-l20-l21/approval-amendment.md",
+      "sha256": "4496dd1e09f2390673309b323469aa0578bc7ebb28a984f20efbbb309861a955"
+    }
+  ],
+  "page_contract": {
+    "path": "lessons/boya-elementary-i/lesson-20/10-design/open-slide-draft/2026-fall/y1-w10-l20-l21/page-contract.json",
+    "sha256": "48315ff565b50780abad2ee30d6b5b63b80a462493e58eb3e89277adcdc0c827"
+  },
+  "qa_report": {
+    "path": "lessons/boya-elementary-i/lesson-20/10-design/open-slide-draft/2026-fall/y1-w10-l20-l21/qa-report.json",
+    "sha256": "4bd0a1b4873b9c34a05ba22eefd13a7a09ffa5d340007b8cd6477564e226395e"
+  }
+}

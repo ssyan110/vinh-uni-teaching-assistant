@@ -1,0 +1,37 @@
+{
+  "artifact_id": "y1-w09-l18-l19",
+  "version": "v01",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-18",
+    "boya-elementary-i:lesson-19"
+  ],
+  "page_count": 12,
+  "activity_count": 7,
+  "minutes": 200,
+  "status": "modified_user_exception_native_source_only",
+  "content_approval": "v01 explicitly approved by Adam",
+  "classroom_rehearsed": false,
+  "release_approved": false,
+  "workspace_source": "lessons/boya-elementary-i/lesson-04-05-06/10-design/open-slide-draft/w02-lessons-04-06/slides/y1-w09-l18-l19",
+  "url": "http://localhost:5173/s/y1-w09-l18-l19",
+  "evidence": ".agent/runs/20261104-y1-w09-l18-l19-native-v01",
+  "files": {
+    "lessons/boya-elementary-i/lesson-04-05-06/10-design/open-slide-draft/w02-lessons-04-06/slides/y1-w09-l18-l19/index.tsx": "1c5a10efb6891d33e65bb8193d6bb87b9d682afd25f454b3241299e77e72efab",
+    "lessons/boya-elementary-i/lesson-04-05-06/10-design/open-slide-draft/w02-lessons-04-06/slides/y1-w09-l18-l19/styles.css": "ca8564c7abf939a442c34dddc4eb014c29cb617a0d916d2b98e08d610e218e45",
+    "lessons/boya-elementary-i/lesson-19/10-design/open-slide-draft/2026-fall/y1-w09-l18-l19/第18—19课-教师朗读稿与答案-v01.pdf": "22d0906d232917687953f34d8bbb9e3d9f6ef780441c234d6f65e559b0441ebc",
+    "lessons/boya-elementary-i/lesson-19/10-design/open-slide-draft/2026-fall/y1-w09-l18-l19/student-v01.md": "70bbeff3ed352cde5b9974f77d8d91144fd69d323b03cc2d7b9fbfb27bf2bc90",
+    "lessons/boya-elementary-i/lesson-19/10-design/open-slide-draft/2026-fall/y1-w09-l18-l19/teacher-v01.md": "921df2b9c4407bcad416ce35cac4841dfe236bbac97476ba7789044696f2ad0b",
+    "lessons/boya-elementary-i/lesson-04-05-06/10-design/open-slide-draft/w02-lessons-04-06/slides/y1-w09-l18-l19/assets/comic-v02.png": "a02d3964e3f337bb25b2c90be396b1317b900c2a704c526f2b114ada5303ad88",
+    "lessons/boya-elementary-i/lesson-04-05-06/10-design/open-slide-draft/w02-lessons-04-06/slides/y1-w09-l18-l19/assets/cover-gpt-v01.png": "df9829adf76994c47ab1c98fa30785db31f0fda8faac991497fe427fcda70238",
+    "lessons/boya-elementary-i/lesson-04-05-06/10-design/open-slide-draft/w02-lessons-04-06/slides/y1-w09-l18-l19/assets/cover-gpt-minimal-v02.png": "ca60ea19dbf0720cfba125d037da22f441d40f4a0aa27d67b44311f0bba609ef"
+  },
+  "correction": "r03: first meeting message14:30见, fourth14:35, fifth incoming message你在哪？ per explicit user edit",
+  "correction_evidence": ".agent/runs/20261104-y1-w09-l18-l19-comic-image-only",
+  "appearance_correction": "r04: fifth-panel iMessage-like incoming message style",
+  "appearance_evidence": ".agent/runs/20261104-y1-w09-l18-l19-imessage",
+  "cover_correction": "Restored GPT minimal educational textbook style matching approved Lessons16–17; watercolor rejected",
+  "cover_evidence": ".agent/runs/20261105-y1-w09-cover-minimal-correction",
+  "oral_exception_evidence": ".agent/runs/20261105-y1-w09-oral-user-exception/exception.md",
+  "teacher_pdf_status": "stale_activity05_and_07_not_synchronized",
+  "live_ui_save_reopen_check": "not_performed_computer_use_unavailable"
+}

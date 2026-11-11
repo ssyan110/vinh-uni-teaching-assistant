@@ -1,0 +1,94 @@
+{
+  "provider": "ChatGPT",
+  "status": "captured",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-18",
+    "boya-elementary-i:lesson-19"
+  ],
+  "offering_id": "2026-fall",
+  "artifact_id": "y1-w09-l18-l19",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "conversation_url": "https://chatgpt.com/c/6aec03f4-cef0-83ec-aaa9-b762a9d97477",
+  "captured_at": "2026-11-05T11:37:26+07:00",
+  "adapted_at": "2026-11-05T11:37:26+07:00",
+  "sources_verified": true,
+  "prompt": {
+    "path": "lessons/boya-elementary-i/lesson-18/10-design/research/y1-w09-l18-l19/v02/prompt-original.txt",
+    "sha256": "8986c80fd7eca761d0bb0f919d0812d412d81e25ab373a8a692adfa67b70d4f7"
+  },
+  "response": {
+    "path": "lessons/boya-elementary-i/lesson-18/10-design/research/y1-w09-l18-l19/v02/response-original.txt",
+    "sha256": "0b85d53e9be6922aacc802c1e51930e831c479bf000065c363f90a376b0675a8"
+  },
+  "sources": {
+    "path": "lessons/boya-elementary-i/lesson-18/10-design/research/y1-w09-l18-l19/v02/sources-checked.md",
+    "sha256": "5cc425891c0bffbbbb42ea841e4b4192a3210066c3685de7156048eaf633f9c5"
+  },
+  "adaptation": {
+    "path": "lessons/boya-elementary-i/lesson-18/10-design/research/y1-w09-l18-l19/v02/adaptation.md",
+    "sha256": "c1795b79af11ca5fa10959d567467c94cd1a90d121e7ee25fa5fa9a0793cf01b"
+  },
+  "review": {
+    "path": "lessons/boya-elementary-i/lesson-18/10-design/reviewed/y1-w09-l18-l19-v02/review.md",
+    "sha256": "94b6fae9f5198151a7017f17036d17f14bbac98e995d3fa7347f6f5baef89dff"
+  },
+  "coverage_check": {
+    "student_copy": {
+      "path": "lessons/boya-elementary-i/lesson-18/10-design/reviewed/y1-w09-l18-l19-v02/student.md",
+      "sha256": "cbf6d51cd1ee7ab0d861c29244af4dd3ebb9fee14e78063f9989a15cbff3d888"
+    },
+    "lessons": {
+      "boya-elementary-i:lesson-18": [
+        {
+          "requirement": "习惯变化与跨文化比较",
+          "student_action": "比较并说明个人习惯",
+          "review_excerpt": "资料里的做法有什么相同或不同？你家一般怎么做？"
+        }
+      ],
+      "boya-elementary-i:lesson-19": [
+        {
+          "requirement": "又再口语",
+          "student_action": "根据已发生事件商量未来",
+          "review_excerpt": "今天又……。／明天我们再……"
+        }
+      ]
+    },
+    "user_requests": [
+      {
+        "requirement": "活动三台湾越南比较三个主题",
+        "student_action": "比较资料和自己的家庭经验",
+        "review_excerpt": "饮食：早餐"
+      },
+      {
+        "requirement": "交际与待人",
+        "student_action": "谈待客例子",
+        "review_excerpt": "交际与待人：朋友来访"
+      },
+      {
+        "requirement": "生活与家庭",
+        "student_action": "谈节庆聚餐",
+        "review_excerpt": "生活与家庭：过节聚餐"
+      },
+      {
+        "requirement": "活动三后只显示指定问题",
+        "student_action": "说自己的习惯和改善方法",
+        "review_excerpt": "你有什么坏习惯，你想怎么改善？"
+      },
+      {
+        "requirement": "活动五练又再口语",
+        "student_action": "协商明天再约",
+        "review_excerpt": "今天又……。／明天我们再……"
+      },
+      {
+        "requirement": "18课看图",
+        "student_action": "介绍以前现在的习惯",
+        "review_excerpt": "看图说故事（第18课）"
+      },
+      {
+        "requirement": "19课看图并保留标注",
+        "student_action": "讲约见经过",
+        "review_excerpt": "第一格讯息“14:30见”；第四格14:35；第五格男生收到“你在哪？”"
+      }
+    ]
+  }
+}

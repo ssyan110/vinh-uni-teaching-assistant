@@ -1,0 +1,69 @@
+{
+  "provider": "ChatGPT",
+  "status": "captured",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-18",
+    "boya-elementary-i:lesson-19"
+  ],
+  "offering_id": "2026-fall",
+  "artifact_id": "y1-w09-l18-l19",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "conversation_url": "https://chatgpt.com/c/6af193d6-dc30-83ec-959d-93171cf14e16",
+  "captured_at": "2026-11-09T16:55:01.218303+07:00",
+  "adapted_at": "2026-11-09T17:07:26.714763+07:00",
+  "sources_verified": true,
+  "prompt": {
+    "path": "lessons/boya-elementary-i/lesson-18/10-design/research/y1-w09-l18-l19/v04/prompt-original.txt",
+    "sha256": "8b1009b39a343dca8932aa1a556fb35c47dfb61079016f9740334ebf06e464c1"
+  },
+  "response": {
+    "path": "lessons/boya-elementary-i/lesson-18/10-design/research/y1-w09-l18-l19/v04/response-original",
+    "sha256": "d0ff28f026757649fcbff5f89ddcf07bbc888ff964289901c0f88c4ff4f08c00"
+  },
+  "sources": {
+    "path": "lessons/boya-elementary-i/lesson-18/10-design/research/y1-w09-l18-l19/v04/sources-checked.md",
+    "sha256": "c265076c4b1f931679e61ebb3ba0fca073c05f3d6e818f67b13873da6f76f78c"
+  },
+  "adaptation": {
+    "path": "lessons/boya-elementary-i/lesson-18/10-design/research/y1-w09-l18-l19/v04/adaptation.md",
+    "sha256": "db6482550e6c2fa538a8053184f9185e979e1c81a8969d78af8a299191408c99"
+  },
+  "review": {
+    "path": "lessons/boya-elementary-i/lesson-18/10-design/research/y1-w09-l18-l19/v04/review.md",
+    "sha256": "fb5cf5b74a1babee43fdb966269566cb88b1f8fac1a416d557810d36624e995e"
+  },
+  "coverage_check": {
+    "student_copy": {
+      "path": "lessons/boya-elementary-i/lesson-18/10-design/research/y1-w09-l18-l19/v04/review.md",
+      "sha256": "fb5cf5b74a1babee43fdb966269566cb88b1f8fac1a416d557810d36624e995e"
+    },
+    "lessons": {
+      "boya-elementary-i:lesson-18": [
+        {
+          "requirement": "生活变化、习惯及持续时间",
+          "student_action": "询问并介绍生活变化",
+          "review_excerpt": "你来这里多长时间了？以前和现在的生活有什么不同？"
+        }
+      ],
+      "boya-elementary-i:lesson-19": [
+        {
+          "requirement": "迟到、消息及等待",
+          "student_action": "听记、核对及复述",
+          "review_excerpt": "小文怎么联系他？最后发生了什么？小文等了多久？"
+        }
+      ]
+    },
+    "user_requests": [
+      {
+        "requirement": "两课各有看图说故事",
+        "student_action": "每课独立讲述",
+        "review_excerpt": "第18课｜看图说故事"
+      },
+      {
+        "requirement": "保留周末交流及共同安排",
+        "student_action": "交流后商量共同活动",
+        "review_excerpt": "商量一件你们都想做的事"
+      }
+    ]
+  }
+}
