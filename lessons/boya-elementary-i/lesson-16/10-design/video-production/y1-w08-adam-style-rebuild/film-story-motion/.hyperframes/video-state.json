@@ -1,0 +1,469 @@
+{
+  "version": 1,
+  "historyId": "e5c49dce-d2b9-4354-ad9c-3022528faf29",
+  "currentRevision": "93a21c8f-aa6f-4744-bb09-2565ee6b798c",
+  "pendingChanges": false,
+  "files": {
+    "assets/gsap.min.js": {
+      "hash": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280",
+      "content": "/Users/ssyan110/.cache/hyperframes/history/e5c49dce-d2b9-4354-ad9c-3022528faf29/blobs/c1/c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280"
+    },
+    "assets/three/three.module.js": {
+      "hash": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "content": "/Users/ssyan110/.cache/hyperframes/history/e5c49dce-d2b9-4354-ad9c-3022528faf29/blobs/10/104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+    },
+    "build.py": {
+      "hash": "720a00b4b3013255f6b54dce58c3c678b114cfc20eeb1b2623d6f731bd4ffabd",
+      "content": "/Users/ssyan110/.cache/hyperframes/history/e5c49dce-d2b9-4354-ad9c-3022528faf29/blobs/72/720a00b4b3013255f6b54dce58c3c678b114cfc20eeb1b2623d6f731bd4ffabd"
+    },
+    "cues.js": {
+      "hash": "1378cb0f8b60930ba469e4a0c57d047785882e7d3a824846ef8571328ce27856",
+      "content": "/Users/ssyan110/.cache/hyperframes/history/e5c49dce-d2b9-4354-ad9c-3022528faf29/blobs/13/1378cb0f8b60930ba469e4a0c57d047785882e7d3a824846ef8571328ce27856"
+    },
+    "index.html": {
+      "hash": "f78f4f38df566d6e909e967587f3dbf18f4ed5db8e79160a7b6b8c106c794d83",
+      "content": "/Users/ssyan110/.cache/hyperframes/history/e5c49dce-d2b9-4354-ad9c-3022528faf29/blobs/f7/f78f4f38df566d6e909e967587f3dbf18f4ed5db8e79160a7b6b8c106c794d83"
+    },
+    "main.js": {
+      "hash": "e4c6eb521088308d527a5ea5d4ccd7dbc512fe5495e79bf56f98eced81f6a7fb",
+      "content": "/Users/ssyan110/.cache/hyperframes/history/e5c49dce-d2b9-4354-ad9c-3022528faf29/blobs/e4/e4c6eb521088308d527a5ea5d4ccd7dbc512fe5495e79bf56f98eced81f6a7fb"
+    },
+    "assets/three/three.core.js": {
+      "hash": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+      "content": "/Users/ssyan110/.cache/hyperframes/history/e5c49dce-d2b9-4354-ad9c-3022528faf29/blobs/61/613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578"
+    }
+  },
+  "revisions": {
+    "9f65c68a-6db9-4910-a087-133ef68d82a4": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1794111781037,
+      "endedAt": 1794111781041,
+      "files": {
+        "index.html": {
+          "before": "/Users/ssyan110/.cache/hyperframes/history/e5c49dce-d2b9-4354-ad9c-3022528faf29/blobs/ea/ea4c1a1e7fb90127265def3c706d13ad2f6e527507652a35eeac86beda6542b8",
+          "after": "/Users/ssyan110/.cache/hyperframes/history/e5c49dce-d2b9-4354-ad9c-3022528faf29/blobs/f7/f78f4f38df566d6e909e967587f3dbf18f4ed5db8e79160a7b6b8c106c794d83"
+        },
+        "main.js": {
+          "before": "/Users/ssyan110/.cache/hyperframes/history/e5c49dce-d2b9-4354-ad9c-3022528faf29/blobs/c9/c942d7a4ceda82d70b1a798a1216b6b1710ccbf98de7ec28ea46eccffeb4ec39",
+          "after": "/Users/ssyan110/.cache/hyperframes/history/e5c49dce-d2b9-4354-ad9c-3022528faf29/blobs/22/22c0d852634980240435f616046e62b4cf3d48ea38472fa01dc10fe31b613dfa"
+        }
+      }
+    },
+    "93a21c8f-aa6f-4744-bb09-2565ee6b798c": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1794111820380,
+      "endedAt": 1794111820381,
+      "files": {
+        "main.js": {
+          "before": "/Users/ssyan110/.cache/hyperframes/history/e5c49dce-d2b9-4354-ad9c-3022528faf29/blobs/22/22c0d852634980240435f616046e62b4cf3d48ea38472fa01dc10fe31b613dfa",
+          "after": "/Users/ssyan110/.cache/hyperframes/history/e5c49dce-d2b9-4354-ad9c-3022528faf29/blobs/e4/e4c6eb521088308d527a5ea5d4ccd7dbc512fe5495e79bf56f98eced81f6a7fb"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "93a21c8f-aa6f-4744-bb09-2565ee6b798c",
+      "id": "9dd44650-18e0-41e7-a17e-94ebf5b56605-0"
+    },
+    "revisions": {
+      "9f65c68a-6db9-4910-a087-133ef68d82a4": [
+        {
+          "scope": "full",
+          "id": "16565575-1785-45f6-96c8-7d1600d60014-0",
+          "time": 4,
+          "metadata": {
+            "width": 1280,
+            "height": 720,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1794111784089,
+          "contentHash": "5f70a232ffd1b455aba90cb86b6d09ae93cbb0e5b21f65c92aa2975e4ad0872f",
+          "revision": "9f65c68a-6db9-4910-a087-133ef68d82a4",
+          "inputFingerprint": "ab38e7202f173c179245c658692c7a301391e46d3f88e4b8c8490db0863fb19c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "f1de2026-bc04-4ed3-b64c-cf86636871bf"
+        },
+        {
+          "scope": "full",
+          "id": "16565575-1785-45f6-96c8-7d1600d60014-1",
+          "time": 21,
+          "metadata": {
+            "width": 1280,
+            "height": 720,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1794111784089,
+          "contentHash": "9073ae0be2201d1ddde8aba361d582b5997728ebd589869b57621506469749db",
+          "revision": "9f65c68a-6db9-4910-a087-133ef68d82a4",
+          "inputFingerprint": "ab38e7202f173c179245c658692c7a301391e46d3f88e4b8c8490db0863fb19c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "f1de2026-bc04-4ed3-b64c-cf86636871bf"
+        },
+        {
+          "scope": "full",
+          "id": "16565575-1785-45f6-96c8-7d1600d60014-2",
+          "time": 28,
+          "metadata": {
+            "width": 1280,
+            "height": 720,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1794111784089,
+          "contentHash": "9ebaf1d1259a9298f7c260f42720a31fba393eee5293b31053245801aff181e4",
+          "revision": "9f65c68a-6db9-4910-a087-133ef68d82a4",
+          "inputFingerprint": "ab38e7202f173c179245c658692c7a301391e46d3f88e4b8c8490db0863fb19c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "f1de2026-bc04-4ed3-b64c-cf86636871bf"
+        },
+        {
+          "scope": "full",
+          "id": "16565575-1785-45f6-96c8-7d1600d60014-3",
+          "time": 58,
+          "metadata": {
+            "width": 1280,
+            "height": 720,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1794111784089,
+          "contentHash": "19794739998355cbcedc3a1bb2a6417e78569a4ef899b8f7fc0ac13b9c2f291d",
+          "revision": "9f65c68a-6db9-4910-a087-133ef68d82a4",
+          "inputFingerprint": "ab38e7202f173c179245c658692c7a301391e46d3f88e4b8c8490db0863fb19c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "f1de2026-bc04-4ed3-b64c-cf86636871bf"
+        },
+        {
+          "scope": "full",
+          "id": "16565575-1785-45f6-96c8-7d1600d60014-4",
+          "time": 109,
+          "metadata": {
+            "width": 1280,
+            "height": 720,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1794111784089,
+          "contentHash": "fe8e81c72c2eee7b95525730f6d02f91e49bf7d72ae8feaf7e15aadeaf68b45c",
+          "revision": "9f65c68a-6db9-4910-a087-133ef68d82a4",
+          "inputFingerprint": "ab38e7202f173c179245c658692c7a301391e46d3f88e4b8c8490db0863fb19c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "f1de2026-bc04-4ed3-b64c-cf86636871bf"
+        }
+      ],
+      "93a21c8f-aa6f-4744-bb09-2565ee6b798c": [
+        {
+          "scope": "full",
+          "id": "9dd44650-18e0-41e7-a17e-94ebf5b56605-0",
+          "image": "/Users/ssyan110/Development/vinh-uni-teaching-assistant/lessons/boya-elementary-i/lesson-16/10-design/video-production/y1-w08-adam-style-rebuild/film-story-motion/.hyperframes/artifacts/snapshots/7fcfa5ea-d2f1-45ba-93dc-7d2d8941437b/frame-00-at-109.5s.png",
+          "time": 109.5,
+          "metadata": {
+            "width": 1280,
+            "height": 720,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1794111835069,
+          "contentHash": "0691c3998fb63384c5cff9736ebb8fde17ffa038c2dac9cce8a1b818a2c2f018",
+          "revision": "93a21c8f-aa6f-4744-bb09-2565ee6b798c",
+          "inputFingerprint": "c896ee985983b91e49a164fe023c3d4d71c1ccb50293363ba5b2533fad21f230",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "a56b3a57-64ce-43b3-b328-e5cfdef9bb45-0",
+        "image": "/Users/ssyan110/Development/vinh-uni-teaching-assistant/lessons/boya-elementary-i/lesson-16/10-design/video-production/y1-w08-adam-style-rebuild/film-story-motion/.hyperframes/artifacts/snapshots/c9ee797a-539e-4a10-87f9-1ed2689ee718/frame-00-at-4s.png",
+        "time": 4,
+        "metadata": {
+          "width": 1280,
+          "height": 720,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1794111709901,
+        "contentHash": "a25b7f79f85199c8b55bdb45270c542517fb96340e1a4722d293bde37ef92cb5",
+        "revision": null,
+        "inputFingerprint": "d088727b6e90f5b021e3dccfe323c906193b7c21a4b217e1a34adc9424543183",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a56b3a57-64ce-43b3-b328-e5cfdef9bb45-1",
+        "image": "/Users/ssyan110/Development/vinh-uni-teaching-assistant/lessons/boya-elementary-i/lesson-16/10-design/video-production/y1-w08-adam-style-rebuild/film-story-motion/.hyperframes/artifacts/snapshots/c9ee797a-539e-4a10-87f9-1ed2689ee718/frame-01-at-21s.png",
+        "time": 21,
+        "metadata": {
+          "width": 1280,
+          "height": 720,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1794111709901,
+        "contentHash": "3f843a5c899f084fffaeac2e724cee7123c887bb59ec65c70aed27f028cd8670",
+        "revision": null,
+        "inputFingerprint": "d088727b6e90f5b021e3dccfe323c906193b7c21a4b217e1a34adc9424543183",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a56b3a57-64ce-43b3-b328-e5cfdef9bb45-2",
+        "image": "/Users/ssyan110/Development/vinh-uni-teaching-assistant/lessons/boya-elementary-i/lesson-16/10-design/video-production/y1-w08-adam-style-rebuild/film-story-motion/.hyperframes/artifacts/snapshots/c9ee797a-539e-4a10-87f9-1ed2689ee718/frame-02-at-28s.png",
+        "time": 28,
+        "metadata": {
+          "width": 1280,
+          "height": 720,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1794111709901,
+        "contentHash": "516f4004ba9d7f6e3fc1c32d4a0b0fd6791e69bbd828d14b1c986b34ed59e7bd",
+        "revision": null,
+        "inputFingerprint": "d088727b6e90f5b021e3dccfe323c906193b7c21a4b217e1a34adc9424543183",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a56b3a57-64ce-43b3-b328-e5cfdef9bb45-3",
+        "image": "/Users/ssyan110/Development/vinh-uni-teaching-assistant/lessons/boya-elementary-i/lesson-16/10-design/video-production/y1-w08-adam-style-rebuild/film-story-motion/.hyperframes/artifacts/snapshots/c9ee797a-539e-4a10-87f9-1ed2689ee718/frame-03-at-51s.png",
+        "time": 51,
+        "metadata": {
+          "width": 1280,
+          "height": 720,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1794111709901,
+        "contentHash": "056615c9a4dbd8af0da6fb651636b44f3eaac3e741c8ee84834975b7678304d8",
+        "revision": null,
+        "inputFingerprint": "d088727b6e90f5b021e3dccfe323c906193b7c21a4b217e1a34adc9424543183",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a56b3a57-64ce-43b3-b328-e5cfdef9bb45-4",
+        "image": "/Users/ssyan110/Development/vinh-uni-teaching-assistant/lessons/boya-elementary-i/lesson-16/10-design/video-production/y1-w08-adam-style-rebuild/film-story-motion/.hyperframes/artifacts/snapshots/c9ee797a-539e-4a10-87f9-1ed2689ee718/frame-04-at-54s.png",
+        "time": 54,
+        "metadata": {
+          "width": 1280,
+          "height": 720,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1794111709901,
+        "contentHash": "30b7359bbcf59fdbd62cf735f6d91f69c7bce69c8a2008c9543af0e8410aa872",
+        "revision": null,
+        "inputFingerprint": "d088727b6e90f5b021e3dccfe323c906193b7c21a4b217e1a34adc9424543183",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a56b3a57-64ce-43b3-b328-e5cfdef9bb45-5",
+        "image": "/Users/ssyan110/Development/vinh-uni-teaching-assistant/lessons/boya-elementary-i/lesson-16/10-design/video-production/y1-w08-adam-style-rebuild/film-story-motion/.hyperframes/artifacts/snapshots/c9ee797a-539e-4a10-87f9-1ed2689ee718/frame-05-at-56.7s.png",
+        "time": 56.7,
+        "metadata": {
+          "width": 1280,
+          "height": 720,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1794111709901,
+        "contentHash": "c7e50282d0daa495c1d01daad8a61aeb0cf8670ec2cccd3dcfa20ed47b426337",
+        "revision": null,
+        "inputFingerprint": "d088727b6e90f5b021e3dccfe323c906193b7c21a4b217e1a34adc9424543183",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a56b3a57-64ce-43b3-b328-e5cfdef9bb45-6",
+        "image": "/Users/ssyan110/Development/vinh-uni-teaching-assistant/lessons/boya-elementary-i/lesson-16/10-design/video-production/y1-w08-adam-style-rebuild/film-story-motion/.hyperframes/artifacts/snapshots/c9ee797a-539e-4a10-87f9-1ed2689ee718/frame-06-at-58.5s.png",
+        "time": 58.5,
+        "metadata": {
+          "width": 1280,
+          "height": 720,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1794111709901,
+        "contentHash": "6b4ee1675e350907b528ad693745ff5ec70c55811f8b0eba75a16149809c4e51",
+        "revision": null,
+        "inputFingerprint": "d088727b6e90f5b021e3dccfe323c906193b7c21a4b217e1a34adc9424543183",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a56b3a57-64ce-43b3-b328-e5cfdef9bb45-7",
+        "image": "/Users/ssyan110/Development/vinh-uni-teaching-assistant/lessons/boya-elementary-i/lesson-16/10-design/video-production/y1-w08-adam-style-rebuild/film-story-motion/.hyperframes/artifacts/snapshots/c9ee797a-539e-4a10-87f9-1ed2689ee718/frame-07-at-60s.png",
+        "time": 60,
+        "metadata": {
+          "width": 1280,
+          "height": 720,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1794111709901,
+        "contentHash": "85c8d9806ec57d00d7c1b32c70be15cfff6a6c6a08cc2e9d907c6d9ec90e7ade",
+        "revision": null,
+        "inputFingerprint": "d088727b6e90f5b021e3dccfe323c906193b7c21a4b217e1a34adc9424543183",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a56b3a57-64ce-43b3-b328-e5cfdef9bb45-8",
+        "image": "/Users/ssyan110/Development/vinh-uni-teaching-assistant/lessons/boya-elementary-i/lesson-16/10-design/video-production/y1-w08-adam-style-rebuild/film-story-motion/.hyperframes/artifacts/snapshots/c9ee797a-539e-4a10-87f9-1ed2689ee718/frame-08-at-67s.png",
+        "time": 67,
+        "metadata": {
+          "width": 1280,
+          "height": 720,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1794111709901,
+        "contentHash": "829ecf1fa314605053441e45645647cbb19748ede7c41285479b83c7949f5ebd",
+        "revision": null,
+        "inputFingerprint": "d088727b6e90f5b021e3dccfe323c906193b7c21a4b217e1a34adc9424543183",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a56b3a57-64ce-43b3-b328-e5cfdef9bb45-9",
+        "image": "/Users/ssyan110/Development/vinh-uni-teaching-assistant/lessons/boya-elementary-i/lesson-16/10-design/video-production/y1-w08-adam-style-rebuild/film-story-motion/.hyperframes/artifacts/snapshots/c9ee797a-539e-4a10-87f9-1ed2689ee718/frame-09-at-109s.png",
+        "time": 109,
+        "metadata": {
+          "width": 1280,
+          "height": 720,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1794111709901,
+        "contentHash": "fe8e81c72c2eee7b95525730f6d02f91e49bf7d72ae8feaf7e15aadeaf68b45c",
+        "revision": null,
+        "inputFingerprint": "d088727b6e90f5b021e3dccfe323c906193b7c21a4b217e1a34adc9424543183",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a56b3a57-64ce-43b3-b328-e5cfdef9bb45-10",
+        "image": "/Users/ssyan110/Development/vinh-uni-teaching-assistant/lessons/boya-elementary-i/lesson-16/10-design/video-production/y1-w08-adam-style-rebuild/film-story-motion/.hyperframes/artifacts/snapshots/c9ee797a-539e-4a10-87f9-1ed2689ee718/frame-10-at-111.2s.png",
+        "time": 111.2,
+        "metadata": {
+          "width": 1280,
+          "height": 720,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1794111709901,
+        "contentHash": "568770d68a03498844d9946d8aab1d0d1c34d9b9b3f142853769ff3e65b4bc49",
+        "revision": null,
+        "inputFingerprint": "d088727b6e90f5b021e3dccfe323c906193b7c21a4b217e1a34adc9424543183",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "a56b3a57-64ce-43b3-b328-e5cfdef9bb45-11",
+        "image": "/Users/ssyan110/Development/vinh-uni-teaching-assistant/lessons/boya-elementary-i/lesson-16/10-design/video-production/y1-w08-adam-style-rebuild/film-story-motion/.hyperframes/artifacts/snapshots/c9ee797a-539e-4a10-87f9-1ed2689ee718/frame-11-at-114s.png",
+        "time": 114,
+        "metadata": {
+          "width": 1280,
+          "height": 720,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1794111709901,
+        "contentHash": "c9f2eec92b5dc260c8f61909b24a765fab142c365a146003d426fcbb7715e450",
+        "revision": null,
+        "inputFingerprint": "d088727b6e90f5b021e3dccfe323c906193b7c21a4b217e1a34adc9424543183",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "f1de2026-bc04-4ed3-b64c-cf86636871bf",
+      "completedAt": 1794111888006,
+      "output": "/Users/ssyan110/Development/vinh-uni-teaching-assistant/lessons/boya-elementary-i/lesson-16/10-design/video-production/y1-w08-adam-style-rebuild/细节动作版-视觉.mp4",
+      "status": "completed",
+      "revision": "93a21c8f-aa6f-4744-bb09-2565ee6b798c"
+    },
+    "retainedRevisions": [
+      "93a21c8f-aa6f-4744-bb09-2565ee6b798c"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}
