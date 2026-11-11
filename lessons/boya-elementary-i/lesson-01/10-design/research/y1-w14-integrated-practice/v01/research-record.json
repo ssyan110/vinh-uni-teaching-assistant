@@ -1,0 +1,167 @@
+{
+  "provider": "ChatGPT",
+  "status": "captured",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-01",
+    "boya-elementary-i:lesson-02",
+    "boya-elementary-i:lesson-03",
+    "boya-elementary-i:lesson-04",
+    "boya-elementary-i:lesson-05",
+    "boya-elementary-i:lesson-06",
+    "boya-elementary-i:lesson-07",
+    "boya-elementary-i:lesson-08",
+    "boya-elementary-i:lesson-09",
+    "boya-elementary-i:lesson-10",
+    "boya-elementary-i:lesson-11",
+    "boya-elementary-i:lesson-12",
+    "boya-elementary-i:lesson-13",
+    "boya-elementary-i:lesson-14",
+    "boya-elementary-i:lesson-15",
+    "boya-elementary-i:lesson-16",
+    "boya-elementary-i:lesson-17",
+    "boya-elementary-i:lesson-18",
+    "boya-elementary-i:lesson-19",
+    "boya-elementary-i:lesson-20",
+    "boya-elementary-i:lesson-21",
+    "boya-elementary-i:lesson-22",
+    "boya-elementary-i:lesson-23",
+    "boya-elementary-i:lesson-24",
+    "boya-elementary-i:lesson-25"
+  ],
+  "offering_id": "2026-fall",
+  "artifact_id": "y1-w14-integrated-practice",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "conversation_url": "https://chatgpt.com/c/6aec5585-d354-83ec-b3e2-b530bfe21d91",
+  "captured_at": "2026-11-05T17:22:42+07:00",
+  "adapted_at": "2026-11-05T17:37:28.322535+07:00",
+  "sources_verified": true,
+  "prompt": {
+    "path": "lessons/boya-elementary-i/lesson-01/10-design/research/y1-w14-integrated-practice/v01/prompt-original.txt",
+    "sha256": "63592658798a8962b08d93b9c8256f7fcbe9c633dc9e001ad15c6c1f24c7f3be"
+  },
+  "response": {
+    "path": "lessons/boya-elementary-i/lesson-01/10-design/research/y1-w14-integrated-practice/v01/response-original.txt",
+    "sha256": "a793b1ddc206ef67632a765ecc9c3226ccf54b43be30ff3990e0eb8739ce40f7"
+  },
+  "sources": {
+    "path": "lessons/boya-elementary-i/lesson-01/10-design/research/y1-w14-integrated-practice/v01/sources-checked.md",
+    "sha256": "d34c701aad4999f50d15e072dc93b5d67c77f2dde2d37f9b1173d68945971ec0"
+  },
+  "adaptation": {
+    "path": "lessons/boya-elementary-i/lesson-01/10-design/research/y1-w14-integrated-practice/v01/adaptation.md",
+    "sha256": "57902ebf6af4d2070a3ea96295c80867ebf5934dc3d6a3fcbdfb0e40e6d2e19a"
+  },
+  "review": {
+    "path": "lessons/boya-elementary-i/lesson-01/10-design/research/y1-w14-integrated-practice/v01/review.md",
+    "sha256": "457fa20316bd8add308be402a1184fc9ae726e4fac8c6d2361cd8e702375058e"
+  },
+  "coverage_check": {
+    "student_copy": {
+      "path": "lessons/boya-elementary-i/lesson-01/10-design/research/y1-w14-integrated-practice/v01/student.md",
+      "sha256": "62fb47c28f8ff035f524c0fe4f8a8fdd7f031fd1a620c799419b75ed00af3a31"
+    },
+    "lessons": {
+      "boya-elementary-i:lesson-01": [],
+      "boya-elementary-i:lesson-02": [],
+      "boya-elementary-i:lesson-03": [],
+      "boya-elementary-i:lesson-04": [],
+      "boya-elementary-i:lesson-05": [],
+      "boya-elementary-i:lesson-06": [],
+      "boya-elementary-i:lesson-07": [],
+      "boya-elementary-i:lesson-08": [
+        {
+          "requirement": "邀请与约定",
+          "student_action": "听懂更改并介绍最后约定",
+          "review_excerpt": "后来几点、在哪里见面"
+        }
+      ],
+      "boya-elementary-i:lesson-09": [
+        {
+          "requirement": "交通与活动先后",
+          "student_action": "按笔记介绍到达和活动顺序",
+          "review_excerpt": "他们先……，再……"
+        }
+      ],
+      "boya-elementary-i:lesson-10": [
+        {
+          "requirement": "价格与总价",
+          "student_action": "阅读菜单选择组合说明总价",
+          "review_excerpt": "选一个自己想点的组合，写总价和理由"
+        }
+      ],
+      "boya-elementary-i:lesson-11": [],
+      "boya-elementary-i:lesson-12": [],
+      "boya-elementary-i:lesson-13": [],
+      "boya-elementary-i:lesson-14": [],
+      "boya-elementary-i:lesson-15": [],
+      "boya-elementary-i:lesson-16": [
+        {
+          "requirement": "点餐与需求选择",
+          "student_action": "按菜单及预算选择",
+          "review_excerpt": "面条20元、米饭15元、茶5元，最多花30元"
+        }
+      ],
+      "boya-elementary-i:lesson-17": [],
+      "boya-elementary-i:lesson-18": [],
+      "boya-elementary-i:lesson-19": [
+        {
+          "requirement": "迟到原因和消息",
+          "student_action": "独立听出迟到人与原因",
+          "review_excerpt": "谁可能迟到？为什么"
+        }
+      ],
+      "boya-elementary-i:lesson-20": [],
+      "boya-elementary-i:lesson-21": [],
+      "boya-elementary-i:lesson-22": [
+        {
+          "requirement": "建议与安排变化",
+          "student_action": "听新消息再商量",
+          "review_excerpt": "听清哪一项不能按原计划做，再商量新的活动或时间"
+        }
+      ],
+      "boya-elementary-i:lesson-23": [
+        {
+          "requirement": "听说学习安排与计划转达",
+          "student_action": "根据当堂新旧消息向缺席同学转达最新安排",
+          "review_excerpt": "请把老师的新安排告诉她"
+        }
+      ],
+      "boya-elementary-i:lesson-24": [],
+      "boya-elementary-i:lesson-25": []
+    },
+    "user_requests": [],
+    "no_explicit_activity_requests": true
+  },
+  "coverage_pending": {
+    "reason": "Full-book planning scope is real, but not every lesson has a concrete student task in this representative sample. W13 B actual uncompleted tasks are unknown. Empty coverage lists are intentional and must block the classroom research gate; do not invent 25 mandatory activities.",
+    "lesson_keys": [
+      "boya-elementary-i:lesson-01",
+      "boya-elementary-i:lesson-02",
+      "boya-elementary-i:lesson-03",
+      "boya-elementary-i:lesson-04",
+      "boya-elementary-i:lesson-05",
+      "boya-elementary-i:lesson-06",
+      "boya-elementary-i:lesson-07",
+      "boya-elementary-i:lesson-11",
+      "boya-elementary-i:lesson-12",
+      "boya-elementary-i:lesson-13",
+      "boya-elementary-i:lesson-14",
+      "boya-elementary-i:lesson-15",
+      "boya-elementary-i:lesson-17",
+      "boya-elementary-i:lesson-18",
+      "boya-elementary-i:lesson-20",
+      "boya-elementary-i:lesson-21",
+      "boya-elementary-i:lesson-24",
+      "boya-elementary-i:lesson-25"
+    ]
+  },
+  "shared_research": {
+    "weeks": [
+      "W13",
+      "W14"
+    ],
+    "conversation_and_original_response_shared": true,
+    "weekly_review_and_adaptation_separate": true
+  },
+  "production_status": "blocked_pending_real_scope_and_coverage"
+}
