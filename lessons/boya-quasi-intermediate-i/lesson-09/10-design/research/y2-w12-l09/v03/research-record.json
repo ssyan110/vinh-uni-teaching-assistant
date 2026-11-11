@@ -1,0 +1,61 @@
+{
+  "provider": "ChatGPT",
+  "status": "captured",
+  "lesson_keys": [
+    "boya-quasi-intermediate-i:lesson-09"
+  ],
+  "offering_id": "2026-fall",
+  "artifact_id": "y2-w12-l09",
+  "class_scope": "LT_01/LT_02/LT_03",
+  "conversation_url": "https://chatgpt.com/c/6af194a5-dc54-83ec-a231-dcefe20a1903",
+  "captured_at": "2026-11-09T18:28:56.943958+07:00",
+  "adapted_at": "2026-11-09T18:32:25.092127+07:00",
+  "sources_verified": true,
+  "prompt": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-09/10-design/research/y2-w12-l09/v03/combined-prompt.txt",
+    "sha256": "5b535d1615c2c1c8aa0d583fbc1418ea5d22da7b51d6414f39d6e03b1922aaa8"
+  },
+  "response": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-09/10-design/research/y2-w12-l09/v03/combined-response.txt",
+    "sha256": "45de66598e8b1474b067d3a9306434a19d3d0e0ecdbe6d768d61b8a123656f43"
+  },
+  "sources": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-09/10-design/research/y2-w12-l09/v03/sources.md",
+    "sha256": "d919a7cff6c3d2f1df111c763890ecd715ed0c7b6a29132e3019de1d5bc90b8b"
+  },
+  "adaptation": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-09/10-design/research/y2-w12-l09/v03/adaptation.md",
+    "sha256": "f4074a9eb2a76fa21acfac367bf088e45cb89fa5a201e6d23af53f8fee27d140"
+  },
+  "review": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-09/10-design/reviewed/y2-w12-l09-v03-review/full-review.md",
+    "sha256": "903e780f8e2f927c2113a528548060d7f92df120a13a19e0d78a062e132457ed"
+  },
+  "coverage_check": {
+    "student_copy": {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-09/10-design/reviewed/y2-w12-l09-v03-review/student.md",
+      "sha256": "2280ad8ff46a097dccae7db2f268ec371460c304c16a5b5de84ca0cbbe9dd40b"
+    },
+    "lessons": {
+      "boya-quasi-intermediate-i:lesson-09": [
+        {
+          "requirement": "饮食选择与建议",
+          "student_action": "比较菜品与价格并选择",
+          "review_excerpt": "看三家餐厅的菜和价格，小组讨论选择一家，说明理由。"
+        }
+      ]
+    },
+    "user_requests": [
+      {
+        "requirement": "小组选择三家每家五道菜，取消角色卡",
+        "student_action": "比较三家模拟餐厅并介绍理由",
+        "review_excerpt": "你和同学准备一起吃午饭。看三家餐厅的菜和价格，小组讨论选择一家，说明理由。"
+      },
+      {
+        "requirement": "台湾朋友与越南当地人双人对话并查询河内餐厅",
+        "student_action": "先询问需求再查找推荐",
+        "review_excerpt": "当地人先问朋友喜欢吃什么、预算多少，还有什么要求。"
+      }
+    ]
+  }
+}

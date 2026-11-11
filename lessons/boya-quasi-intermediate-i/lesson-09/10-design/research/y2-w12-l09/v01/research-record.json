@@ -1,0 +1,62 @@
+{
+  "provider": "ChatGPT",
+  "status": "captured",
+  "lesson_keys": [
+    "boya-quasi-intermediate-i:lesson-09"
+  ],
+  "offering_id": "2026-fall",
+  "artifact_id": "y2-w12-l09",
+  "class_scope": "LT_01/LT_02/LT_03",
+  "conversation_url": "https://chatgpt.com/c/6aec54a8-7d54-83ec-80ec-b5c95b84a5f5",
+  "captured_at": "2026-11-05T17:25:11.771298+07:00",
+  "adapted_at": "2026-11-05T17:27:36.875761+07:00",
+  "sources_verified": true,
+  "prompt": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-09/10-design/research/y2-w12-l09/v01/chatgpt-prompt.txt",
+    "sha256": "91f02b5f093f272dbd052156d7dd40135ba811a97fdfe61d0ec1ba0b0e05887a"
+  },
+  "response": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-09/10-design/research/y2-w12-l09/v01/chatgpt-response.txt",
+    "sha256": "538dfc7241e80855cb721393c87948c7658c90e3e525321fa33153503d360714"
+  },
+  "sources": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-09/10-design/research/y2-w12-l09/v01/sources.md",
+    "sha256": "17f2a1e54f4973dcde7fc23f9fa98b9a1c1a7fc3a1ec6cff71a8f660bfcc68c7"
+  },
+  "adaptation": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-09/10-design/research/y2-w12-l09/v01/adaptation.md",
+    "sha256": "4ab57b8dc872630f86712e4b9ce38f19393869940760d211f70b3ed412bbc277"
+  },
+  "review": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-09/10-design/reviewed/y2-w12-l09-v01-review/full-review.md",
+    "sha256": "569c78d57b128d58707f7a89bf1d56e59b2757d76189b9e149a5eae1f471f322"
+  },
+  "coverage_check": {
+    "student_copy": {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-09/10-design/reviewed/y2-w12-l09-v01-review/student.md",
+      "sha256": "ee130c256d0a4a3f90643359a186787f743f9f14feff7ee33a6ed3003d81e387"
+    },
+    "lessons": {
+      "boya-quasi-intermediate-i:lesson-09": [
+        {
+          "requirement": "描述饮食习惯变化",
+          "student_action": "看听记介绍小安的开始、尝试与变化",
+          "review_excerpt": "每人看自己的笔记，向同伴介绍小安开始的感受、做过的尝试和现在的变化。"
+        },
+        {
+          "requirement": "根据材料作推荐并反馈改进",
+          "student_action": "对朋友推荐一体验，依据资料和偏好解释，反馈后重说",
+          "review_excerpt": "介绍你选的体验，说出两个理由，再说一项还要确认的信息。"
+        },
+        {
+          "requirement": "条件建议与新情境个人表达",
+          "student_action": "对新菜单及两人需求独立选两道菜，说明调整",
+          "review_excerpt": "每人选两道，向同伴说明怎样照顾两人的需要；需要时说明做法怎样改。"
+        }
+      ]
+    },
+    "user_requests": [],
+    "no_explicit_activity_requests": true
+  },
+  "capture_note": "Full rendered assistant reply. Only table whitespace collapsed by /\\n\\s*\\n/g to two newlines; no words omitted. Raw link targets stored separately. User prompt matches observed submitted string by length and FNV."
+}
