@@ -1,0 +1,73 @@
+{
+  "schema_version": "classroom-chatgpt-research-v1",
+  "provider": "ChatGPT",
+  "status": "captured",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-16",
+    "boya-elementary-i:lesson-17"
+  ],
+  "offering_id": "2026-fall",
+  "artifact_id": "y1-w08-l16-l17",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "conversation_url": "https://chatgpt.com/c/6af07737-ef80-83ec-9c45-4f6b6bd3cb19",
+  "captured_at": "2026-11-08T20:24:53.570651+07:00",
+  "adapted_at": "2026-11-08T20:27:39.823099+07:00",
+  "sources_verified": true,
+  "source_verification_scope": "British Council and Cambridge opened; ACTFL PDF link returned 404; ERIC page timed out; unverified sources excluded from design claims",
+  "prompt": {
+    "path": "lessons/boya-elementary-i/lesson-16/10-design/research/y1-w08-l16-l17-readaloud/v01/prompt.md",
+    "sha256": "52a19556c020c47a3f52f8e9af97085de419dae0e339f08e0753d8f28c7b2d22"
+  },
+  "response": {
+    "path": "lessons/boya-elementary-i/lesson-16/10-design/research/y1-w08-l16-l17-readaloud/v01/response.md",
+    "sha256": "8ea9ecbcaba339de1b965d32caf01078d8cba1c7d7576bc06ac219b8222cee58"
+  },
+  "sources": {
+    "path": "lessons/boya-elementary-i/lesson-16/10-design/research/y1-w08-l16-l17-readaloud/v01/sources.md",
+    "sha256": "4ae0bd337bef1e988cdc509cc944df0ae3575195bb902ce3bce178c3d565b332"
+  },
+  "adaptation": {
+    "path": "lessons/boya-elementary-i/lesson-16/10-design/research/y1-w08-l16-l17-readaloud/v01/adaptation.md",
+    "sha256": "8147205eead6ca6843b49394781bb1a33d4ad680a3443aee58ef14ba99980de4"
+  },
+  "review": {
+    "path": "lessons/boya-elementary-i/lesson-16/10-design/research/y1-w08-l16-l17-readaloud/v01/review.md",
+    "sha256": "f5ad91ab816edd792fbe9a67c045e948fa9f57afe50128270305d5a4798b0c49"
+  },
+  "content_approval": "pending",
+  "coverage_check": {
+    "student_copy": {
+      "path": "lessons/boya-elementary-i/lesson-16/10-design/research/y1-w08-l16-l17-readaloud/v01/student-v08-review.md",
+      "sha256": "3f3238ddd933bc2f7b9bb767b7f60421a963f997cc2b6fa23ccd4e630a031b8b"
+    },
+    "lessons": {
+      "boya-elementary-i:lesson-16": [
+        {
+          "requirement": "保留第16课点餐听记与订单完整复述",
+          "student_action": "听两遍后独立记订单，再用完整句复述",
+          "review_excerpt": "听老师读两次，自己记要点。"
+        }
+      ],
+      "boya-elementary-i:lesson-17": [
+        {
+          "requirement": "保留第17课待客听记与个人老家接待计划",
+          "student_action": "听短文两遍独立记饮品、帮忙及煮面人，再介绍自己的接待计划",
+          "review_excerpt": "听老师读这段短文两遍，自己填三项："
+        }
+      ]
+    },
+    "user_requests": [
+      {
+        "requirement": "第16—17课两个朗读听力练习改为较长、有故事性的口语短文",
+        "student_action": "第04页听教师故事短文，记录点餐信息并于第05页复述订单",
+        "review_excerpt": "先看要记什么，圈出关键词。听老师读两次，自己记要点。"
+      },
+      {
+        "requirement": "第二项朗读练习也采用故事短文",
+        "student_action": "第09页听教师故事短文，记录待客信息",
+        "review_excerpt": "听老师读这段短文两遍，自己填三项："
+      }
+    ]
+  },
+  "scope_binding_note": "Same observed ChatGPT session and unchanged evidence, rebound to the 13-page classroom deck to implement its two listening activities; not evidence for the separately inserted extra page."
+}

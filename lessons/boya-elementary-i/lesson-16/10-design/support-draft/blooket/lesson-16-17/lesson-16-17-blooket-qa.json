@@ -1,0 +1,57 @@
+{
+  "offering_id": "2026-fall",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-16",
+    "boya-elementary-i:lesson-17"
+  ],
+  "state": "review_draft",
+  "total": 77,
+  "mix": {
+    "vocabulary": 47,
+    "context": 22,
+    "integration": 8
+  },
+  "vocabulary_coverage": {
+    "lesson-16": 25,
+    "lesson-17": 22
+  },
+  "answer_positions": {
+    "1": 20,
+    "2": 19,
+    "3": 19,
+    "4": 19
+  },
+  "time_limits": {
+    "vocabulary": 30,
+    "context": 45,
+    "integration": 60
+  },
+  "sources": {
+    "lesson_16_pptx": "lessons/boya-elementary-i/lesson-16/10-design/pptx-draft/online/lesson-16-在线预习.pptx",
+    "lesson_17_pptx": "lessons/boya-elementary-i/lesson-17/10-design/pptx-draft/online/lesson-17-在线预习.pptx",
+    "reviewed_teacher": "lessons/boya-elementary-i/lesson-17/10-design/reviewed/y1-w08-l16-l17-v07/teacher.md",
+    "student_candidate": "lessons/boya-elementary-i/lesson-16/10-design/reviewed/y1-w08-l16-l17-v09/student.md",
+    "source_intake": "lessons/boya-elementary-i/lesson-16/10-design/source-snapshots/y1-w08-l16-l17/source-intake.json"
+  },
+  "source_notes": {
+    "vocabulary": "Online pre-study PPTX vocabulary pages; lesson-17 会 and 随便 require teacher visual readback because their PPTX text is embedded as images.",
+    "context": "Teacher-v07 supplies story, route, menu, visit, comic and video facts; student-v09 confirms current prompts and menu. Each question gives the facts needed to answer it and is not labelled textbook dialogue.",
+    "limitations": "Book source PDF is outside the authorized project root. Earlier derived CSV contains OCR-corrupt pinyin and omits 离; it was not used for answer keys. Teacher review and Blooket import remain pending."
+  },
+  "readback_checks": [
+    "UTF-8 BOM",
+    "exact preamble",
+    "eight-column header and rows",
+    "77 numbered questions",
+    "four unique nonempty choices per question",
+    "answer index selects keyed answer",
+    "47/22/8 question mix",
+    "20/19/19/19 correct-position balance",
+    "30/45/60 second time limits"
+  ],
+  "artifacts_sha256": {
+    "lesson-16-17-blooket-审阅稿.csv": "ce59cf9a61476bcef9b6bbaa63963d8062bf13a677ea4c82643e7560882eb05c",
+    "lesson-16-17-blooket-题库.json": "01056ac570ef0de1f9e29bf0c174f9ba81521f54f960a8bb36df3404f21a0d7a"
+  }
+}
