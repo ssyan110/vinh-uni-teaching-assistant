@@ -1,0 +1,36 @@
+{
+  "provider": "ChatGPT",
+  "status": "captured",
+  "lesson_keys": [
+    "boya-quasi-intermediate-i:lesson-08"
+  ],
+  "offering_id": "2026-fall",
+  "artifact_id": "y2-w11-l08",
+  "class_scope": "LT_01/LT_02/LT_03",
+  "conversation_url": "https://chatgpt.com/c/6aeb1d56-5e88-83ec-947a-09fa71f9f966",
+  "captured_at": "2026-11-04T19:00:44.475015+07:00",
+  "adapted_at": "2026-11-04T19:15:06.525752+07:00",
+  "sources_verified": true,
+  "prompt": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-08/10-design/research/y2-w11-l08/v04/chatgpt-prompt.txt",
+    "sha256": "996c90749d251ec6358947bdb2871d310888e2f9946f398a84add1a5dcbbb362"
+  },
+  "response": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-08/10-design/research/y2-w11-l08/v04/chatgpt-response.md",
+    "sha256": "5385a500f4fd8d9582adb747052b837c7ff3c2d853305e9dc95646d1325f4523"
+  },
+  "sources": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-08/10-design/reviewed/y2-w11-l08-v04-review/source-check.md",
+    "sha256": "fb8f2780b59b5fc526031d26c3e5326caaf5c2627c43093bf1355f21f9e90c07"
+  },
+  "adaptation": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-08/10-design/reviewed/y2-w11-l08-v04-review/chatgpt-research.md",
+    "sha256": "67d4590abee913404ab5c803da5d165cc2de05e33de68ea4e00e7c7aeff6699d"
+  },
+  "review": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-08/10-design/reviewed/y2-w11-l08-v04-review/student.md",
+    "sha256": "bca64e0db0c08cba89ac99e8df5118d7891efb5efdcf08b800f01ad4027ace80"
+  },
+  "timestamp_basis": "Original capture-file save time and existing v04 adaptation save time; original bytes copied into lesson research directory at production intake. No timestamps changed.",
+  "scope_note": "Actual session requested replacements for activities4 and former8 and considered the whole current course sequence. Other retained activities were already drafted before this production request; not claimed as ChatGPT-generated. This turn produces the user-approved v04, without new activity design."
+}
