@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17324d">
+  <title>口语测验｜考试顺序抽取</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">荣市大学｜华语听说课</p>
+        <h1>口语测验 <span>考试顺序</span></h1>
+      </div>
+      <div class="result-actions">
+        <button class="again-button home-button" id="homeButton" type="button">返回首页</button>
+        <button class="screen-button" id="fullscreenButton" type="button">全屏显示</button>
+      </div>
+    </header>
+
+    <section class="setup-panel" aria-labelledby="setupTitle">
+      <div class="setup-copy">
+        <p class="eyebrow">教师操作台</p>
+        <h2 id="setupTitle">为这次考试抽取顺序</h2>
+        <p>期中、期末或其他考试都可以重复使用；顺序只保存在这台电脑的浏览器中。</p>
+      </div>
+      <div class="controls">
+        <label class="select-field">
+          <span>考试类型</span>
+          <select id="examTypeSelect">
+            <option value="期中考试">期中考试</option>
+            <option value="期末考试">期末考试</option>
+            <option value="其他考试">其他考试</option>
+          </select>
+        </label>
+        <label class="select-field">
+          <span>测验班级</span>
+          <select id="classSelect" aria-describedby="classHint">
+            <option value="">请选择班级</option>
+          </select>
+        </label>
+        <button class="draw-button" id="drawButton" type="button" disabled>随机抽取考试顺序</button>
+      </div>
+      <p class="hint" id="classHint">请选择班级后，按钮才会启用。</p>
+    </section>
+
+    <section class="result-panel" id="resultPanel" hidden aria-live="polite">
+      <div class="result-heading">
+        <div>
+          <p class="eyebrow">已完成随机抽取</p>
+          <h2 id="resultTitle">—</h2>
+        </div>
+        <div class="result-meta">
+          <strong id="studentCount">—</strong>
+          <span>位学生｜按上到下考试｜可勾选已完成</span>
+        </div>
+      </div>
+      <div class="order-grid" id="orderGrid"></div>
+      <div class="result-footer">
+        <span id="drawTime">—</span>
+        <div class="result-actions">
+          <button class="again-button" id="againButton" type="button">重新抽取</button>
+          <button class="restart-button" id="restartButton" type="button">重新开始</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="empty-panel" id="emptyPanel">
+      <div class="empty-mark">01</div>
+      <h2>抽取后，这里会显示全班考试顺序</h2>
+      <p>投影时请使用全屏显示。每一栏最多 6 位同学，整班名单会在同一个画面内完成展示。</p>
+    </section>
+  </main>
+  <script src="../private/oral-exam-roster.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

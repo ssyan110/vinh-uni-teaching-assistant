@@ -1,0 +1,4 @@
+#!/bin/zsh
+set -u
+APP_ROOT="${0:A:h}/../../.."
+exec /bin/zsh "$APP_ROOT/启动口语考试顺序.command"

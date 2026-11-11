@@ -1,0 +1,36 @@
+const { chromium } = require('/Users/ssyan110/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const assert = require('node:assert/strict');
+(async () => {
+ const browser = await chromium.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true });
+ const context = await browser.newContext();
+ await context.addInitScript(() => {
+   Object.defineProperty(window.screen, 'isExtended', {value:true, configurable:true});
+   window.getScreenDetails = async () => ({screens:[{isInternal:true,isPrimary:true,availLeft:0,availTop:0,availWidth:1440,availHeight:900},{isInternal:false,isPrimary:false,label:'Projector',left:1440,top:0,width:1920,height:1080,availLeft:1440,availTop:0,availWidth:1920,availHeight:1080}]});
+   let active = null;
+   Object.defineProperty(document,'fullscreenElement',{get:()=>active, configurable:true});
+   Element.prototype.requestFullscreen = async function(options){window.__target=options.screen.label; active=this; document.dispatchEvent(new Event('fullscreenchange'));};
+   document.exitFullscreen = async () => {active=null; document.dispatchEvent(new Event('fullscreenchange'));};
+ });
+ const page = await context.newPage();
+ await page.goto('http://localhost:5182/s/boya-elementary-i-lesson-15-w07?p=2');
+ const button=page.getByRole('button',{name:'双屏演示'}); await button.waitFor();
+ const pop = page.waitForEvent('popup'); await button.click(); const presenter=await pop;
+ await presenter.waitForURL(/\/presenter/);
+ await presenter.getByText('NOW SHOWING').waitFor();
+ await page.waitForURL(/p=2/);
+ assert.equal(await page.evaluate(()=>window.__target),'Projector');
+ await presenter.getByRole('button',{name:'Next',exact:true}).click();
+ await page.waitForURL(/p=3/);
+ await page.evaluate(()=>document.exitFullscreen());
+ await page.getByRole('button',{name:'双屏演示'}).waitFor();
+ assert.equal(presenter.isClosed(), true);
+ console.log('PASS: external target, presenter popup, synchronized navigation, exit cleanup');
+ const single = await browser.newContext();
+ await single.addInitScript(()=>Object.defineProperty(window.screen,'isExtended',{value:false,configurable:true}));
+ const p = await single.newPage(); await p.goto('http://localhost:5182/s/boya-elementary-i-lesson-15-w07');
+ let msg=''; p.once('dialog', async d=>{msg=d.message(); await d.dismiss()});
+ await p.getByRole('button',{name:'双屏演示'}).click();
+ assert.match(msg,/扩展/); await p.getByRole('button',{name:'Present',exact:true}).waitFor();
+ console.log('PASS: single display reports problem and retains editor');
+ await browser.close();
+})().catch(e=>{console.error(e);process.exit(1)});
