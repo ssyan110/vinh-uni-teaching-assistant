@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "textbook_id": "boya-quasi-intermediate-ii",
+  "title": "博雅汉语听说·准中级加速篇 II",
+  "status": "source_intake_in_progress",
+  "source_review_ready": false,
+  "human_source_approval": false,
+  "source_database": "textbooks/boya-quasi-intermediate-ii/source/derived/teaching-materials-database.sqlite",
+  "sources": [
+    {
+      "document_id": "main",
+      "path": "textbooks/boya-quasi-intermediate-ii/source/raw/博雅汉语听说-准中级加速篇II.pdf",
+      "sha256": "5cf3c4f4d8101b8d8fd0b721ff8066e8fda85282737c77661440facac733cd73",
+      "size_bytes": 194506059,
+      "pdf_page_count": 195,
+      "embedded_text": false
+    }
+  ],
+  "external_original": {
+    "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/7. 博雅汉语听说-准中级加速篇II.pdf",
+    "sha256": "5cf3c4f4d8101b8d8fd0b721ff8066e8fda85282737c77661440facac733cd73",
+    "size_bytes": 194506059
+  },
+  "lesson_count": 12,
+  "ocr_pages": 195,
+  "lesson_audio_qr_count": 12,
+  "missing_or_unverified": [
+    "companion_listening_text_and_reference_answers",
+    "local_publisher_audio",
+    "item_level_vocabulary_grammar_and_exercises",
+    "human_source_review",
+    "official_timetable_and_class_codes"
+  ],
+  "evidence": ".agent/runs/y2-spring-materials-intake-20261106/staging/intake-checks.json"
+}
