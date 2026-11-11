@@ -1,0 +1,337 @@
+{
+  "audit_schema_version": "boya-source-audit-0.1.0",
+  "audited_at": "2026-08-16T02:32:29+08:00",
+  "audit_status": "partial_ready",
+  "audit_scope": "教材文件、8课音频目录、8个QR PNG及其检测记录的文件级清点；未进行逐页OCR、视觉课文抽取、听音分段或越南文翻译。",
+  "project_root": "/Users/ssyan110/Development/ai-teaching-material-system",
+  "course": {
+    "course_id": "boya-intermediate-i",
+    "title_zh_raw": "博雅汉语听说-中级冲刺篇 I",
+    "expected_lesson_count": 8,
+    "lesson_count_observed_from_asset_folders": 8,
+    "content_extraction_status": "not_started",
+    "translation_status": "not_started",
+    "review_status": "pending_review"
+  },
+  "sources": {
+    "pdf": {
+      "path": "textbooks/boya-intermediate-i/source/raw/博雅汉语听说-中级冲刺篇I.pdf",
+      "exists": true,
+      "file_size_bytes": 51880896,
+      "sha256": "c7aa70b16496aecc7d9979bc2744dbe22701650511e48e2433ed19d439d70ad9",
+      "pages": 148,
+      "page_size_points": "588 x 819",
+      "page_rotation": 0,
+      "encrypted": false,
+      "tagged": false,
+      "creator": "Smart Touch 2.0",
+      "producer": "Kodak Alaris Inc.",
+      "scan_or_ocr_note": "PDF 为扫描图像型来源；本审计未把任何 OCR 或模型猜测写入教材内容字段。",
+      "extraction_status": "not_started"
+    },
+    "audio_root": {
+      "path": "textbooks/boya-intermediate-i/source/audio",
+      "exists": true,
+      "mp3_count": 91,
+      "lesson_directory_count": 8,
+      "readme_path": "textbooks/boya-intermediate-i/source/audio/README.md",
+      "file_status": "all_observed_files_present",
+      "content_mapping_status": "not_started"
+    },
+    "qr_root": {
+      "path": "textbooks/boya-intermediate-i/source/qr",
+      "exists": true,
+      "qr_png_count": 8,
+      "detection_record_count": 8,
+      "readme_path": "textbooks/boya-intermediate-i/source/qr/README.md",
+      "decode_status": "all_8_have_detection_records"
+    },
+    "extraction_root": {
+      "path": "work/boya-intermediate/extractions",
+      "exists": true,
+      "purpose": "本课程的中间抽取、source audit 和 schema 文件；本次未写入逐课内容数据库。"
+    }
+  },
+  "lessons": [
+    {
+      "lesson_id": "boya-intermediate-i-lesson-01",
+      "lesson_number": 1,
+      "title_zh_observed": "中国人的姓名",
+      "title_status": "observed_in_qr_readme",
+      "qr_asset": {
+        "qr_asset_id": "Q01",
+        "qr_file": "textbooks/boya-intermediate-i/source/qr/captures/lesson-01.png",
+        "detection_record_file": "textbooks/boya-intermediate-i/source/qr/detection/lesson-01.txt",
+        "source_pdf_page": 12,
+        "textbook_printed_page": null,
+        "payload": "http://qr71.cn/oaAEJW/qk6RZr5",
+        "decode_status": "decoded",
+        "image_dimensions": {"width": 245, "height": 248},
+        "sha256": "fc7d97c4143052ce23ac7101ff09322f8e556b31c3217939d2f35b45e50175a8"
+      },
+      "audio": {
+        "directory": "textbooks/boya-intermediate-i/source/audio/lesson-01",
+        "file_count": 11,
+        "files": ["1-1.mp3", "1-2.mp3", "1-3.mp3", "1-4.mp3", "1-5.mp3", "1-6.mp3", "2-1.mp3", "2-2.mp3", "2-3.mp3", "2-4.mp3", "2-5.mp3"],
+        "audio_status": "file_present_unmapped",
+        "provenance_files": ["下载来源.md", "下载清单.json", "来源说明.txt"]
+      },
+      "content_extraction_status": "not_started",
+      "textbook_printed_page_range": null,
+      "source_pdf_page_range": null,
+      "uncertainties": ["lesson_boundary", "textbook_printed_page_mapping", "audio_section_mapping"]
+    },
+    {
+      "lesson_id": "boya-intermediate-i-lesson-02",
+      "lesson_number": 2,
+      "title_zh_observed": "真正的朋友",
+      "title_status": "observed_in_qr_readme",
+      "qr_asset": {
+        "qr_asset_id": "Q02",
+        "qr_file": "textbooks/boya-intermediate-i/source/qr/captures/lesson-02.png",
+        "detection_record_file": "textbooks/boya-intermediate-i/source/qr/detection/lesson-02.txt",
+        "source_pdf_page": 28,
+        "textbook_printed_page": null,
+        "payload": "http://qr71.cn/oaAEJW/qfly6NC",
+        "decode_status": "decoded",
+        "image_dimensions": {"width": 245, "height": 248},
+        "sha256": "67177deb3d8a75439a2cc31dabae4dddfeef00bebbc4a8c5ca941a40bddb9668"
+      },
+      "audio": {
+        "directory": "textbooks/boya-intermediate-i/source/audio/lesson-02",
+        "file_count": 12,
+        "files": ["1-1.mp3", "1-2.mp3", "1-3.mp3", "1-4.mp3", "1-5.mp3", "1-6.mp3", "2-1.mp3", "2-2.mp3", "2-3.mp3", "2-4.mp3", "2-5.mp3", "2-6.mp3"],
+        "audio_status": "file_present_unmapped",
+        "provenance_files": ["下载来源.md"]
+      },
+      "content_extraction_status": "not_started",
+      "textbook_printed_page_range": null,
+      "source_pdf_page_range": null,
+      "uncertainties": ["lesson_boundary", "textbook_printed_page_mapping", "audio_section_mapping"]
+    },
+    {
+      "lesson_id": "boya-intermediate-i-lesson-03",
+      "lesson_number": 3,
+      "title_zh_observed": "宜居之地",
+      "title_status": "observed_in_qr_readme",
+      "qr_asset": {
+        "qr_asset_id": "Q03",
+        "qr_file": "textbooks/boya-intermediate-i/source/qr/captures/lesson-03.png",
+        "detection_record_file": "textbooks/boya-intermediate-i/source/qr/detection/lesson-03.txt",
+        "source_pdf_page": 43,
+        "textbook_printed_page": null,
+        "payload": "http://qr71.cn/oaAEJW/qbVOKaU",
+        "decode_status": "decoded",
+        "image_dimensions": {"width": 245, "height": 250},
+        "sha256": "27195e99e47f7eb0500d715abf478e9b8e78bda4387162a0f3e33b13fc33cdc8"
+      },
+      "audio": {
+        "directory": "textbooks/boya-intermediate-i/source/audio/lesson-03",
+        "file_count": 11,
+        "files": ["1-1.mp3", "1-2.mp3", "1-3.mp3", "1-4.mp3", "1-5.mp3", "1-6.mp3", "2-1.mp3", "2-2.mp3", "2-3.mp3", "2-4.mp3", "2-5.mp3"],
+        "audio_status": "file_present_unmapped",
+        "provenance_files": ["下载来源.md"]
+      },
+      "content_extraction_status": "not_started",
+      "textbook_printed_page_range": null,
+      "source_pdf_page_range": null,
+      "uncertainties": ["lesson_boundary", "textbook_printed_page_mapping", "audio_section_mapping"]
+    },
+    {
+      "lesson_id": "boya-intermediate-i-lesson-04",
+      "lesson_number": 4,
+      "title_zh_observed": "地球人的担忧",
+      "title_status": "observed_in_qr_readme",
+      "qr_asset": {
+        "qr_asset_id": "Q04",
+        "qr_file": "textbooks/boya-intermediate-i/source/qr/captures/lesson-04.png",
+        "detection_record_file": "textbooks/boya-intermediate-i/source/qr/detection/lesson-04.txt",
+        "source_pdf_page": 57,
+        "textbook_printed_page": null,
+        "payload": "http://qr71.cn/oaAEJW/qql6bLf",
+        "decode_status": "decoded",
+        "image_dimensions": {"width": 244, "height": 248},
+        "sha256": "08dfd36bb078d1aff1c4f92604621061bc289086547bd14813c3953aa5171e9e"
+      },
+      "audio": {
+        "directory": "textbooks/boya-intermediate-i/source/audio/lesson-04",
+        "file_count": 12,
+        "files": ["1-1.mp3", "1-2.mp3", "1-3.mp3", "1-4.mp3", "1-5.mp3", "1-6.mp3", "2-1.mp3", "2-2.mp3", "2-3.mp3", "2-4.mp3", "2-5.mp3", "2-6.mp3"],
+        "audio_status": "file_present_unmapped",
+        "provenance_files": ["下载来源.md"]
+      },
+      "content_extraction_status": "not_started",
+      "textbook_printed_page_range": null,
+      "source_pdf_page_range": null,
+      "uncertainties": ["lesson_boundary", "textbook_printed_page_mapping", "audio_section_mapping"]
+    },
+    {
+      "lesson_id": "boya-intermediate-i-lesson-05",
+      "lesson_number": 5,
+      "title_zh_observed": "音乐的魅力",
+      "title_status": "observed_in_qr_readme",
+      "qr_asset": {
+        "qr_asset_id": "Q05",
+        "qr_file": "textbooks/boya-intermediate-i/source/qr/captures/lesson-05.png",
+        "detection_record_file": "textbooks/boya-intermediate-i/source/qr/detection/lesson-05.txt",
+        "source_pdf_page": 74,
+        "textbook_printed_page": null,
+        "payload": "http://qr71.cn/oaAEJW/q33qu36",
+        "decode_status": "decoded",
+        "image_dimensions": {"width": 243, "height": 249},
+        "sha256": "8a47ee749a5891acbbb643a4686fe89afa363e861885d7c0a2df45472bab20b5"
+      },
+      "audio": {
+        "directory": "textbooks/boya-intermediate-i/source/audio/lesson-05",
+        "file_count": 12,
+        "files": ["1-1.mp3", "1-2.mp3", "1-3.mp3", "1-4.mp3", "1-5.mp3", "1-6.mp3", "2-1.mp3", "2-2.mp3", "2-3.mp3", "2-4.mp3", "2-5.mp3", "2-6.mp3"],
+        "audio_status": "file_present_unmapped",
+        "provenance_files": ["下载来源.md"]
+      },
+      "content_extraction_status": "not_started",
+      "textbook_printed_page_range": null,
+      "source_pdf_page_range": null,
+      "uncertainties": ["lesson_boundary", "textbook_printed_page_mapping", "audio_section_mapping"]
+    },
+    {
+      "lesson_id": "boya-intermediate-i-lesson-06",
+      "lesson_number": 6,
+      "title_zh_observed": "挑战",
+      "title_status": "observed_in_qr_readme",
+      "qr_asset": {
+        "qr_asset_id": "Q06",
+        "qr_file": "textbooks/boya-intermediate-i/source/qr/captures/lesson-06.png",
+        "detection_record_file": "textbooks/boya-intermediate-i/source/qr/detection/lesson-06.txt",
+        "source_pdf_page": 90,
+        "textbook_printed_page": null,
+        "payload": "http://qr71.cn/oaAEJW/q75nTHd",
+        "decode_status": "decoded",
+        "image_dimensions": {"width": 245, "height": 252},
+        "sha256": "1680b16abab393bf3dcd01d3cdb5325c14663e794b5ce9b6a2b08d6ae2d08b00"
+      },
+      "audio": {
+        "directory": "textbooks/boya-intermediate-i/source/audio/lesson-06",
+        "file_count": 12,
+        "files": ["1-1.mp3", "1-2.mp3", "1-3.mp3", "1-4.mp3", "1-5.mp3", "1-6.mp3", "2-1.mp3", "2-2.mp3", "2-3.mp3", "2-4.mp3", "2-5.mp3", "2-6.mp3"],
+        "audio_status": "file_present_unmapped",
+        "provenance_files": ["下载来源.md"]
+      },
+      "content_extraction_status": "not_started",
+      "textbook_printed_page_range": null,
+      "source_pdf_page_range": null,
+      "uncertainties": ["lesson_boundary", "textbook_printed_page_mapping", "audio_section_mapping"]
+    },
+    {
+      "lesson_id": "boya-intermediate-i-lesson-07",
+      "lesson_number": 7,
+      "title_zh_observed": "我的同事",
+      "title_status": "observed_in_qr_readme",
+      "qr_asset": {
+        "qr_asset_id": "Q07",
+        "qr_file": "textbooks/boya-intermediate-i/source/qr/captures/lesson-07.png",
+        "detection_record_file": "textbooks/boya-intermediate-i/source/qr/detection/lesson-07.txt",
+        "source_pdf_page": 107,
+        "textbook_printed_page": null,
+        "payload": "http://qr71.cn/oaAEJW/qPxrgyW",
+        "decode_status": "decoded",
+        "image_dimensions": {"width": 245, "height": 251},
+        "sha256": "6c0d7afdcef0b191366d251868e0a0ebf2aad884482b7dc30454104cd2ccb090"
+      },
+      "audio": {
+        "directory": "textbooks/boya-intermediate-i/source/audio/lesson-07",
+        "file_count": 10,
+        "files": ["1-1.mp3", "1-2.mp3", "1-3.mp3", "1-4.mp3", "1-5.mp3", "1-6.mp3", "2-1.mp3", "2-2.mp3", "2-3.mp3", "2-4.mp3"],
+        "audio_status": "file_present_unmapped",
+        "provenance_files": ["下载来源.md"]
+      },
+      "content_extraction_status": "not_started",
+      "textbook_printed_page_range": null,
+      "source_pdf_page_range": null,
+      "uncertainties": ["lesson_boundary", "textbook_printed_page_mapping", "audio_section_mapping"]
+    },
+    {
+      "lesson_id": "boya-intermediate-i-lesson-08",
+      "lesson_number": 8,
+      "title_zh_observed": "学汉语的苦恼",
+      "title_status": "observed_in_qr_readme",
+      "qr_asset": {
+        "qr_asset_id": "Q08",
+        "qr_file": "textbooks/boya-intermediate-i/source/qr/captures/lesson-08.png",
+        "detection_record_file": "textbooks/boya-intermediate-i/source/qr/detection/lesson-08.txt",
+        "source_pdf_page": 122,
+        "textbook_printed_page": null,
+        "payload": "http://qr71.cn/oaAEJW/qvdTo0V",
+        "decode_status": "decoded",
+        "image_dimensions": {"width": 243, "height": 248},
+        "sha256": "97da3a365ef3c5cb1e2d4adf499899dea6c4b3d8b37dd2ceeaa77b02b5c9328e"
+      },
+      "audio": {
+        "directory": "textbooks/boya-intermediate-i/source/audio/lesson-08",
+        "file_count": 11,
+        "files": ["1-1.mp3", "1-2.mp3", "1-3.mp3", "1-4.mp3", "1-5.mp3", "2-1.mp3", "2-2.mp3", "2-3.mp3", "2-4.mp3", "2-5.mp3", "2-6.mp3"],
+        "audio_status": "file_present_unmapped",
+        "provenance_files": ["下载来源.md"]
+      },
+      "content_extraction_status": "not_started",
+      "textbook_printed_page_range": null,
+      "source_pdf_page_range": null,
+      "uncertainties": ["lesson_boundary", "textbook_printed_page_mapping", "audio_section_mapping"]
+    }
+  ],
+  "totals": {
+    "lesson_count": 8,
+    "qr_asset_count": 8,
+    "decoded_qr_count": 8,
+    "audio_asset_count": 91,
+    "content_record_count": 0,
+    "page_mapping_count": 0,
+    "translation_record_count": 0,
+    "open_uncertainty_categories": ["lesson_boundary", "textbook_printed_page_mapping", "audio_section_mapping", "content_ocr", "translation"]
+  },
+  "validated_facts": [
+    "PDF 文件存在、未加密，共 148 页。",
+    "音频目录存在 8 个课次目录，共 91 个 MP3。",
+    "二维码目录存在 8 个 PNG 和 8 个检测记录；8 个 payload 均有检测记录。",
+    "每课已有音频归档来源说明；第 1 课另有下载清单 JSON。",
+    "样本 MP3 为 MPEG Layer III、128 kbps、44.1 kHz、单声道；全量可播放性和时长尚未审计。"
+  ],
+  "pending_review": [
+    {
+      "category": "content_ocr",
+      "status": "open",
+      "description": "尚未从 PDF 页面抽取课名、section、词汇、语法、课文或练习原文。"
+    },
+    {
+      "category": "lesson_boundary",
+      "status": "open",
+      "description": "课次的完整 PDF 起止页尚未通过页面视觉检查确认；QR 所在 PDF 页不等于完整课次范围。"
+    },
+    {
+      "category": "textbook_printed_page_mapping",
+      "status": "open",
+      "description": "source_pdf_page 已登记为 QR 检测记录中的 PDF 页；教材印刷页码尚未独立确认，全部保留为 null。"
+    },
+    {
+      "category": "audio_section_mapping",
+      "status": "open",
+      "description": "91 个 MP3 的文件存在性已清点，但 track_label 尚未映射到具体 section、文本或练习。"
+    },
+    {
+      "category": "translation",
+      "status": "open",
+      "description": "尚未填写越南文教学翻译；后续必须使用 translation_status 管理。"
+    },
+    {
+      "category": "answer_key",
+      "status": "open",
+      "description": "尚未抽取或确认任何练习答案；后续不得根据常识补写。"
+    }
+  ],
+  "protected_paths_not_modified": [
+    "output/courses.json",
+    "work/review-ui/review.db",
+    "output/pinyin",
+    "output/book-1"
+  ],
+  "next_safe_step": "按课次渲染 PDF 页面并做 OCR/视觉核对；先写 page_mapping 和 section，再写内容记录与 audio_section_links。"
+}
