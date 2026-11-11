@@ -1,0 +1,180 @@
+{
+  "schema_version": "classroom-slide-contract-v2",
+  "offering_id": "2026-fall",
+  "class_scope": "LT_01/LT_02/LT_03",
+  "owner_lesson_key": "boya-quasi-intermediate-i:lesson-06",
+  "lesson_keys": [
+    "boya-quasi-intermediate-i:lesson-06"
+  ],
+  "source_identity": {
+    "textbook_id": "boya-quasi-intermediate-i",
+    "owner_lesson_key": "boya-quasi-intermediate-i:lesson-06",
+    "path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/source-snapshots/y2-w10-l06/canonical-source.json",
+    "sha256": "d4233f801616869451703ead1981ee1ba4f19d2796e89074fe7854c2272ac70c"
+  },
+  "copy_inputs": [
+    {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/reviewed/y2-w10-l06/student.md",
+      "sha256": "aaaf6f4d463a41edb7dd4f2f79545853f265bc22b7191914cacc6ff08e02a90f",
+      "page_scope": "approved student pages 1–8"
+    },
+    {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-06/10-design/reviewed/y2-w10-l06/teacher.md",
+      "sha256": "2c9c073ddeb983d2a3f0c2bcc7ef5f0de2c3c9e5fc830178328685302d2ea492",
+      "page_scope": "approved teacher material"
+    }
+  ],
+  "references": {
+    "cover": {
+      "path": "lessons/boya-elementary-i/lesson-09-10/10-design/openslide-image-first-20261006/lesson-09-10.html",
+      "sha256": "b15e98e2c020c4455f106c7982365e003bf8f2e0cc14e5815f45d35931caac63",
+      "page_index": 0
+    },
+    "route": {
+      "path": "lessons/boya-elementary-i/lesson-11/10-design/open-slide-draft/lesson-11-12-v09-readable/lesson-11-12-实体课.html",
+      "sha256": "3ff376220782b1c31e706a44d8c9c539230625c0a930e852d2f3d43fee812ffb",
+      "page_index": 1
+    }
+  },
+  "footer_text": "博雅汉语 · 准中级听说",
+  "pages": [
+    {
+      "id": "y2-w10-l06-01",
+      "role": "cover",
+      "expected_text_source": "approved review p01",
+      "expected_text": "第6课 · 实体课 爱好与合唱团 听大岛的经历，说清她为什么参加合唱团，以及参加后的变化。 爱好 · 经历 · 变化 博雅汉语 · 准中级听说 01 / 08",
+      "expected_images": [
+        "assets/cover.png"
+      ]
+    },
+    {
+      "id": "y2-w10-l06-02",
+      "role": "route",
+      "expected_text_source": "approved review p02",
+      "expected_text": "今天我们会做什么 听她的爱好 活动1 说参加合唱团的经过 活动2 说参加后的变化 活动3—4 有时间时采访同学并介绍 活动5—6",
+      "expected_images": [
+        "assets/icons/listen.png",
+        "assets/icons/conversation.png",
+        "assets/icons/notes.png",
+        "assets/icons/book-pencil.png"
+      ],
+      "expected_route_cards": 4,
+      "expected_route_columns": 4,
+      "footer_exempt": true
+    },
+    {
+      "id": "y2-w10-l06-03",
+      "role": "activity",
+      "expected_text_source": "v03 approved review p3; concise equivalent projection wording authorized 2026-10-29; see revision-content-map.md",
+      "expected_text": "第6课 · 实体课 · 活动1 听爱好 Audio 6-4 听录音 先看问题， 听时记关键词。 1 大岛学什么专业？ 2 她有哪些业余爱好？ 3 她为什么喜欢看话剧？ 和同伴核对。每人说一项爱好，以及她喜欢看话剧的一个原因。 博雅汉语 · 准中级听说 03 / 08",
+      "expected_images": [
+        "assets/icons/listen.png"
+      ],
+      "required_classes": [
+        "listen-layout",
+        "listen-callout",
+        "question-grid",
+        "question-card"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/lesson-04-05-实体课.html",
+        "sha256": "1ff42a811e80715a3297d83bd20bfb2a0b1bcd799cb72aec8b949002a0832b08",
+        "page_index": 2
+      }
+    },
+    {
+      "id": "y2-w10-l06-04",
+      "role": "activity",
+      "expected_text_source": "v03 approved review p4; concise equivalent projection wording authorized 2026-10-29; see revision-content-map.md",
+      "expected_text": "第6课 · 实体课 · 活动2 她为什么参加？ Audio 6-5 听录音 先看问题， 听时记关键词。 课本 P54—55 1 大岛原来对唱歌有什么想法？ 2 比赛前发生了什么？她为什么答应参加？ 3 比赛结果怎样？比赛后又发生了什么？ 两人轮流讲经过；听者问一个没听清的问题，说话的人回答。 可用词句：住院、代替、答应、邀请、同意。 博雅汉语 · 准中级听说 04 / 08",
+      "expected_images": [
+        "assets/icons/listen.png"
+      ],
+      "required_classes": [
+        "listen-layout",
+        "listen-callout",
+        "question-grid",
+        "question-card"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/lesson-04-05-实体课.html",
+        "sha256": "1ff42a811e80715a3297d83bd20bfb2a0b1bcd799cb72aec8b949002a0832b08",
+        "page_index": 2
+      }
+    },
+    {
+      "id": "y2-w10-l06-05",
+      "role": "activity",
+      "expected_text_source": "v03 approved review p5; concise equivalent projection wording authorized 2026-10-29; see revision-content-map.md",
+      "expected_text": "第6课 · 实体课 · 活动3 参加以后的变化 Audio 6-6 听录音 先看问题， 听时记关键词。 1 每周排练几个晚上？ 2 用什么语言交流？唱哪些语言的歌？ 3 大岛有什么收获？做什么的时间少了？ 自己记，再和同伴核对。每人说一项收获和一项变化。 博雅汉语 · 准中级听说 05 / 08",
+      "expected_images": [
+        "assets/icons/listen.png"
+      ],
+      "required_classes": [
+        "listen-layout",
+        "listen-callout",
+        "question-grid",
+        "question-card"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/lesson-04-05-实体课.html",
+        "sha256": "1ff42a811e80715a3297d83bd20bfb2a0b1bcd799cb72aec8b949002a0832b08",
+        "page_index": 2
+      }
+    },
+    {
+      "id": "y2-w10-l06-06",
+      "role": "activity",
+      "expected_text_source": "v03 approved review p6; concise equivalent projection wording authorized 2026-10-29; see revision-content-map.md",
+      "expected_text": "第6课 · 实体课 · 活动4 介绍她的经历 看笔记，向同伴介绍大岛。 她喜欢什么？ 怎样进入合唱团？ 参加后有什么变化？ → 讲清这三部分。 听者问一个问题， 说话的人回答。 交换角色，再各自补充或改正一处。 博雅汉语 · 准中级听说 06 / 08",
+      "expected_images": [
+        "assets/icons/notes.png",
+        "assets/icons/conversation.png"
+      ],
+      "required_classes": [
+        "paired-flow",
+        "paired-card"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/lesson-04-05-实体课.html",
+        "sha256": "1ff42a811e80715a3297d83bd20bfb2a0b1bcd799cb72aec8b949002a0832b08",
+        "page_index": 3
+      }
+    },
+    {
+      "id": "y2-w10-l06-07",
+      "role": "activity",
+      "expected_text_source": "v03 approved review p7; concise equivalent projection wording authorized 2026-10-29; see revision-content-map.md",
+      "expected_text": "第6课 · 实体课 · 活动5 采访与介绍 两人一组，采访同伴参加过或想参加的活动，记关键词。 什么活动？为什么选择它？ 什么时候参加？ 有什么收获或困难？ 还没参加，可说可能的收获或困难。 → 交换角色，再各自 向另一组介绍同伴。 说清活动、理由， 一项收获或困难。 听者问一个问题，介绍者回答；不确定时，先向同伴确认。 博雅汉语 · 准中级听说 07 / 08",
+      "expected_images": [
+        "assets/icons/notes.png",
+        "assets/icons/conversation.png"
+      ],
+      "required_classes": [
+        "paired-flow",
+        "paired-card"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/lesson-04-05-实体课.html",
+        "sha256": "1ff42a811e80715a3297d83bd20bfb2a0b1bcd799cb72aec8b949002a0832b08",
+        "page_index": 3
+      }
+    },
+    {
+      "id": "y2-w10-l06-08",
+      "role": "activity",
+      "expected_text_source": "v03 approved review p8; concise equivalent projection wording authorized 2026-10-29; see revision-content-map.md",
+      "expected_text": "第6课 · 实体课 · 活动6 个人检查 不看同伴的笔记，轮流回答。 1 大岛为什么参加那次合唱比赛？ 2 参加合唱团后，她的生活有什么变化？ 3 你想参加什么活动？为什么？ 说一个可能的收获或困难。 听者记一个要点，再问一个问题。交换后听反馈，各自改进一处表达。 博雅汉语 · 准中级听说 08 / 08",
+      "expected_images": [],
+      "required_classes": [
+        "question-grid",
+        "question-card"
+      ],
+      "reference_page": {
+        "path": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/lesson-04-05-实体课.html",
+        "sha256": "1ff42a811e80715a3297d83bd20bfb2a0b1bcd799cb72aec8b949002a0832b08",
+        "page_index": 2
+      }
+    }
+  ]
+}
