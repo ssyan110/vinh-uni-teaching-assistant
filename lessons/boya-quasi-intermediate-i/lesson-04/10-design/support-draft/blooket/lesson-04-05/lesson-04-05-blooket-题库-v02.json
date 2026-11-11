@@ -1,0 +1,1437 @@
+{
+  "scope": [
+    "boya-quasi-intermediate-i:lesson-04",
+    "boya-quasi-intermediate-i:lesson-05"
+  ],
+  "offering_id": "2026-fall",
+  "content_state": "review_draft_not_approved_or_imported",
+  "source_note": "50 pinyin questions use vocabulary records from the prior lesson review CSVs; 22 context questions adapt the existing teacher-only read-aloud stories; 8 integration items compare both stories.",
+  "items": [
+    {
+      "question_number": 1,
+      "type": "vocab_pinyin",
+      "prompt": "“上（菜）”的拼音是？",
+      "options": [
+        "jiǎngzuò",
+        "gǎnqíng",
+        "Mòlìhuā",
+        "shàng (cài)"
+      ],
+      "correct_answer": "shàng (cài)",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "上（菜）",
+      "pinyin": "shàng (cài)",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 2,
+      "type": "vocab_pinyin",
+      "prompt": "“司机”的拼音是？",
+      "options": [
+        "fāxiàn",
+        "sījī",
+        "diǎn (cài)",
+        "jiǎngzuò"
+      ],
+      "correct_answer": "sījī",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "司机",
+      "pinyin": "sījī",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 3,
+      "type": "vocab_pinyin",
+      "prompt": "“快餐店”的拼音是？",
+      "options": [
+        "kuàicāndiàn",
+        "è",
+        "huǒ",
+        "tīnglì"
+      ],
+      "correct_answer": "kuàicāndiàn",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "快餐店",
+      "pinyin": "kuàicāndiàn",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 4,
+      "type": "vocab_pinyin",
+      "prompt": "“点（菜）”的拼音是？",
+      "options": [
+        "shēn'ào",
+        "guójì",
+        "chījīng",
+        "diǎn (cài)"
+      ],
+      "correct_answer": "diǎn (cài)",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "点（菜）",
+      "pinyin": "diǎn (cài)",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 5,
+      "type": "vocab_pinyin",
+      "prompt": "“阅读”的拼音是？",
+      "options": [
+        "yuèdú",
+        "zhōngděng",
+        "fāxiàn",
+        "chuī"
+      ],
+      "correct_answer": "yuèdú",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "阅读",
+      "pinyin": "yuèdú",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 6,
+      "type": "vocab_pinyin",
+      "prompt": "“语伴”的拼音是？",
+      "options": [
+        "gǔlì",
+        "è",
+        "yǔbàn",
+        "yìtóng"
+      ],
+      "correct_answer": "yǔbàn",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "语伴",
+      "pinyin": "yǔbàn",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 7,
+      "type": "vocab_pinyin",
+      "prompt": "“讲座”的拼音是？",
+      "options": [
+        "xiǎngshòu",
+        "shàng (cài)",
+        "héchàng",
+        "jiǎngzuò"
+      ],
+      "correct_answer": "jiǎngzuò",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "讲座",
+      "pinyin": "jiǎngzuò",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 8,
+      "type": "vocab_pinyin",
+      "prompt": "“国际”的拼音是？",
+      "options": [
+        "gǎnqíng",
+        "guójì",
+        "Kāngdìng Qínggē",
+        "jiābèi"
+      ],
+      "correct_answer": "guójì",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "国际",
+      "pinyin": "guójì",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 9,
+      "type": "vocab_pinyin",
+      "prompt": "“发现”的拼音是？",
+      "options": [
+        "xīnshǎng",
+        "fāxiàn",
+        "lǐlùn",
+        "guójì"
+      ],
+      "correct_answer": "fāxiàn",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "发现",
+      "pinyin": "fāxiàn",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 10,
+      "type": "vocab_pinyin",
+      "prompt": "“习惯”的拼音是？",
+      "options": [
+        "yuèqǔ",
+        "xíguàn",
+        "yìnxiàng",
+        "zhōngděng"
+      ],
+      "correct_answer": "xíguàn",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "习惯",
+      "pinyin": "xíguàn",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 11,
+      "type": "vocab_pinyin",
+      "prompt": "“新闻”的拼音是？",
+      "options": [
+        "yuèqì",
+        "diǎn (cài)",
+        "xīnwén",
+        "shàng (cài)"
+      ],
+      "correct_answer": "xīnwén",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "新闻",
+      "pinyin": "xīnwén",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 12,
+      "type": "vocab_pinyin",
+      "prompt": "“字幕”的拼音是？",
+      "options": [
+        "zìmù",
+        "liàng",
+        "xíguàn",
+        "chījīng"
+      ],
+      "correct_answer": "zìmù",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "字幕",
+      "pinyin": "zìmù",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 13,
+      "type": "vocab_pinyin",
+      "prompt": "“加倍”的拼音是？",
+      "options": [
+        "zìmù",
+        "cíyǔ",
+        "jiābèi",
+        "jiǎngzuò"
+      ],
+      "correct_answer": "jiābèi",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "加倍",
+      "pinyin": "jiābèi",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 14,
+      "type": "vocab_pinyin",
+      "prompt": "“解释”的拼音是？",
+      "options": [
+        "jījí",
+        "yuèdú",
+        "jiěshì",
+        "liàng"
+      ],
+      "correct_answer": "jiěshì",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "解释",
+      "pinyin": "jiěshì",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 15,
+      "type": "vocab_pinyin",
+      "prompt": "“词语”的拼音是？",
+      "options": [
+        "cíyǔ",
+        "yìnxiàng",
+        "cóngxiǎo",
+        "gǎnqíng"
+      ],
+      "correct_answer": "cíyǔ",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "词语",
+      "pinyin": "cíyǔ",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 16,
+      "type": "vocab_pinyin",
+      "prompt": "“效率”的拼音是？",
+      "options": [
+        "liáo",
+        "tīnglì",
+        "xiàolǜ",
+        "yǐngxiǎng"
+      ],
+      "correct_answer": "xiàolǜ",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "效率",
+      "pinyin": "xiàolǜ",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 17,
+      "type": "vocab_pinyin",
+      "prompt": "“印象”的拼音是？",
+      "options": [
+        "xiǎngshòu",
+        "mínzú",
+        "liàng",
+        "yìnxiàng"
+      ],
+      "correct_answer": "yìnxiàng",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "印象",
+      "pinyin": "yìnxiàng",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 18,
+      "type": "vocab_pinyin",
+      "prompt": "“吃惊”的拼音是？",
+      "options": [
+        "guójì",
+        "liáo",
+        "liàng",
+        "chījīng"
+      ],
+      "correct_answer": "chījīng",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "吃惊",
+      "pinyin": "chījīng",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 19,
+      "type": "vocab_pinyin",
+      "prompt": "“聊”的拼音是？",
+      "options": [
+        "gǔdiǎn",
+        "yuèdú",
+        "liáo",
+        "Mòlìhuā"
+      ],
+      "correct_answer": "liáo",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "聊",
+      "pinyin": "liáo",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 20,
+      "type": "vocab_pinyin",
+      "prompt": "“通常”的拼音是？",
+      "options": [
+        "héchàng",
+        "tōngcháng",
+        "yǒushén",
+        "nàixīn"
+      ],
+      "correct_answer": "tōngcháng",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "通常",
+      "pinyin": "tōngcháng",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 21,
+      "type": "vocab_pinyin",
+      "prompt": "“听力”的拼音是？",
+      "options": [
+        "dízi",
+        "héchàng",
+        "è",
+        "tīnglì"
+      ],
+      "correct_answer": "tīnglì",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "听力",
+      "pinyin": "tīnglì",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 22,
+      "type": "vocab_pinyin",
+      "prompt": "“异同”的拼音是？",
+      "options": [
+        "yìtóng",
+        "jījí",
+        "fāxiàn",
+        "dízi"
+      ],
+      "correct_answer": "yìtóng",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "异同",
+      "pinyin": "yìtóng",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 23,
+      "type": "vocab_pinyin",
+      "prompt": "“量”（表示数量）的拼音是？",
+      "options": [
+        "liáo",
+        "liàng",
+        "xīnshǎng",
+        "chuī"
+      ],
+      "correct_answer": "liàng",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "量",
+      "pinyin": "liàng",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 24,
+      "type": "vocab_pinyin",
+      "prompt": "“饿”的拼音是？",
+      "options": [
+        "xiǎngshòu",
+        "yìtóng",
+        "kuàicāndiàn",
+        "è"
+      ],
+      "correct_answer": "è",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "word": "饿",
+      "pinyin": "è",
+      "source_ref": ".agent/runs/blooket-quasi-l04-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 25,
+      "type": "vocab_pinyin",
+      "prompt": "“合唱”的拼音是？",
+      "options": [
+        "gèzi",
+        "héchàng",
+        "kuàicāndiàn",
+        "jījí"
+      ],
+      "correct_answer": "héchàng",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "合唱",
+      "pinyin": "héchàng",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 26,
+      "type": "vocab_pinyin",
+      "prompt": "“迷”的拼音是？",
+      "options": [
+        "huǒ",
+        "shēn'ào",
+        "mí",
+        "sījī"
+      ],
+      "correct_answer": "mí",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "迷",
+      "pinyin": "mí",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 27,
+      "type": "vocab_pinyin",
+      "prompt": "“吹”的拼音是？",
+      "options": [
+        "chījīng",
+        "tīnglì",
+        "Kāngdìng Qínggē",
+        "chuī"
+      ],
+      "correct_answer": "chuī",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "吹",
+      "pinyin": "chuī",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 28,
+      "type": "vocab_pinyin",
+      "prompt": "“笛子”的拼音是？",
+      "options": [
+        "yuèqǔ",
+        "dízi",
+        "xīnwén",
+        "xiàolǜ"
+      ],
+      "correct_answer": "dízi",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "笛子",
+      "pinyin": "dízi",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 29,
+      "type": "vocab_pinyin",
+      "prompt": "“乐器”的拼音是？",
+      "options": [
+        "xiǎngshòu",
+        "zháomí",
+        "yuèqì",
+        "yuèqǔ"
+      ],
+      "correct_answer": "yuèqì",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "乐器",
+      "pinyin": "yuèqì",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 30,
+      "type": "vocab_pinyin",
+      "prompt": "“享受”的拼音是？",
+      "options": [
+        "qīnqiè",
+        "xiǎngshòu",
+        "yuèqǔ",
+        "Kāngdìng Qínggē"
+      ],
+      "correct_answer": "xiǎngshòu",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "享受",
+      "pinyin": "xiǎngshòu",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 31,
+      "type": "vocab_pinyin",
+      "prompt": "“火”的拼音是？",
+      "options": [
+        "nàixīn",
+        "qīnqiè",
+        "huǒ",
+        "è"
+      ],
+      "correct_answer": "huǒ",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "火",
+      "pinyin": "huǒ",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 32,
+      "type": "vocab_pinyin",
+      "prompt": "“有神”的拼音是？",
+      "options": [
+        "zìmù",
+        "yǒushén",
+        "gǔdiǎn",
+        "cóngxiǎo"
+      ],
+      "correct_answer": "yǒushén",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "有神",
+      "pinyin": "yǒushén",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 33,
+      "type": "vocab_pinyin",
+      "prompt": "“从小”的拼音是？",
+      "options": [
+        "nàixīn",
+        "cóngxiǎo",
+        "chuī",
+        "è"
+      ],
+      "correct_answer": "cóngxiǎo",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "从小",
+      "pinyin": "cóngxiǎo",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 34,
+      "type": "vocab_pinyin",
+      "prompt": "“积极”的拼音是？",
+      "options": [
+        "jījí",
+        "Mòlìhuā",
+        "dízi",
+        "gǎnqíng"
+      ],
+      "correct_answer": "jījí",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "积极",
+      "pinyin": "jījí",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 35,
+      "type": "vocab_pinyin",
+      "prompt": "“深奥”的拼音是？",
+      "options": [
+        "chuī",
+        "diǎn (cài)",
+        "shēn'ào",
+        "jiěshì"
+      ],
+      "correct_answer": "shēn'ào",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "深奥",
+      "pinyin": "shēn'ào",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 36,
+      "type": "vocab_pinyin",
+      "prompt": "“中等”的拼音是？",
+      "options": [
+        "zhōngděng",
+        "guójì",
+        "fāxiàn",
+        "chījīng"
+      ],
+      "correct_answer": "zhōngděng",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "中等",
+      "pinyin": "zhōngděng",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 37,
+      "type": "vocab_pinyin",
+      "prompt": "“个子”的拼音是？",
+      "options": [
+        "chījīng",
+        "gǔdiǎn",
+        "jiǎngzuò",
+        "gèzi"
+      ],
+      "correct_answer": "gèzi",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "个子",
+      "pinyin": "gèzi",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 38,
+      "type": "vocab_pinyin",
+      "prompt": "“欣赏”的拼音是？",
+      "options": [
+        "mínzú",
+        "kuàicāndiàn",
+        "xīnshǎng",
+        "qīnqiè"
+      ],
+      "correct_answer": "xīnshǎng",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "欣赏",
+      "pinyin": "xīnshǎng",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 39,
+      "type": "vocab_pinyin",
+      "prompt": "“民族”的拼音是？",
+      "options": [
+        "diǎn (cài)",
+        "mínzú",
+        "cóngxiǎo",
+        "gǔlì"
+      ],
+      "correct_answer": "mínzú",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "民族",
+      "pinyin": "mínzú",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 40,
+      "type": "vocab_pinyin",
+      "prompt": "“鼓励”的拼音是？",
+      "options": [
+        "mínzú",
+        "qīnqiè",
+        "jījí",
+        "gǔlì"
+      ],
+      "correct_answer": "gǔlì",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "鼓励",
+      "pinyin": "gǔlì",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 41,
+      "type": "vocab_pinyin",
+      "prompt": "“耐心”的拼音是？",
+      "options": [
+        "jiěshì",
+        "è",
+        "zhōngděng",
+        "nàixīn"
+      ],
+      "correct_answer": "nàixīn",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "耐心",
+      "pinyin": "nàixīn",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 42,
+      "type": "vocab_pinyin",
+      "prompt": "“亲切”的拼音是？",
+      "options": [
+        "héchàng",
+        "yǔbàn",
+        "guójì",
+        "qīnqiè"
+      ],
+      "correct_answer": "qīnqiè",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "亲切",
+      "pinyin": "qīnqiè",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 43,
+      "type": "vocab_pinyin",
+      "prompt": "“理论”的拼音是？",
+      "options": [
+        "cíyǔ",
+        "kuàicāndiàn",
+        "lǐlùn",
+        "shēn'ào"
+      ],
+      "correct_answer": "lǐlùn",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "理论",
+      "pinyin": "lǐlùn",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 44,
+      "type": "vocab_pinyin",
+      "prompt": "“影响”的拼音是？",
+      "options": [
+        "yǐngxiǎng",
+        "sījī",
+        "dízi",
+        "guójì"
+      ],
+      "correct_answer": "yǐngxiǎng",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "影响",
+      "pinyin": "yǐngxiǎng",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 45,
+      "type": "vocab_pinyin",
+      "prompt": "“古典”的拼音是？",
+      "options": [
+        "Mòlìhuā",
+        "gǔdiǎn",
+        "yuèdú",
+        "gǎnqíng"
+      ],
+      "correct_answer": "gǔdiǎn",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "古典",
+      "pinyin": "gǔdiǎn",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 46,
+      "type": "vocab_pinyin",
+      "prompt": "“着迷”的拼音是？",
+      "options": [
+        "zháomí",
+        "liàng",
+        "lǐlùn",
+        "mínzú"
+      ],
+      "correct_answer": "zháomí",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "着迷",
+      "pinyin": "zháomí",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 47,
+      "type": "vocab_pinyin",
+      "prompt": "“乐曲”的拼音是？",
+      "options": [
+        "yuèqǔ",
+        "gèzi",
+        "liàng",
+        "huǒ"
+      ],
+      "correct_answer": "yuèqǔ",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "乐曲",
+      "pinyin": "yuèqǔ",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 48,
+      "type": "vocab_pinyin",
+      "prompt": "“感情”的拼音是？",
+      "options": [
+        "gǎnqíng",
+        "yuèdú",
+        "zìmù",
+        "mínzú"
+      ],
+      "correct_answer": "gǎnqíng",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "感情",
+      "pinyin": "gǎnqíng",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 49,
+      "type": "vocab_pinyin",
+      "prompt": "“《茉莉花》”的拼音是？",
+      "options": [
+        "shēn'ào",
+        "Mòlìhuā",
+        "mínzú",
+        "dízi"
+      ],
+      "correct_answer": "Mòlìhuā",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "《茉莉花》",
+      "pinyin": "Mòlìhuā",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 50,
+      "type": "vocab_pinyin",
+      "prompt": "“《康定情歌》”的拼音是？",
+      "options": [
+        "Kāngdìng Qínggē",
+        "mí",
+        "jiěshì",
+        "zìmù"
+      ],
+      "correct_answer": "Kāngdìng Qínggē",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 30,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "word": "《康定情歌》",
+      "pinyin": "Kāngdìng Qínggē",
+      "source_ref": ".agent/runs/blooket-quasi-l05-20261002/checks/blooket-review-qa.json"
+    },
+    {
+      "question_number": 51,
+      "type": "context_comprehension",
+      "prompt": "阿明：“同学问周末要不要去看展览，我以为他们已经买好票了。”\n小陈：“其实大家还没决定去不去。”\n问：现在能确定大家会去吗？",
+      "options": [
+        "已经买好票了",
+        "还没决定去不去",
+        "已经看完展览了",
+        "决定星期三去"
+      ],
+      "correct_answer": "还没决定去不去",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 52,
+      "type": "context_comprehension",
+      "prompt": "阿明：“我想参加星期三的中文讲座。”\n小陈：“可是星期三你要上课，而且讲座以后练习说话的机会也不多。”\n问：阿明为什么没有选择参加讲座来练习？",
+      "options": [
+        "他已经会用中文聊天",
+        "他不喜欢听讲座",
+        "音乐社需要他帮忙",
+        "星期三要上课，讲座以后练习说话的机会也不多"
+      ],
+      "correct_answer": "星期三要上课，讲座以后练习说话的机会也不多",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 53,
+      "type": "context_comprehension",
+      "prompt": "阿明：“我星期二听学校活动介绍，第一遍先听要做什么。”\n小陈：“第二遍再记时间、地点和报名方法。”\n问：阿明第二遍要记什么？",
+      "options": [
+        "老师的名字和电话号码",
+        "活动结束后的感想",
+        "时间、地点和报名方法",
+        "同学说话的速度"
+      ],
+      "correct_answer": "时间、地点和报名方法",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 54,
+      "type": "context_comprehension",
+      "prompt": "阿明：“有几个词语没听懂，我把它们写下来。”\n小陈：“星期四见面时，你可以说一说听到的内容，我帮你确认。”\n问：阿明星期四还会做什么？",
+      "options": [
+        "不再听活动介绍",
+        "和小陈说听到的内容，请他确认",
+        "自己猜答案，不问别人",
+        "报名参加星期三的讲座"
+      ],
+      "correct_answer": "和小陈说听到的内容，请他确认",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 55,
+      "type": "context_comprehension",
+      "prompt": "阿明：“小陈刚才说的内容我没听清。”\n小陈：“没关系，你可以请我再说一次，也可以问我的意思。”\n问：阿明这时可以怎么做？",
+      "options": [
+        "不问清楚，自己猜",
+        "请小陈再说一次或确认意思",
+        "改去参加别的讲座",
+        "请老师替他报名"
+      ],
+      "correct_answer": "请小陈再说一次或确认意思",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 56,
+      "type": "context_comprehension",
+      "prompt": "阿明：“刚开学时，老师说得快，我常常听不懂整句话。”\n小陈：“现在你的听力比以前好了，也敢请别人解释。”\n问：阿明练习四周后有什么变化？",
+      "options": [
+        "能听懂所有人同时说话",
+        "不需要再听中文",
+        "听力比以前好，也敢请别人解释",
+        "不再和语伴见面"
+      ],
+      "correct_answer": "听力比以前好，也敢请别人解释",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 57,
+      "type": "context_comprehension",
+      "prompt": "小陈：“你听完活动介绍，时间和地点都确认了吗？”\n阿明：“确认了，我还邀请了一位同学一起参加。”\n问：阿明听完介绍后做了什么？",
+      "options": [
+        "确认时间地点并邀请同学",
+        "只记下活动名称",
+        "改去参加讲座",
+        "请同学替他报名"
+      ],
+      "correct_answer": "确认时间地点并邀请同学",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 58,
+      "type": "context_comprehension",
+      "prompt": "阿明：“一个人说话时，我比较能听懂。”\n小陈：“几个人同时说话时，你还是听不太懂，对吗？”\n问：阿明现在还觉得哪种情况比较难？",
+      "options": [
+        "几个人同时说话",
+        "听一个词的拼音",
+        "和语伴见面",
+        "确认学校活动地点"
+      ],
+      "correct_answer": "几个人同时说话",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 59,
+      "type": "context_comprehension",
+      "prompt": "阿明：“同学只问我周末要不要一起看展览，我以为他们已经买好票了。”\n小陈：“其实大家还没决定去不去。”\n问：阿明为什么误会了？",
+      "options": [
+        "只听见几个词，以为大家已经决定了",
+        "他没听见任何词",
+        "同学已经买了票",
+        "展览改到了星期三"
+      ],
+      "correct_answer": "只听见几个词，以为大家已经决定了",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 60,
+      "type": "context_comprehension",
+      "prompt": "小陈：“星期二先听活动介绍，星期四再和我说说听到的内容，我帮你确认。”\n阿明：“这样我能练听力，也能练习用中文说。”\n问：这个安排让阿明练习什么？",
+      "options": [
+        "写汉字和唱歌",
+        "只背活动名称",
+        "练习吹笛子",
+        "听活动介绍，也练习用中文说明并请人确认"
+      ],
+      "correct_answer": "听活动介绍，也练习用中文说明并请人确认",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 61,
+      "type": "context_comprehension",
+      "prompt": "阿明：“我会继续和语伴练习，也会找机会听听不同的人说话。”\n小陈：“这样你能听到不同的人怎么说。”\n问：阿明接下来准备怎样练习？",
+      "options": [
+        "只听同一个人说话",
+        "停止语伴练习",
+        "只参加星期三的讲座",
+        "继续和语伴练习，也听不同的人说话"
+      ],
+      "correct_answer": "继续和语伴练习，也听不同的人说话",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 62,
+      "type": "context_comprehension",
+      "prompt": "小兰：“我没学过乐器，不过想认识新朋友，也想试试吹笛子。”\n同学：“音乐社正好招没有经验的学生，我们一起报名吧。”\n问：小兰为什么报名音乐社？",
+      "options": [
+        "想参加考试",
+        "已经会吹整首曲子",
+        "想认识新朋友，也想试着吹笛子",
+        "老师要求她报名"
+      ],
+      "correct_answer": "想认识新朋友，也想试着吹笛子",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 63,
+      "type": "context_comprehension",
+      "prompt": "小兰：“我试了好几次，还是吹不出声音。”\n同学：“我已经吹出几个音了，你是不是不想参加下一次了？”\n问：小兰当时有什么想法？",
+      "options": [
+        "想马上表演",
+        "想退出下一次活动",
+        "想教同学吹笛子",
+        "想报名中文讲座"
+      ],
+      "correct_answer": "想退出下一次活动",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 64,
+      "type": "context_comprehension",
+      "prompt": "老师：“先学怎样拿笛子，再慢慢试，不用马上吹完整首曲子。”\n小兰：“谢谢老师，我不懂的地方可以再问吗？”\n问：老师怎样帮助小兰？",
+      "options": [
+        "先教她怎样拿笛子，再让她慢慢练",
+        "要求她马上吹完整首曲子",
+        "让她停止参加活动",
+        "只让她听同学练习"
+      ],
+      "correct_answer": "先教她怎样拿笛子，再让她慢慢练",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 65,
+      "type": "context_comprehension",
+      "prompt": "小兰：“这个地方我还是吹不好，我们一起听听看哪里不对。”\n同学：“好，我们一起练，有问题再问老师。”\n问：小兰和同学怎样互相帮助？",
+      "options": [
+        "轮流离开教室",
+        "让老师替他们报名",
+        "只听音乐不练习",
+        "一起练习、互相听并请教老师"
+      ],
+      "correct_answer": "一起练习、互相听并请教老师",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 66,
+      "type": "context_comprehension",
+      "prompt": "小兰：“我本来想每天练一个小时，可是做完作业后太累了。”\n老师：“先每天练十分钟，把学过的部分练熟。”\n问：老师建议小兰怎么安排练习？",
+      "options": [
+        "每天练两个小时",
+        "暂时不要做作业",
+        "每天练十分钟，先练熟学过的部分",
+        "等到表演前再练"
+      ],
+      "correct_answer": "每天练十分钟，先练熟学过的部分",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 67,
+      "type": "context_comprehension",
+      "prompt": "同学：“刚才我们一起合唱了《康定情歌》，你后来也吹完了一小段简单的曲子。虽然有一个音没吹好，你还是完成了表演。”\n问：小兰在音乐社的小活动中做得怎么样？",
+      "options": [
+        "离开活动，没有参加演出",
+        "一有错误就退出音乐社",
+        "只听同学唱歌，没有吹笛子",
+        "完成了表演，虽然有一个音没吹好"
+      ],
+      "correct_answer": "完成了表演，虽然有一个音没吹好",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 68,
+      "type": "context_comprehension",
+      "prompt": "小兰：“老师不要求我一开始就做得很好，还耐心地回答问题。”\n同学：“你遇到困难时，也愿意继续练习了。”\n问：小兰从这次学习中认识到什么？",
+      "options": [
+        "遇到问题就应该退出",
+        "只有一次就能学会乐器",
+        "练习时间越长越好",
+        "遇到问题可以提问、接受帮助并继续练习"
+      ],
+      "correct_answer": "遇到问题可以提问、接受帮助并继续练习",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 69,
+      "type": "context_comprehension",
+      "prompt": "小兰：“下个月我想试一首新的曲子。”\n同学：“那你准备继续参加音乐社吗？”\n问：小兰接下来有什么计划？",
+      "options": [
+        "退出音乐社，不再练习",
+        "改去上中文讲座",
+        "继续参加音乐社并尝试新曲子",
+        "只听音乐，不练乐器"
+      ],
+      "correct_answer": "继续参加音乐社并尝试新曲子",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 70,
+      "type": "context_comprehension",
+      "prompt": "老师：“小兰，你和同学合唱了《康定情歌》，还吹完了一小段曲子。”\n小兰：“我比以前更喜欢音乐课，不过还要继续练习。”\n问：小兰对自己目前的学习怎么看？",
+      "options": [
+        "已经学会所有乐器",
+        "不喜欢音乐课了",
+        "以后不再参加社团",
+        "吹完一小段曲子，也知道还要继续练习"
+      ],
+      "correct_answer": "吹完一小段曲子，也知道还要继续练习",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 71,
+      "type": "context_comprehension",
+      "prompt": "小兰：“看到旁边同学吹出几个音，我觉得自己学得慢。”\n同学：“老师教你怎样拿笛子，我们也能陪你一起练。”\n问：小兰后来得到哪些帮助？",
+      "options": [
+        "老师教她怎样拿笛子，同学陪她练习",
+        "老师取消了音乐社",
+        "同学替她完成演出",
+        "她不需要再练习"
+      ],
+      "correct_answer": "老师教她怎样拿笛子，同学陪她练习",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 72,
+      "type": "context_comprehension",
+      "prompt": "小兰：“我每天练一小时，练了两天就觉得太累。”\n老师：“你晚上还要做作业，可以先每天练十分钟。”\n问：老师为什么建议她改成每天练十分钟？",
+      "options": [
+        "晚上还要做作业，每天练一小时太累",
+        "她已经不喜欢音乐",
+        "音乐社不让她练习",
+        "她已经完成所有曲子"
+      ],
+      "correct_answer": "晚上还要做作业，每天练一小时太累",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 45,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-05",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "改编自教师朗读稿中的原创台湾情境，不是课本原文"
+    },
+    {
+      "question_number": 73,
+      "type": "cross_lesson_integration",
+      "prompt": "阿明听不清时会请小陈再说一次；小兰吹不出声音时，老师教她怎样拿笛子。\n问：两个人遇到困难后，怎样继续练习？",
+      "options": [
+        "马上停止学习",
+        "阿明请小陈再说一次，小兰按老师教的办法慢慢吹",
+        "假装已经听懂或学会",
+        "请别人替自己完成"
+      ],
+      "correct_answer": "阿明请小陈再说一次，小兰按老师教的办法慢慢吹",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 60,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04+lesson-05",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "跨两篇原创台湾情境综合，不是课本原文"
+    },
+    {
+      "question_number": 74,
+      "type": "cross_lesson_integration",
+      "prompt": "阿明把活动介绍听两遍，第二遍记时间、地点和报名方法；小兰每天练十分钟，把学过的部分练好。\n问：这两种方法有什么相同的地方？",
+      "options": [
+        "一次做完所有学习任务",
+        "只看结果，不练习",
+        "都用容易坚持的方法练习",
+        "请别人替自己学习"
+      ],
+      "correct_answer": "都用容易坚持的方法练习",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 60,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04+lesson-05",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "跨两篇原创台湾情境综合，不是课本原文"
+    },
+    {
+      "question_number": 75,
+      "type": "cross_lesson_integration",
+      "prompt": "阿明确认活动的时间和地点后邀请同学参加；小兰和同学合唱《康定情歌》，她还吹完了一小段简单的曲子。\n问：他们怎样把练习用到活动中？",
+      "options": [
+        "阿明确认活动信息并邀请同学；小兰合唱并吹完一小段曲子",
+        "阿明退出课程，小兰退出社团",
+        "两个人都只背词语",
+        "两个人都请老师替他们参加"
+      ],
+      "correct_answer": "阿明确认活动信息并邀请同学；小兰合唱并吹完一小段曲子",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 60,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04+lesson-05",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "跨两篇原创台湾情境综合，不是课本原文"
+    },
+    {
+      "question_number": 76,
+      "type": "cross_lesson_integration",
+      "prompt": "阿明发现星期三的讲座和上课时间相同；小兰发现每天练一小时太累。\n问：他们怎样改了原来的计划？",
+      "options": [
+        "阿明选择听活动介绍并和语伴练习；小兰改为每天练十分钟",
+        "两个人都不再学习",
+        "阿明每天练一小时，小兰去参加讲座",
+        "两个人都把计划交给同学完成"
+      ],
+      "correct_answer": "阿明选择听活动介绍并和语伴练习；小兰改为每天练十分钟",
+      "correct_answer_index": 1,
+      "time_limit_seconds": 60,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04+lesson-05",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "跨两篇原创台湾情境综合，不是课本原文"
+    },
+    {
+      "question_number": 77,
+      "type": "cross_lesson_integration",
+      "prompt": "阿明把听到的内容说给语伴听，请对方确认；小兰和同学互相听练习，有问题一起问老师。\n问：语伴、同学和老师怎样帮助他们？",
+      "options": [
+        "替他们决定所有事情",
+        "让他们不必再学习",
+        "只负责安排活动时间",
+        "帮他们确认信息，也把练习做好"
+      ],
+      "correct_answer": "帮他们确认信息，也把练习做好",
+      "correct_answer_index": 4,
+      "time_limit_seconds": 60,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04+lesson-05",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "跨两篇原创台湾情境综合，不是课本原文"
+    },
+    {
+      "question_number": 78,
+      "type": "cross_lesson_integration",
+      "prompt": "阿明一开始只听见几个词，就以为大家已经买好票；小兰一开始吹不出声音，想不参加下一次。\n问：这两件事说明什么？",
+      "options": [
+        "遇到一次困难，就知道永远学不会",
+        "遇到困难时，可以再问，也可以换个方法练习",
+        "报名以后就不用练习",
+        "同学的进度都应该一样"
+      ],
+      "correct_answer": "遇到困难时，可以再问，也可以换个方法练习",
+      "correct_answer_index": 2,
+      "time_limit_seconds": 60,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04+lesson-05",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "跨两篇原创台湾情境综合，不是课本原文"
+    },
+    {
+      "question_number": 79,
+      "type": "cross_lesson_integration",
+      "prompt": "四周后，阿明听力比以前好了，也敢请别人解释；几周后，小兰和同学吹完了一段简单的曲子。\n问：哪一项最能说明他们有进步？",
+      "options": [
+        "他们已经不需要任何练习",
+        "他们的同学都停止参加活动",
+        "阿明听力变好，小兰和同学吹完一段曲子",
+        "他们只记住了活动名称"
+      ],
+      "correct_answer": "阿明听力变好，小兰和同学吹完一段曲子",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 60,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04+lesson-05",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "跨两篇原创台湾情境综合，不是课本原文"
+    },
+    {
+      "question_number": 80,
+      "type": "cross_lesson_integration",
+      "prompt": "阿明打算继续和语伴练习，也找机会听不同的人说话；小兰打算继续参加音乐社，下个月试一首新曲。\n问：两个人接下来都打算做什么？",
+      "options": [
+        "完成一次活动后就停止",
+        "只练最容易的部分",
+        "继续练习，也试试新内容",
+        "请别人替他们安排全部课程"
+      ],
+      "correct_answer": "继续练习，也试试新内容",
+      "correct_answer_index": 3,
+      "time_limit_seconds": 60,
+      "lesson_key": "boya-quasi-intermediate-i:lesson-04+lesson-05",
+      "source_ref": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+      "source_note": "跨两篇原创台湾情境综合，不是课本原文"
+    }
+  ],
+  "csv_format": "Blooket Import Template preamble row; exact 8-column import header; UTF-8 BOM; answer field is 1-based answer number.",
+  "lesson_coverage": {
+    "lesson-04": {
+      "vocabulary_pinyin": 24,
+      "context_comprehension": 11
+    },
+    "lesson-05": {
+      "vocabulary_pinyin": 26,
+      "context_comprehension": 11
+    },
+    "both_lessons": {
+      "integration": 8
+    }
+  },
+  "read_aloud_source_path": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+  "read_aloud_source_sha256": "f5fd057f4f082e568a2a7bc00cd7e9b97918d0e069062cd579aade009c052dc5"
+}

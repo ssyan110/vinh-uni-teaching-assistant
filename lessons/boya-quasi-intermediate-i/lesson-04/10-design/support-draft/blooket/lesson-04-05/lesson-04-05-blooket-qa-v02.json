@@ -1,0 +1,74 @@
+{
+  "status": "technical_readback_pass_human_review_pending",
+  "scope": [
+    "boya-quasi-intermediate-i:lesson-04",
+    "boya-quasi-intermediate-i:lesson-05"
+  ],
+  "offering_id": "2026-fall",
+  "output_path": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/support-draft/blooket/lesson-04-05/lesson-04-05-blooket-审阅稿-v02.csv",
+  "csv_sha256": "ba4cba8e3ed126a36a288a19262c7de55c4829edb3da3d8858ed4c851becdf89",
+  "question_bank_path": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/support-draft/blooket/lesson-04-05/lesson-04-05-blooket-题库-v02.json",
+  "question_bank_sha256": "5384dee308a7d63cfef15f9ab8ee4c9096aeeeeea330b81fe7834e3adc1fd11c",
+  "total_questions": 80,
+  "question_types": {
+    "vocab_pinyin": 50,
+    "context_comprehension": 22,
+    "cross_lesson_integration": 8
+  },
+  "lesson_coverage": {
+    "lesson-04": {
+      "vocabulary_pinyin": 24,
+      "context_comprehension": 11
+    },
+    "lesson-05": {
+      "vocabulary_pinyin": 26,
+      "context_comprehension": 11
+    },
+    "both_lessons": {
+      "integration": 8
+    }
+  },
+  "correct_answer_positions": {
+    "1": 20,
+    "2": 20,
+    "3": 20,
+    "4": 20
+  },
+  "format": {
+    "utf8_bom": true,
+    "preamble_row": [
+      "Blooket\nImport Template",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "header": [
+      "Question #",
+      "Question Text",
+      "Answer 1",
+      "Answer 2",
+      "Answer 3\n(Optional)",
+      "Answer 4\n(Optional)",
+      "Time Limit (sec)\n(Max: 300 seconds)",
+      "Correct Answer(s)\n(Only include Answer #)"
+    ],
+    "columns": 8,
+    "four_distinct_options": true,
+    "correct_answer": "1-based answer index",
+    "timers_seconds": {
+      "vocab_pinyin": 30,
+      "context_comprehension": 45,
+      "cross_lesson_integration": 60
+    }
+  },
+  "source_currency": "Canonical source and approved online PPTX are absent from current checkout. Vocabulary and pinyin are carried forward from exact-hash archived QA and prior review CSVs. Context/integration questions adapt the current teacher-only read-aloud stories, explicitly original Taiwan scenarios and not textbook passages. The Q51–Q80 story-based prompts were checked against the shortened and simplified read-aloud version.",
+  "content_state": "review_draft_not_approved_or_imported",
+  "v01_preserved": true,
+  "read_aloud_source_path": "lessons/boya-quasi-intermediate-i/lesson-04/10-design/open-slide-draft/w09-l04-l05/teacher-resources/lesson-04-05-教师朗读稿.md",
+  "read_aloud_source_sha256": "f5fd057f4f082e568a2a7bc00cd7e9b97918d0e069062cd579aade009c052dc5",
+  "revision_note": "Updated story-based wording and answers that depended on details removed or simplified in the read-aloud revision; vocabulary coverage and 80-question structure remain. Updated Q67, Q70 and Q75 to match the richer Lesson 05 performance details; vocabulary questions and count remain unchanged."
+}
