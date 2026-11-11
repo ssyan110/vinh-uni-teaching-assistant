@@ -1,0 +1,84 @@
+{
+  "provider": "ChatGPT",
+  "status": "captured",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-22",
+    "boya-elementary-i:lesson-23"
+  ],
+  "offering_id": "2026-fall",
+  "artifact_id": "y1-w11-l22-l23",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "conversation_url": "https://chatgpt.com/c/6af193a6-1578-83ec-bf09-9f90e0de0518",
+  "captured_at": "2026-11-09T16:41:08+07:00",
+  "adapted_at": "2026-11-09T16:44:42.748040+07:00",
+  "sources_verified": true,
+  "prompt": {
+    "path": "lessons/boya-elementary-i/lesson-22/10-design/research/y1-w11-l22-l23/v02/prompt-original.txt",
+    "sha256": "5e6470bc2a1abcc1781123da66d1e458db9c726863b64be83c1292e3966422b9"
+  },
+  "response": {
+    "path": "lessons/boya-elementary-i/lesson-22/10-design/research/y1-w11-l22-l23/v02/response-original.txt",
+    "sha256": "07038e58a13186de3c5614892c3d144129180c5623819f16deeb2a8904a1a9d3"
+  },
+  "sources": {
+    "path": "lessons/boya-elementary-i/lesson-22/10-design/research/y1-w11-l22-l23/v02/sources-checked.md",
+    "sha256": "c8a0ab41744b3cb1cda1d561babec22dcf1cb4ffff11e70b1b51be621755f33a"
+  },
+  "adaptation": {
+    "path": "lessons/boya-elementary-i/lesson-22/10-design/research/y1-w11-l22-l23/v02/adaptation.md",
+    "sha256": "d1a5c03e4ec3c4523e5e0f844d44f3e70234852498446e3e77ee6b9680f03638"
+  },
+  "review": {
+    "path": "lessons/boya-elementary-i/lesson-22/10-design/reviewed/y1-w11-l22-l23-v02/review.md",
+    "sha256": "420b8601299af0421830c85bc11fcd15dcd9af4662f2d58fae105e3bbc260534"
+  },
+  "coverage_check": {
+    "student_copy": {
+      "path": "lessons/boya-elementary-i/lesson-22/10-design/reviewed/y1-w11-l22-l23-v02/student.md",
+      "sha256": "c70bdeba5a1b17c7bac2269259192d2deffe928187e7fec7c5baa149bd632904"
+    },
+    "lessons": {
+      "boya-elementary-i:lesson-22": [
+        {
+          "requirement": "安排及建议",
+          "student_action": "商量行程",
+          "review_excerpt": "商量并记下来：几点、去什么具体地点、做什么、为什么选这些安排。"
+        }
+      ],
+      "boya-elementary-i:lesson-23": [
+        {
+          "requirement": "假期选择和理由",
+          "student_action": "选择目的地并介绍",
+          "review_excerpt": "从三个方案中选一个，再选一个城市。"
+        }
+      ]
+    },
+    "user_requests": [
+      {
+        "requirement": "高雄一日三到四人",
+        "student_action": "共同计划",
+        "review_excerpt": "三到四个人一组，一起安排在高雄的一天，从早上到晚上。"
+      },
+      {
+        "requirement": "听后核对介绍",
+        "student_action": "核对介绍小明",
+        "review_excerpt": "看笔记，向同学介绍小明的假期打算。"
+      },
+      {
+        "requirement": "五天假选择",
+        "student_action": "询问理由",
+        "review_excerpt": "如果学校给你放五天假，你会回老家还是去旅行？为什么？"
+      },
+      {
+        "requirement": "三组旅行及所需内容",
+        "student_action": "选择并说明",
+        "review_excerpt": "从三个方案中选一个，再选一个城市。说说你会选哪里、待多久、参观哪些地方、做什么、吃什么、喝什么，为什么选这个方案。"
+      },
+      {
+        "requirement": "整合后续口语",
+        "student_action": "共同商量",
+        "review_excerpt": "一起决定待多久、参观哪些地方、做什么、吃什么、喝什么，并说明为什么这样安排。"
+      }
+    ]
+  }
+}

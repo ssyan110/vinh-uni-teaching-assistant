@@ -1,0 +1,79 @@
+{
+  "schema_version": "classroom-chatgpt-research-v1",
+  "provider": "ChatGPT",
+  "status": "captured",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-20",
+    "boya-elementary-i:lesson-21"
+  ],
+  "offering_id": "2026-fall",
+  "artifact_id": "y1-w10-l20-l21",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "conversation_url": "https://chatgpt.com/c/6aec5429-0f80-83ec-8ca6-90cdb8d9f21c",
+  "captured_at": "2026-11-05T17:27:15+07:00",
+  "adapted_at": "2026-11-05T10:30:57.164779+00:00",
+  "sources_verified": true,
+  "source_verification_scope": "root visited the three original sources and preserved stages of initial failed verification and later actual access; indirect evidence only, see sources-checked.md",
+  "prompt": {
+    "path": "lessons/boya-elementary-i/lesson-20/10-design/research/y1-w10-l20-l21/v01/prompt-transcript.txt",
+    "sha256": "039f86450faae40af20219130cbf5cd9a6758c989bef8c8c4484e966c4bdf1cb"
+  },
+  "response": {
+    "path": "lessons/boya-elementary-i/lesson-20/10-design/research/y1-w10-l20-l21/v01/response-transcript.txt",
+    "sha256": "5f6e0046de9b8a89049107dcae50c077befcae6f86fe6b5837ceed9b89cdfef2"
+  },
+  "sources": {
+    "path": "lessons/boya-elementary-i/lesson-20/10-design/research/y1-w10-l20-l21/v01/sources-checked.md",
+    "sha256": "6bed44dfab28a66d14b723fa81af41c2f2fb88293f991487c47d8713b3e46522"
+  },
+  "adaptation": {
+    "path": "lessons/boya-elementary-i/lesson-20/10-design/research/y1-w10-l20-l21/v01/adaptation.md",
+    "sha256": "80738a3215fdf134a5465e68b755854278175b7da87f5173bd6cb21b8404027e"
+  },
+  "review": {
+    "path": "lessons/boya-elementary-i/lesson-20/10-design/reviewed/y1-w10-l20-l21-v01/review.md",
+    "sha256": "42a5786ad35710a223d7959eb3491c06d7bee5d1463b666fc6b1ee953d4cc303"
+  },
+  "coverage_check": {
+    "student_copy": {
+      "path": "lessons/boya-elementary-i/lesson-20/10-design/reviewed/y1-w10-l20-l21-v01/student.md",
+      "sha256": "4c703cbc65b95300e790f6f38acf9cea47bc7414648b0628e1c2a621594acead"
+    },
+    "lessons": {
+      "boya-elementary-i:lesson-20": [
+        {
+          "requirement": "请假说明日期/原因/补做请求，能不能、如果、最好、跟须实际使用",
+          "student_action": "看模拟日历跟老师申请补考并确认未定时间",
+          "review_excerpt": "我想请____假，能不能____？\n如果周五不行的话，我能不能____？\n我最好什么时候再跟您确认？"
+        },
+        {
+          "requirement": "将请假目标迁移到代传同学留言",
+          "student_action": "用新听写日历替小安说明原因和请求",
+          "review_excerpt": "小安想跟您商量____。\n如果____的话，他能不能____？\n他最好什么时候再跟您确认？"
+        }
+      ],
+      "boya-elementary-i:lesson-21": [
+        {
+          "requirement": "听懂考试时长和原因并有序介绍",
+          "student_action": "看个人笔记介绍三部分时间和交通问题",
+          "review_excerpt": "口语考试每个人要说____。\n因为____，所以小王____。最后____。\n对小美来说，____比较难，所以她____。"
+        },
+        {
+          "requirement": "时段申请须有空位依据与因果理由",
+          "student_action": "在明确开放表中申请5+1时段",
+          "review_excerpt": "因为____，所以我想申请____。\n对我来说，____比较方便。我会提前跟老师确认。"
+        },
+        {
+          "requirement": "新情境独立核对6+1新通知",
+          "student_action": "向小美指出冲突并说明替代申请",
+          "review_excerpt": "每人说____，换人另留____。\n因为你____，所以最好申请____。\n如果想改时间的话，要提前跟老师确认。"
+        }
+      ]
+    },
+    "user_requests": [],
+    "no_explicit_activity_requests": true
+  },
+  "source_library_decision": ".agent/runs/20261105-year1-remaining-openslide-review/source-library-decision.md",
+  "source_database_sha256": "dc517385b13738714b7aa21bf2ab6bee62b326c2544173d397ed2e9bb8c0d054",
+  "content_approval": "pending"
+}

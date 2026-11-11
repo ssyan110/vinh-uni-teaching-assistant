@@ -1,0 +1,529 @@
+{
+  "artifact_type": "online_prestudy_content_review",
+  "version": "v01",
+  "status": "draft_pending_review",
+  "approval_status": "not_approved",
+  "production_scope": "content_review_only_no_slides_images_or_audio_generated",
+  "identity": {
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-02",
+    "lesson_key": "boya-elementary-ii:lesson-02",
+    "registry_status": "pending_offering_and_lesson_registry_registration"
+  },
+  "textbook": {
+    "title": "博雅汉语听说·初级起步篇II",
+    "lesson_title": "您有房子出租，是吗",
+    "printed_page_range": [
+      12,
+      22
+    ],
+    "source_pdf_page_range": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "primary_source_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+    "listening_transcript_and_answer_key_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/4. 博雅汉语听说-初级起步篇II-听力文本及参考答案.pdf",
+    "answer_key_handling": "used_only_for_source_cross-check; no answer-key content appears in student_visible_copy"
+  },
+  "audio": {
+    "directory": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-02",
+    "expected_tracks": [
+      "2-1",
+      "2-2",
+      "2-3",
+      "2-4",
+      "2-5",
+      "2-6",
+      "2-7",
+      "2-8",
+      "2-9",
+      "2-10",
+      "2-11",
+      "2-12",
+      "2-13",
+      "2-14",
+      "2-15",
+      "2-16"
+    ],
+    "duplicate_files_note": "2-1 has byte-identical -duplicate copy in source folder; labels use canonical track name only",
+    "student_display_rule": "Use plain, non-clickable upper-right label Audio n-n; never embed audio or add a button/link.",
+    "mapping_note": "Track labels mapped from printed textbook activity numbering; inspect each MP3 for playback/content before PPT production."
+  },
+  "content_review_notes": {
+    "student_language": "简体中文",
+    "vocabulary_support_status": "draft_pending_review",
+    "vietnamese_glosses_and_examples": "Proposed learning support only; not reviewed or approved.",
+    "uncertainties": [
+      "Some source OCR transcription is inaccurate; the source scan was checked visually for lesson title, activity sequence, key prompts, and table/page structure.",
+      "Audio labels follow textbook numbering; exact recording content remains to be confirmed by playback before presentation production.",
+      "Boarding-pass details (Lesson 1) and comparison/house information tables (Lesson 2) require source-image visual checking when placing any image; the content draft uses prompts and explicitly flags this dependency."
+    ]
+  },
+  "slides": [
+    {
+      "slide_id": "01",
+      "page_type": "cover",
+      "title": "第二课｜您有房子出租，是吗",
+      "student_visible_copy": "想找一套公寓，你要问房东哪些问题？\n位置、周围环境、房间设施和房租，怎样说清楚？",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          12
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null
+    },
+    {
+      "slide_id": "02",
+      "page_type": "learning_flow",
+      "title": "本课学习路线",
+      "student_visible_copy": "学完本课，你可以：\n1. 询问房子出租、位置、设施、房租和看房时间。\n2. 用“离……近/远”“比……”比较住房。\n3. 根据租房要求和房屋信息，完成一段找房对话。\n\n预习顺序：认识词语 → 听对话找信息 → 比较房屋 → 角色扮演。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          12
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": null
+    },
+    {
+      "slide_id": "03",
+      "page_type": "vocabulary",
+      "title": "找房与位置",
+      "student_visible_copy": "房子｜出租｜租｜房东｜先生｜网上\n公寓｜套｜离｜近｜远｜地铁｜地铁站\n\n跟读词语。想一想：找房子时，怎样问位置？",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          12,
+          13
+        ]
+      },
+      "audio_label": "Audio 2-1",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "04",
+      "page_type": "vocabulary",
+      "title": "房屋设施与居住条件",
+      "student_visible_copy": "房租｜满意｜方便｜周围｜商店｜饭馆儿\n厨房｜卫生间｜洗衣机｜搬｜比｜对｜外面\n\n跟读词语，再选两个词说一说你找房时关心什么。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          12,
+          13
+        ]
+      },
+      "audio_label": "Audio 2-1",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "05",
+      "page_type": "listening_practice",
+      "title": "听词语，认房屋信息",
+      "student_visible_copy": "先听录音，再完成教材练习：\n1. 看图写出对应词语。\n2. 给“快、贵、近、里”找反义词。\n3. 补全短语并朗读：住在学校____；____地铁站很近；房租____别的房子便宜；公寓比宿舍好____了；搬____学校外面；____房子很满意。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          14,
+          15
+        ]
+      },
+      "audio_label": "Audio 2-2 / 2-3 / 2-4 / 2-5 / 2-6",
+      "teacher_note": "保留教材听辨填空形式；不在学生稿中预填答案。"
+    },
+    {
+      "slide_id": "06",
+      "page_type": "sentence_patterns",
+      "title": "问位置、设施和房租",
+      "student_visible_copy": "您的公寓在哪儿？\n公寓离地铁站远不远？\n从公寓走路到学校要多长时间？\n公寓周围有什么？\n这套公寓里有什么？\n房租每个月多少钱？\n什么时候可以看房子？\n\n朗读句子，再选择其中三句用于下面的角色对话。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          15,
+          16,
+          17,
+          22
+        ]
+      },
+      "audio_label": "Audio 2-7 / 2-10 / 2-16",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "07",
+      "page_type": "listening_comprehension",
+      "title": "听电话：找房与问位置",
+      "student_visible_copy": "听第一、二段录音，记下：\n• 大卫为什么打电话？他从哪里看到出租信息？\n• 他想找什么样的房子？\n• 公寓离什么地方近？到北大走路多久？\n• 公寓周围有什么？住在这里为什么方便？\n\n再用“给……打电话、在网上、租、离、走路、周围、方便”复述。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          17,
+          18
+        ]
+      },
+      "audio_label": "Audio 2-12 / 2-13",
+      "teacher_note": "学生自行听录音并记录；不呈现选择题答案。"
+    },
+    {
+      "slide_id": "08",
+      "page_type": "listening_comprehension",
+      "title": "听电话：设施、房租和选择",
+      "student_visible_copy": "听第三、四段录音，记录：\n• 公寓里有什么？没有什么？洗衣机在哪里？\n• 什么时候可以看房子？\n• 每月房租是多少？和别的地方相比怎么样？\n• 如果房租有点儿贵，可以怎么安排？\n\n用“厨房、卫生间、洗衣机、房租、和……比、一起住”复述信息。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          18,
+          19
+        ]
+      },
+      "audio_label": "Audio 2-14 / 2-15",
+      "teacher_note": "答案保持开放，勿将听力选择题正确项提前展示。"
+    },
+    {
+      "slide_id": "09",
+      "page_type": "comparison_task",
+      "title": "比较两套房子",
+      "student_visible_copy": "看两套房屋信息，比较地点、房租、房间、设施和周围环境。\n\n房子A：郊区；每月10000元；六个大房间、一个大厨房、两个卫生间；周围没有地铁站和公共汽车站。\n房子B：北京胡同里；每月1500元；一个房间，共用厨房和卫生间；周围有地铁站和公共汽车站。\n\n至少说四句“房子A比房子B…… / 房子B比房子A……”，再选一套并说明理由。说话时用表格中的具体信息支持判断。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          20
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": "数据来自教材第20页；后续制作须准确重现表格的房租、房间、设施与地点数据。"
+    },
+    {
+      "slide_id": "10",
+      "page_type": "speaking_roleplay",
+      "title": "角色对话：找房子",
+      "student_visible_copy": "两人一组：一人扮演房东，一人扮演找房子的大学生。使用教材信息卡核对：\n位置：走路到地铁站十分钟；学生希望离地铁站近一点儿。\n房间：一间可住两人；学生想和朋友一起住。\n设施：床、洗衣机、空调、电视、冰箱、厨房、卫生间。\n周围：银行、饭馆儿、商店。\n房租：每月4000元；学生预算每月3000至5000元。\n看房：房东下午五点以后；学生希望下午看房。\n\n谈完后，向老师说明这位学生是否满意，并用信息卡说出理由。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          21
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": "教材第21页扫描表格核对无误：走路到地铁站十分钟；一间可住两人；设施含床、洗衣机、空调、电视、冰箱、厨房、卫生间；周围有银行、饭馆儿、商店；房租4000元/月；房东下午五点以后可看房，学生要求下午。保留双方要求差异，供角色协商。"
+    },
+    {
+      "slide_id": "11",
+      "page_type": "speaking_task",
+      "title": "调查：大学生想找什么样的房子",
+      "student_visible_copy": "采访一位同学，记录他/她的租房要求和原因：\n位置｜房间设施｜周围环境｜房租价格｜看房时间｜满意程度\n\n把结果填入表格。向全班汇报一项要求，并说明原因。汇报时可用“他/她想找……，因为……”和“对……很满意”。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          21
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": "源自教材调查任务，保留调查—记录—班级汇报的完整产出链。"
+    },
+    {
+      "slide_id": "12",
+      "page_type": "self_check",
+      "title": "预习自查",
+      "student_visible_copy": "我能：\n□ 问房子是否出租，并说出想找什么样的房子。\n□ 问公寓的位置、设施、房租和看房时间。\n□ 用“离……近/远”和“比……”说完整句子。\n□ 根据房屋信息说明自己是否满意以及原因。\n\n准备好后，选一套你愿意租的房子，用三句话向同学介绍。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          22
+        ]
+      },
+      "audio_label": null,
+      "teacher_note": "自查项据本课对话与综合练习归纳；待内容审阅。"
+    }
+  ],
+  "vocabulary_support": {
+    "status": "draft_pending_review",
+    "visibility": "teacher_review_support_not_automatically_student_visible",
+    "items": [
+      {
+        "word": "房子",
+        "gloss_vi": "nhà",
+        "example_sentences": [
+          "我想找一套房子。",
+          "这套房子很大。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "出租",
+        "gloss_vi": "cho thuê",
+        "example_sentences": [
+          "您有房子出租吗？",
+          "这套公寓对外出租。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "离",
+        "gloss_vi": "cách",
+        "example_sentences": [
+          "公寓离学校很近。",
+          "我家离地铁站不远。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "近",
+        "gloss_vi": "gần",
+        "example_sentences": [
+          "这儿离商店很近。",
+          "我想找离学校近一点儿的房子。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "套",
+        "gloss_vi": "lượng từ cho nhà/căn hộ",
+        "example_sentences": [
+          "我想租一套公寓。",
+          "这套房子有两个房间。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "远",
+        "gloss_vi": "xa",
+        "example_sentences": [
+          "公寓离地铁站远不远？",
+          "学校离这儿很远。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "商店",
+        "gloss_vi": "cửa hàng",
+        "example_sentences": [
+          "公寓周围有商店。",
+          "我去商店买东西。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "先生",
+        "gloss_vi": "ông, ngài",
+        "example_sentences": [
+          "请问是李先生吗？",
+          "王先生是房东。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "网上",
+        "gloss_vi": "trên mạng",
+        "example_sentences": [
+          "我在网上看到一套公寓。",
+          "你可以在网上找房子。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "房东",
+        "gloss_vi": "chủ nhà",
+        "example_sentences": [
+          "我想给房东打电话。",
+          "房东说房租每月三千元。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "满意",
+        "gloss_vi": "hài lòng",
+        "example_sentences": [
+          "我对这套房子很满意。",
+          "你对这个房间满意吗？"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "方便",
+        "gloss_vi": "thuận tiện",
+        "example_sentences": [
+          "住在这里很方便。",
+          "周围有商店，买东西很方便。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "房租",
+        "gloss_vi": "tiền thuê nhà",
+        "example_sentences": [
+          "房租每个月多少钱？",
+          "这套房子的房租不贵。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "厨房",
+        "gloss_vi": "nhà bếp",
+        "example_sentences": [
+          "公寓里有厨房。",
+          "我在厨房做饭。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "周围",
+        "gloss_vi": "xung quanh",
+        "example_sentences": [
+          "公寓周围有饭馆儿。",
+          "学校周围有很多商店。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "公寓",
+        "gloss_vi": "căn hộ",
+        "example_sentences": [
+          "我想找一套公寓。",
+          "这套公寓离地铁站很近。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "饭馆儿",
+        "gloss_vi": "nhà hàng",
+        "example_sentences": [
+          "公寓周围有饭馆儿。",
+          "我们去饭馆儿吃饭。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "地铁站",
+        "gloss_vi": "ga tàu điện ngầm",
+        "example_sentences": [
+          "公寓离地铁站很近。",
+          "从地铁站走路十分钟就到。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "洗衣机",
+        "gloss_vi": "máy giặt",
+        "example_sentences": [
+          "房间里有洗衣机吗？",
+          "洗衣机在卫生间外面。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "卫生间",
+        "gloss_vi": "nhà vệ sinh",
+        "example_sentences": [
+          "公寓里有卫生间。",
+          "卫生间里有洗衣机。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "搬",
+        "gloss_vi": "chuyển nhà",
+        "example_sentences": [
+          "我下个月搬家。",
+          "他们想搬到学校附近。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "比",
+        "gloss_vi": "so với, hơn",
+        "example_sentences": [
+          "住公寓比住宿舍方便。",
+          "这套房子比那套便宜。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "对",
+        "gloss_vi": "đối với",
+        "example_sentences": [
+          "我对这套公寓很满意。",
+          "对我来说，离学校近很重要。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "外面",
+        "gloss_vi": "bên ngoài",
+        "example_sentences": [
+          "洗衣机在房间外面。",
+          "公寓外面有一个商店。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "租",
+        "gloss_vi": "thuê",
+        "example_sentences": [
+          "我想租一套房子。",
+          "他和朋友一起租公寓。"
+        ],
+        "status": "draft_pending_review"
+      },
+      {
+        "word": "地铁",
+        "gloss_vi": "tàu điện ngầm",
+        "example_sentences": [
+          "坐地铁二十分钟就到学校。",
+          "我每天坐地铁上课。"
+        ],
+        "status": "draft_pending_review"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "textbook_scan",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+      "pdf_pages": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "printed_pages": [
+        12,
+        22
+      ]
+    },
+    {
+      "type": "ocr_aid",
+      "path": ".tmp/ocr-elementary-ii/page-023.txt through page-033.txt",
+      "use": "navigation and draft transcription aid; scan is authority"
+    },
+    {
+      "type": "audio_inventory",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-02",
+      "tracks": "2-1.mp3 through 2-16.mp3"
+    },
+    {
+      "type": "answer_key_reference",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/4. 博雅汉语听说-初级起步篇II-听力文本及参考答案.pdf",
+      "use": "source cross-check only; never expose answers in student slides"
+    }
+  ]
+}

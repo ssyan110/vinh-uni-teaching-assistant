@@ -1,0 +1,52 @@
+{
+  "24": {
+    "command": [
+      "python3",
+      "scripts/production_gate.py",
+      "--purpose",
+      "classroom-research",
+      "--lesson-key",
+      "boya-elementary-i:lesson-24",
+      "--offering-id",
+      "2026-fall",
+      "--artifact-id",
+      "y1-w12-l24-l25",
+      "--class-scope",
+      "BOYA-LS-E1-Y1S1-2026F",
+      "--research-record",
+      "lessons/boya-elementary-i/lesson-24/10-design/research/y1-w12-l24-l25/v01/research-record.json"
+    ],
+    "exit_code": 0,
+    "result": {
+      "status": "ready",
+      "blockers": [],
+      "write_performed": false,
+      "evidence_authenticity": "requires actual observed ChatGPT session; hashes establish integrity only"
+    }
+  },
+  "25": {
+    "command": [
+      "python3",
+      "scripts/production_gate.py",
+      "--purpose",
+      "classroom-research",
+      "--lesson-key",
+      "boya-elementary-i:lesson-25",
+      "--offering-id",
+      "2026-fall",
+      "--artifact-id",
+      "y1-w12-l24-l25",
+      "--class-scope",
+      "BOYA-LS-E1-Y1S1-2026F",
+      "--research-record",
+      "lessons/boya-elementary-i/lesson-24/10-design/research/y1-w12-l24-l25/v01/research-record.json"
+    ],
+    "exit_code": 0,
+    "result": {
+      "status": "ready",
+      "blockers": [],
+      "write_performed": false,
+      "evidence_authenticity": "requires actual observed ChatGPT session; hashes establish integrity only"
+    }
+  }
+}

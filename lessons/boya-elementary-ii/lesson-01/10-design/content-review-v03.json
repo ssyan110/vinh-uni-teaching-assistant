@@ -1,0 +1,664 @@
+{
+  "artifact_type": "online_prestudy_content_review",
+  "version": "v03",
+  "status": "draft_pending_review",
+  "approval_status": "not_approved",
+  "production_scope": "content_review_only_no_slides_images_or_audio_generated",
+  "identity": {
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-01",
+    "lesson_key": "boya-elementary-ii:lesson-01",
+    "registry_status": "pending_offering_and_lesson_registry_registration"
+  },
+  "textbook": {
+    "title": "博雅汉语听说·初级起步篇II",
+    "lesson_title": "订一张机票",
+    "printed_page_range": [
+      1,
+      11
+    ],
+    "source_pdf_page_range": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "primary_source_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+    "listening_transcript_and_answer_key_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/4. 博雅汉语听说-初级起步篇II-听力文本及参考答案.pdf",
+    "answer_key_handling": "used_only_for_source_cross-check; no answer-key content appears in student_visible_copy"
+  },
+  "audio": {
+    "directory": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-01",
+    "expected_tracks": [
+      "1-1",
+      "1-2",
+      "1-3",
+      "1-4",
+      "1-5",
+      "1-6",
+      "1-7",
+      "1-8",
+      "1-9",
+      "1-10",
+      "1-11",
+      "1-12",
+      "1-13",
+      "1-14",
+      "1-15",
+      "1-16"
+    ],
+    "duplicate_files_note": "1-1 has byte-identical -duplicate copy in source folder; labels use canonical track name only",
+    "student_display_rule": "Use plain, non-clickable upper-right label Audio n-n; never embed audio or add a button/link.",
+    "mapping_note": "Track labels mapped from printed textbook activity numbering; inspect each MP3 for playback/content before PPT production."
+  },
+  "content_review_notes": {
+    "student_language": "简体中文",
+    "vocabulary_support_status": "draft_pending_review",
+    "vietnamese_glosses_and_examples": "Proposed learning support only; not reviewed or approved.",
+    "uncertainties": [
+      "音轨编号依据教材印刷标注；本轮未播放录音，实际内容、音质和播放顺序待核验。",
+      "教材图片练习依赖学生持有教材；登机牌小字及舱位代码含义未能可靠确认，须核对原图与教师判断。",
+      "越文释义、例句及班级既学词汇难度仍待具备中越文能力的教师审阅，尚无学生试用。"
+    ],
+    "v02_review": "词表扫描逐项核对；词义和例句待人工复核，详见 vocabulary_support.review_record。",
+    "v03_review": "第二轮独立复核：逐页查看教材扫描 PDF 第12–33页中本课页面，并参考相应 OCR；学生任务与词表交叉检查。人工尚未批准，越文释义与例句待人工审阅。",
+    "v03_source_mapping": "每页 source.printed_pages 为教材印刷页；课程目标及改编任务为基于教材的教学设计，非教材原文。词语拼音和词性以教材词表标注为准。"
+  },
+  "slides": [
+    {
+      "slide_id": "01",
+      "page_type": "cover",
+      "title": "第一课｜订一张机票",
+      "student_visible_copy": "你要去哪儿？\n怎样订票、查航班，再告诉别人起飞和到达时间？",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          1
+        ],
+        "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+      },
+      "audio_label": null,
+      "teacher_note": null
+    },
+    {
+      "slide_id": "02",
+      "page_type": "learning_flow",
+      "title": "本课学习路线",
+      "student_visible_copy": "学完本课，你可以：\n1. 听懂订机票和查航班时常见的信息。\n2. 询问出发地、目的地、日期、舱位和票价。\n3. 用“从……到……”“……还是……？”完成订票对话。\n\n预习顺序：认识词语 → 听辨信息 → 跟读句子 → 完成订票角色对话。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          1
+        ],
+        "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+      },
+      "audio_label": null,
+      "teacher_note": null
+    },
+    {
+      "slide_id": "03",
+      "page_type": "vocabulary",
+      "title": "订票与航班",
+      "student_visible_copy": "订｜机票｜查｜次｜航班\n经济舱｜头等舱｜座位｜原价｜打折\n\n跟读词语。想一想：订票时要问哪些信息？",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          1,
+          2
+        ],
+        "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+      },
+      "audio_label": "Audio 1-1",
+      "teacher_note": "词义越文与补充例句见 vocabulary_support，均为待审稿。 Audio 词表按教材顺序录制的可能性及本页重排后的跟读方式须播放核验。"
+    },
+    {
+      "slide_id": "04",
+      "page_type": "vocabulary",
+      "title": "出行与时间天气",
+      "student_visible_copy": "飞机｜机场｜起飞｜到达｜正点｜晚点\n护照｜需要｜接｜送｜父母｜晴｜阴\n\n跟读词语，再用其中两个词说一句关于出行的话。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          1,
+          2
+        ],
+        "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+      },
+      "audio_label": "Audio 1-1",
+      "teacher_note": " Audio 词表按教材顺序录制的可能性及本页重排后的跟读方式须播放核验。"
+    },
+    {
+      "slide_id": "05",
+      "page_type": "listening_practice",
+      "title": "听词语，辨认信息",
+      "student_visible_copy": "先听 Audio 1-2，在教材第2页补全词语拼音并标好声调，然后朗读。\n\n打开教材第3—4页，按顺序听录音：\n1. Audio 1-3：看第3页六幅图，在图下写出听到的词语并朗读。\n2. Audio 1-4：把听到的词语填入第3—4页的天气、时间和机场相关图表，并朗读。\n3. Audio 1-5：在第4页补全八个短语并朗读。\n4. Audio 1-6：跟读第4页的八个短语。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          2,
+          3,
+          4
+        ],
+        "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+      },
+      "audio_label": "Audio 1-2 / 1-3 / 1-4 / 1-5 / 1-6",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "06",
+      "page_type": "sentence_patterns",
+      "title": "订票时这样问",
+      "student_visible_copy": "我想订一张从________到________的机票。\n您想订哪天的机票？\n您要经济舱还是头等舱？\n这次航班几点起飞？几点到达？\n请给我您的护照。\n\n朗读这些句子，再把空格换成你自己的信息。\n\n打开教材第4—6页：听 Audio 1-7 补全句子；听 Audio 1-8 选择回答；听 Audio 1-9 把句子序号填在图片下；听 Audio 1-10 跟读教材句子；听 Audio 1-11 回答录音中的问题。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          4,
+          5,
+          6,
+          9,
+          11
+        ],
+        "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+      },
+      "audio_label": "Audio 1-7 / 1-8 / 1-9 / 1-10 / 1-11",
+      "teacher_note": "前面的示范句选自或改编自教材；各音轨对应后面注明的教材练习。"
+    },
+    {
+      "slide_id": "07",
+      "page_type": "listening_comprehension",
+      "title": "听对话，抓住订票信息",
+      "student_visible_copy": "听 Audio 1-12，选择答案：\n1. 安娜想订去哪儿的机票？ A. 北京 B. 上海 C. 机场 D. 火车站\n2. 安娜想订哪天的机票？ A. 三月八号 B. 三月十八号 C. 八月十三号 D. 八月三十号\n\n再听一遍，记录谁在订票、从哪儿到哪儿、哪一天出发，用“……想订一张……月……号从……到……的机票”复述。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          6
+        ],
+        "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+      },
+      "audio_label": "Audio 1-12",
+      "teacher_note": "学生先独立记录；不提供选择题答案。"
+    },
+    {
+      "slide_id": "08",
+      "page_type": "listening_comprehension",
+      "title": "听航班信息",
+      "student_visible_copy": "听 Audio 1-13，选择答案：\n1. 安娜想坐几点的飞机？ A. 上午十点 B. 下午十点 C. 中午十二点一刻 D. 中午十二点\n2. 飞机几点到达？ A. 上午十点 B. 下午十点 C. 中午十二点一刻 D. 中午十二点\n3. 航班号是多少？ A. MU1560 B. UM5061 C. UM6015 D. MU5106\n4. 这几天上海天气怎么样？ A. 晴天 B. 下雨 C. 阴天 D. 天气很好\n听 Audio 1-14：安娜订了什么座位？ A. 经济舱 B. 头等舱\n\n再听一遍，复述起飞和到达时间、天气、是否正点和舱位。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          7
+        ],
+        "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+      },
+      "audio_label": "Audio 1-13 / 1-14",
+      "teacher_note": "仅列教材要求的听辨字段，不放参考答案。"
+    },
+    {
+      "slide_id": "09",
+      "page_type": "listening_comprehension",
+      "title": "听买票对话",
+      "student_visible_copy": "听 Audio 1-15，选择答案：\n1. 安娜买机票花了多少钱？ A. 880元 B. 800元 C. 1000元 D. 1800元\n2. 安娜买了几张机票？ A. 一张 B. 两张 C. 三张 D. 四张\n3. 安娜给了售票员什么？ A. 钱 B. 护照 C. 钱和护照 D. 机票\n\n再听一遍，记下原价、折后价及订票需要的东西，用“原价……元，现在……元；订票需要……”复述。\n\n听 Audio 1-16，参考教材第8页提示词复述短文。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          8
+        ],
+        "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+      },
+      "audio_label": "Audio 1-15 / 1-16",
+      "teacher_note": null
+    },
+    {
+      "slide_id": "10",
+      "page_type": "speaking_roleplay",
+      "title": "角色对话：订一张机票",
+      "student_visible_copy": "两人一组，按信息完成对话。一人当安娜，一人当售票员。\n\n安娜想在十月一日从北京去广州看朋友。十月一日是节日，机票不打折。售票员可以提供七点二十起飞或九点起飞的航班。安娜觉得七点二十分太早；九点起飞的航班没有经济舱。\n\n商量安娜可以买几点的机票，并说明理由。对话中使用“从……到……、……可以吗？、……还是……？”以及“正点、晚点、打折”中的词语。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          10
+        ],
+        "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+      },
+      "audio_label": null,
+      "teacher_note": "角色任务来自教材第10页；1-16是第8页的短文复述录音，不对应本角色任务。"
+    },
+    {
+      "slide_id": "11",
+      "page_type": "speaking_task",
+      "title": "看登机牌，找出旅行信息",
+      "student_visible_copy": "看教材第9页的登机牌，和同学轮流回答：\n1. 这是谁的机票？\n2. 他去哪儿？哪一天出发？\n3. 航班号和座位号是什么？\n4. 他几点登机？在哪个登机口登机？\n5. 这是经济舱还是头等舱？\n\n回答时先指出登机牌上的信息，再说完整句子。请看清小字；如果某项信息读不清楚，说“这项信息看不清”，不要猜。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          9,
+          10
+        ],
+        "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+      },
+      "audio_label": null,
+      "teacher_note": "原图文字较小；制作时应使用教材原图局部放大，避免转录误读。"
+    },
+    {
+      "slide_id": "12",
+      "page_type": "speaking_task",
+      "title": "说一说你的乘机经历",
+      "student_visible_copy": "准备一次乘飞机的经历（没有乘机经历时，可设想一次旅行）。说一说：\n• 从哪儿到哪儿；航班号\n• 起飞和到达时间；经济舱还是头等舱\n• 票价、原价和折扣；订票时是否需要护照\n• 是否正点；如果晚点，原因是什么\n\n至少使用“从……到……、起飞、到达、经济舱/头等舱、打折、正点/晚点”中的四项。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          10,
+          11
+        ],
+        "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+      },
+      "audio_label": null,
+      "teacher_note": "来源第10页综合练习与第11页常用句子；要求保留选择真实经历或设想的空间。"
+    }
+  ],
+  "vocabulary_support": {
+    "status": "draft_pending_review",
+    "visibility": "teacher_review_support_not_automatically_student_visible",
+    "items": [
+      {
+        "word": "订",
+        "gloss_vi": "đặt (vé, phòng)",
+        "example_sentences": [
+          "我想订一张机票。",
+          "你订今天的票吗？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "dìng",
+        "part_of_speech_textbook": "动",
+        "textbook_vocabulary_printed_page": 1,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "机票",
+        "gloss_vi": "vé máy bay",
+        "example_sentences": [
+          "我想买一张机票。",
+          "这张机票多少钱？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "jīpiào",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 1,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "查",
+        "gloss_vi": "tra, kiểm tra",
+        "example_sentences": [
+          "我查一下航班。",
+          "请查一下时间。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "chá",
+        "part_of_speech_textbook": "动",
+        "textbook_vocabulary_printed_page": 1,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "次",
+        "gloss_vi": "lượng từ chỉ chuyến (tàu, máy bay) hoặc lần",
+        "example_sentences": [
+          "这次航班几点起飞？",
+          "我坐过两次飞机。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "cì",
+        "part_of_speech_textbook": "量",
+        "textbook_vocabulary_printed_page": 1,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "接",
+        "gloss_vi": "đón",
+        "example_sentences": [
+          "我去机场接朋友。",
+          "你几点来接我？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "jiē",
+        "part_of_speech_textbook": "动",
+        "textbook_vocabulary_printed_page": 1,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "送",
+        "gloss_vi": "tiễn",
+        "example_sentences": [
+          "我送朋友去机场。",
+          "爸爸送我到机场。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "sòng",
+        "part_of_speech_textbook": "动",
+        "textbook_vocabulary_printed_page": 1,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "晴",
+        "gloss_vi": "trời nắng, quang đãng",
+        "example_sentences": [
+          "今天是晴天。",
+          "北京明天晴。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "qíng",
+        "part_of_speech_textbook": "形",
+        "textbook_vocabulary_printed_page": 1,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "阴",
+        "gloss_vi": "trời nhiều mây, âm u",
+        "example_sentences": [
+          "这几天一直是阴天。",
+          "上海今天阴。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "yīn",
+        "part_of_speech_textbook": "形",
+        "textbook_vocabulary_printed_page": 1,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "打折",
+        "gloss_vi": "giảm giá",
+        "example_sentences": [
+          "这张票打八折。",
+          "今天买票打折吗？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "dǎ zhé",
+        "part_of_speech_textbook": null,
+        "textbook_vocabulary_printed_page": 1,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review",
+        "part_of_speech_note": "教材词表此项未标词性；不自行补作教材标注。"
+      },
+      {
+        "word": "飞机",
+        "gloss_vi": "máy bay",
+        "example_sentences": [
+          "飞机上午十点起飞。",
+          "我坐飞机去北京。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "fēijī",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 1,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "护照",
+        "gloss_vi": "hộ chiếu",
+        "example_sentences": [
+          "请给我您的护照。",
+          "我的护照在包里。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "hùzhào",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 1,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "晚点",
+        "gloss_vi": "trễ giờ",
+        "example_sentences": [
+          "这次航班晚点了。",
+          "飞机晚点十分钟。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "wǎn diǎn",
+        "part_of_speech_textbook": null,
+        "textbook_vocabulary_printed_page": 1,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review",
+        "part_of_speech_note": "教材词表此项未标词性；不自行补作教材标注。"
+      },
+      {
+        "word": "机场",
+        "gloss_vi": "sân bay",
+        "example_sentences": [
+          "我在机场等你。",
+          "机场离学校很远。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "jīchǎng",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 1,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "正点",
+        "gloss_vi": "đúng giờ",
+        "example_sentences": [
+          "飞机正点到达。",
+          "这次航班正点起飞。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "zhèngdiǎn",
+        "part_of_speech_textbook": "动",
+        "textbook_vocabulary_printed_page": 1,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "起飞",
+        "gloss_vi": "cất cánh",
+        "example_sentences": [
+          "飞机几点起飞？",
+          "飞机晚上八点起飞。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "qǐfēi",
+        "part_of_speech_textbook": "动",
+        "textbook_vocabulary_printed_page": 1,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "需要",
+        "gloss_vi": "cần",
+        "example_sentences": [
+          "订票需要护照吗？",
+          "我需要一张去广州的机票。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "xūyào",
+        "part_of_speech_textbook": "动",
+        "textbook_vocabulary_printed_page": 1,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "航班",
+        "gloss_vi": "chuyến bay",
+        "example_sentences": [
+          "我查一下航班。",
+          "这个航班几点到？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "hángbān",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 1,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "经济舱",
+        "gloss_vi": "hạng phổ thông",
+        "example_sentences": [
+          "我要订经济舱。",
+          "经济舱的机票打折。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "jīngjìcāng",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 2,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "头等舱",
+        "gloss_vi": "hạng nhất",
+        "example_sentences": [
+          "您要经济舱还是头等舱？",
+          "头等舱的票多少钱？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "tóuděngcāng",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 2,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "父母",
+        "gloss_vi": "bố mẹ",
+        "example_sentences": [
+          "我去机场接父母。",
+          "我的父母住在北京。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "fùmǔ",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 2,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "到达",
+        "gloss_vi": "đến nơi",
+        "example_sentences": [
+          "飞机几点到达？",
+          "航班下午三点到达。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "dàodá",
+        "part_of_speech_textbook": "动",
+        "textbook_vocabulary_printed_page": 2,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "座位",
+        "gloss_vi": "chỗ ngồi",
+        "example_sentences": [
+          "我的座位是二十三A。",
+          "请问我的座位在哪儿？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "zuòwèi",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 2,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "原价",
+        "gloss_vi": "giá gốc",
+        "example_sentences": [
+          "机票原价一千元。",
+          "这件衣服原价多少钱？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "yuánjià",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 2,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      }
+    ],
+    "review_record": {
+      "scope": "逐项复核原有全部越文词义及各两条例句；拼音和词性对照教材扫描词表，词义与例句结合本课听说任务语境。",
+      "source_v01_sha256": "e700d817a7481cd4b7bb65eccb7f06aa34d913589f6daec391723998506e2d03",
+      "textbook_scan_pages": "印刷页 1–2（PDF 第 12–13 页）",
+      "context_evidence": "印刷页 6–8，订票、查航班、天气、舱位与票价；课文任务以既有 OCR 辅助阅读，未逐页复核扫描。",
+      "review_result": "逐条检查词义、两句语法、目标词用法及场景；保留可用例句。例句为练习句，不均出自教材，也不将虚构细节视为课文事实。",
+      "changes": [
+        "次：越文补足本课航班用法与例句中的次数用法。",
+        "阴：调整越文语序，明确天气义。"
+      ],
+      "pending": [
+        "人工未批准；越文释义与例句仍待中越双语教师审核。",
+        "未核验本班已学词汇及学生实际理解。",
+        "未播放音频；编号仅据扫描标记。",
+        "原图小字及教材题目与录音的细节仍须实物和播放复核。"
+      ],
+      "v03_independent_review": {
+        "base_sha256": "75caf59a03f90191b091eb740082834994555a0d42b5cf8ac78d8f06c6665a85",
+        "scan": "教材印刷页 1–11（PDF 12–22）",
+        "method": "逐页查看扫描并以OCR辅助核读；逐项核查词表、越文义及两句例句；复核学生页的题目、信息与来源。",
+        "pending": [
+          "人工未批准；越文释义与例句仍待中越双语教师审核。",
+          "未核验本班已学词汇及学生实际理解。",
+          "未播放音频；编号仅据扫描标记。",
+          "原图小字及教材题目与录音的细节仍须实物和播放复核。"
+        ]
+      }
+    }
+  },
+  "sources": [
+    {
+      "type": "textbook_scan",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+      "pdf_pages": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "printed_pages": [
+        1,
+        11
+      ]
+    },
+    {
+      "type": "ocr_aid",
+      "path": ".tmp/ocr-elementary-ii/page-012.txt through page-022.txt",
+      "use": "navigation and draft transcription aid; scan is authority"
+    },
+    {
+      "type": "audio_inventory",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-01",
+      "tracks": "1-1.mp3 through 1-16.mp3"
+    },
+    {
+      "type": "answer_key_reference",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/4. 博雅汉语听说-初级起步篇II-听力文本及参考答案.pdf",
+      "use": "source cross-check only; never expose answers in student slides"
+    }
+  ]
+}

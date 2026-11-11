@@ -1,0 +1,75 @@
+{
+  "schema_version": "classroom-chatgpt-research-v1",
+  "provider": "ChatGPT",
+  "status": "captured",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-20",
+    "boya-elementary-i:lesson-21"
+  ],
+  "offering_id": "2026-fall",
+  "artifact_id": "y1-w10-l20-l21",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "conversation_url": "https://chatgpt.com/c/6af2a4dd-3aa8-83ec-9720-79775ae28f22",
+  "captured_at": "2026-11-10T12:09:43+07:00",
+  "adapted_at": "2026-11-10T12:11:12.658502+07:00",
+  "sources_verified": true,
+  "prompt": {
+    "path": "lessons/boya-elementary-i/lesson-20/10-design/research/y1-w10-l20-l21/v03/prompt-original.txt",
+    "sha256": "40850e01dd9206d1a72f5b9913385b2d0e721eb859d1ff335ddd6f1c05f9a774"
+  },
+  "response": {
+    "path": "lessons/boya-elementary-i/lesson-20/10-design/research/y1-w10-l20-l21/v03/response-original.txt",
+    "sha256": "c15cdb1a6d0ce53ec932b252a653e32f252ac3d9818c8092213ec70cd92e5634"
+  },
+  "sources": {
+    "path": "lessons/boya-elementary-i/lesson-20/10-design/research/y1-w10-l20-l21/v03/sources-checked.md",
+    "sha256": "c5428227990986f5498d14d6092c2f10a4ba4b6b586de6035bd3c8afa6a24482"
+  },
+  "adaptation": {
+    "path": "lessons/boya-elementary-i/lesson-20/10-design/research/y1-w10-l20-l21/v03/adaptation.md",
+    "sha256": "8dee87fe10d76a1e2dce03ad06970870102dedaa7839dee2c0709c9895fa1413"
+  },
+  "review": {
+    "path": "lessons/boya-elementary-i/lesson-20/10-design/reviewed/y1-w10-l20-l21-v02/review.md",
+    "sha256": "f7579ec965c8e654ac923c167980d95a9026e4d53e0371fe5c07cc2296ba7bd6"
+  },
+  "coverage_check": {
+    "student_copy": {
+      "path": "lessons/boya-elementary-i/lesson-20/10-design/reviewed/y1-w10-l20-l21-v02/student.md",
+      "sha256": "cd2ae36fe39638defbd876b1ef97a1e3325e448b8320787c200b69ca48b6127e"
+    },
+    "lessons": {
+      "boya-elementary-i:lesson-20": [
+        {
+          "requirement": "看病角色扮演和补考协商",
+          "student_action": "模拟问诊，比较候选补考时间",
+          "review_excerpt": "病人：医生，我____。从____开始。今天我还要____。"
+        }
+      ],
+      "boya-elementary-i:lesson-21": [
+        {
+          "requirement": "考试准备和交通故事",
+          "student_action": "商量考试前准备，讲述交通故事",
+          "review_excerpt": "明天上午九点考试。现在是下午五点：你还要复习两课、准备考试用品、去超市买东西。"
+        }
+      ]
+    },
+    "user_requests": [
+      {
+        "requirement": "两课综合口语大练习",
+        "student_action": "三人讨论复习和吃饭安排",
+        "review_excerpt": "三人一组，分别看老师发的角色卡。互相问清情况和空闲时间，决定：什么时候一起复习？如果有人不能参加怎么办？晚上还能一起吃饭吗？说明理由。"
+      },
+      {
+        "requirement": "两道指定问答题",
+        "student_action": "每题提出三个建议或原因",
+        "review_excerpt": "发烧的时候应该怎么办？请你给建议，并说为什么？请说三个。"
+      },
+      {
+        "requirement": "两道指定问答题中的迟到原因",
+        "student_action": "提出三个原因并说明",
+        "review_excerpt": "如果学生迟到，什么原因是合理的？为什么？请说三个。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": "classroom-chatgpt-research-v1",
+  "provider": "ChatGPT",
+  "status": "captured",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-24",
+    "boya-elementary-i:lesson-25"
+  ],
+  "offering_id": "2026-fall",
+  "artifact_id": "y1-w12-l24-l25",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "conversation_url": "https://chatgpt.com/c/6aec5549-cf80-83ec-9ab5-f90489f513cf",
+  "captured_at": "2026-11-05T10:15:19.947+00:00",
+  "adapted_at": "2026-11-05T10:17:39.965878+00:00",
+  "sources_verified": true,
+  "source_verification_scope": "First-party accessible abstracts and institutional pages checked; failed Sage/ILTA and unspecified Black/Wiliam excluded, not claimed verified",
+  "prompt": {
+    "path": "lessons/boya-elementary-i/lesson-24/10-design/research/y1-w12-l24-l25/v01/prompt-original.txt",
+    "sha256": "dcb09a9008c409a480057219db86b08e54ce8fc4f190761dc564780cc2ed286a"
+  },
+  "response": {
+    "path": "lessons/boya-elementary-i/lesson-24/10-design/research/y1-w12-l24-l25/v01/response-original.txt",
+    "sha256": "0aea8fcc8d3fa58a40c7d78e4f05919ea2df893ba34a045f2927239541515ed5"
+  },
+  "sources": {
+    "path": "lessons/boya-elementary-i/lesson-24/10-design/research/y1-w12-l24-l25/v01/sources-checked.md",
+    "sha256": "a37774a018c54f37474eff6354d2c0f87e99beed99dab9533f4e8ee58d509fa0"
+  },
+  "adaptation": {
+    "path": "lessons/boya-elementary-i/lesson-24/10-design/research/y1-w12-l24-l25/v01/adaptation.md",
+    "sha256": "72012f0075421ee5fa5ad9b730b5a94708b34a184c5bbdec35e8c1038668b621"
+  },
+  "review": {
+    "path": "lessons/boya-elementary-i/lesson-24/10-design/reviewed/y1-w12-l24-l25-v01/review.md",
+    "sha256": "bf015bae451997fd3551522d78f1976f277a809562c45118fbe4b89c08723f1b"
+  },
+  "coverage_check": {
+    "student_copy": {
+      "path": "lessons/boya-elementary-i/lesson-24/10-design/reviewed/y1-w12-l24-l25-v01/student.md",
+      "sha256": "08a88c381064a7112eb17e4aefcfc5d6a1ff27855e2f4cb38d125fe77cfa1621"
+    },
+    "lessons": {
+      "boya-elementary-i:lesson-24": [
+        {
+          "requirement": "V得表现评价须有具体依据",
+          "student_action": "依三条拍照记录选图、评价并提出建议",
+          "review_excerpt": "各选一张照片，告诉同学它拍得怎么样、为什么适合介绍学校，再说一条拍照建议。"
+        },
+        {
+          "requirement": "听懂具体学习表现",
+          "student_action": "独立听记后介绍写字数量、清楚程度和练习方式",
+          "review_excerpt": "看自己的笔记，介绍小林写了什么、写得怎么样、现在怎么练习。"
+        }
+      ],
+      "boya-elementary-i:lesson-25": [
+        {
+          "requirement": "区分准备完成、未完成与信息未明",
+          "student_action": "听聚餐短文分别记录三类信息",
+          "review_excerpt": "什么已经准备好了？\n2. 什么还没准备好？\n3. 什么还没说清楚？谁要去问？"
+        },
+        {
+          "requirement": "根据结果与未知信息确定下一步",
+          "student_action": "根据晚会记录说明准备情况并分工",
+          "review_excerpt": "两个人商量：现在谁去问人数？谁去订烤鸭？小林可以怎么练习？"
+        }
+      ]
+    },
+    "user_requests": [],
+    "no_explicit_activity_requests": true
+  },
+  "content_approval": "pending",
+  "source_library_decision": ".agent/runs/20261105-year1-remaining-openslide-review/source-library-decision.md",
+  "source_database_sha256": "dc517385b13738714b7aa21bf2ab6bee62b326c2544173d397ed2e9bb8c0d054",
+  "last_review_revision_at": "2026-11-05T10:25:24.393758+00:00"
+}

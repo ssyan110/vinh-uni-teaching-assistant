@@ -1,0 +1,84 @@
+{
+  "provider": "ChatGPT",
+  "status": "captured",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-22",
+    "boya-elementary-i:lesson-23"
+  ],
+  "offering_id": "2026-fall",
+  "artifact_id": "y1-w11-l22-l23",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "conversation_url": "https://chatgpt.com/c/6aec559a-55d0-83ec-893a-31fb8d651929",
+  "captured_at": "2026-11-05T10:29:17.469958+00:00",
+  "adapted_at": "2026-11-05T10:41:32.568851+00:00",
+  "sources_verified": true,
+  "prompt": {
+    "path": "lessons/boya-elementary-i/lesson-22/10-design/research/y1-w11-l22-l23/v01/prompt-original.txt",
+    "sha256": "a8d99c543442dd6697abfc61754ef3c932e21328e216991eb19c416f217d3388"
+  },
+  "response": {
+    "path": "lessons/boya-elementary-i/lesson-22/10-design/research/y1-w11-l22-l23/v01/response-original.txt",
+    "sha256": "3ba5a706d95f3d983807f288ac623d8a44228399d2de23ac6f2ba8104ed2a9a5"
+  },
+  "sources": {
+    "path": "lessons/boya-elementary-i/lesson-22/10-design/research/y1-w11-l22-l23/v01/sources-checked.md",
+    "sha256": "fb6d81708af7419b041fd6eb890794c715c4e1b765bffe5ee1e39d10d81b6559"
+  },
+  "adaptation": {
+    "path": "lessons/boya-elementary-i/lesson-22/10-design/research/y1-w11-l22-l23/v01/adaptation.md",
+    "sha256": "80914e426e16a9bc9cf858918ae3fd1d8cc8c797ff78b9d6fe30cd5b5d750745"
+  },
+  "review": {
+    "path": "lessons/boya-elementary-i/lesson-22/10-design/reviewed/y1-w11-l22-l23-v01/review.md",
+    "sha256": "de284fe0b1c1d4991efac2808daafaf809874ba65212bcf0e3d04e0f13619aee"
+  },
+  "coverage_check": {
+    "student_copy": {
+      "path": "lessons/boya-elementary-i/lesson-22/10-design/reviewed/y1-w11-l22-l23-v01/student.md",
+      "sha256": "4360caa869c16fdf7a95633bce95a9da8bd7daafcec2feef19b4dbb60c4ba43e"
+    },
+    "lessons": {
+      "boya-elementary-i:lesson-22": [
+        {
+          "requirement": "课后活动先后、建议与提醒",
+          "student_action": "根据完整模拟表商量活动、说理由并提醒物品",
+          "review_excerpt": "说清见面时间、地点、先后顺序和理由，再提醒要带什么。"
+        },
+        {
+          "requirement": "快……了用于即将发生的事情",
+          "student_action": "读到快下雨的新消息后通知原参加者为什么变更",
+          "review_excerpt": "现在：快下雨了。16:30可以在教室玩游戏、聊天儿。"
+        },
+        {
+          "requirement": "提出建议并回应不同意见",
+          "student_action": "根据两位同学不同偏好建议过程、说明理由并征求意见",
+          "review_excerpt": "小安想看照片，小林想聊天儿。你建议先做什么、再做什么？说明这样安排的理由，再问他们有什么意见。"
+        }
+      ],
+      "boya-elementary-i:lesson-23": [
+        {
+          "requirement": "兴趣、停留时间、已定与未定计划",
+          "student_action": "独立听记并介绍人物，然后比较假期方案说个人选择",
+          "review_excerpt": "说说你对什么感兴趣，想选什么、待多久、为什么。可以决定，也可以说正在考虑哪两个方案，或还想知道什么。"
+        },
+        {
+          "requirement": "还是/或者的选择与备选表达",
+          "student_action": "以具体假期选项问同桌并说明已决定或两种可能安排",
+          "review_excerpt": "你想回老家还是去旅行？\n\n我还没决定，可能回老家，或者留在学校。"
+        },
+        {
+          "requirement": "程度评价、听说和计划确定程度",
+          "student_action": "根据模拟留言说清小林听说的评价和可能计划",
+          "review_excerpt": "用这两条留言，说说小林听说了什么，再替他说明一种可能的假期打算。别把听说说成他亲眼看过。"
+        },
+        {
+          "requirement": "依据信息来源提建议，不将转述当已确定通知",
+          "student_action": "指出通知与听说不同、向朋友建议具体核实问题",
+          "review_excerpt": "告诉他哪条消息来自通知、哪条只是听说；建议他先问谁、问什么，再决定。"
+        }
+      ]
+    },
+    "user_requests": [],
+    "no_explicit_activity_requests": true
+  }
+}

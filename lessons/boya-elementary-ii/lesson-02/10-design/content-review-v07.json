@@ -1,0 +1,1042 @@
+{
+  "artifact_type": "online_prestudy_content_review",
+  "version": "v07",
+  "status": "draft_pending_review",
+  "approval_status": "not_approved",
+  "production_scope": "content_review_only_no_slides_images_or_audio_generated",
+  "identity": {
+    "offering_id": "2027-spring",
+    "class_scope": "一年级下学期全班",
+    "textbook_id": "boya-elementary-ii",
+    "lesson_id": "lesson-02",
+    "lesson_key": "boya-elementary-ii:lesson-02",
+    "registry_status": "pending_offering_and_lesson_registry_registration"
+  },
+  "textbook": {
+    "title": "博雅汉语听说·初级起步篇II",
+    "lesson_title": "您有房子出租，是吗",
+    "printed_page_range": [
+      12,
+      22
+    ],
+    "source_pdf_page_range": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "primary_source_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+    "listening_transcript_and_answer_key_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/4. 博雅汉语听说-初级起步篇II-听力文本及参考答案.pdf",
+    "answer_key_handling": "本轮未核查参考答案文件；学生可见内容不标示选择题或填空答案。"
+  },
+  "audio": {
+    "directory": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-02",
+    "expected_tracks": [
+      "2-1",
+      "2-2",
+      "2-3",
+      "2-4",
+      "2-5",
+      "2-6",
+      "2-7",
+      "2-8",
+      "2-9",
+      "2-10",
+      "2-11",
+      "2-12",
+      "2-13",
+      "2-14",
+      "2-15",
+      "2-16"
+    ],
+    "duplicate_files_note": "2-1 has byte-identical -duplicate copy in source folder; labels use canonical track name only",
+    "student_display_rule": "Use plain, non-clickable upper-right label Audio n-n; never embed audio or add a button/link.",
+    "mapping_note": "Track labels mapped from printed textbook activity numbering; inspect each MP3 for playback/content before PPT production."
+  },
+  "content_review_notes": {
+    "student_language": "简体中文",
+    "vocabulary_support_status": "draft_pending_review",
+    "vietnamese_glosses_and_examples": "Proposed learning support only; not reviewed or approved.",
+    "uncertainties": [
+      "音轨编号对照教材印刷标注；本轮未播放录音，实际内容、音质和播放顺序待核验。",
+      "本课印刷页12—22未发现登机牌或舱位代码；无法定位需放大的登机牌来源，不猜测其信息。",
+      "越文释义、例句及班级既学词汇难度待中越双语教师审阅，尚无学生试用。"
+    ],
+    "v02_review": "词表扫描逐项核对；词义和例句待人工复核，详见 vocabulary_support.review_record。",
+    "v03_review": "第二轮独立复核：逐页查看教材扫描 PDF 第12–33页中本课页面，并参考相应 OCR；学生任务与词表交叉检查。人工尚未批准，越文释义与例句待人工审阅。",
+    "v03_source_mapping": "每页 source.printed_pages 为教材印刷页；课程目标及改编任务为基于教材的教学设计，非教材原文。词语拼音和词性以教材词表标注为准。",
+    "v04_review": "逐页对照教材PDF第23—33页（印刷12—22页）及对应OCR；补充题号、听力任务、选项、复述提示、对话和图片图序。教材原图用于图片题；2-2拼音填空保留原书作为作答材料。未播放音频，未批准。",
+    "v04_vocabulary_check": "教材第12—13页共26词；词汇支持26项，学生第03—04页各出现一次，集合一致。拼音、词性和越文例句仍待人工审核。",
+    "boarding_pass_source": "未在本课印刷页12—22（PDF 23—33）找到登机牌；具体登机牌来源缺失，待提供或确认。",
+    "v05_review": "本轮实际逐页查看PDF第23—33页扫描及对应OCR；核对题目、图片、印刷音轨编号、任务和26词。录音未播放，释义例句待审，未获人类批准。",
+    "v07_integration": "将 exercise-slide-copy-v01 按教材顺序逐项写入学生可见页，原练习页文字移至教师核对记录；源扫描及音频核对范围见 double-check-v01 与全书音频核查，未进行人工试听；待审未批准。"
+  },
+  "slides": [
+    {
+      "slide_id": "01",
+      "page_type": "cover",
+      "title": "第二课｜您有房子出租，是吗",
+      "student_visible_copy": "想找一套公寓，你要问房东哪些问题？\n位置、周围环境、房间设施和房租，怎样说清楚？",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          12
+        ],
+        "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+      },
+      "audio_label": null,
+      "teacher_note": null
+    },
+    {
+      "slide_id": "02",
+      "page_type": "learning_flow",
+      "title": "本课学习路线",
+      "student_visible_copy": "学完本课，你可以：\n1. 询问房子出租、位置、设施、房租和看房时间。\n2. 用“离……近/远”“比……”比较住房。\n3. 根据租房要求和房屋信息，完成一段找房对话。\n\n预习顺序：认识词语 → 听对话找信息 → 比较房屋 → 准备角色对话；之后和同学练习。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          12
+        ],
+        "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+      },
+      "audio_label": null,
+      "teacher_note": null
+    },
+    {
+      "slide_id": "03",
+      "page_type": "vocabulary",
+      "title": "找房与位置",
+      "student_visible_copy": "房子｜出租｜租｜房东｜先生｜网上\n公寓｜套｜离｜近｜远｜地铁｜地铁站\n\n跟读词语。想一想：找房子时，怎样问位置？",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          12,
+          13
+        ],
+        "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+      },
+      "audio_label": "Audio 2-1",
+      "teacher_note": " Audio 词表按教材顺序录制的可能性及本页重排后的跟读方式须播放核验。"
+    },
+    {
+      "slide_id": "04",
+      "page_type": "vocabulary",
+      "title": "房屋设施与居住条件",
+      "student_visible_copy": "房租｜满意｜方便｜周围｜商店｜饭馆儿\n厨房｜卫生间｜洗衣机｜搬｜比｜对｜外面\n\n跟读词语，再选两个词说一说你找房时关心什么。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          12,
+          13
+        ],
+        "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+      },
+      "audio_label": "Audio 2-1",
+      "teacher_note": " Audio 词表按教材顺序录制的可能性及本页重排后的跟读方式须播放核验。"
+    },
+    {
+      "slide_id": "EX-01",
+      "page_type": "textbook_exercise",
+      "title": "听说词语一",
+      "student_visible_copy": "听说词语一｜教材第13—14页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          13,
+          14
+        ],
+        "mapping_note": "教材练习；完整原题请见教材及教师来源核对记录。"
+      },
+      "audio_label": "Audio 2-2",
+      "teacher_note": "教师核对原内容见 exercise_copy_integration.teacher_reference_original_slides；学生须可取得原书。"
+    },
+    {
+      "slide_id": "EX-02",
+      "page_type": "textbook_exercise",
+      "title": "听说词语二",
+      "student_visible_copy": "听说词语二｜教材第14页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          14
+        ],
+        "mapping_note": "教材练习；完整原题请见教材及教师来源核对记录。"
+      },
+      "audio_label": "Audio 2-3",
+      "teacher_note": "教师核对原内容见 exercise_copy_integration.teacher_reference_original_slides；学生须可取得原书。"
+    },
+    {
+      "slide_id": "EX-03",
+      "page_type": "textbook_exercise",
+      "title": "听说词语三",
+      "student_visible_copy": "听说词语三｜教材第14页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          14
+        ],
+        "mapping_note": "教材练习；完整原题请见教材及教师来源核对记录。"
+      },
+      "audio_label": "Audio 2-4",
+      "teacher_note": "教师核对原内容见 exercise_copy_integration.teacher_reference_original_slides；学生须可取得原书。"
+    },
+    {
+      "slide_id": "EX-04",
+      "page_type": "textbook_exercise",
+      "title": "听说短语一",
+      "student_visible_copy": "听说短语一｜教材第14页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          14
+        ],
+        "mapping_note": "教材练习；完整原题请见教材及教师来源核对记录。"
+      },
+      "audio_label": "Audio 2-5",
+      "teacher_note": "教师核对原内容见 exercise_copy_integration.teacher_reference_original_slides；学生须可取得原书。"
+    },
+    {
+      "slide_id": "EX-05",
+      "page_type": "textbook_exercise",
+      "title": "听说短语二",
+      "student_visible_copy": "听说短语二｜教材第15页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          15
+        ],
+        "mapping_note": "教材练习；完整原题请见教材及教师来源核对记录。"
+      },
+      "audio_label": "Audio 2-6",
+      "teacher_note": "教师核对原内容见 exercise_copy_integration.teacher_reference_original_slides；学生须可取得原书。"
+    },
+    {
+      "slide_id": "EX-06",
+      "page_type": "textbook_exercise",
+      "title": "听说短语三",
+      "student_visible_copy": "听说短语三｜教材第15页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          15
+        ],
+        "mapping_note": "教材练习；完整原题请见教材及教师来源核对记录。"
+      },
+      "audio_label": "Audio 2-7",
+      "teacher_note": "教师核对原内容见 exercise_copy_integration.teacher_reference_original_slides；学生须可取得原书。"
+    },
+    {
+      "slide_id": "EX-07",
+      "page_type": "textbook_exercise",
+      "title": "听说句子一",
+      "student_visible_copy": "听说句子一｜教材第15—16页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          15,
+          16
+        ],
+        "mapping_note": "教材练习；完整原题请见教材及教师来源核对记录。"
+      },
+      "audio_label": "Audio 2-8",
+      "teacher_note": "教师核对原内容见 exercise_copy_integration.teacher_reference_original_slides；学生须可取得原书。"
+    },
+    {
+      "slide_id": "EX-08",
+      "page_type": "textbook_exercise",
+      "title": "听说句子二",
+      "student_visible_copy": "听说句子二｜教材第16页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          16
+        ],
+        "mapping_note": "教材练习；完整原题请见教材及教师来源核对记录。"
+      },
+      "audio_label": "Audio 2-9",
+      "teacher_note": "教师核对原内容见 exercise_copy_integration.teacher_reference_original_slides；学生须可取得原书。"
+    },
+    {
+      "slide_id": "EX-09",
+      "page_type": "textbook_exercise",
+      "title": "听说句子三",
+      "student_visible_copy": "听说句子三｜教材第16页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          16
+        ],
+        "mapping_note": "教材练习；完整原题请见教材及教师来源核对记录。"
+      },
+      "audio_label": "Audio 2-10",
+      "teacher_note": "教师核对原内容见 exercise_copy_integration.teacher_reference_original_slides；学生须可取得原书。"
+    },
+    {
+      "slide_id": "EX-10",
+      "page_type": "textbook_exercise",
+      "title": "听说句子四",
+      "student_visible_copy": "听说句子四｜教材第16页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          16
+        ],
+        "mapping_note": "教材练习；完整原题请见教材及教师来源核对记录。"
+      },
+      "audio_label": "Audio 2-11",
+      "teacher_note": "教师核对原内容见 exercise_copy_integration.teacher_reference_original_slides；学生须可取得原书。"
+    },
+    {
+      "slide_id": "SUP-01",
+      "page_type": "sentence_support",
+      "title": "问位置、设施和房租",
+      "student_visible_copy": "练习提问：您的公寓在哪儿？离地铁站远不远？从公寓走路到学校要多长时间？周围有什么？公寓里有什么？房租每个月多少钱？什么时候可以看房子？选择三句用于租房对话。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          15,
+          16,
+          22
+        ],
+        "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+      },
+      "audio_label": null,
+      "teacher_note": "教材句式支持，非教材练习转写；内容待审。"
+    },
+    {
+      "slide_id": "EX-11",
+      "page_type": "textbook_exercise",
+      "title": "听说一段话：第一段录音《给房东打电话》，第1、2题",
+      "student_visible_copy": "听说一段话：第一段录音《给房东打电话》，第1、2题｜教材第17页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          17
+        ],
+        "mapping_note": "教材练习；完整原题请见教材及教师来源核对记录。"
+      },
+      "audio_label": "Audio 2-12",
+      "teacher_note": "教师核对原内容见 exercise_copy_integration.teacher_reference_original_slides；学生须可取得原书。"
+    },
+    {
+      "slide_id": "EX-12",
+      "page_type": "textbook_exercise",
+      "title": "听说一段话：第二段录音《公寓在哪儿》，第1、2题",
+      "student_visible_copy": "听说一段话：第二段录音《公寓在哪儿》，第1、2题｜教材第17—18页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          17,
+          18
+        ],
+        "mapping_note": "教材练习；完整原题请见教材及教师来源核对记录。"
+      },
+      "audio_label": "Audio 2-13",
+      "teacher_note": "教师核对原内容见 exercise_copy_integration.teacher_reference_original_slides；学生须可取得原书。"
+    },
+    {
+      "slide_id": "EX-13",
+      "page_type": "textbook_exercise",
+      "title": "听说一段话：第三段录音《公寓里有什么》，第1、2题",
+      "student_visible_copy": "听说一段话：第三段录音《公寓里有什么》，第1、2题｜教材第18页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          18
+        ],
+        "mapping_note": "教材练习；完整原题请见教材及教师来源核对记录。"
+      },
+      "audio_label": "Audio 2-14",
+      "teacher_note": "教师核对原内容见 exercise_copy_integration.teacher_reference_original_slides；学生须可取得原书。"
+    },
+    {
+      "slide_id": "EX-14",
+      "page_type": "textbook_exercise",
+      "title": "听说一段话：第四段录音《问房租》，第1、2题",
+      "student_visible_copy": "听说一段话：第四段录音《问房租》，第1、2题｜教材第18—19页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          18,
+          19
+        ],
+        "mapping_note": "教材练习；完整原题请见教材及教师来源核对记录。"
+      },
+      "audio_label": "Audio 2-15",
+      "teacher_note": "教师核对原内容见 exercise_copy_integration.teacher_reference_original_slides；学生须可取得原书。"
+    },
+    {
+      "slide_id": "EX-15",
+      "page_type": "textbook_exercise",
+      "title": "综合练习一",
+      "student_visible_copy": "综合练习一｜教材第19页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          19
+        ],
+        "mapping_note": "教材练习；完整原题请见教材及教师来源核对记录。"
+      },
+      "audio_label": "Audio 2-16",
+      "teacher_note": "教师核对原内容见 exercise_copy_integration.teacher_reference_original_slides；学生须可取得原书。"
+    },
+    {
+      "slide_id": "EX-16",
+      "page_type": "textbook_exercise",
+      "title": "综合练习二（1）—（4）",
+      "student_visible_copy": "综合练习二（1）—（4）｜教材第19—20页。 预习时先独自补全对话并朗读两个角色；之后与同学分角色完成对话。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          19,
+          20
+        ],
+        "mapping_note": "教材练习；完整原题请见教材及教师来源核对记录。"
+      },
+      "audio_label": null,
+      "teacher_note": "教师核对原内容见 exercise_copy_integration.teacher_reference_original_slides；学生须可取得原书。"
+    },
+    {
+      "slide_id": "EX-17",
+      "page_type": "textbook_exercise",
+      "title": "综合练习三",
+      "student_visible_copy": "综合练习三｜教材第20页。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          20
+        ],
+        "mapping_note": "教材练习；完整原题请见教材及教师来源核对记录。"
+      },
+      "audio_label": null,
+      "teacher_note": "教师核对原内容见 exercise_copy_integration.teacher_reference_original_slides；学生须可取得原书。"
+    },
+    {
+      "slide_id": "EX-18",
+      "page_type": "textbook_exercise",
+      "title": "综合练习四",
+      "student_visible_copy": "综合练习四｜教材第21页。 预习时先根据教材信息分别准备两个角色的话；之后与同学编租房对话，并向老师说明是否满意及原因。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          21
+        ],
+        "mapping_note": "教材练习；完整原题请见教材及教师来源核对记录。"
+      },
+      "audio_label": null,
+      "teacher_note": "教师核对原内容见 exercise_copy_integration.teacher_reference_original_slides；学生须可取得原书。"
+    },
+    {
+      "slide_id": "EX-19",
+      "page_type": "textbook_exercise",
+      "title": "综合练习五",
+      "student_visible_copy": "综合练习五｜教材第21页。 预习时先准备调查问题和记录表；之后通过上网、调查等方法了解大学生的要求及原因，填写调查结果，并在班里汇报。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          21
+        ],
+        "mapping_note": "教材练习；完整原题请见教材及教师来源核对记录。"
+      },
+      "audio_label": null,
+      "teacher_note": "教师核对原内容见 exercise_copy_integration.teacher_reference_original_slides；学生须可取得原书。"
+    },
+    {
+      "slide_id": "12",
+      "page_type": "self_check",
+      "title": "预习自查",
+      "student_visible_copy": "我能：\n□ 问房子是否出租，并说出想找什么样的房子。\n□ 问公寓的位置、设施、房租和看房时间。\n□ 用“离……近/远”和“比……”说完整句子。\n□ 根据房屋信息说明自己是否满意以及原因。\n\n预习时，从第9页的房子A、B中选一套你愿意租的房子，准备三句话。之后向同学介绍。",
+      "source": {
+        "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+        "printed_pages": [
+          22
+        ],
+        "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+      },
+      "audio_label": null,
+      "teacher_note": "自查项据本课对话与综合练习归纳；待内容审阅。"
+    }
+  ],
+  "vocabulary_support": {
+    "status": "draft_pending_review",
+    "visibility": "teacher_review_support_not_automatically_student_visible",
+    "items": [
+      {
+        "word": "房子",
+        "gloss_vi": "nhà",
+        "example_sentences": [
+          "我想找一套房子。",
+          "这套房子很大。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "fángzi",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 12,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "出租",
+        "gloss_vi": "cho thuê",
+        "example_sentences": [
+          "您有房子出租吗？",
+          "这套公寓出租。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "chūzū",
+        "part_of_speech_textbook": "动",
+        "textbook_vocabulary_printed_page": 12,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "离",
+        "gloss_vi": "cách",
+        "example_sentences": [
+          "公寓离学校很近。",
+          "我家离地铁站不远。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "lí",
+        "part_of_speech_textbook": "动",
+        "textbook_vocabulary_printed_page": 12,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "近",
+        "gloss_vi": "gần",
+        "example_sentences": [
+          "这儿离商店很近。",
+          "我想找离学校近一点儿的房子。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "jìn",
+        "part_of_speech_textbook": "形",
+        "textbook_vocabulary_printed_page": 12,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "套",
+        "gloss_vi": "lượng từ cho nhà/căn hộ",
+        "example_sentences": [
+          "我想租一套公寓。",
+          "这套房子有两个房间。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "tào",
+        "part_of_speech_textbook": "量",
+        "textbook_vocabulary_printed_page": 12,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "远",
+        "gloss_vi": "xa",
+        "example_sentences": [
+          "公寓离地铁站远不远？",
+          "学校离这儿很远。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "yuǎn",
+        "part_of_speech_textbook": "形",
+        "textbook_vocabulary_printed_page": 12,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "商店",
+        "gloss_vi": "cửa hàng",
+        "example_sentences": [
+          "公寓周围有商店。",
+          "我去商店买东西。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "shāngdiàn",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 12,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "先生",
+        "gloss_vi": "ông, ngài",
+        "example_sentences": [
+          "请问是李先生吗？",
+          "王先生是房东。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "xiānsheng",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 12,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "网上",
+        "gloss_vi": "trên mạng",
+        "example_sentences": [
+          "我在网上看到一套公寓。",
+          "你可以在网上找房子。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "wǎngshàng",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 12,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "房东",
+        "gloss_vi": "chủ nhà",
+        "example_sentences": [
+          "我想给房东打电话。",
+          "房东说房租每月三千元。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "fángdōng",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 12,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "满意",
+        "gloss_vi": "hài lòng",
+        "example_sentences": [
+          "我对这套房子很满意。",
+          "你对这个房间满意吗？"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "mǎnyì",
+        "part_of_speech_textbook": "形",
+        "textbook_vocabulary_printed_page": 12,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "方便",
+        "gloss_vi": "thuận tiện",
+        "example_sentences": [
+          "住在这里很方便。",
+          "周围有商店，买东西很方便。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "fāngbiàn",
+        "part_of_speech_textbook": "形",
+        "textbook_vocabulary_printed_page": 12,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "房租",
+        "gloss_vi": "tiền thuê nhà",
+        "example_sentences": [
+          "房租每个月多少钱？",
+          "这套房子的房租不贵。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "fángzū",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 12,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "厨房",
+        "gloss_vi": "nhà bếp",
+        "example_sentences": [
+          "公寓里有厨房。",
+          "我在厨房做饭。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "chúfáng",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 12,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "周围",
+        "gloss_vi": "xung quanh",
+        "example_sentences": [
+          "公寓周围有饭馆儿。",
+          "学校周围有很多商店。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "zhōuwéi",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 12,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "公寓",
+        "gloss_vi": "căn hộ",
+        "example_sentences": [
+          "我想找一套公寓。",
+          "这套公寓离地铁站很近。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "gōngyù",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 12,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "饭馆儿",
+        "gloss_vi": "nhà hàng",
+        "example_sentences": [
+          "公寓周围有饭馆儿。",
+          "我们去饭馆儿吃饭。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "fànguǎnr",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 12,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "地铁站",
+        "gloss_vi": "ga tàu điện ngầm",
+        "example_sentences": [
+          "公寓离地铁站很近。",
+          "从地铁站走路十分钟就到。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "dìtiězhàn",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 12,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "洗衣机",
+        "gloss_vi": "máy giặt",
+        "example_sentences": [
+          "房间里有洗衣机吗？",
+          "洗衣机在卫生间外面。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "xǐyījī",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 13,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "卫生间",
+        "gloss_vi": "nhà vệ sinh",
+        "example_sentences": [
+          "公寓里有卫生间。",
+          "卫生间里有洗衣机。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "wèishēngjiān",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 13,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "搬",
+        "gloss_vi": "chuyển, dọn (nhà hoặc đồ đạc)",
+        "example_sentences": [
+          "我下个月搬家。",
+          "他们想搬到学校附近。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "bān",
+        "part_of_speech_textbook": "动",
+        "textbook_vocabulary_printed_page": 13,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "比",
+        "gloss_vi": "so với (dùng để so sánh)",
+        "example_sentences": [
+          "住公寓比住宿舍方便。",
+          "这套房子比那套便宜。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "bǐ",
+        "part_of_speech_textbook": "介",
+        "textbook_vocabulary_printed_page": 13,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "对",
+        "gloss_vi": "đối với",
+        "example_sentences": [
+          "我对这套公寓很满意。",
+          "对我来说，离学校近很重要。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "duì",
+        "part_of_speech_textbook": "介",
+        "textbook_vocabulary_printed_page": 13,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "外面",
+        "gloss_vi": "bên ngoài",
+        "example_sentences": [
+          "洗衣机在房间外面。",
+          "公寓外面有一个商店。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "wàimiàn",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 13,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "租",
+        "gloss_vi": "thuê",
+        "example_sentences": [
+          "我想租一套房子。",
+          "他和朋友一起租公寓。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "zū",
+        "part_of_speech_textbook": "动",
+        "textbook_vocabulary_printed_page": 13,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      },
+      {
+        "word": "地铁",
+        "gloss_vi": "tàu điện ngầm",
+        "example_sentences": [
+          "坐地铁二十分钟就到学校。",
+          "我每天坐地铁去学校。"
+        ],
+        "status": "draft_pending_review",
+        "pinyin_textbook": "dìtiě",
+        "part_of_speech_textbook": "名",
+        "textbook_vocabulary_printed_page": 13,
+        "gloss_and_examples_status": "draft_pending_review",
+        "review_status": "machine_reviewed_pending_human_review"
+      }
+    ],
+    "review_record": {
+      "scope": "逐项复核原有全部越文词义及各两条例句；拼音和词性对照教材扫描词表，词义与例句结合本课听说任务语境。",
+      "source_v01_sha256": "9ec1b9107fb6e55e81a998ef1cc67e80149585c5401394bb4ea79b1ce1e81b08",
+      "textbook_scan_pages": "印刷页 12–13（PDF 第 23–24 页）",
+      "context_evidence": "印刷页 17–20，租房电话、位置、设施、房租与比较；课文任务以既有 OCR 辅助阅读，未逐页复核扫描。",
+      "review_result": "逐条检查词义、两句语法、目标词用法及场景；保留可用例句。例句为练习句，不均出自教材，也不将虚构细节视为课文事实。",
+      "changes": [
+        "搬：原释义仅限搬家，补充搬运义；两例仍为搬家语境。",
+        "比：避免将介词本身释为“hơn”，比较结果由后续形容词表达。"
+      ],
+      "pending": [
+        "人工未批准；越文释义与例句仍待中越双语教师审核。",
+        "未核验本班已学词汇及学生实际理解。",
+        "未播放音频；编号仅据扫描标记。",
+        "原图小字及教材题目与录音的细节仍须实物和播放复核。"
+      ],
+      "v03_independent_review": {
+        "base_sha256": "60f63cd665ad77d8033d1ccfcf4c48300321e0a701ba863856356c061dc94f16",
+        "scan": "教材印刷页 12–22（PDF 23–33）",
+        "method": "逐页查看扫描并以OCR辅助核读；逐项核查词表、越文义及两句例句；复核学生页的题目、信息与来源。",
+        "pending": [
+          "人工未批准；越文释义与例句仍待中越双语教师审核。",
+          "未核验本班已学词汇及学生实际理解。",
+          "未播放音频；编号仅据扫描标记。",
+          "原图小字及教材题目与录音的细节仍须实物和播放复核。"
+        ]
+      },
+      "v04_review": {
+        "textbook_pages": "12—13",
+        "result": "26个教材词语与词汇支持及学生第03—04页逐项一致，均各出现一次。",
+        "pending": "越文释义、例句及本班理解待人工审阅。"
+      },
+      "v05_review": {
+        "scan": "PDF 23—24，印刷12—13",
+        "result": "逐项核对26词、拼音和词性；逐条阅读越文释义及两句新增例句，未将例句当教材事实。",
+        "pending": "越文释义、例句自然度和已学词难度仍待双语教师审阅。"
+      }
+    }
+  },
+  "sources": [
+    {
+      "type": "textbook_scan",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+      "pdf_pages": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "printed_pages": [
+        12,
+        22
+      ]
+    },
+    {
+      "type": "ocr_aid",
+      "path": ".tmp/ocr-elementary-ii/page-023.txt through page-033.txt",
+      "use": "navigation and draft transcription aid; scan is authority"
+    },
+    {
+      "type": "audio_inventory",
+      "path": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/audio/初级起步篇II/lesson-02",
+      "tracks": "2-1.mp3 through 2-16.mp3"
+    }
+  ],
+  "base_version_sha256": "8092b4d2459a3c8923ec6cb9def68e8dbfe029e37ac9238024caf274386ca1c9",
+  "v06_prestudy_check": {
+    "status": "draft_pending_review",
+    "basis": "仅针对v05学生页面中的同伴交流、调查和汇报补充个人预习步骤；保留原任务、来源及未批准状态。",
+    "input_sha256": "f3d6263fa11d9634d714bcf3e160b02744e604cad3b8607ea754d671e073f19d",
+    "changes": [
+      "第02页：区分预习对话准备与之后同伴练习。",
+      "第10页：独自补全并朗读对话、按双方信息卡准备问答；保留之后两人角色对话及向老师说明。",
+      "第11页：独自画空表、准备各项问题及A/B选择问题；之后采访一位同学，记录真实结果并向全班汇报。",
+      "第12页：独自准备三句话，之后向同学介绍。"
+    ],
+    "limitations": "新增学生用语及既学范围待教师审核；未进行学生试用。"
+  },
+  "exercise_copy_integration": {
+    "source_path": "lessons/boya-elementary-ii/lesson-02/10-design/exercise-slide-copy-v01.md",
+    "source_sha256": "e8af3eaa45c7d74e5f04055f8d7eb617f8196e456f438feaf91949195f374581",
+    "rule": "教材练习显示原书题名或编号、印刷页码及适用音轨；完整题目保留在教师核对字段。须确保学生取得教材与音频。",
+    "verification": "本次核对精简文案与原审阅稿映射、音频文件存在；既有扫描逐页核对记录及完整解码记录为历史证据；本次未人工试听或逐一核对音轨语义。",
+    "teacher_reference_original_slides": [
+      {
+        "slide_id": "05",
+        "page_type": "listening_practice",
+        "title": "听词语，认房屋信息",
+        "student_visible_copy": "打开教材，先看题再听录音，完成后大声朗读。\n教材第13—14页「听说词语」一，Audio 2-2：完成第1—26题的拼音并标声调。第1—22题在第13页，第23—26题在第14页；按照书上已给的字母和汉字填写。\n第14页「听说词语」二，Audio 2-3：看原书第1—6幅图（上排从左到右1、2、3；下排从左到右4、5、6），把听到的词写在对应图下。\n第14页「听说词语」三，Audio 2-4：写出听到的反义词：1. 快—____；2. 贵—____；3. 近—____；4. 里—____。\n第14页「听说短语」一，Audio 2-5：补全短语：1. 住在学校____；2. ____地铁站很近；3. 房租____别的房子便宜；4. 公寓比宿舍好____了；5. 搬____学校外面；6. ____房子很满意。\n第15页「听说短语」二，Audio 2-6：跟读：一套公寓、在网上看到、房租多少钱、到学校多长时间、走路十分钟；离地铁站很近、周围有商店、对房子很满意、看房子、和朋友一起住。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            13,
+            14,
+            15
+          ],
+          "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+        },
+        "audio_label": "Audio 2-2 / 2-3 / 2-4 / 2-5 / 2-6",
+        "teacher_note": "保留教材听辨填空形式；不在学生稿中预填答案。"
+      },
+      {
+        "slide_id": "06",
+        "page_type": "sentence_patterns",
+        "title": "问位置、设施和房租",
+        "student_visible_copy": "先看题，再听录音。\n教材第15页「听说短语」三，Audio 2-7：补全句子并朗读。\n1. ____出租吗？ 2. 我____有房子出租。 3. 房租____？ 4. 住公寓比住宿舍____。 5. 离地铁站____？ 6. 走路____？ 7. 我可以____别人____吗？ 8. 公寓____有什么？ 9. 我对这个房子____。 10. 什么时候____？\n教材第15—16页「听说句子」一，Audio 2-8：听句子，选回答。1. A. 三个月 B. 1500元；2. A. 离学校有点儿远 B. 房东很好；3. A. 邮局和商店 B. 厨房和卫生间；4. A. 两点以后 B. 两个人一起看；5. A. 早点儿搬 B. 搬到离地铁站近的地方了。\n第16页「听说句子」二，Audio 2-9：看原书第（1）—（4）组图，将听到的句子序号填在对应图下：图（1）手机地图；图（2）两间房及房租；图（3）房屋中介；图（4）两幅室内照片。大声朗读。\n第16页「听说句子」三，Audio 2-10：跟读：1. 我想找一套公寓。2. 坐地铁二十分钟就到学校了。3. 房租每个月4500元。4. 公寓里有厨房和卫生间。5. 我对这套公寓非常满意。6. 公寓周围有商店和饭馆儿。7. 我想找一个离地铁站近一点儿的公寓。四，Audio 2-11：回答录音中的问题。\n练习提问：您的公寓在哪儿？离地铁站远不远？从公寓走路到学校要多长时间？周围有什么？公寓里有什么？房租每个月多少钱？什么时候可以看房子？选择三句用于租房对话。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            15,
+            16,
+            22
+          ],
+          "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+        },
+        "audio_label": "Audio 2-7 / 2-8 / 2-9 / 2-10 / 2-11",
+        "teacher_note": "前面的示范句选自或改编自教材；各音轨对应后面注明的教材练习。"
+      },
+      {
+        "slide_id": "07",
+        "page_type": "listening_comprehension",
+        "title": "听电话：找房与问位置",
+        "student_visible_copy": "教材第17页「听说一段话」第一段，第1题，听 Audio 2-12，选择答案：\n1. 大卫为什么给李先生打电话？ A. 想买房子 B. 想找人 C. 想卖房子 D. 想租房子\n2. 他怎么知道有房子出租？ A. 在网上看到 B. 听朋友说 C. 在公寓里看到 D. 听李先生说\n3. 他想找什么房子？ A. 一套公寓 B. 一个宿舍 C. 一间卧室 D. 与人合租\n教材第17页第二段，第1题，听 Audio 2-13，选择答案（下列4—6对应原书第（1）—（3）题）：\n4. 公寓离什么很近？ A. 银行 B. 邮局 C. 地铁站 D. 北大东门\n5. 走路到北大要多久？ A. 三分钟 B. 二十分钟 C. 三十分钟 D. 四十分钟\n6. 公寓周围有什么？ A. 商店和银行 B. 商店和饭馆儿 C. 地铁站和银行 D. 书店和饭馆儿\n\n再听第一段，回答：大卫在做什么？用“给……打电话、在网上、租、一套公寓”复述。再听第二段，回答：公寓在哪儿？住在这个公寓方便不方便？为什么？用“离、地铁站、坐地铁、走路、周围、方便”复述（第17—18页各段第2题）。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            17,
+            18
+          ],
+          "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+        },
+        "audio_label": "Audio 2-12 / 2-13",
+        "teacher_note": "学生自行听录音并记录；不呈现选择题答案。"
+      },
+      {
+        "slide_id": "08",
+        "page_type": "listening_comprehension",
+        "title": "听电话：设施、房租和选择",
+        "student_visible_copy": "教材第18页「听说一段话」第三段，第1题，听 Audio 2-14，选择答案：\n1. 公寓里没有什么？ A. 厨房 B. 卫生间 C. 洗衣机 D. 洗衣房\n2. 洗衣机在哪儿？ A. 厨房里 B. 卫生间里 C. 房间里 D. 洗衣房\n3. 大卫什么时候可以看房子？ A. 下星期二下午两点 B. 下星期二下午三点 C. 下星期三下午两点 D. 下星期三下午三点\n教材第18—19页第四段，第1题，听 Audio 2-15，选择答案（下列4—6对应原书第（1）—（3）题）：\n4. 房租每个月多少钱？ A. 4000块 B. 3500块 C. 3000块 D. 1000块\n5. 房租和别的地方相比怎么样？ A. 贵多了 B. 贵一点儿 C. 便宜一些 D. 便宜很多\n6. 如果觉得房租有点儿贵，可以怎么做？ A. 租别人房子 B. 住在学校里 C. 少给点儿房租 D. 与人合租\n\n再听第三段：这套公寓怎么样？里面有什么？大卫对这套公寓满意吗？用“厨房、卫生间、洗衣机、对……满意、看房子”复述。再听第四段：这套公寓的房租多少钱？和别的地方比怎么样？为什么？用“房租、和……比、……多了、舒服、一起住”复述（第18—19页各段第2题）。\n\n教材第19页「综合练习」一，听 Audio 2-16，用提示词复述短文：搬、给……打电话、公寓、离、坐地铁、周围、方便、厨房、卫生间、洗衣机、房租、和……一起租、对……很满意、看房子。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            18,
+            19
+          ],
+          "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+        },
+        "audio_label": "Audio 2-14 / 2-15 / 2-16",
+        "teacher_note": "答案保持开放，勿将听力选择题正确项提前展示。"
+      },
+      {
+        "slide_id": "09",
+        "page_type": "comparison_task",
+        "title": "比较两套房子",
+        "student_visible_copy": "教材第20页「综合练习」三。看两套房屋信息，比较地点、房租、房间、设施和周围环境。\n\n房子A（原书上图）：郊区；每月10000元；六个大房间、一个大厨房、两个卫生间；周围没有地铁站和公共汽车站。\n房子B（原书下图）：北京胡同里；每月1500元；一个房间，共用厨房和卫生间；周围有地铁站和公共汽车站。\n\n至少说四句“房子A比房子B…… / 房子B比房子A……”，再选一套并说明理由。说话时用表格中的具体信息支持判断。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            20
+          ],
+          "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+        },
+        "audio_label": null,
+        "teacher_note": "数据来自教材第20页；后续制作须准确重现表格的房租、房间、设施与地点数据。"
+      },
+      {
+        "slide_id": "10",
+        "page_type": "speaking_roleplay",
+        "title": "角色对话：找房子",
+        "student_visible_copy": "预习：先读教材第19—20页「综合练习」二的对话框架，自己试着补全，并分别朗读A、B的话。之后和一位同学分角色补全并朗读：\n（1）给房东打电话：A：你好！请问是……吗？ B：对，我是……。哪位？ A：我是……，请问您那儿有房子出租吗？ B：你想找什么房子？ A：我想找……。\n（2）问房子位置：A：您的公寓在哪儿？ B：我的公寓离……很近。坐地铁……，走路……。 A：公寓的周围有什么？ B：公寓周围有……，非常方便。\n（3）问房子里有什么：A：这套公寓里有什么？ B：公寓里有……。 A：有……吗？ B：……。 A：我对这套公寓很……。\n（4）问房租：A：请问，房租……？ B：每个月……。 A：房租太贵了／比……贵多了。 B：如果觉得房租贵，你可以找一个人……。\n\n预习：读教材第21页「综合练习」四的信息卡，分别准备房东和大学生要问或回答的话。\n之后和同学完成：两人一组，一人扮演房东，一人扮演找房子的大学生。使用教材信息卡核对：\n位置：走路到地铁站十分钟；学生希望离地铁站近一点儿。\n房间：一间可住两人；学生想和朋友一起住。\n设施：床、洗衣机、空调、电视、冰箱、厨房、卫生间；学生希望能洗衣服、做饭。\n周围：银行、饭馆儿、商店；学生希望买东西、吃饭方便。\n房租：每月4000元；学生预算每月3000至5000元。\n看房：房东下午五点以后；学生希望下午看房。\n\n之后谈完后，向老师说明这位学生是否满意，并用信息卡说出理由。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            19,
+            20,
+            21
+          ],
+          "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+        },
+        "audio_label": null,
+        "teacher_note": "教材第21页扫描表格核对无误：走路到地铁站十分钟；一间可住两人；设施含床、洗衣机、空调、电视、冰箱、厨房、卫生间；周围有银行、饭馆儿、商店；房租4000元/月；房东下午五点以后可看房，学生要求下午。保留双方要求差异，供角色协商。"
+      },
+      {
+        "slide_id": "11",
+        "page_type": "speaking_task",
+        "title": "调查：大学生想找什么样的房子",
+        "student_visible_copy": "教材第21页「综合练习」五。预习：先用纸画表格，第一列写下面的调查项目，第二列留空；为每个项目准备一个问题。看看教材第20页的房子A和B，准备问同学更喜欢哪一套、是否满意及原因。\n之后采访一位同学，记录他/她的租房要求和原因：\n位置｜房间设施｜周围环境｜房租价格｜看房时间\n再请同学选择教材第20页的房子A或B，问他/她是否满意及原因，记录满意程度。\n\n采访后把真实结果填入表格。之后向全班汇报一项要求，并说明原因。汇报时可用“他/她想找……，因为……”和“对……很满意”。",
+        "source": {
+          "textbook_pdf": "/Users/ssyan110/Desktop/Work/teaching/shared/textbooks/博雅漢語教材/3. 博雅汉语听说-初级起步篇II.pdf",
+          "printed_pages": [
+            21
+          ],
+          "mapping_note": "教材页码为来源；学生说明可能为改编，音轨与页面的对应依据教材印刷编号，播放待核验。"
+        },
+        "audio_label": null,
+        "teacher_note": "源自教材调查任务，保留调查—记录—班级汇报的完整产出链。"
+      }
+    ]
+  }
+}

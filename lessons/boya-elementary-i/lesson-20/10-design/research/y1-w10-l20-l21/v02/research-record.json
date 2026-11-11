@@ -1,0 +1,65 @@
+{
+  "schema_version": "classroom-chatgpt-research-v1",
+  "provider": "ChatGPT",
+  "status": "captured",
+  "lesson_keys": [
+    "boya-elementary-i:lesson-20",
+    "boya-elementary-i:lesson-21"
+  ],
+  "offering_id": "2026-fall",
+  "artifact_id": "y1-w10-l20-l21",
+  "class_scope": "BOYA-LS-E1-Y1S1-2026F",
+  "conversation_url": "https://chatgpt.com/c/6af19410-e184-83ec-939e-17ead49c2df7",
+  "captured_at": "2026-11-09T17:23:11+07:00",
+  "adapted_at": "2026-11-09T17:25:39.784787+07:00",
+  "sources_verified": true,
+  "prompt": {
+    "path": "lessons/boya-elementary-i/lesson-20/10-design/research/y1-w10-l20-l21/v02/prompt-original.txt",
+    "sha256": "080a543b6a75a896213d3ba57208e26d778edd170e759a46f0df82780e48de8a"
+  },
+  "response": {
+    "path": "lessons/boya-elementary-i/lesson-20/10-design/research/y1-w10-l20-l21/v02/response-original.txt",
+    "sha256": "9ce6f05e25c0f8bc226a95a1bbf60e968e89f6398f23a566ba03150d8756e2a6"
+  },
+  "sources": {
+    "path": "lessons/boya-elementary-i/lesson-20/10-design/research/y1-w10-l20-l21/v02/sources-checked.md",
+    "sha256": "82d9be1cebaf588129450a5b4c3ed4347baa954bce549e271b1e1cd9377ce224"
+  },
+  "adaptation": {
+    "path": "lessons/boya-elementary-i/lesson-20/10-design/research/y1-w10-l20-l21/v02/adaptation.md",
+    "sha256": "ff146db575ccdaa758a334a46656856603efd248466b85870954719a4a3bbb42"
+  },
+  "review": {
+    "path": "lessons/boya-elementary-i/lesson-20/10-design/reviewed/y1-w10-l20-l21-v02/review.md",
+    "sha256": "87d032a1a82f8e9549815f1869e3f03d521f15c1e67f553abc7c2213b426349a"
+  },
+  "coverage_check": {
+    "student_copy": {
+      "path": "lessons/boya-elementary-i/lesson-20/10-design/reviewed/y1-w10-l20-l21-v02/student.md",
+      "sha256": "65f19d19c37d09f6095dc51e2adf96672ae12b716092ac81676b17c25c3d2532"
+    },
+    "lessons": {
+      "boya-elementary-i:lesson-20": [
+        {
+          "requirement": "在医院询问和说明身体不适",
+          "student_action": "患者根据卡片描述症状和时间，医生询问",
+          "review_excerpt": "你哪儿不舒服？／什么时候开始的？\n我____疼。／从____开始。"
+        }
+      ],
+      "boya-elementary-i:lesson-21": [
+        {
+          "requirement": "交通故障情境中说明原因并回应",
+          "student_action": "模拟电话说明自行车坏了并确认见面地点",
+          "review_excerpt": "对不起，我的____坏了，所以____。我打算____。\n没关系。我们在____见。"
+        }
+      ]
+    },
+    "user_requests": [
+      {
+        "requirement": "第20–21课口语活动完整，修订现有审阅稿",
+        "student_action": "两课均提供情境、学生动作、资料与口头结果",
+        "review_excerpt": "两人一组。A 和 B 约好八点在学校门口见面。A 的自行车坏了，担心迟到；B 已在学校门口。A 打电话说明发生了什么、准备怎么来；B 回应并确认在哪里见面。说完后交换角色。"
+      }
+    ]
+  }
+}
