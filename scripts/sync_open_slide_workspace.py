@@ -318,11 +318,13 @@ def validate_native_deck(deck, workspace):
     entry = inside(directory / 'index.tsx', directory)
     if not entry.is_file():
         raise ValueError(f'{deck_id}: missing native index.tsx')
-    if re.search(r'<\s*iframe\b|dangerouslySetInnerHTML', entry.read_text(), re.I):
-        raise ValueError(f'{deck_id}: native source contains an HTML wrapper')
+    from production_gate import native_module_blockers
     for item in directory.rglob('*'):
-        if item.is_symlink() or (item.is_file() and item.suffix.lower() in {'.html', '.htm'}):
+        if item.is_symlink() or item.suffix.lower() in {'.html', '.htm'}:
             raise ValueError(f'{deck_id}: unsupported link or HTML in native deck: {item}')
+    blockers = native_module_blockers(directory)
+    if blockers:
+        raise ValueError('; '.join(blockers))
     return entry
 
 

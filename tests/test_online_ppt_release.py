@@ -127,6 +127,34 @@ class OnlinePPTReleaseTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'offering'):
             release.verify(self.key, 'term-b', 'term-a-release')
 
+    def test_slide_relationships_control_real_playback_order(self):
+        from io import BytesIO
+        from xml.etree import ElementTree as ET
+        from zipfile import ZipFile
+        args = self.fixtures['term-a']
+        deck = self.root / args[-2]
+        approval = json.loads((self.root / args[4]).read_bytes())
+        spec = json.loads((self.root / approval['review_path']).read_bytes())
+        for fault in ('reordered', 'duplicate', 'missing'):
+            with self.subTest(fault=fault):
+                changed = BytesIO()
+                with ZipFile(deck) as original, ZipFile(changed, 'w') as target:
+                    for item in original.infolist():
+                        data = original.read(item)
+                        if item.filename == 'ppt/presentation.xml':
+                            doc = ET.fromstring(data)
+                            ids = doc.find(release.P + 'sldIdLst')
+                            if fault == 'reordered':
+                                ids[:] = list(reversed(ids))
+                            elif fault == 'duplicate':
+                                ids[1].attrib.update(ids[0].attrib)
+                            else:
+                                ids.remove(ids[0])
+                            data = ET.tostring(doc)
+                        target.writestr(item, data)
+                with self.assertRaises(ValueError):
+                    release.inspect_pptx(changed, spec)
+
     def test_missing_or_stale_approval_and_qa_are_blocked(self):
         args = self.fixtures['term-a']
         self.assertEqual(release.plan(*args)['status'], 'ready_for_human_review')

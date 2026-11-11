@@ -1,0 +1,71 @@
+{
+  "schema_version": "boya-teaching-material-extraction-v1",
+  "extraction_status": "partial_saved",
+  "lesson_id": "lesson-04",
+  "lesson_number": 4,
+  "lesson_title": "地球人的担忧",
+  "source": {
+    "textbook_pdf": "textbooks/boya-intermediate-i/source/raw/博雅汉语听说-中级冲刺篇I.pdf",
+    "textbook_page_start": 46,
+    "textbook_page_end": 62,
+    "source_pdf_page_start": 57,
+    "source_pdf_page_end": 73,
+    "qr_image": "textbooks/boya-intermediate-i/source/qr/第04课.png",
+    "qr_payload": "http://qr71.cn/oaAEJW/qql6bLf",
+    "audio_directory": "/Users/ssyan110/Development/ai-teaching-material-system/textbooks/boya-intermediate-i/source/audio/lesson-04"
+  },
+  "confirmed_sections": [],
+  "confirmed_content": [
+    {
+      "type": "lesson_header",
+      "text": "第4课 地球人的担忧",
+      "textbook_page": 46,
+      "source_pdf_page": 57,
+      "status": "confirmed_from_course_index"
+    }
+  ],
+  "vocabulary": [],
+  "texts": [],
+  "grammar_patterns": [],
+  "exercises": [],
+  "visual_culture_prompts": [],
+  "audio": [
+    {"file": "audio/lesson-04/1-1.mp3", "track_label": "1-1", "duration_seconds": 82.756, "related_section": null, "status": "archived_section_pending"},
+    {"file": "audio/lesson-04/1-2.mp3", "track_label": "1-2", "duration_seconds": 120.425, "related_section": null, "status": "archived_section_pending"},
+    {"file": "audio/lesson-04/1-3.mp3", "track_label": "1-3", "duration_seconds": 58.279, "related_section": null, "status": "archived_section_pending"},
+    {"file": "audio/lesson-04/1-4.mp3", "track_label": "1-4", "duration_seconds": 58.567, "related_section": null, "status": "archived_section_pending"},
+    {"file": "audio/lesson-04/1-5.mp3", "track_label": "1-5", "duration_seconds": 36.780, "related_section": null, "status": "archived_section_pending"},
+    {"file": "audio/lesson-04/1-6.mp3", "track_label": "1-6", "duration_seconds": 194.847, "related_section": null, "status": "archived_section_pending"},
+    {"file": "audio/lesson-04/2-1.mp3", "track_label": "2-1", "duration_seconds": 86.805, "related_section": null, "status": "archived_section_pending"},
+    {"file": "audio/lesson-04/2-2.mp3", "track_label": "2-2", "duration_seconds": 113.528, "related_section": null, "status": "archived_section_pending"},
+    {"file": "audio/lesson-04/2-3.mp3", "track_label": "2-3", "duration_seconds": 57.783, "related_section": null, "status": "archived_section_pending"},
+    {"file": "audio/lesson-04/2-4.mp3", "track_label": "2-4", "duration_seconds": 80.823, "related_section": null, "status": "archived_section_pending"},
+    {"file": "audio/lesson-04/2-5.mp3", "track_label": "2-5", "duration_seconds": 50.260, "related_section": null, "status": "archived_section_pending"},
+    {"file": "audio/lesson-04/2-6.mp3", "track_label": "2-6", "duration_seconds": 382.668, "related_section": null, "status": "archived_section_pending"}
+  ],
+  "counts": {
+    "textbook_pages_in_scope": 17,
+    "audio_files": 12,
+    "confirmed_sections": 0,
+    "vocabulary": 0,
+    "texts": 0,
+    "grammar_patterns": 0,
+    "exercises": 0,
+    "visual_culture_prompts": 0,
+    "audio_section_links_confirmed": 0
+  },
+  "source_checks": [
+    {"check": "course_index_page_mapping", "status": "passed", "detail": "第4课对应教材印刷页46–62、PDF页57–73。"},
+    {"check": "qr_detection", "status": "passed", "detail": "第04课 QR payload 已由检测记录确认。"},
+    {"check": "audio_inventory", "status": "passed", "detail": "audio/lesson-04目录中确认有12个MP3，时长已由 ffprobe 读取。"},
+    {"check": "page_content_ocr", "status": "pending", "detail": "扫描页 OCR 与视觉复核尚未完成。"},
+    {"check": "audio_section_mapping", "status": "pending", "detail": "音频与教材小节的逐项对应尚未完成。"}
+  ],
+  "uncertainties": {
+    "pending_review": [
+      "需要逐页 OCR/视觉复核教材印刷页46–62（PDF页57–73）的标题、词语、正文、语法和练习。",
+      "所有音频的教材小节对应关系待根据页面编号、音频内容与时长交叉核对。",
+      "词语拼音声调尚未从扫描页确认；不得根据 OCR 猜测。"
+    ]
+  }
+}

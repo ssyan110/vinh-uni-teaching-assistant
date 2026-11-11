@@ -356,6 +356,21 @@ def requires_classroom_research(approved_at: datetime) -> bool:
     return approved_at >= datetime.fromisoformat("2026-11-04T00:00:00+07:00")
 
 
+# Immutable compatibility binding for the existing W11 v04 decision, which bound its
+# adaptation, source check and student copy before the research-record field existed.
+HISTORICAL_W11_BINDING = (
+    "c7830d0d20488c7664d2a4c6c7d2bd58d3da65c527086422970546db5bee9cb3",
+    "6b8b35b9a0e6905a52b279efb30052dd32ce3953f25559e43d23600a1d2a5c98",
+)
+
+
+def normalized_research(record: dict) -> dict:
+    """Compare validated paired packets, ignoring only lesson-local evidence paths."""
+    return {key: {k: v for k, v in value.items() if k != "path"}
+            if key in {"prompt", "response", "sources", "adaptation", "review"} else value
+            for key, value in record.items()}
+
+
 def check_content_approval(lesson_key: str | None, offering_id: str | None = None,
                            approval_record: str | None = None, artifact_scope: str | None = None,
                            artifact_id: str | None = None, class_scope: str | None = None,
@@ -442,14 +457,27 @@ def check_content_approval(lesson_key: str | None, offering_id: str | None = Non
     # Hash checks above bind an unchanged pre-rule approval; no retrospective research.
     research_required = artifact_scope == "classroom" and (bool(blockers) or requires_classroom_research(approved_at))
     if research_required:
-        research = check_classroom_research(PROJECT_ROOT, research_record, lesson_key or "", offering_id, artifact_id, class_scope)
+        research = check_classroom_research(PROJECT_ROOT, research_record, lesson_key or "", offering_id, artifact_id, class_scope, include_record=True)
         blockers.extend(research["blockers"])
         if research["status"] == "ready" and not blockers:
             try:
-                research_data = read_json(PROJECT_ROOT / research_record)
-                approved_data = read_json(record_path)
-                if research_data["review"]["sha256"] != sha256(PROJECT_ROOT / approved_data["review_path"]):
-                    blockers.append("classroom research review hash differs from the approved content version")
+                research_data = research["record"]
+                if research_data["review"]["sha256"] != sha256(review):
+                    raise ValueError("research review differs from the approved content version")
+                if datetime.fromisoformat(research_data["adapted_at"]) > approved_at:
+                    raise ValueError("research adaptation postdates the content approval")
+                if record.get("research_record_sha256") is not None:
+                    if record["research_record_sha256"] != research["record_sha256"]:
+                        raise ValueError("research record differs from the approval pin")
+                elif str(research_record) not in paths:
+                    # Earlier paired approvals bind separate lesson-local copies of the same packet.
+                    local_records = [name for name in paths if Path(name).name == "research-record.json"]
+                    if len(local_records) == 1:
+                        local = check_classroom_research(PROJECT_ROOT, local_records[0], lesson_key, offering_id, artifact_id, class_scope, include_record=True)
+                        if local["status"] != "ready" or normalized_research(local["record"]) != normalized_research(research_data):
+                            raise ValueError("research differs from the lesson-local approved packet")
+                    elif (sha256(record_path), research["record_sha256"]) != HISTORICAL_W11_BINDING:
+                        raise ValueError("approval must bind the research record SHA-256")
             except (ValueError, TypeError, KeyError, OSError) as error:
                 blockers.append(f"classroom research approval binding: {error}")
     return with_blocker_records({"purpose": "content-approval", "lesson_key": lesson_key,
@@ -474,6 +502,26 @@ def check_classroom_html_draft(lesson_key: str | None, output_dir: str | None = 
         "write_performed": False, "artifact_state": "blocked",
         "approval_granted": False, "release_supported": False,
     }, scope="draft/classroom-html")
+
+
+def native_module_blockers(deck_root: Path) -> list[str]:
+    blockers = []
+    wrapper = re.compile(r"""<\s*iframe\b|dangerouslySetInnerHTML\s*[:=]|\bsrcDoc\s*[:=]|data:text/html|createElement\(\s*['"]iframe['"]""", re.I)
+    for module in deck_root.rglob("*"):
+        if module.is_symlink() or not module.is_file() or module.suffix.lower() not in {".tsx", ".ts", ".jsx", ".js", ".mjs", ".cjs"}:
+            continue
+        try:
+            body = module.read_text(encoding="utf-8")
+            if wrapper.search(body):
+                blockers.append(f"native React source contains HTML or iframe embedding mechanism: {module.relative_to(deck_root)}")
+            # Each deck is a portable package. Local code and assets must live in its folder.
+            for dependency in re.findall(r"""(?:from\s*|import\s*(?:\(\s*)?|require\(\s*)['"](\.[^'"]+)['"]""", body):
+                if not (module.parent / dependency).resolve().is_relative_to(deck_root.resolve()):
+                    blockers.append(f"native module imports outside its deck folder: {dependency}")
+        except (OSError, UnicodeError) as error:
+            blockers.append(f"cannot read native module {module.name}: {error}")
+
+    return blockers
 
 
 def validate_native_openslide_source(workspace_root: Path, artifact_id: str) -> dict[str, Any]:
@@ -505,8 +553,7 @@ def validate_native_openslide_source(workspace_root: Path, artifact_id: str) -> 
         blockers.append(f"cannot read native React slide source: {error}")
         return {"status": "blocked", "blockers": blockers}
 
-    if re.search(r"<\s*iframe\b|dangerouslySetInnerHTML\s*=|\bsrcDoc\s*=|data:text/html", code, re.IGNORECASE):
-        blockers.append("native React source contains an HTML or iframe embedding mechanism")
+    blockers.extend(native_module_blockers(deck_root))
 
     page_pattern = re.compile(
         rf"data-osd-stable-id\s*=\s*['\"]({re.escape(artifact_id)}-\d{{2}})['\"]"
@@ -524,7 +571,10 @@ def validate_native_openslide_source(workspace_root: Path, artifact_id: str) -> 
         "blockers": blockers,
         "source": str(source),
         "page_count": len(pages),
+        "page_ids": page_ids,
         "editable_text_boundary_count": edit_boundary_count,
+        "verification_scope": "native_source_structure_only",
+        "not_verified": ["reference_visual_fidelity", "rendered_readability", "live_edit_drag_save_reopen", "playback"],
     }
 
 
@@ -569,6 +619,36 @@ def check_classroom_native_draft(lesson_key: str | None, output_dir: str | None 
             blockers.extend(check_content_approval(
                 covered_key, offering_id, covered_record, "classroom", artifact_id, class_scope, research_record
             )["blockers"])
+
+        try:
+            scopes = []
+            registry = PROJECT_ROOT / "course/open-slide-workspace.json"
+            if verify_output and not registry.is_file():
+                raise ValueError("post-authoring verification requires the native deck register")
+            if registry.is_file():
+                registration = read_json(registry)
+                entries = registration.get("native_decks", [])
+                if (verify_output and sum(d.get("id") == artifact_id for d in entries) != 1):
+                    raise ValueError("post-authoring verification requires exactly one registered native deck")
+                for deck in entries:
+                    if deck.get("id") == artifact_id:
+                        if verify_output:
+                            source, _ = resolve_relative_path(PROJECT_ROOT, deck.get("source"))
+                            if not OPENSLIDE_WORKSPACE or source != OPENSLIDE_WORKSPACE / "slides" / artifact_id:
+                                raise ValueError("registered source differs from the configured native workspace")
+                        if deck.get("offering_id") != offering_id or not deck.get("lesson_keys"):
+                            raise ValueError("registered deck has no matching offering and lesson scope")
+                        scopes.append(set(deck["lesson_keys"]))
+            if research_record:
+                packet = check_classroom_research(PROJECT_ROOT, research_record, lesson_key, offering_id, artifact_id, class_scope, include_record=True)
+                if packet["status"] == "ready":
+                    scopes.append(set(packet["record"]["lesson_keys"]))
+                else:
+                    blockers.extend(msg for msg in packet["blockers"] if msg not in blockers)
+            if any(scope != seen_keys for scope in scopes):
+                raise ValueError("supply one scoped approval per covered lesson, matching research and registered deck scope")
+        except (ValueError, TypeError, OSError) as error:
+            blockers.append(f"native approval scope: {error}")
 
     try:
         if not lesson_key or not offering_id or not artifact_id:

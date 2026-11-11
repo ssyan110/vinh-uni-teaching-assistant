@@ -1,5 +1,10 @@
 # Slide Style Guide - Soft Classroom Presenter (Final)
 
+> Font-size scope (2026-11-04): smaller sizes below belong to this historical template. For future new Vinh native classroom decks, use the classroom standard: body 56 px by default, minimum 54 px on a 1920×1080 canvas, scaled proportionally for other canvas sizes. Reuse layout principles only; do not copy the old body sizes. Existing decks and online PPTX remain unchanged.
+
+> Historical Soft Classroom HTML template only. “Final” and “Lesson 2+” below refer to that template family, not all current courses. Online PPTX follows `PROJECT_REQUIREMENTS.md`; new/revised in-person decks follow `docs/open-slide-workspace.md` and the applicable classroom references.
+
+
 > Locked design system for Huashu HTML classroom decks.
 > Learned from the finalized Lesson 1 deck. Apply this for Lesson 2+ unless Adam approves a redesign.
 

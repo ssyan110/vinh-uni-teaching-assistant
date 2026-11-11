@@ -41,11 +41,23 @@ class CurrentAssessmentAudioTests(unittest.TestCase):
         path.write_text(json.dumps(value))
 
     def check(self, **kwargs):
-        return check_current_assessment_audio(self.root, kwargs.get("exam_id"),
+        return check_current_assessment_audio(self.root, kwargs.get("exam_id", self.exam_id),
             kwargs.get("output", str(self.base / "audio-review-test")),
             kwargs.get("offering_id", "2026-fall"), kwargs.get("lesson_key"))
 
-    def test_current_pointer_and_counts_are_manifest_driven(self):
+    def test_term_scoped_register_and_ambiguous_identity(self):
+        register = self.root / "course/offerings/2026-fall/boya-elementary-i/assessment-management.json"
+        register.parent.mkdir(parents=True)
+        self.management.rename(register)
+        self.assertEqual(self.check()["status"], "ready")
+        self.management.write_bytes(register.read_bytes())
+        self.assertEqual(self.check()["status"], "blocked")
+
+    def test_explicit_identity_is_required(self):
+        self.assertEqual(self.check(exam_id=None)["status"], "blocked")
+        self.assertEqual(self.check(offering_id=None)["status"], "blocked")
+
+    def test_registered_exam_counts_are_manifest_driven(self):
         result = self.check()
         self.assertEqual(result["status"], "ready", result)
         self.assertEqual(result["audio_count"], 1)

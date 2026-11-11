@@ -9,6 +9,7 @@ import re
 import sys
 from pathlib import Path
 from typing import Any
+from workflow_integrity import resolve_relative_path
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -24,12 +25,7 @@ def read_json(path: Path) -> dict[str, Any]:
 def resolve_project_path(value: str | None) -> Path | None:
     if not value:
         return None
-    path = PROJECT_ROOT / value
-    try:
-        path.relative_to(PROJECT_ROOT)
-    except ValueError as exc:
-        raise ValueError(f"path escapes project root: {value}") from exc
-    return path
+    return resolve_relative_path(PROJECT_ROOT, value)[0]
 
 
 def check_manifest_identity(
@@ -75,7 +71,7 @@ def check_manifest_identity(
             )
 
 
-def validate(registry_path: Path, config_path: Path) -> list[str]:
+def validate(registry_path: Path, config_path: Path, *, require_inputs: bool = False) -> list[str]:
     errors: list[str] = []
     try:
         registry = read_json(registry_path)
@@ -131,6 +127,8 @@ def validate(registry_path: Path, config_path: Path) -> list[str]:
             except ValueError as exc:
                 errors.append(f"{lesson_key}: {exc}")
                 continue
+            if require_inputs and path and not path.is_file():
+                errors.append(f"{lesson_key}: declared {field} unavailable: {value}")
             if path and field != "source_inventory" and path.is_file():
                 check_manifest_identity(
                     path,
@@ -139,6 +137,18 @@ def validate(registry_path: Path, config_path: Path) -> list[str]:
                     errors,
                     require_lesson_key=field == "source_manifest",
                 )
+
+    for book in textbooks:
+        count = book.get("lesson_count")
+        if count is None:
+            continue
+        if type(count) is not int or count < 1:
+            errors.append(f"invalid lesson_count for {book['textbook_id']}")
+            continue
+        expected = {f"lesson-{number:02d}" for number in range(1, count + 1)}
+        actual = {lesson for textbook, lesson in seen_scopes if textbook == book["textbook_id"]}
+        if actual != expected:
+            errors.append(f"{book['textbook_id']} lesson inventory differs: missing {sorted(expected - actual)}, extra {sorted(actual - expected)}")
 
     active = config.get("active_context", {})
     if not isinstance(active, dict):
@@ -171,15 +181,18 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--registry", type=Path, default=DEFAULT_REGISTRY)
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
+    parser.add_argument("--require-inputs", action="store_true", help="Also require every declared source, inventory and authority manifest on disk")
     args = parser.parse_args()
     registry_path = args.registry if args.registry.is_absolute() else PROJECT_ROOT / args.registry
     config_path = args.config if args.config.is_absolute() else PROJECT_ROOT / args.config
-    errors = validate(registry_path, config_path)
+    errors = validate(registry_path, config_path, require_inputs=args.require_inputs)
     if errors:
         for error in errors:
             print(f"ERROR: {error}", file=sys.stderr)
         return 1
     print(f"lesson identity OK: {len(json.loads(registry_path.read_text(encoding='utf-8')).get('lessons', []))} scoped lessons")
+    if args.require_inputs:
+        print("Declared lesson manifest and inventory files present")
     return 0
 
 

@@ -137,8 +137,16 @@ def clean_manifest(root, context):
                   'files': []}, None
 
 
-def exact_plan(deck_id, expected):
-    plan = candidate.review_plan(deck_id)
+def format_keys(native):
+    return ('native', 'classroom_native') if native else ('html', 'classroom_html')
+
+
+def exact_plan(deck_id, expected, native=False):
+    if native:
+        from plan_native_classroom_release import review_plan
+        plan = review_plan(ROOT, deck_id)
+    else:
+        plan = candidate.review_plan(deck_id)
     if plan.get('status') != 'ready_for_human_review' or plan.get('candidate_sha256') != expected:
         raise ValueError('Current candidate differs from the reviewed fingerprint or has blockers: ' + '; '.join(plan.get('blockers', [])))
     return plan
@@ -182,8 +190,8 @@ def preserve_prior_manifest(staging, prior):
         sync_directory(staging)
 
 
-def promote(deck_id, expected, human_evidence, teacher_evidence=None):
-    plan = exact_plan(deck_id, expected)
+def promote(deck_id, expected, human_evidence, teacher_evidence=None, *, native=False):
+    plan = exact_plan(deck_id, expected, native)
     if plan.get('formal_blockers'):
         raise ValueError('Formal lesson gates are blocked: ' + '; '.join(plan['formal_blockers']))
     context = resolve_lesson_context(ROOT, plan['owner_lesson_key'], plan['offering_id'])
@@ -191,7 +199,7 @@ def promote(deck_id, expected, human_evidence, teacher_evidence=None):
     published = committed = False
     target = None
     try:
-        plan = exact_plan(deck_id, expected)
+        plan = exact_plan(deck_id, expected, native)
         if plan.get('formal_blockers'):
             raise ValueError('Formal lesson gates are blocked: ' + '; '.join(plan['formal_blockers']))
         proof, _, proof_hash = evidence(ROOT, human_evidence, context.design_root, 'classroom-deck-approval', plan)
@@ -202,7 +210,8 @@ def promote(deck_id, expected, human_evidence, teacher_evidence=None):
         name = deck_id + '-' + expected[:16]
         if not ID.fullmatch(name):
             raise ValueError('Invalid deck identifier')
-        parent = _safe_project_path(context.authority_root, 'html')
+        folder_name, version_key = format_keys(native)
+        parent = _safe_project_path(context.authority_root, folder_name)
         target = _safe_project_path(parent, name)
         if target.exists():
             raise ValueError('Approved version already exists')
@@ -210,7 +219,10 @@ def promote(deck_id, expected, human_evidence, teacher_evidence=None):
         payload.mkdir()
         draft = (ROOT / plan['source']).parent
         for item in plan['files']:
-            source, _ = resolve_relative_path(ROOT, (draft / item['path']).relative_to(ROOT).as_posix(), required_root=draft)
+            if native:
+                source, _ = resolve_relative_path(ROOT, plan['source_paths'][item['path']])
+            else:
+                source, _ = resolve_relative_path(ROOT, (draft / item['path']).relative_to(ROOT).as_posix(), required_root=draft)
             if sha256(source) != item['sha256'] or source.stat().st_size != item['bytes']:
                 raise ValueError('Candidate changed during staging')
             dest = _safe_project_path(payload, item['path'])
@@ -243,7 +255,7 @@ def promote(deck_id, expected, human_evidence, teacher_evidence=None):
                 raise ValueError('Review evidence copy failed verification')
             review_archive.append({'source': relative, 'sha256': item['sha256'],
                                    'path': (target / archived.relative_to(payload)).relative_to(ROOT).as_posix()})
-        if exact_plan(deck_id, expected).get('existing_authority_sha256') != plan.get('existing_authority_sha256'):
+        if exact_plan(deck_id, expected, native).get('existing_authority_sha256') != plan.get('existing_authority_sha256'):
             raise ValueError('Authority changed during staging')
         entries = []
         for file in material_files(payload):
@@ -251,7 +263,7 @@ def promote(deck_id, expected, human_evidence, teacher_evidence=None):
             entries.append({'path': final.relative_to(ROOT).as_posix(), 'sha256': sha256(file), 'bytes': file.stat().st_size})
         manifest['files'].extend(entries)
         authority = manifest.setdefault('authority', {})
-        versions = authority.setdefault('classroom_html', {})
+        versions = authority.setdefault(version_key, {})
         if name in versions:
             raise ValueError('Approved version already declared')
         candidate_payload = {k: plan[k] for k in ('deck_id', 'owner_lesson_key', 'lesson_keys', 'offering_id', 'source', 'draft_manifest_sha256', 'files', 'review_evidence')}
@@ -287,7 +299,8 @@ def promote(deck_id, expected, human_evidence, teacher_evidence=None):
         lock.close()
 
 
-def release(lesson_key, offering, version, release_id, human_evidence):
+def release(lesson_key, offering, version, release_id, human_evidence, *, native=False):
+    folder_name, version_key = format_keys(native)
     if not ID.fullmatch(release_id) or not ID.fullmatch(version):
         raise ValueError('Invalid version or release ID')
     context = resolve_lesson_context(ROOT, lesson_key, offering)
@@ -298,7 +311,7 @@ def release(lesson_key, offering, version, release_id, human_evidence):
         path, manifest, prior = clean_manifest(ROOT, context)
         if prior is None:
             raise ValueError('An approved authority manifest is required')
-        version_data = manifest.get('authority', {}).get('classroom_html', {}).get(version)
+        version_data = manifest.get('authority', {}).get(version_key, {}).get(version)
         if not isinstance(version_data, dict):
             raise ValueError('Approved classroom version not found')
         candidate_payload = version_data.get('candidate_payload')
@@ -334,7 +347,7 @@ def release(lesson_key, offering, version, release_id, human_evidence):
         package = release_payload / f'{context.lesson_id}-教材包'
         package.mkdir(parents=True)
         expected_files = []
-        root_dir = context.authority_root / 'html' / version
+        root_dir = context.authority_root / folder_name / version
         candidate_files = {item['path']: item for item in candidate_payload['files']}
         archived_review = version_data.get('review_archive')
         if not isinstance(archived_review, list) or len(archived_review) != len(candidate_payload['review_evidence']):
@@ -380,7 +393,7 @@ def release(lesson_key, offering, version, release_id, human_evidence):
             shutil.copyfile(source, dest)
             expected_files.append({'path': relative, 'sha256': item['sha256'], 'bytes': item['bytes']})
         if not any(x['path'] == version_data['entry_file'] for x in expected_files):
-            raise ValueError('Approved entry HTML is missing')
+            raise ValueError('Approved deck entry is missing')
         if not found_approval or not found_teacher_approval:
             raise ValueError('Approved deck or teacher human evidence is missing')
         if {x['path'] for x in expected_files} != set(candidate_files):
@@ -415,7 +428,7 @@ def release(lesson_key, offering, version, release_id, human_evidence):
         for item in expected_files:
             if sha256(package / item['path']) != item['sha256']:
                 raise ValueError('Release copy failed verification')
-        releases = manifest.setdefault('classroom_html_releases', {})
+        releases = manifest.setdefault(version_key + '_releases', {})
         if release_id in releases:
             raise ValueError('Release ID already declared')
         releases[release_id] = {'version': version, 'path': target.relative_to(ROOT).as_posix(),
@@ -432,7 +445,7 @@ def release(lesson_key, offering, version, release_id, human_evidence):
         committed = True
         if sha256(target / archive_path.name) != metadata['zip_sha256'] or audit_authority_manifest(ROOT, context.authority_root, json.loads(path.read_text()))['failures']:
             raise ValueError('Release readback failed')
-        verify_release(lesson_key, offering, release_id)
+        verify_release(lesson_key, offering, release_id, native=native)
         mark_transaction(staging, 'committed')
         return {'status': 'released', 'release_id': release_id, 'path': target.relative_to(ROOT).as_posix(),
                 'zip_sha256': metadata['zip_sha256'], 'transaction': staging.relative_to(ROOT).as_posix()}
@@ -447,14 +460,15 @@ def release(lesson_key, offering, version, release_id, human_evidence):
         lock.close()
 
 
-def verify_release(lesson_key, offering, release_id):
+def verify_release(lesson_key, offering, release_id, *, native=False):
+    folder_name, version_key = format_keys(native)
     if not ID.fullmatch(release_id):
         raise ValueError('Invalid release ID')
     context = resolve_lesson_context(ROOT, lesson_key, offering)
     _, manifest, prior = clean_manifest(ROOT, context)
     if prior is None:
         raise ValueError('Authority manifest is missing')
-    pointer = manifest.get('classroom_html_releases', {}).get(release_id)
+    pointer = manifest.get(version_key + '_releases', {}).get(release_id)
     if not isinstance(pointer, dict):
         raise ValueError('Release is not registered in authority manifest')
     target, _ = resolve_relative_path(ROOT, pointer['path'], required_root=context.release_root)
@@ -467,14 +481,14 @@ def verify_release(lesson_key, offering, release_id):
             or meta.get('candidate_sha256') != pointer.get('candidate_sha256')
             or meta.get('version') != pointer.get('version')):
         raise ValueError('Release metadata identity mismatch')
-    version = manifest.get('authority', {}).get('classroom_html', {}).get(meta['version'])
+    version = manifest.get('authority', {}).get(version_key, {}).get(meta['version'])
     if not isinstance(version, dict) or version.get('candidate_sha256') != meta['candidate_sha256']:
         raise ValueError('Release does not match an approved version')
     payload = version.get('candidate_payload')
     fingerprint = hashlib.sha256(json.dumps(payload, sort_keys=True, ensure_ascii=False, separators=(',', ':')).encode()).hexdigest()
     if fingerprint != meta['candidate_sha256']:
         raise ValueError('Approved candidate payload has changed')
-    version_root = _safe_project_path(context.authority_root, f'html/{meta["version"]}')
+    version_root = _safe_project_path(context.authority_root, f'{folder_name}/{meta["version"]}')
     approved_plan = {'candidate_sha256': version['candidate_sha256'], 'deck_id': version['deck_id'],
                      'offering_id': version['offering_id'], 'lesson_keys': version['lesson_keys']}
     if 'class_scope' in payload:
@@ -567,18 +581,25 @@ def main():
     d = s.add_parser('inspect')
     d.add_argument('--lesson-key', required=True)
     d.add_argument('--offering-id', required=True)
+    plan_parser = s.add_parser('native-plan', help='Read-only review of a registered native deck')
+    plan_parser.add_argument('--deck-id', required=True)
+    for action in (a, b, c):
+        action.add_argument('--native', action='store_true', help='Use native OpenSlide package authority')
     args = p.parse_args()
     try:
-        if args.operation == 'promote':
-            result = promote(args.deck_id, args.candidate_sha256, args.evidence, args.teacher_evidence)
+        if args.operation == 'native-plan':
+            from plan_native_classroom_release import review_plan
+            result = review_plan(ROOT, args.deck_id)
+        elif args.operation == 'promote':
+            result = promote(args.deck_id, args.candidate_sha256, args.evidence, args.teacher_evidence, native=args.native)
         elif args.operation == 'release':
-            result = release(args.lesson_key, args.offering_id, args.version, args.release_id, args.evidence)
+            result = release(args.lesson_key, args.offering_id, args.version, args.release_id, args.evidence, native=args.native)
         elif args.operation == 'verify':
-            result = verify_release(args.lesson_key, args.offering_id, args.release_id)
+            result = verify_release(args.lesson_key, args.offering_id, args.release_id, native=args.native)
         else:
             result = inspect_transactions(args.lesson_key, args.offering_id)
         print(json.dumps(result, ensure_ascii=False, indent=2))
-        return 0
+        return int(result.get("status") == "blocked")
     except (ValueError, TypeError, OSError, RuntimeError, KeyError, AttributeError, json.JSONDecodeError, zipfile.BadZipFile) as exc:
         print(json.dumps({'status': 'blocked', 'error': str(exc)}, ensure_ascii=False))
         return 1

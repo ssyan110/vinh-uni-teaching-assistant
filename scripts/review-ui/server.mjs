@@ -269,12 +269,27 @@ async function pythonBin() {
 }
 
 const server = http.createServer(async (req, res) => {
-  const url = new URL(req.url, `http://localhost:${PORT}`);
   const send = (code, body, type = 'application/json; charset=utf-8') => {
     res.writeHead(code, { 'Content-Type': type, 'Cache-Control': 'no-store' });
     res.end(typeof body === 'string' || Buffer.isBuffer(body) ? body : JSON.stringify(body));
   };
   try {
+    const host = req.headers.host;
+    if (![`localhost:${PORT}`, `127.0.0.1:${PORT}`].includes(host)) return send(403, { error: 'forbidden host' });
+    const origin = 'http://' + host;
+    if ((req.headers.origin && req.headers.origin !== origin) || req.headers['sec-fetch-site'] === 'cross-site') {
+      return send(403, { error: 'forbidden origin' });
+    }
+    const url = new URL(req.url, origin);
+    if (!['GET', 'HEAD', 'POST'].includes(req.method)) return send(405, { error: 'method not allowed' });
+    if (req.method === 'POST') {
+      if (req.headers.origin !== origin) return send(403, { error: 'same-origin POST required' });
+      const type = (req.headers['content-type'] || '').split(';')[0].toLowerCase();
+      const allowedTypes = url.pathname === '/api/upload' ? ['application/pdf', 'application/octet-stream'] : ['application/json'];
+      if (!allowedTypes.includes(type)) return send(415, { error: 'unsupported content type' });
+    }
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    res.setHeader('Cross-Origin-Resource-Policy', 'same-origin');
     if (url.pathname === '/' || url.pathname === '/index.html') {
       return send(200, await fs.readFile(path.join(__dirname, 'app.html')), MIME['.html']);
     }
@@ -350,7 +365,7 @@ const server = http.createServer(async (req, res) => {
       if (!lessonTitle) return send(400, { error: '請填課程標題' });
       for (const [key, label] of [['sourcePdf', '教材 PDF'], ['contentFile', 'content extract JSON']]) {
         const p = path.resolve(root, String(body[key] || ''));
-        if (!p.startsWith(root + path.sep) || !(await exists(p))) return send(400, { error: `${label} 找不到：${body[key] || '(未填)'}` });
+        if (!p.startsWith(root + path.sep) || !(await exists(p)) || await fs.realpath(p) !== p) return send(400, { error: `${label} 找不到：${body[key] || '(未填)'}` });
       }
       if (runningJobFor(lessonId)) return send(409, { error: '此課程已有工作執行中' });
       const outputDir = `output/${course}/${lessonId}/database/`;
@@ -366,10 +381,12 @@ const server = http.createServer(async (req, res) => {
       ], lessonId);
       return send(200, { jobId: job.id });
     }
-    if (url.pathname.startsWith('/files/')) {
+    if (['GET', 'HEAD'].includes(req.method) && url.pathname.startsWith('/files/')) {
       const rel = decodeURIComponent(url.pathname.slice('/files/'.length));
       const abs = path.resolve(root, rel);
-      if (!abs.startsWith(root + path.sep)) return send(403, { error: 'forbidden' });
+      const permitted = /^output\/(?:book-\d+|pinyin)\/(?:lesson|pinyin)-\d+\/(?:slides\/.+|exports\/qa\/(?:screenshots\/)?[^/]+\.png|exports\/final\/[^/]+\.pdf)$/.test(rel);
+      if (!permitted || rel.split('/').some(part => !part || part.startsWith('.')) ||
+          !abs.startsWith(root + path.sep) || await fs.realpath(abs) !== abs) return send(403, { error: 'forbidden' });
       const ext = path.extname(abs).toLowerCase();
       return send(200, await fs.readFile(abs), MIME[ext] || 'application/octet-stream');
     }
@@ -381,6 +398,6 @@ const server = http.createServer(async (req, res) => {
 
 store.importLegacy({ lessonDirs: await allLessonDirs() });
 store.recoverJobs(50);
-server.listen(PORT, () => {
+server.listen(PORT, '127.0.0.1', () => {
   console.log(`Review dashboard: http://localhost:${PORT}`);
 });

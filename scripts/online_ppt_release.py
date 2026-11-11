@@ -19,6 +19,7 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 
 from PIL import Image
+from pptx_slide_order import ordered_slide_parts
 import production_gate
 import classroom_release as tx
 from lesson_context import resolve_lesson_context, _safe_project_path
@@ -58,15 +59,11 @@ def inspect_pptx(path, spec):
             raise ValueError('PPTX ZIP contains duplicate or corrupt entries')
         if '[Content_Types].xml' not in names or 'ppt/presentation.xml' not in names:
             raise ValueError('PPTX package metadata is missing')
-        slide_paths = sorted((n for n in names if re.fullmatch(r'ppt/slides/slide\d+\.xml', n)),
-                             key=lambda n: int(re.search(r'slide(\d+)', n).group(1)))
         presentation = ET.fromstring(package.read('ppt/presentation.xml'))
         size = presentation.find(f'{P}sldSz')
-        if size is None or not size.get('cx') or not size.get('cy') or abs(int(size.get('cx')) / int(size.get('cy')) - 16 / 9) > .01:
+        if size is None or not size.get('cx') or int(size.get('cy', '0')) <= 0 or abs(int(size.get('cx')) / int(size.get('cy')) - 16 / 9) > .01:
             raise ValueError('PPTX must use a 16:9 slide size')
-        slide_ids = presentation.findall(f'.//{P}sldId')
-        if not slide_paths or len(slide_paths) != len(slide_ids):
-            raise ValueError('PPTX slide inventory does not match presentation order')
+        slide_paths = ordered_slide_parts(package)
         expected_slides = spec.get('slides') if isinstance(spec, dict) else None
         if not isinstance(expected_slides, list) or len(expected_slides) != len(slide_paths):
             raise ValueError('Approved slide specification does not match PPTX slide count')

@@ -21,6 +21,10 @@ def check_governance(root):
                 failures.append(f'{name}: missing current scope marker {expected!r}')
         except OSError as error:
             failures.append(str(error))
+    for adapter in ('.cursorrules', '.windsurfrules'):
+        path = root / adapter
+        if not path.is_file() or path.read_text().strip() != 'Follow AGENTS.md and .codex/steering/agent-routing.md for project instructions.':
+            failures.append(f'{adapter}: must delegate to the canonical project instructions')
     native = check(root, 'native')
     failures.extend(native['missing'])
     return {'status': 'blocked' if failures else 'pass', 'failures': failures,

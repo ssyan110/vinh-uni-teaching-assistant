@@ -1,0 +1,63 @@
+{
+  "provider": "ChatGPT",
+  "status": "captured",
+  "lesson_keys": [
+    "boya-quasi-intermediate-i:lesson-12"
+  ],
+  "offering_id": "2026-fall",
+  "artifact_id": "y2-w15-l12",
+  "class_scope": "LT_01/LT_02/LT_03",
+  "conversation_url": "https://chatgpt.com/c/6aec54ee-4564-83ec-9b66-1bf185af98c1",
+  "captured_at": "2026-11-05T17:15:37.943515+07:00",
+  "adapted_at": "2026-11-05T17:23:08.062234+07:00",
+  "sources_verified": true,
+  "source_verification_scope": "Adopted evidence verified; rejected/inaccessible original citations recorded with limits in source-check, not claimed verified.",
+  "coverage_check": {
+    "student_copy": {
+      "path": "lessons/boya-quasi-intermediate-i/lesson-12/10-design/reviewed/y2-w15-l12-v01-review/student.md",
+      "sha256": "945d0cb1c3b9f988baf039f164b1589ffaebd3a4fe87df8c9f9b4f4bdf0fcfbd"
+    },
+    "lessons": {
+      "boya-quasi-intermediate-i:lesson-12": [
+        {
+          "requirement": "听懂并介绍分歧及先后决定",
+          "student_action": "按笔记重组一家人的选择变化",
+          "review_excerpt": "不同的想法 → 第一次决定 → 后来的变化 → 最后结果"
+        },
+        {
+          "requirement": "根据不同需要说明自己的决定",
+          "student_action": "比较双方理由并说明选择",
+          "review_excerpt": "如果你是“我”，你先选哪条路？说出一个考虑母亲的理由、一个考虑儿子的理由，再说明你的决定。"
+        },
+        {
+          "requirement": "回应同伴需要与一般口语准备",
+          "student_action": "形成共同安排并回应建议，条件改变后迁移",
+          "review_excerpt": "每人都要说出自己的理由及回应。再想一想：如果公园临时关闭，你们会怎样调整？"
+        }
+      ]
+    },
+    "user_requests": [],
+    "no_explicit_activity_requests": true,
+    "request_context": "用户要求完成二年级剩余各周OpenSlide审核稿，没有指定新增活动数或每课故事数；本稿按真实周次编排，W15保留课程基线的期末准备。"
+  },
+  "prompt": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-12/10-design/research/y2-w15-l12/v01/chatgpt-prompt.txt",
+    "sha256": "1b85b856de5371dde9a0b72988ec3bdca3670b1601af0455ce3c6f94e96e92dc"
+  },
+  "response": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-12/10-design/research/y2-w15-l12/v01/chatgpt-response.txt",
+    "sha256": "6572e968bf2484d4d9f20dc57bec751845633fa461110a7fdd350c33b17cf3db"
+  },
+  "sources": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-12/10-design/reviewed/y2-w15-l12-v01-review/source-check.md",
+    "sha256": "16242e50eef67ed0010bbd1df76dffe73ca18b5fd20460389b18bb798db78cc2"
+  },
+  "adaptation": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-12/10-design/reviewed/y2-w15-l12-v01-review/adaptation.md",
+    "sha256": "858741f56e2b60f6cbbba5064b7affe59cd0d1f04e1a47a4a02f815cf62da24a"
+  },
+  "review": {
+    "path": "lessons/boya-quasi-intermediate-i/lesson-12/10-design/reviewed/y2-w15-l12-v01-review/full-review.md",
+    "sha256": "5e5290a06fe7569eb18565c9124b75627508b2afec3294c26be8f90d53b042ac"
+  }
+}

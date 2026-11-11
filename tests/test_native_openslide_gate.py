@@ -39,6 +39,14 @@ class NativeOpenSlideGateTests(unittest.TestCase):
         self.assertEqual(result["status"], "ready")
         self.assertEqual(result["page_count"], 2)
         self.assertEqual(result["editable_text_boundary_count"], 2)
+        self.assertEqual(result["verification_scope"], "native_source_structure_only")
+        self.assertIn("reference_visual_fidelity", result["not_verified"])
+        self.assertIn("live_edit_drag_save_reopen", result["not_verified"])
+
+    def test_imported_iframe_blocks(self):
+        self.source.write_text("import Body from './Body';\n" + self.source.read_text())
+        (self.source.parent / "Body.tsx").write_text("export default () => <iframe />")
+        self.assertEqual(validate_native_openslide_source(self.output, self.deck_id)["status"], "blocked")
 
     def test_html_file_blocks_native_output(self) -> None:
         (self.source.parent / "embedded.html").write_text("<section>wrapped</section>", encoding="utf-8")

@@ -1,0 +1,102 @@
+{
+  "lesson_id": "lesson-02",
+  "lesson_number": 2,
+  "lesson_title": "真正的朋友",
+  "language": "简体中文",
+  "source": {
+    "pdf": "textbooks/boya-intermediate-i/source/raw/博雅汉语听说-中级冲刺篇I.pdf",
+    "textbook_page_range": {
+      "start": 17,
+      "end": 31
+    },
+    "source_pdf_page_range": {
+      "start": 28,
+      "end": 42
+    },
+    "audio_root": "textbooks/boya-intermediate-i/source/audio/lesson-02",
+    "qr_image": "textbooks/boya-intermediate-i/source/qr/captures/lesson-02.png"
+  },
+  "confirmed_sections": [
+    {
+      "section_id": "lesson-opening",
+      "title": "听说（一）",
+      "subsections": ["课前准备", "词语"],
+      "textbook_page": 17,
+      "source_pdf_page": 28,
+      "status": "confirmed_by_visual_check"
+    }
+  ],
+  "confirmed_content": [
+    {
+      "type": "lesson_title",
+      "text": "第2课 真正的朋友",
+      "textbook_page": 17,
+      "source_pdf_page": 28,
+      "status": "confirmed_by_visual_check"
+    },
+    {
+      "type": "vocabulary_preview",
+      "section": "词语",
+      "audio_label": "1-1",
+      "items": [
+        {"index": 1, "hanzi": "知音", "pinyin": "zhīyīn"},
+        {"index": 2, "hanzi": "知己", "pinyin": "zhījǐ"},
+        {"index": 3, "hanzi": "感叹", "pinyin": "gǎntàn"},
+        {"index": 4, "hanzi": "大多", "pinyin": "dàduō"},
+        {"index": 5, "hanzi": "可遇不可求", "pinyin": "kě yù bù kě qiú", "marked": true},
+        {"index": 6, "hanzi": "算得上", "pinyin": "suàndeshàng"},
+        {"index": 7, "hanzi": "蛮", "pinyin": "mán"},
+        {"index": 8, "hanzi": "品学兼优", "pinyin": "pǐnxué-jiānyōu", "marked": true},
+        {"index": 9, "hanzi": "排练", "pinyin": "páiliàn"},
+        {"index": 10, "hanzi": "不再", "pinyin": "bú zài"},
+        {"index": 11, "hanzi": "无非", "pinyin": "wúfēi"}
+      ],
+      "textbook_page": 17,
+      "source_pdf_page": 28,
+      "status": "partial_visual_extraction"
+    }
+  ],
+  "vocabulary": [],
+  "dialogues": [],
+  "grammar_patterns": [],
+  "exercises": [],
+  "culture_and_visual_prompts": [],
+  "audio": [
+    {"file": "audio/lesson-02/1-1.mp3", "track_label": "1-1", "duration_seconds": 63.869, "related_section": null, "status": "file_present_duration_checked"},
+    {"file": "audio/lesson-02/1-2.mp3", "track_label": "1-2", "duration_seconds": 106.632, "related_section": null, "status": "file_present_duration_checked"},
+    {"file": "audio/lesson-02/1-3.mp3", "track_label": "1-3", "duration_seconds": 52.297, "related_section": null, "status": "file_present_duration_checked"},
+    {"file": "audio/lesson-02/1-4.mp3", "track_label": "1-4", "duration_seconds": 54.387, "related_section": null, "status": "file_present_duration_checked"},
+    {"file": "audio/lesson-02/1-5.mp3", "track_label": "1-5", "duration_seconds": 41.796, "related_section": null, "status": "file_present_duration_checked"},
+    {"file": "audio/lesson-02/1-6.mp3", "track_label": "1-6", "duration_seconds": 202.684, "related_section": null, "status": "file_present_duration_checked"},
+    {"file": "audio/lesson-02/2-1.mp3", "track_label": "2-1", "duration_seconds": 56.895, "related_section": null, "status": "file_present_duration_checked"},
+    {"file": "audio/lesson-02/2-2.mp3", "track_label": "2-2", "duration_seconds": 92.186, "related_section": null, "status": "file_present_duration_checked"},
+    {"file": "audio/lesson-02/2-3.mp3", "track_label": "2-3", "duration_seconds": 55.171, "related_section": null, "status": "file_present_duration_checked"},
+    {"file": "audio/lesson-02/2-4.mp3", "track_label": "2-4", "duration_seconds": 56.451, "related_section": null, "status": "file_present_duration_checked"},
+    {"file": "audio/lesson-02/2-5.mp3", "track_label": "2-5", "duration_seconds": 50.051, "related_section": null, "status": "file_present_duration_checked"},
+    {"file": "audio/lesson-02/2-6.mp3", "track_label": "2-6", "duration_seconds": 200.255, "related_section": null, "status": "file_present_duration_checked"}
+  ],
+  "counts": {
+    "audio_files": 12,
+    "confirmed_sections": 1,
+    "confirmed_content_records": 2,
+    "vocabulary_records": 0,
+    "dialogue_records": 0,
+    "grammar_records": 0,
+    "exercise_records": 0
+  },
+  "source_checks": [
+    {"check": "pdf_exists", "status": "passed"},
+    {"check": "pdf_is_scanned_image_pdf", "status": "passed", "detail": "PDF text layer is empty; page images require OCR/visual review."},
+    {"check": "lesson_page_range_received", "status": "passed"},
+    {"check": "audio_inventory", "status": "passed", "detail": "12 MP3 files found; durations read with ffprobe."},
+    {"check": "audio_section_mapping", "status": "pending_review"}
+  ],
+  "uncertainties": [
+    {"field": "vocabulary", "status": "pending_review", "detail": "词性与教材释义尚未逐页 OCR/视觉核对。"},
+    {"field": "sections_after_page_17", "status": "pending_review", "detail": "第2课其余小节标题尚未完成逐页抽取。"},
+    {"field": "dialogues_grammar_exercises", "status": "pending_review", "detail": "正文、语法/句型、练习题干与答案关系尚未完成抽取。"},
+    {"field": "audio_related_section", "status": "pending_review", "detail": "文件名已确认，尚未将每个音轨与教材小节逐一对应。"},
+    {"field": "translation", "status": "not_started", "detail": "本阶段不填未经确认的越南文释义。"}
+  ],
+  "extraction_status": "snapshot_saved_continue_ocr"
+}

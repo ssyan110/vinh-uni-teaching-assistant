@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from lesson_context import LessonContextError, _safe_project_path, resolve_lesson_context
-from production_gate import check_content_approval
+from production_gate import check_content_approval, validate_native_openslide_source
 from validate_lesson_identity import validate as validate_lesson_identity
 from workflow_integrity import sha256
 import online_ppt_release
@@ -203,6 +203,29 @@ def lesson_readiness(root: Path, entry: dict, book: dict, workspace: dict, offer
     scoped_decks = [deck for deck in workspace.get("html_decks", [])
                     if deck.get("offering_id") == offering and key in deck.get("lesson_keys", [])
                     and isinstance(deck.get("approval_records"), dict)]
+    for deck in workspace.get("native_decks", []):
+        if deck.get("offering_id") != offering or key not in deck.get("lesson_keys", []):
+            continue
+        workspace_root = local_path(root, workspace["workspace"])
+        source = local_path(root, deck["source"])
+        if source != workspace_root / "slides" / deck["id"]:
+            raise ValueError("实体课件登记路径与课件编号不一致")
+        native = validate_native_openslide_source(workspace_root, deck["id"])
+        index = (source / "index.tsx").relative_to(root).as_posix()
+        reasons = native["blockers"]
+        historical_ids = reasons == ["native React source has no stable page IDs named <artifact-id>-<two-digit-page>"]
+        if historical_ids:
+            detail = "历史原生课件已登记。请在工作区核对页数及播放情况。"
+        elif not reasons:
+            detail = f"已登记原生源文件，共 {native['page_count']} 页。课堂播放、保存和交付需另行核验。"
+        else:
+            detail = "课件源文件核验未通过。"
+        available = (source / "index.tsx").is_file()
+        checks.append(check_row("native:" + deck["id"], deck["title"],
+            "recorded" if historical_ids or not reasons else "pending", detail, paths=[index] if available else []))
+        checks[-1]["reasons"] = reasons
+        if available:
+            result["materials"].append(dict(label=deck["title"], path=index, kind="native_draft", current=False, offering_match=True))
     completion = book.get("completion_record") or {}
     # shortcut: unscoped completion records predate offerings and belong to 2026-fall; upgrade when migrated with evidence.
     if completion.get("status") == "completed_by_adam" and completion.get("offering_id", "2026-fall") == offering:
@@ -212,7 +235,8 @@ def lesson_readiness(root: Path, entry: dict, book: dict, workspace: dict, offer
                 f"{completion.get('confirmed_by', 'Adam')} 于 {completion.get('confirmed_at', '已登记日期')} 确认完成。保留该决定，不重新建立历史待办；本页未重新检查成品。",
                 paths=[evidence.relative_to(root).as_posix()]))
             if not scoped_online and not scoped_decks:
-                result.update(status="historical", pending_count=0)
+                pending = sum(row["status"] in {"unknown", "pending"} for row in checks)
+                result.update(status="needs_attention" if pending else "historical", pending_count=pending)
                 return result
     source = local_path(root, (context.source_root / "source-manifest.json").relative_to(root).as_posix())
     if entry.get("source_manifest"):

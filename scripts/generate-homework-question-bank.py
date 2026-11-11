@@ -81,6 +81,8 @@ def item(qid: str, lesson_id: str, source: str, skill: str, bloom: str, mode: st
 def build_bank(data: Dict[str, Any]) -> Dict[str, Any]:
     meta = data.get("metadata", {})
     lesson_id = meta.get("lesson_id") or data.get("lesson_list", [{}])[0].get("lesson_id", "lesson-unknown")
+    if lesson_id != "lesson-01" or any(row.get("lesson_id") != lesson_id for row in data.get("lesson_list", [])):
+        raise ValueError("The classic homework template supports only Book 1 lesson-01")
     lesson_title = data.get("lesson_list", [{}])[0].get("lesson_title", "")
     vocabs = vocab_items(data)
     texts = text_items(data)
@@ -281,7 +283,11 @@ def main() -> None:
     parser.add_argument("--output-dir", required=True, help="Output directory for question bank")
     args = parser.parse_args()
 
-    data = load_lesson(Path(args.input))
+    source = Path(args.input).resolve()
+    supported = Path(__file__).resolve().parents[1] / "output/book-1/lesson-01/database/vp_lesson_01_database.json"
+    if source != supported:
+        parser.error("This classic template requires output/book-1/lesson-01/database/vp_lesson_01_database.json")
+    data = load_lesson(source)
     bank = build_bank(data)
     write_outputs(bank, Path(args.output_dir))
     m = bank["metadata"]

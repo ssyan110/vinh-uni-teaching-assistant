@@ -108,6 +108,37 @@ def check_assessment_audio(root, exam_id, output_dir, offering_id=None, lesson_k
     return result
 
 
+def assessment_registers(root):
+    registers = []
+    # Existing registers live beside a textbook. A book used in multiple terms
+    # can also own separate course/offerings/<term>/<textbook> registers.
+    locations = list((root / "lessons").glob("*/assessment-management.json"))
+    locations.extend((root / "course/offerings").glob("*/*/assessment-management.json"))
+    for path in sorted(locations):
+        management = json.loads(safe_path(root, path).read_text())
+        term = management.get("offering_id")
+        term_scoped = path.is_relative_to(root / "course/offerings")
+        if (management.get("textbook_id") != path.parent.name or not term
+                or term_scoped and path.parent.parent.name != term
+                or not isinstance(management.get("exams"), list)):
+            raise ValueError(f"Invalid assessment register: {path.relative_to(root)}")
+        registers.append(management)
+    if not registers:
+        raise ValueError("No textbook assessment register available")
+    return registers
+
+
+def registered_exam(root, exam_id, offering_id):
+    if not exam_id or not offering_id:
+        raise ValueError("Explicit exam ID and offering ID are required")
+    matches = [(register, exam) for register in assessment_registers(root)
+               if register["offering_id"] == offering_id
+               for exam in register["exams"] if exam.get("exam_id") == exam_id]
+    if len(matches) != 1:
+        raise ValueError("Exam must resolve uniquely within the requested offering")
+    return matches[0]
+
+
 def check_current_assessment_audio(root, exam_id, output_dir, offering_id=None, lesson_key=None):
     """Validate registered, approved inputs for isolated technical audio review.
 
@@ -124,18 +155,14 @@ def check_current_assessment_audio(root, exam_id, output_dir, offering_id=None, 
             raise ValueError("project root must be a specific existing workspace")
         if lesson_key is not None:
             raise ValueError("lesson_key is not an exam identity")
-        management = json.loads(safe_path(root, "lessons/boya-elementary-i/assessment-management.json").read_text())
-        exam_id = exam_id or management.get("current_review_exam_id")
-        result["exam_id"] = exam_id
-        exams = [x for x in management["exams"] if x["exam_id"] == exam_id]
-        if not exam_id or len(exams) != 1:
-            raise ValueError("exam must have a unique registered identity")
-        exam = exams[0]
+        management, exam = registered_exam(root, exam_id, offering_id)
         if any(word in exam.get("status", "").upper() for word in ("HISTORICAL", "SUPERSEDED")):
             raise ValueError("historical exam requires the explicit legacy repair route")
-        if offering_id is not None and offering_id != management["offering_id"]:
-            raise ValueError("offering mismatch")
-        base = safe_path(root, exam["directory"])
+        if exam.get("content_approved") is False:
+            raise ValueError("Registered exam content is pending approval; audio review requires the version-bound content-approval.json")
+        base = safe_path(root, exam.get("current_version_directory", exam["directory"]))
+        if not base.is_relative_to(safe_path(root, exam["directory"])):
+            raise ValueError("Current exam version is outside its registered directory")
         allowed = (root / "lessons" / management["textbook_id"],
                    root / "course" / "offerings" / management["offering_id"])
         if not any(base.is_relative_to(p) and base != p for p in allowed):
@@ -164,7 +191,7 @@ def check_current_assessment_audio(root, exam_id, output_dir, offering_id=None, 
         items = json.loads(safe_path(root, base / "items.json").read_text())
         audio = json.loads(safe_path(root, base / "audio-manifest.json").read_text())
         clips = audio if isinstance(audio, list) else audio["clips"]
-        if (items.get("assessment_id") != exam_id or items.get("offering_id") != management["offering_id"]
+        if (items.get("assessment_id", items.get("exam_id")) != exam_id or items.get("offering_id") != management["offering_id"]
                 or items.get("cohort") != management["cohort"]):
             raise ValueError("assessment input identity mismatch")
         keys = exam["lesson_keys"]
@@ -173,7 +200,11 @@ def check_current_assessment_audio(root, exam_id, output_dir, offering_id=None, 
         if any(not k.startswith(management["textbook_id"] + ":lesson-") for k in keys):
             raise ValueError("assessment textbook mismatch")
         questions = items["items"]
-        numbers = [q["number"] for q in questions]
+        numbers = [q.get("number", n) for n, q in enumerate(questions, 1)]
+        question_ids = [q.get("id", n) for q, n in zip(questions, numbers)]
+        by_id = dict(zip(question_ids, numbers))
+        if len(by_id) != len(questions):
+            raise ValueError("Duplicate question ID")
         if len(questions) != exam["question_count"] or sorted(numbers) != list(range(1, len(questions) + 1)):
             raise ValueError("question identity/count mismatch")
         audio_ids = [c["audio_id"] for c in clips]
@@ -181,17 +212,20 @@ def check_current_assessment_audio(root, exam_id, output_dir, offering_id=None, 
             raise ValueError("audio identity/count mismatch")
         mapped = []
         for clip in clips:
-            path = safe_path(root, base / clip["file"])
+            file_name = Path(clip["file"])
+            raw = file_name if file_name.is_relative_to(base.relative_to(root)) else base / file_name
+            path = safe_path(root, raw)
             if path.parent != base / "audio" or digest(path) != clip["sha256"]:
                 raise ValueError("audio hash/path mismatch")
-            if not clip.get("transcript") and not clip.get("source_text"):
+            if not any(clip.get(k) for k in ("transcript", "source_text", "script")):
                 raise ValueError("audio transcript is missing")
             linked = [q for q in questions if q["audio_id"] == clip["audio_id"]]
-            expected_ids = [q.get("id", q["number"]) for q in linked]
+            expected_ids = [qid for q, qid in zip(questions, question_ids) if q["audio_id"] == clip["audio_id"]]
             if not linked or clip["question_ids"] != expected_ids:
                 raise ValueError("audio/question mapping mismatch")
-            mapped.extend(q["number"] for q in linked)
-        if sorted(mapped) != sorted(numbers) or any(q["lesson_key"] not in keys for q in questions):
+            mapped.extend(by_id[qid] for qid in expected_ids)
+        scopes = [q.get("lesson_keys", [q.get("lesson_key")]) for q in questions]
+        if sorted(mapped) != sorted(numbers) or any(not isinstance(scope, list) or not scope or not set(scope).issubset(keys) for scope in scopes):
             raise ValueError("question coverage/scope mismatch")
         result.update(output_dir=str(target), input_hashes=hashes, lesson_keys=keys,
                       offering_id=management["offering_id"], audio_count=len(clips),

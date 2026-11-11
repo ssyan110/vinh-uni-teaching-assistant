@@ -1,0 +1,29 @@
+{
+  "readaloud_pages": 1,
+  "key_pages": 1,
+  "script_text_normalized_match": true,
+  "readaloud_layout": [
+    {
+      "page": 1,
+      "scale": 1.0,
+      "spare_height_pt": 294.9000549316406
+    }
+  ],
+  "key_scale": 1.0,
+  "fonts": [
+    {
+      "name": "Times-Roman",
+      "embedded": false
+    },
+    {
+      "name": "Droid Sans Fallback Regular",
+      "embedded": true
+    },
+    {
+      "name": "Times New Roman Regular",
+      "embedded": true
+    }
+  ],
+  "visual_inspection": "All script and answer-key pages rendered and inspected: readable Chinese, no clipping, overlap, missing glyphs or blank pages.",
+  "font_note": "Chinese fallback and Times New Roman body embedded; ASCII footer uses standard PDF Times-Roman."
+}

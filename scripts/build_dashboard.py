@@ -10,7 +10,7 @@ from datetime import date
 from pathlib import Path
 from typing import Any
 
-from production_gate import check as check_production_gate
+from production_gate import check as check_production_gate, is_approved_status
 from validate_lesson_identity import validate as validate_lesson_identity
 from dashboard_context import load_dashboard_context
 from lesson_readiness import build_readiness
@@ -101,7 +101,7 @@ def parse_lesson_catalog() -> dict[int, dict[str, Any]]:
 
 
 def contains_approval(value: Any) -> bool:
-    return isinstance(value, str) and "approved" in value.lower()
+    return is_approved_status(value)
 
 
 def path_if_exists(path: str | None) -> str | None:

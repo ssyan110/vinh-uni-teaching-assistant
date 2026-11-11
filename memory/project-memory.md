@@ -1,6 +1,16 @@
 # AI Teaching Material System Project Memory
 
-This file is durable project context for AI agents. Read it after `AGENTS.md` and before doing non-trivial work.
+This file is supporting project context, not current artifact authority. Read it when relevant; `AGENTS.md`, the canonical workflow contract and applicable artifact/course requirements govern.
+
+## Current presentation decisions — 2026-11-03 cleanup
+
+- Online pre-study: editable PPTX; see `docs/workflow/online-pptx-lifecycle.md`. Main student content in new/revised online decks is at least 25 pt; auxiliary labels follow the applicable course minimum.
+- New/revised in-person decks: native React OpenSlide in the shared workspace, with directly editable text and individually draggable elements; verify save/reopen persistence on every page. No HTML wrappers or automatic classroom PPTX backup.
+- Reuse the confirmed course/format style. No routine style-choice or online/classroom-boundary reconfirmation. Specific content approval remains mandatory before visual production.
+- Use `.codex/steering/agent-routing.md`; Kiro is retired. Project audits do not authorize rewriting approved lesson artifacts.
+- Historical rules below describe the classic HTML/pinyin system only. They do not override current format, language, palette, closing-page, image-provider or approval requirements.
+
+## Historical classic-system memory (retained for provenance)
 
 ## Harness Engineering Default
 
@@ -9,16 +19,16 @@ Adam added this because he has had to repeat the same instructions to Codex too 
 For this project, use harness engineering by default:
 
 - Define the artifact under work and its success gate before editing.
-- Load project-local context proportional to the task. For small existing-output edits, read `AGENTS.md`, affected files, and the one relevant workflow doc. For structural/generator work, read `.kiro/skills/harness-engineering/SKILL.md`, `.kiro/steering/`, relevant `.kiro/skills`, and project docs.
+- Load project-local context proportional to the task. For small existing-output edits, read `AGENTS.md`, affected files, and the one relevant workflow doc. For structural/generator work, read `.codex/skills/harness-engineering/SKILL.md`, `.codex/steering/`, relevant `.kiro/skills`, and project docs.
 - Use existing scripts, lesson templates, output folders, presenter patterns, and validation routines.
 - Verify with concrete checks scaled to the change: single-slide screenshot for title/wording/layout edits; asset manifest + asset QA plus affected-slide screenshot for image edits; pipeline/data validation and broader visual QA only for new/regenerated lessons or structural changes; PDF export only after Adam confirms finalization.
 - Inspect outputs, logs, screenshots, and diffs before saying work is done.
 - When Adam says a preference should persist, update repo-local files and cross-tool rules so future agents do not depend on chat history.
 - Scale the workflow to the edit. Small edits to existing generated lessons, such as one slide title, wording, spacing, or 1-2 image swaps, should patch the affected output directly and run narrow checks. Do not regenerate a whole lesson or sync every doc unless the change is reusable, structural, or explicitly requested as a durable rule.
 
-## Current High-Value Project Rules
+## Historical high-value rules
 
-- Huashu Design is the slide engine. HTML presenter is primary. No PPTX workflow unless Adam explicitly changes this rule.
+- Superseded format decision: the classic system used Huashu HTML and excluded PPTX. Current online PPTX/native OpenSlide routing above replaces that decision.
 - Vietnamese is used for instructions and labels; Simplified Chinese is used for target learning content; pinyin supports pronunciation.
 - Steps 1-8 can be automated before teacher review. Steps 9-18 require teacher approval.
 - Lesson 01 is the canonical template for regular lessons.
@@ -28,7 +38,7 @@ For this project, use harness engineering by default:
 - Clean PDF backups are finalization artifacts; ask Adam before exporting them.
 - **Pinyin course (approved 2026-06-04; template updated 2026-06-05):** 6 independent lessons from AI Mandarin (`Pinyin lessons/`). NOT from 漢語教程. Full spec: `docs/pinyin-lesson-database-spec.md`. Pipeline config: `scripts/pipeline/configs/pinyin.json` v2.0.0. Output path: `output/pinyin/pinyin-{01-06}/`.
 - **Pinyin slide baseline:** Future pinyin lessons reuse `output/pinyin/pinyin-01` as the pinyin-course template instead of rebuilding from scratch. Keep its cover, objective, divider, concept, tone, vocabulary, flashcard, practice, appendix/input setup, and closing visual language; swap lesson-specific text/content/images. Pinyin covers use the Lesson 1 layout: `PINYIN N · 拼音第N课`, `pīn/yīn` above `拼音`, and learned pinyin sounds/rules appear as grouped rounded chips in the subtitle slot. Increase spacing between sound tokens and wrap chips to a second line when needed. Pinyin chart and chart-based practice slides have no body title; maximize the chart within the slide safe area, keep equal column widths, and reuse the same chart table layout for tone-marked practice. For `j/q/x + ü`, display written forms `ju/qu/xu` under the `ü` column because the spelling drops the two dots but the sound is still `ü`. Pinyin closing slides use the `下课` visual composition from `/Users/ssyan110/Downloads/Mandarin_Pinyin_Foundations.pptx` (mint classroom background, large rounded white card, students leaving through an open classroom door) while keeping the lesson's original text: `下课`, `Bạn có câu hỏi gì không?`, and `Bài tiếp theo: Pinyin N`.
-- **Formal-course design selection (approved 2026-07-11):** Before creating any new formal course slide/deck, including regular textbook and Pinyin lessons, ask Adam to choose: **Design Option 1 — Original Course** (the source course's canonical template: Lesson 01 / Lesson 10 cover language for regular lessons, Pinyin Lesson 1 for Pinyin) or **Design Option 2 — Coral Studio** (warm paper, coral, and indigo system). Both preserve source content, layout positions, interactions, and teaching-template rules. Pinyin Coral Studio reference: `output/pinyin/pinyin-01/design-prototypes/coral-studio-full-deck/slides/index.html`. Never silently default to the previously used option.
+- **Formal-course design selection (approved 2026-07-11):** The historical selection offered: **Design Option 1 — Original Course** (the source course's canonical template: Lesson 01 / Lesson 10 cover language for regular lessons, Pinyin Lesson 1 for Pinyin) or **Design Option 2 — Coral Studio** (warm paper, coral, and indigo system). Both preserve source content, layout positions, interactions, and teaching-template rules. Pinyin Coral Studio reference: `output/pinyin/pinyin-01/design-prototypes/coral-studio-full-deck/slides/index.html`. This former per-deck choice gate is superseded by reuse of the confirmed course/format style.
 - **Pinyin wording:** Use `thanh điệu`, not `thanh điều`. Pinyin goal slides highlight taught initials/finals in bold red and adapt the goal text to the lesson, e.g. `Học 5 thanh điệu tiếng Trung`.
 - **Vocabulary grid balance:** Future pinyin `Từ vựng 1`, `Từ vựng 2`, etc. grids and future regular-lesson vocabulary overview/summary grids use the balanced 8-track layout for 1-8 cards with a 20px row gap / 14px column gap: 8 = 4 + 4, 7 = 4 + 3 centered, 6 = 4 + 2 under the inner columns, 5 = 4 + 1 centered, and 1-4 = one centered evenly spaced row.
 - **Pinyin vocabulary grid:** Future `Từ vựng 1`, `Từ vựng 2`, etc. grid slides keep only the top bar label and vocabulary grid. Do not add extra body descriptions like `Tập trung đọc...`.
@@ -39,5 +49,5 @@ For this project, use harness engineering by default:
 - Images are tracked as lesson data. VP databases should carry `image_role`, `image_prompt`, `image_file`, `image_reuse_from`, `image_status`, and `image_semantic_check`. Complete lessons must have `slides/assets/asset-manifest.json` and `exports/qa/asset-qa-report.json`.
 - New lesson generation uses blank placeholder image files first. Use Chrome/ChatGPT contact sheets or targeted replacement only when Adam asks for real images.
 - **Vocabulary image generation preference (approved 2026-06-11):** Use Google Chrome + ChatGPT for real lesson vocabulary image generation. Do not use ChatGPT Atlas for this workflow. Do not use local/scripted/SVG fallback images for vocabulary assets unless Adam explicitly asks for that exact fallback; if Chrome/ChatGPT generation or download is blocked, stop and report the blocker.
-- **Pinyin vocabulary image batches (approved 2026-06-11):** Use `.kiro/skills/pinyin-vocab-contact-sheet-images/SKILL.md`. Default to Google Chrome + ChatGPT, generate one big contact sheet for the whole vocabulary batch, save it under `exports/qa/generated-vocab-source/`, crop it with `npm run assets:crop-contact-sheet`, then run asset QA plus screenshot/contact-sheet visual QA. Do not generate pinyin vocabulary images one by one unless Adam explicitly asks.
+- **Pinyin vocabulary image batches (approved 2026-06-11):** Use `.codex/skills/pinyin-vocab-contact-sheet-images/SKILL.md`. Default to Google Chrome + ChatGPT, generate one big contact sheet for the whole vocabulary batch, save it under `exports/qa/generated-vocab-source/`, crop it with `npm run assets:crop-contact-sheet`, then run asset QA plus screenshot/contact-sheet visual QA. Do not generate pinyin vocabulary images one by one unless Adam explicitly asks.
 - Use `npm run assets:manifest -- output/book-1/lesson-XX`, `npm run assets:qa -- output/book-1/lesson-XX`, `npm run assets:replace -- --lesson output/book-1/lesson-XX --record V001 --image /path/to/new.png`, and `npm run assets:crop-contact-sheet -- --lesson output/pinyin/pinyin-XX --sheet /path/to/sheet.png --records V001,V002` for image workflows.
