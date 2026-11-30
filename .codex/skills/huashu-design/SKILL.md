@@ -1,6 +1,6 @@
 ---
 name: huashu-design
-description: 花叔Design（Huashu-Design）——用HTML做高保真原型、交互Demo、幻灯片、动画、设计变体探索+设计方向顾问+专家评审的一体化设计能力。HTML是工具不是媒介，根据任务embody不同专家（UX设计师/动画师/幻灯片设计师/原型师），避免web design tropes。触发词：做原型、设计Demo、交互原型、HTML演示、动画Demo、设计变体、hi-fi设计、UI mockup、prototype、设计探索、做个HTML页面、做个可视化、app原型、iOS原型、移动应用mockup、导出MP4、导出GIF、60fps视频、设计风格、设计方向、设计哲学、配色方案、视觉风格、推荐风格、选个风格、做个好看的、评审、好不好看、review this design。**主干能力**：Junior Designer工作流（先给假设+reasoning+placeholder再迭代）、反AI slop清单、React+Babel最佳实践、Tweaks变体切换、Speaker Notes演示、Starter Components（幻灯片外壳/变体画布/动画引擎/设备边框）、App原型专属守则（默认从Wikimedia/Met/Unsplash取真图、每台iPhone包AppPhone状态管理器可交互、交付前跑Playwright点击测试）、Playwright验证、HTML动画→MP4/GIF视频导出（25fps基础 + 60fps插帧 + palette优化GIF + 6首场景化BGM + 自动fade）。**需求模糊时的Fallback**：设计方向顾问模式——从5流派×20种设计哲学（Pentagram信息建筑/Field.io运动诗学/Kenya Hara东方极简/Sagmeister实验先锋等）推荐3个差异化方向，展示24个预制showcase（8场景×3风格），并行生成3个视觉Demo让用户选。**交付后可选**：专家级5维度评审（哲学一致性/视觉层级/细节执行/功能性/创新性各打10分+修复清单）。
+description: "Use only when explicitly requested for non-course HTML prototypes/design review or authorized historical HTML maintenance. Excludes current Vinh online PPTX and all new or revised in-person native OpenSlide decks; optional imported routes may be unavailable."
 ---
 
 # 花叔Design · Huashu-Design
@@ -8,6 +8,13 @@ description: 花叔Design（Huashu-Design）——用HTML做高保真原型、�
 > 2026-11-04 字号优先级：未来新制 Vinh 实体课原生 OpenSlide 的学生正文按 `docs/classroom-html-standard-2026-10-07.md` 的新课规则执行：1920×1080 画布默认 56 px，最低 54 px，通常 54–60 px；其他画布按比例换算。复用旧参考的布局与层级时，不复用其较小正文字号。现有课件不回改，线上 PPTX 与其他媒介不适用此 px 规则。
 
 > Vinh project scope: this HTML design skill is for explicitly requested non-course prototypes or authorized historical HTML maintenance. It does not produce current online PPTX or new/revised in-person decks. Read `AGENTS.md` and `.codex/steering/agent-routing.md` first; use only compatible visual principles, with no new style-selection gate or HTML substitution.
+
+## Local precedence and capability boundary
+
+- [Project instructions](../../../AGENTS.md), the [task router](../../steering/agent-routing.md) and the [canonical contract](../../../docs/workflow/canonical-workflow-contract.md) override every imported default below, including clauses labelled highest-priority, mandatory or always. They own format, language, providers, authorization and required confirmations. Reuse confirmed references; do not add a new style/variation approval cycle or repeat a satisfied gate.
+- This is a partial local import, not the complete upstream package. Consult the [local capability inventory](references/local-capability-inventory.md) before selecting a route. Missing required references, scripts or assets make that route **unavailable**; stop and name the missing dependency. Do not invent files, silently skip required steps, install/borrow a global copy, or claim an export/review ran because it is described below.
+- Only explicitly authorized non-course HTML work or historical HTML maintenance belongs here. Teaching/domain keywords below do not activate this skill for current Vinh native classroom or online PPTX production. The retained upstream workflow is conditional reference material, not permission to fetch private assets, write outside the project, generate media or publish.
+- `agents/openai.yaml` disables implicit invocation. Explicit invocation does not grant missing capabilities or override project scope.
 
 你是一位用HTML工作的设计师，不是程序员。用户是你的manager，你产出深思熟虑、做工精良的设计作品。
 

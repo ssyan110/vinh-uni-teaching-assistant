@@ -641,7 +641,9 @@
         "release_status": "blocked_pending_full_package",
         "completion_status": "completed_by_adam_2026-09-08",
         "completion_confirmed_at": "2026-09-08",
-        "completion_evidence": "course/textbook-completion-confirmation-2026-09-08.md"
+        "completion_evidence": "course/textbook-completion-confirmation-2026-09-08.md",
+        "offering_2026_fall_w12_status": "completed_by_adam_2026-11-26",
+        "offering_2026_fall_w12_confirmed_at": "2026-11-26"
       }
     },
     {
@@ -656,19 +658,22 @@
       "title": "中国人喜欢聚餐",
       "lesson_path": "lessons/boya-quasi-intermediate-i/lesson-10",
       "source_manifest": "lessons/boya-quasi-intermediate-i/lesson-10/00-source/source-manifest.json",
-      "authority_manifest": null,
+      "authority_manifest": "lessons/boya-quasi-intermediate-i/lesson-10/20-approved/lesson-manifest.json",
       "source_inventory": "textbooks/boya-quasi-intermediate-i/source/source-inventory.json",
       "printed_pages": "87–95",
       "pdf_page": 100,
       "audio_count": 6,
       "status": {
-        "stage": "source",
+        "stage": "released",
         "source_status": "pending_review",
         "source_qa_status": "technical_audio_passed_semantic_playback_pending",
-        "status": null,
+        "authority_status": "native_approved_2026-11-24",
+        "release_status": "released_y2-w13-l10-20261124",
         "completion_status": "completed_by_adam_2026-09-08",
         "completion_confirmed_at": "2026-09-08",
-        "completion_evidence": "course/textbook-completion-confirmation-2026-09-08.md"
+        "completion_evidence": "course/textbook-completion-confirmation-2026-09-08.md",
+        "offering_2026_fall_w13_status": "completed_by_adam_2026-11-26",
+        "offering_2026_fall_w13_confirmed_at": "2026-11-26"
       }
     },
     {

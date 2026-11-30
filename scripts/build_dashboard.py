@@ -10,6 +10,8 @@ from datetime import date
 from pathlib import Path
 from typing import Any
 
+from textbook_database_routes import read_canonical_source
+
 from production_gate import check as check_production_gate, is_approved_status
 from validate_lesson_identity import validate as validate_lesson_identity
 from dashboard_context import load_dashboard_context
@@ -48,6 +50,15 @@ GATE_DEFINITIONS = [
 
 
 def read_json(path: Path) -> dict[str, Any] | None:
+    if path.name == "canonical-source.json":
+        try:
+            relative = path.relative_to(PROJECT_ROOT).parts
+        except ValueError:
+            relative = ()
+        if len(relative) == 5 and relative[0] == "lessons" and relative[3] == "00-source":
+            metadata = PROJECT_ROOT / "textbooks" / relative[1] / "textbook.json"
+            if metadata.is_file() and json.loads(metadata.read_text()).get("source_storage") == "sqlite_migrated_legacy":
+                return read_canonical_source(PROJECT_ROOT, f"{relative[1]}:{relative[2]}")
     if not path.is_file():
         return None
     return json.loads(path.read_text(encoding="utf-8"))

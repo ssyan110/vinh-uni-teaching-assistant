@@ -6,6 +6,8 @@
 
 先集中整本教材的来源、位置与不确定项，完成资料库检查和教师审核，再做单课审核稿。具体课次版本获批后才制作 storyboard、图片或 PPT；资料库审核、课次批准、技术检查、人工试听、课堂播放和发布分别记录。
 
+**既有用户定稿的限定修订（2026-11-19）：** 一、二年级已由 Adam 确认完成的教材或课件，按 `canonical-workflow-contract.md` 的既有成品路径先核对实际课堂 PPT、来源和本次所需事实；不为审阅或局部修订既有成品而先重复建整册库。旧完成确认仅在原范围有效；新内容的研究、逐版批准和制作检查不免除。新教材建库与本流程下的整库审核要求保持适用。
+
 ```text
 确认课程与教材
   → 盘点原始来源
@@ -26,6 +28,12 @@
 - 原教材／配套册 PDF、音频、QR 截图、OCR 和生成输入留在来源目录或有版本的 run staging。`source_inputs` 记录路径、类型、大小、SHA-256；数据库记录结构化摘录及来源页关系。
 - `source/derived/README.md` 记录主库、表和未结事项；历史版本仅作证据，不自动作为生成输入。
 - Book I 先例：`textbooks/boya-elementary-i/source/derived/README.md` 与其数据库核对记录采用单一 SQLite 主库、稳定课次键、来源页映射和状态记录。Book II 保留此结构，并补上活动、QR、音轨、逐页听力文本和参考答案等关系表；不要假设 Book I 已有这些扩展表。
+
+## SQLite 工程与跨学期路由
+
+数据库工程细则由 [Textbook SQLite architecture and operations](textbook-sqlite-architecture.md) 维护：每册一库、开课只引用教材、版本化增量迁移、只追加候选证据、事务／外键／唯一键、迁移前备份及恢复演练。运行 `python3 scripts/textbook_database_routes.py` 核对所有 offering，尚未建库的计划教材必须明确标记 `database_state: planned_unbuilt`，不得回退到其他册。
+
+旧 builder 的 `--replace` 仅适用于经批准的 staging 重建及证据迁移，不可直接重置已追加稽核记录的主库；新版本审阅包应使用共用 `scripts/textbook_sqlite.py` 工具的增量证据路径，而非固定范围的历史批次 importer。保留各册领域 schema 和既有待审状态，技术迁移不表示教学批准。
 
 ## 执行流程
 
@@ -68,6 +76,8 @@
 学生 PPT 的教材练习页依既定规则只显示教材练习／活动标记、教材印刷页码与适用 `Audio n-n`；不复制完整题目。原文和答案留在教师来源库中。
 
 ### 7. 审核、批准与后续制作
+
+**Book II 本次受托接续（2026-11-19，范围有限）：** Adam 明确委托 Hermes 分配子代理审核并决定进入下一阶段。本次来源风险复核、条件和证据以 [受托来源阶段决定](../../.agent/runs/book-ii-delegated-source-review-20261119/source-stage-decision.md) 为准；允许在未结项明确保留、不采用未校文本或未核答案的条件下，进入 `boya-elementary-ii:lesson-01` 的数据库派生内容审核稿准备；Adam 随后同日明确要求详细审阅第1课并同时进行第2–6课，故本次内容审阅准备范围扩大为第1–6课（见 [第1–6课当前授权与执行范围](../../.agent/runs/book-ii-lessons-01-06-detailed-review-20261119/scope.md)；前次决定保留原版本），无需再次逐项等待全册教师确认。这是本次源阶段接续的特定授权，不是全册逐字校定、教师批准状态变更、未写内容的批准或图片/PPTX制作授权；其他课次、具体内容批准和发布仍走各自门禁。原始 OCR 和数据库既有待审状态保留，不以本条批量通过。
 
 教师审核整库后，将更正连同来源、状态和版本写回 SQLite，重新导出并读回。未解决项保持 open。整库审核完成后才交付单课审核稿；其批准须绑定 `lesson_key`、版本、文件 hash、课件范围和证据，并通过 canonical scoped content-approval gate，方可制作视觉或 slides。技术通过不代表词义、例句、教学重点或课件获批。
 

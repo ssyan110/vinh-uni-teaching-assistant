@@ -29,7 +29,9 @@ Not every task uses every phase. `promote` and `release` are always separate fro
 
 ### Textbook source-library gate
 
-For textbook-wide or multi-lesson work, complete one source database per textbook and review it before lesson review copies, storyboards, or slides. SQLite is the sole structured master; spreadsheets and lesson copies are generated views. Keep raw sources, page mappings, hashes, provenance, unresolved findings, and review states traceable; distinguish database review from scoped lesson-content approval and technical checks from human listening or classroom playback. Follow `docs/workflow/boya-textbook-source-database.md` for extraction, schema coverage, audio checks, and review steps.
+For textbook-wide or multi-lesson work, complete one source database per textbook and review it before lesson review copies, storyboards, or slides. SQLite is the sole structured master; spreadsheets and lesson copies are generated views. Keep raw sources, page mappings, hashes, provenance, unresolved findings, and review states traceable; distinguish database review from scoped lesson-content approval and technical checks from human listening or classroom playback. Follow `docs/workflow/boya-textbook-source-database.md` for extraction, schema coverage, audio checks, and review steps. The explicitly delegated Book II source-stage transition recorded there on 2026-11-19 permits review-copy preparation only (Lessons 1–6 after Adam's same-day explicit extension), with unresolved items retained; this limited exception does not grant content, visual-production or release approval.
+
+**Existing user-finalized teaching materials, 2026-11-19:** For a bounded review or revision of already completed Year 1 or Year 2 materials, first inspect Adam's identified classroom PPT and its matching source and provenance as described in `docs/open-slide-workspace.md`. An existing user-confirmed textbook or deck completion remains valid in its original scope; do not require a new whole-book SQLite build and teacher review solely to inspect, reuse or prepare a scoped revision of that completed material. Identify and verify the specific source facts needed for each revision and preserve unresolved gaps. This does not waive the source-library workflow for a new textbook, broaden old approvals to new content, or waive current research, version-specific content approval, native-production and classroom QA gates.
 
 ## Artifact states
 
@@ -101,14 +103,14 @@ the identity rule above is the target and is not yet enforced by every script.
 
 ## Task routing
 
-Load only:
+Read the task router once and load only the applicable context:
 
-1. this contract
-2. the task router in `.codex/steering/agent-routing.md`
-3. one domain/artifact skill
-4. the lesson source or artifact manifest needed for the task
+1. This contract's common Identity, Run packet, Output safety, Gate semantics, Rule maintenance and Verification baseline sections for substantive work, including project/tool/application tasks. Its lesson-production and approval sections remain mandatory when that operation applies.
+2. The selected task route in `.codex/steering/agent-routing.md`; unchanged guidance already read in this task need not be fetched again.
+3. One applicable domain/artifact skill, plus scoped harness guidance when needed; no recursive loading of every skill/reference.
+4. The specific source/manifest entries and applicable `PROJECT_REQUIREMENTS.md` sections. Small corrections do not require the entire specification or package regeneration. Preserve version-specific decisions and all affected safety/approval rules.
 
-PPTX rules are not required for workflow, source-inventory, audio, classroom-tool, or requirements tasks.
+PPTX rules are not required for workflow, source-inventory, audio, classroom-tool, or requirements tasks. This selection does not waive the common execution/safety contract or the applicable artifact's gates. Default retrieval excludes run history, private data, archives, worktrees, dependencies and media; explicitly retrieve only the historical evidence actually needed.
 
 ## Human approval record
 

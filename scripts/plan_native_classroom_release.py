@@ -1,11 +1,58 @@
 """Read-only review plan for a registered, directly editable OpenSlide package."""
 import hashlib
 import json
+import math
+import re
 from pathlib import Path
 
 from lesson_context import resolve_lesson_context
 from production_gate import check_classroom_native_draft
 from workflow_integrity import material_files, portable_release_path_key, resolve_relative_path, sha256
+
+
+# Immutable pre-change packages retain their original candidate identities.
+# Any change to their bound files already invalidates the package or its manifest.
+PRE_PROJECTION_MANIFESTS = {
+    '311c2a384c807c6f43fc8102f8044b8c6bf79f60b2ecb63657434430319aa1f4',
+    'd797f5208bc53184373e0ece435b335dbd9ab66f70cd0c6c02c3e7f8b0322ec4',
+}
+
+
+def check_projection_page(expected, comparison):
+    page_id = expected['id']
+    role = expected.get('role')
+    if not isinstance(role, str) or not role.strip():
+        raise ValueError('Missing projection page role: ' + page_id)
+    text = expected['expected_text']
+    labels = [text] if isinstance(text, str) else text
+    if role != 'comic':
+        if role != 'route' and any(re.search(r'^(?:活动\s*[一二三四五六七八九十0-9-]+\s*[｜|·：:]?\s*)?看[图圖][說说]故事[一二0-9]*$', label) for label in labels):
+            raise ValueError('Check story page role against the activity map: ' + page_id)
+        return
+    m = comparison.get('story_projection', {})
+    fields = ('canvas_width', 'canvas_height', 'body_top', 'body_bottom', 'image_left', 'image_top',
+              'image_width', 'image_height', 'natural_width', 'natural_height')
+    if m.get('page_id') != page_id or any(type(m.get(k)) not in (int, float) or not math.isfinite(m[k]) for k in fields):
+        raise ValueError('Missing measured story projection: ' + page_id)
+    w, h, top, bottom, x, y, iw, ih, nw, nh = (m[k] for k in fields)
+    if not (w > 0 and h > 0 and 0 <= top < bottom <= h and iw > 0 and ih > 0 and nw > 0 and nh > 0):
+        raise ValueError('Invalid story projection dimensions: ' + page_id)
+    # Normalize to the existing canvas and footer safety rule. Allow render rounding.
+    tol = w / 1920 * 2
+    available_height = bottom - top - h * 64 / 1080
+    if m.get('body_text') != []:
+        raise ValueError('Story projection has extra body text: ' + page_id)
+    target_ratio = 16 / 9
+    if abs(iw / ih - target_ratio) > 0.015 or abs(nw / nh - target_ratio) > 0.015:
+        raise ValueError('Story image must be large, centered, uncropped and 16:9: ' + page_id)
+    safe_bottom = top + available_height
+    max_width = min(w - 2 * w * 64 / 1920, available_height * target_ratio)
+    if (m.get('object_fit') not in ('contain', 'fill', 'cover', 'scale-down')
+            or (m['object_fit'] == 'scale-down' and nw + tol < iw)
+            or abs(x + iw / 2 - w / 2) > tol or x < -tol or y < top - tol or y + ih > safe_bottom + tol
+            or abs((y - top) - (safe_bottom - y - ih)) > max(tol, available_height * 0.10)
+            or iw + tol < 0.90 * max_width):
+        raise ValueError('Story image must be large, centered, uncropped and 16:9: ' + page_id)
 
 
 def review_plan(root, deck_id):
@@ -117,6 +164,7 @@ def review_plan(root, deck_id):
         count = result['source_check']['page_count']
         if [p['id'] for p in qa['pages']] != result['source_check']['page_ids']:
             raise ValueError('QA must cover the exact ordered native page IDs')
+        check_projection = sha256(manifest_file) not in PRE_PROJECTION_MANIFESTS
         for page, expected in zip(qa['pages'], contract['pages']):
             if page.get('observed_text') != expected['expected_text'] or page.get('compared_reference_page') != expected['reference_page']:
                 raise ValueError('Observed page text or visual reference differs from reviewed contract')
@@ -125,6 +173,8 @@ def review_plan(root, deck_id):
             comparison = page.get('visual_comparison')
             if not isinstance(comparison, dict) or not isinstance(comparison.get('comparison'), str) or not comparison['comparison'].strip():
                 raise ValueError('Missing concrete visual reference comparison for ' + page['id'])
+            if check_projection:
+                check_projection_page(expected, comparison)
             renders = []
             for kind in ('reference_render', 'current_render'):
                 item = comparison.get(kind)

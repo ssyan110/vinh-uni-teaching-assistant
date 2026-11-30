@@ -1,6 +1,6 @@
 # 一年级周测整理与同步流程
 
-Adam 确认：2026-10-16。适用于本学期大学一年级 `2026-fall / boya-elementary-i`。每周制作、改题、改答案、调整 Section 或更换音频，都执行本流程。规则入口为 [AGENTS.md](../../AGENTS.md)，执行 skill 为 [boya-weekly-assessment](../../.agent/skills/boya-weekly-assessment/SKILL.md)。
+Adam 确认：2026-10-16。仅适用于本届大学一年级第一学期 `BOYA-LS-E1-Y1S1-2026F / 2026-fall / boya-elementary-i`，不作为其他册次或正式期中／期末考的通用流程。每周制作、改题、改答案、调整 Section 或更换音频，都执行本流程。规则入口为 [AGENTS.md](../../AGENTS.md)，执行 skill 为 [boya-weekly-assessment](../../.codex/skills/boya-weekly-assessment/SKILL.md)。本流程保留既有整理／同步授权的边界，不因修订 skill 而授权线上写入、删除、发布或语音合成；新合成普通话音频服从项目当前 Kokoro 规则，优先保留适用原音。
 
 ## 1. 确定本次测验与唯一现行版本
 

@@ -11,9 +11,12 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import sqlite3
 from datetime import datetime
 from pathlib import Path
 from typing import Any
+
+from textbook_database_routes import read_canonical_source, enforce_source_database
 
 from classroom_research_gate import check_classroom_research
 from blocker_contract import blocker_records, with_blocker_records
@@ -69,6 +72,15 @@ def project_path(relative_path: str) -> Path:
 
 
 def read_json(path: Path) -> dict[str, Any]:
+    if path.name == "canonical-source.json":
+        try:
+            relative = path.relative_to(PROJECT_ROOT).parts
+        except ValueError:
+            relative = ()
+        if len(relative) == 5 and relative[0] == "lessons" and relative[3] == "00-source":
+            metadata = PROJECT_ROOT / "textbooks" / relative[1] / "textbook.json"
+            if metadata.is_file() and json.loads(metadata.read_text()).get("source_storage") == "sqlite_migrated_legacy":
+                return read_canonical_source(PROJECT_ROOT, f"{relative[1]}:{relative[2]}")
     if not path.is_file():
         raise FileNotFoundError(path)
     return json.loads(path.read_text(encoding="utf-8"))
@@ -385,6 +397,7 @@ def check_content_approval(lesson_key: str | None, offering_id: str | None = Non
         if not lesson_key:
             raise ValueError("explicit lesson_key is required")
         context = resolve_lesson_context(PROJECT_ROOT, lesson_key, offering_id)
+        enforce_source_database(PROJECT_ROOT, lesson_key, context.offering_id)
         design = context.design_root
         scoped = approval_record is not None or artifact_scope is not None or artifact_id is not None or class_scope is not None
         if scoped:
@@ -452,7 +465,7 @@ def check_content_approval(lesson_key: str | None, offering_id: str | None = Non
             raise ValueError("independent human approval evidence is required")
         if sha256(evidence) != record.get("evidence_sha256") or not evidence.read_text(encoding="utf-8").strip():
             raise ValueError("human approval evidence is empty or changed")
-    except (ValueError, TypeError, OSError, LessonContextError) as error:
+    except (ValueError, TypeError, OSError, LessonContextError, sqlite3.Error) as error:
         blockers.append(f"content approval required: {error}")
     # Hash checks above bind an unchanged pre-rule approval; no retrospective research.
     research_required = artifact_scope == "classroom" and (bool(blockers) or requires_classroom_research(approved_at))

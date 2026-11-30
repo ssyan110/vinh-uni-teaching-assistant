@@ -3,6 +3,8 @@
 import json
 from pathlib import Path
 from check_project_readiness import check
+from check_agent_context import check_context
+from textbook_database_routes import audit as audit_database_routes
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -25,11 +27,20 @@ def check_governance(root):
         path = root / adapter
         if not path.is_file() or path.read_text().strip() != 'Follow AGENTS.md and .codex/steering/agent-routing.md for project instructions.':
             failures.append(f'{adapter}: must delegate to the canonical project instructions')
+    context = check_context(root)
+    failures.extend('agent context: ' + item for item in context['failures'])
     native = check(root, 'native')
     failures.extend(native['missing'])
+    try:
+        database_routes = audit_database_routes(root)
+        failures.extend(f"textbook database route: {item['offering_id']}/{item['textbook_id']}: {item['error']}" for item in database_routes['errors'])
+    except (OSError, ValueError) as error:
+        failures.append(f'textbook database route audit failed: {error}')
     return {'status': 'blocked' if failures else 'pass', 'failures': failures,
+            'context_warnings': context['warnings'],
+            'context_links_checked': context['links_checked'],
             'write_performed': False, 'production_authorized': False,
-            'scope': 'routing markers and workspace registry; capability, content, visual and release checks remain separate'}
+            'scope': 'routing markers, selected owner/skill links and IDs, advisory context sizes, workspace registry and database routing; semantic parity, scoped production, content, live visual and release checks remain separate'}
 
 if __name__ == '__main__':
     result = check_governance(ROOT)

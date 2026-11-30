@@ -38,7 +38,7 @@ class NativePackageTests(unittest.TestCase):
         reference = dict(evidence('reference.txt'), page=1)
         contract = design / 'contract.json'
         f.write(contract, dict(deck_id=self.deck, lesson_keys=[self.key], reviewed_copies={f.rel(reviewed): sha256(reviewed)},
-                               pages=[dict(id='synthetic-deck-01', expected_text='Fixture', reference_page=reference)]))
+                               pages=[dict(id='synthetic-deck-01', role='activity', expected_text='Fixture', reference_page=reference)]))
         self.qa = dict(scope, page_contract_sha256=sha256(contract), deck_files=self.inventory, verified_thumbnail_count=1, registered_page_count=1,
                        registration_evidence=evidence('registration.txt'), pages=[dict(id='synthetic-deck-01',
                        observed_text="Fixture", compared_reference_page=reference, text_edited=True, object_dragged=True, saved_reopened=True, visual_review=True, played=True,
@@ -94,6 +94,36 @@ class NativePackageTests(unittest.TestCase):
         self.assertEqual(self.plan()['status'], 'ready_for_human_review')
         (self.root / current['path']).write_text('changed after review')
         self.assertEqual(self.plan()['status'], 'blocked')
+
+    def test_story_projection_blocks_sidebars_even_if_copy_and_screenshots_match(self):
+        contract_path = self.root / self.spec['page_contract']['path']
+        contract = json.loads(contract_path.read_bytes())
+        contract['pages'][0].update(role='comic', expected_text=['活动4｜看图说故事一', '谁先行动？'])
+        self.f.write(contract_path, contract)
+        self.spec['page_contract']['sha256'] = self.qa['page_contract_sha256'] = sha256(contract_path)
+        row = self.qa['pages'][0]
+        row['observed_text'] = contract['pages'][0]['expected_text']
+        check = row['visual_comparison']
+        self.save_qa()
+        self.assertIn('Missing measured story', str(self.plan()['blockers']))
+        measure = dict(page_id=row['id'], canvas_width=1920, canvas_height=1080, body_top=160, body_bottom=1014,
+                       image_top=160, image_left=260, image_width=1400, image_height=787.5, natural_width=1672,
+                       natural_height=941, object_fit='contain', body_text=['谁先行动？'])
+        check['story_projection'] = measure
+        self.save_qa()
+        self.assertIn('extra body text', str(self.plan()['blockers']))
+        contract['pages'][0]['expected_text'] = row['observed_text'] = ['活动4｜看图说故事一']
+        self.f.write(contract_path, contract)
+        self.spec['page_contract']['sha256'] = self.qa['page_contract_sha256'] = sha256(contract_path)
+        measure['body_text'] = []
+        self.save_qa()
+        self.assertEqual(self.plan()['status'], 'ready_for_human_review')
+        for override in [dict(image_left=96), dict(image_width=1120, image_height=630, image_left=400),
+                         dict(image_height=630), dict(image_top=300), dict(object_fit='cover', natural_width=800)]:
+            with self.subTest(override=override):
+                check['story_projection'] = dict(measure, **override)
+                self.save_qa()
+                self.assertIn('large, centered, uncropped', str(self.plan()['blockers']))
 
     def test_native_rollback_release_and_independent_readback(self):
         plan = self.plan()

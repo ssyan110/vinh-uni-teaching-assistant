@@ -1,16 +1,42 @@
 # Agent routing
 
-> 2026-11-04 字号优先级：未来新制 Vinh 实体课原生 OpenSlide 的学生正文按 `docs/classroom-html-standard-2026-10-07.md` 的新课规则执行：1920×1080 画布默认 56 px，最低 54 px，通常 54–60 px；其他画布按比例换算。复用旧参考的布局与层级时，不复用其较小正文字号。现有课件不回改，线上 PPTX 与其他媒介不适用此 px 规则。
+Read [AGENTS.md](../../AGENTS.md) first. Select the operation, actual course/identity and output format before a skill. Already-read unchanged guidance need not be reread within the task. Keep the existing skill directories: the installed Codex supports project `.codex/skills` as well as `.agents/skills`; do not add duplicate discovery aliases merely to match another host's preferred layout.
+
+## Common execution and selective context
+
+For substantive work, consult the applicable common sections of [the canonical contract](../../docs/workflow/canonical-workflow-contract.md): Identity, Run packet, Output safety, Gate semantics, Rule maintenance and Verification baseline. These also protect application/tool/project audits; they are not teaching-only overhead. Do not invent a lesson key for non-lesson work.
+
+Load one task-relevant domain skill and its applicable workflow sections; use the harness for scoped execution guidance when needed. Read only the applicable `PROJECT_REQUIREMENTS.md` sections, current source/manifest entries and stage-specific references, not every linked file. Small corrections do not require the full specification or package regeneration. Default searches prune `.agent/runs`, archives, worktrees, private records, dependencies and raw/media/temp trees before descent; retrieve specific historical evidence only when required.
 
 ## Presentation routes
 
 | Requested artifact | Governing workflow |
 |---|---|
-| Online pre-study PPT/PPTX | [Online PPTX lifecycle](../../docs/workflow/online-pptx-lifecycle.md), applicable `PROJECT_REQUIREMENTS.md` sections, teaching-material skill below |
-| New or revised in-person deck | [Native OpenSlide workspace](../../docs/open-slide-workspace.md), [activity workflow](../../docs/classroom-activity-workflow.md), teaching-material skill below |
-| Existing historical HTML | Its specific maintenance authorization and [legacy lifecycle](../../docs/workflow/classroom-html-lifecycle.md); no new HTML draft |
+| Online pre-study PPT/PPTX | [Online lifecycle](../../docs/workflow/online-pptx-lifecycle.md), applicable requirements, local teaching skill |
+| New or revised in-person deck | [Native OpenSlide workspace](../../docs/open-slide-workspace.md), [activity workflow](../../docs/classroom-activity-workflow.md), local teaching skill |
+| Existing historical HTML | Specific maintenance authorization and [legacy lifecycle](../../docs/workflow/classroom-html-lifecycle.md); no new HTML draft |
 
-Choose format before a design skill. Huashu and generic HTML-first skills cannot select the output format for either current route. Preserve historical artifacts; do not migrate them merely because these instructions changed.
+Choose format before visual advice. Huashu and generic HTML-first skills cannot choose the output format of current Vinh teaching decks. Preserve finished/historical artifacts; format guidance alone does not authorize migration or revision.
+
+For native classroom research/design/copy and QA, the activity workflow owns reference selection, current-version exceptions and [approved-copy/density checks](../../docs/classroom-activity-workflow.md#approved-copy-and-density-checks). New native student body text uses the [current canvas-relative standard](../../docs/classroom-html-standard-2026-10-07.md#2026-11-04未来新制实体课正文字号), not an older reference's smaller type. This rule does not change online PPTX or retrofit completed decks.
+
+Every new/substantively redesigned classroom activity requires real current ChatGPT research before adaptation under [the research owner](../../docs/workflow/classroom-chatgpt-research-gate.md). Preserve bound records, scope, ordering and the hash-valid pre-rule exception; no cosmetic skip or fabricated evidence. Research, content approval, live QA and release are separate, with no additional routine approval stage.
+
+## Task skills and specialized materials
+
+| Task | Local skill or owner |
+|---|---|
+| Scoped execution, code/tool work or project audit | [Harness](../skills/harness-engineering/SKILL.md) |
+| Teaching-material preparation | [Teaching](../skills/ai-teaching-material-systems/SKILL.md), declared name `vinh-teaching-materials` |
+| Year 1 Boya Elementary I weekly assessment and Forms/Sheets/audio-dashboard synchronization | [Weekly assessment](../skills/boya-weekly-assessment/SKILL.md), [weekly sync owner](../../docs/workflow/weekly-assessment-sync.md) |
+| Chinese midterm/final papers, answer sheets, teacher keys, full listening recordings and exam-file organization | [Exam production](../skills/vinh-exam-production/SKILL.md) and its [required student/teacher delivery structure](../skills/vinh-exam-production/references/delivery-and-qa.md#归位); use the actual current midterm Word as the print reference. Weekly assessment and remote sync retain their own route |
+| Explicitly authorized non-course/historical Huashu HTML design | [Huashu](../skills/huashu-design/SKILL.md); inspect availability before using an advertised capability |
+| Google Workspace operations | [Google Workspace](../skills/google-workspace/SKILL.md); task authorization and exact-target readback still apply |
+| Blooket or Blastroom question bank | [Game question-bank standard and platform templates](../../docs/workflow/blooket-question-bank-standard.md) |
+| Teacher read-aloud script | [Teacher-facing PDF standard](../../docs/workflow/teacher-read-aloud-pdf-standard.md); complete script/answers remain teacher-only |
+| Audio-dashboard book, lesson, playlist, management or playback page | [Audio-dashboard standard](../../docs/workflow/audio-dashboard-standard.md); retain shared controls, seven management buttons/order and disabled missing destinations; desktop/phone verification |
+
+Select the teaching skill by the exact local path, not a similarly named global HTML-first skill. Use the writing skill appropriate to the course/request language; do not copy project policy into every tool configuration. Video-only routing remains in [the skills index](../skills-index.md).
 
 ## Student management system
 
@@ -18,27 +44,12 @@ The active web app is `荣市大学_学生管理系统` in `classroom-tools/stud
 
 Deploy copies under `.agent/deploy-nntq/` and `.agent/runs/20260918-classroom-recovery/` are historical evidence, not current app sources. Do not deploy or copy their branding back into the app.
 
-
-Read [AGENTS.md](../../AGENTS.md) first. Load only the skill needed for the task.
-
-| Task | Local skill |
-|---|---|
-| Non-trivial project work | `../skills/harness-engineering/SKILL.md` |
-| Teaching-material preparation | `../skills/ai-teaching-material-systems/SKILL.md` |
-| Explicitly requested Huashu HTML design | `../skills/huashu-design/SKILL.md` |
-| Google Workspace work | `../skills/google-workspace/SKILL.md` |
-
-Select the project teaching skill by its exact local path (declared name `vinh-teaching-materials`); the global `ai-teaching-material-systems` HTML-first skill is not this project’s workflow.
-
-Use the language-specific writing skill required by Adam's instructions. Do not copy project rules into every tool's configuration.
-
-
-## 实体课 ChatGPT 研究前置门禁（2026-11-04）
-
-所有新设计或实质重设计的实体课活动，必须先实际使用 ChatGPT 研究，再编写活动方案和学生文案；不得以自行构思、旧记忆或旧研究替代本次研究。保存实际提示词、完整回复、会话链接、来源核对及后续改写对照。提交内容审阅前运行 classroom-research 门禁；内容批准与 classroom-native 制作门禁同时要求 --research-record，缺失、空白、范围不符、哈希变化或研究时间晚于改写均阻断。记录和哈希只能证明材料完整性，不能替代真实会话证据；禁止伪造。此要求不追溯改写已完成课件，不增加人工批准阶段。
-
 ## Checkout capability preflight
 
-Before online, native classroom, or assessment-audio production, run `python3 scripts/check_project_readiness.py --capability online|native|assessment-audio` with the actual choice. `inputs-and-runtime-present` is availability only; run scoped content/production gates afterward. Missing dependencies remain blocked. Do not switch branches, copy old approvals or replace the requested format to pass. Review `docs/workflow/project-portability.md` before sharing or committing workflow changes.
+Before online, native classroom or assessment-audio production, use the documented existing workflow environment:
 
-For a specific assessment, add `--exam-id ID --offering-id TERM` to `check_project_readiness.py --capability assessment-audio`. An unscoped capability pass checks register and runtime availability only.
+`.agent/workflow-venv/bin/python -B scripts/check_project_readiness.py --capability online|native|assessment-audio`
+
+Choose the actual capability. For an exact assessment add `--exam-id ID --offering-id TERM`; an unscoped assessment pass checks register/runtime availability only. If that interpreter is unavailable, follow [portable setup](../../docs/workflow/workflow-verification.md), do not silently install into system Python. Lightweight governance/identity commands may use system Python where their requirements permit.
+
+`inputs-and-runtime-present` is availability only; scoped content/production and artifact QA gates remain mandatory. Do not switch branches, copy approvals or substitute output formats to pass. Read [project portability](../../docs/workflow/project-portability.md) before sharing or committing workflow changes.

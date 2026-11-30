@@ -65,6 +65,39 @@ class ScopedContentTests(ContentApprovalTests):
         result = gate.check_lesson_ppt_draft(self.key, output, '2026-fall', self.rel(record), 'online-v1', 'wrong-class')
         self.assertEqual(result['status'], 'blocked')
 
+    def test_scoped_gates_cannot_bypass_missing_migrated_sqlite(self):
+        for mode in ('online', 'classroom'):
+            record, _ = self.make_scoped('2026-fall', mode, 'sql-v1')
+            if mode == 'online':
+                self.assertEqual(self.check_scoped(record, '2026-fall', mode, 'sql-v1')['status'], 'ready')
+            self.write(self.root/'textbooks/book/textbook.json', {'textbook_id':'book', 'source_storage':'sqlite_migrated_legacy', 'source_database':'textbooks/book/source/derived/teaching-materials-database.sqlite'})
+            self.write(self.root/'course/offerings/2026-fall/offering.json', {'offering_id':'2026-fall','textbooks':[{'textbook_id':'book','source_database':'textbooks/book/source/derived/teaching-materials-database.sqlite'}]})
+            result = self.check_scoped(record, '2026-fall', mode, 'sql-v1')
+            self.assertEqual(result['status'], 'blocked', result)
+            self.assertTrue(any('database missing' in b for b in result['blockers']), result)
+            if mode == 'online':
+                output = str(self.lesson/'10-design/pptx-draft/online/2026-fall/sql-v1')
+                draft = gate.check_lesson_ppt_draft(self.key, output, '2026-fall', self.rel(record), 'sql-v1', 'group-a')
+            else:
+                output = str(self.lesson/'10-design/open-slide-draft/2026-fall/sql-v1')
+                draft = gate.check_classroom_native_draft(self.key, output, '2026-fall', self.rel(record), 'sql-v1', 'group-a')
+            self.assertEqual(draft['status'], 'blocked', draft)
+            self.assertTrue(any('database missing' in b for b in draft['blockers']), draft)
+
+    def test_registered_sqlite_integrity_is_required_without_changing_approval(self):
+        from contextlib import closing
+        import textbook_sqlite as library
+        record, _ = self.make_scoped('2026-fall', 'online', 'sql-v1')
+        self.write(self.root/'course/offerings/2026-fall/offering.json', {'offering_id':'2026-fall','textbooks':[{'textbook_id':'book','source_database':'textbooks/book/source/derived/teaching-materials-database.sqlite'}]})
+        with closing(library.open_database(self.root, 'book', readonly=False, create=True)) as c:
+            library.migrate(c, 'book', [self.key])
+        before = record.read_bytes()
+        self.assertEqual(self.check_scoped(record, '2026-fall', 'online', 'sql-v1')['status'], 'ready')
+        library.canonical_path(self.root, 'book').write_bytes(b'not a sqlite database')
+        result = self.check_scoped(record, '2026-fall', 'online', 'sql-v1')
+        self.assertEqual(result['status'], 'blocked', result)
+        self.assertEqual(record.read_bytes(), before)
+
     def test_source_check_is_required_and_bound(self):
         record, _ = self.make_scoped('2026-fall', 'classroom', 'w09-v1')
         data = json.loads(record.read_text())
